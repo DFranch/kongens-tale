@@ -11,6 +11,18 @@ Writes data/forecasts/<YEAR>/edge/edge_<date of the latest price collection>.csv
   value_<version>          blended probability x odds, with the model alone (the rule as it was tested)
   passes_<version>         1 if the rule would bet
   value_<version>_panel, passes_<version>_panel    the same with the language-model panel mixed in (untested)
+  p_low_<version>, p_high_<version>, value_low_<version>
+                           the version refitted 200 times on past years drawn with replacement (fixed seed):
+                           10th and 90th percentile of its probability, and the value at the low end. A wide
+                           range means the number rests on a few past years
+  said_in_kings_new_year_speeches, said_in_predecessors_last_ten
+                           in how many of the present King's own New Year's speeches the selection was said,
+                           and in how many of the last ten of his predecessor
+  p_change_of_monarch, value_change_of_monarch, passes_change_of_monarch
+                           what those two counts alone gave at the one earlier change of monarch (1972), fitted
+                           on every word of the third speech after it (results/monarch_change_words.csv). No
+                           topics, no word properties: a reference for how fast a new monarch's own habits take
+                           over. Empty when the predecessor did not say the selection in the last ten speeches
   group                    selections that share an accepted wording (the same word offered in two spellings);
   best_in_group            1 for the one with the highest value_v1 in its group. Bet a group once at most.
 Prices move and lists change until the speech; the table is a reading aid for the day the prices were collected.
@@ -22,6 +34,8 @@ import json
 import sys
 from pathlib import Path
 
+import numpy as np
+
 import forecast as v1   # scripts/forecast.py: panel file and panel weight
 
 from kongens_tale import backtest as bt
@@ -30,6 +44,7 @@ from kongens_tale import experiments as ex
 from kongens_tale import provenance
 
 ROOT = Path(__file__).resolve().parent.parent
+RESAMPLES = 200
 
 
 def collection_date(year: int) -> str:
@@ -55,8 +70,17 @@ def main() -> int:
     known = {frozenset(bt.accepted_forms(s)) for s in listed}
     selections = listed + [w for w in extra if frozenset(bt.accepted_forms(w)) not in known]
     panel = v1.load_panel(ROOT / f"data/forecasts/{year}")
-    rows = {name: {frozenset(bt.accepted_forms(r.selection)): r for r in ex.forecast(model["spec"], year, selections)}
+    rows = {name: {frozenset(bt.accepted_forms(r.selection)): r
+                   for r in ex.forecast(model["spec"], year, selections, resamples=RESAMPLES, seed=0)}
             for name, model in versions.items()}
+    corpus = bt.load_corpus(year)
+    own_years = [y for y in corpus.years if y >= bt.FIRST_FREDERIK_YEAR]
+    before_years = [y for y in corpus.years if y < bt.FIRST_FREDERIK_YEAR][-10:]
+    index = {y: (corpus.tokens(y), bt.index_tokens(corpus.tokens(y))) for y in own_years + before_years}
+    relation = ex.change_of_monarch_relation(1972, len(own_years)) if 1 <= len(own_years) <= 4 else None
+
+    def said_in(selection: str, years: list[int]) -> int:
+        return sum(bool(bt.fast_count(bt.forms_in_year(selection, y, year), *index[y])) for y in years)
 
     # selections that share an accepted wording form one group
     group_of: dict[frozenset, int] = {}
@@ -82,16 +106,26 @@ def main() -> int:
         line = {"selection": price["selection"], "bookmaker": price["bookmaker"], "odds": odds,
                 "bookmakers_with_price": price["n_books"], "never_said": int(first.feats["never_said"]),
                 "direct_signal": int(betting.has_direct_signal(first.feats)),
+                "said_in_kings_new_year_speeches": f"{said_in(price['selection'], own_years)} of {len(own_years)}",
+                "said_in_predecessors_last_ten": f"{said_in(price['selection'], before_years)} of {len(before_years)}",
                 "p_market": round(1 / odds, 4), "p_panel": "" if forms not in panel else round(panel[forms], 4),
                 "group": group_of[forms]}
         for name in versions:
             r = rows[name][forms]
             with_panel = v1.combine(r.preds["p"], panel.get(forms))
-            line.update({f"p_{name}": round(r.preds["p"], 4),
+            low, high = (float(v) for v in np.percentile(r.preds["resampled"], [10, 90]))
+            line.update({f"p_{name}": round(r.preds["p"], 4), f"p_low_{name}": round(low, 4),
+                         f"p_high_{name}": round(high, 4),
+                         f"value_low_{name}": round(betting.blended(low, odds) * odds, 3),
                          f"value_{name}": round(betting.blended(r.preds["p"], odds) * odds, 3),
                          f"passes_{name}": int(betting.should_bet(r.preds["p"], odds, r.feats)),
                          f"value_{name}_panel": round(betting.blended(with_panel, odds) * odds, 3),
                          f"passes_{name}_panel": int(betting.should_bet(with_panel, odds, r.feats))})
+        earlier = said_in(price["selection"], before_years)
+        p_change = relation(earlier, said_in(price["selection"], own_years)) if relation and earlier else None
+        line.update({"p_change_of_monarch": "" if p_change is None else round(p_change, 4),
+                     "value_change_of_monarch": "" if p_change is None else round(betting.blended(p_change, odds) * odds, 3),
+                     "passes_change_of_monarch": "" if p_change is None else int(betting.should_bet(p_change, odds, first.feats))})
         table.append(line)
     best = {}
     for line in table:
@@ -110,8 +144,16 @@ def main() -> int:
     provenance.write_run_record(out.with_suffix(".run.json"), f"scripts/edge_table.py {year}", [out], git=started_from)
     for name in versions:
         passing = [l for l in table if l[f"passes_{name}"] and l["best_in_group"]]
-        print(f"{name}: the rule passes for {len(passing)} of {len(table)} priced selections: "
-              + ", ".join(f"{l['selection']} ({l['odds']})" for l in passing))
+        firm = [l for l in passing if l[f"value_low_{name}"] > betting.EDGE]
+        print(f"{name}: the rule passes for {len(passing)} of {len(table)} priced selections; "
+              f"{len(firm)} still pass at the low end of the range: "
+              + ", ".join(f"{l['selection']} ({l['odds']}; King's own speeches {l['said_in_kings_new_year_speeches']})"
+                          for l in firm))
+    agreed = [l for l in table if l["best_in_group"] and all(l[f"passes_{name}"] for name in versions)
+              and l["passes_change_of_monarch"] == 1]
+    print("Pass for every version and for the change-of-monarch reference: "
+          + (", ".join(f"{l['selection']} ({l['odds']}; with panel: "
+                       f"{'passes' if all(l[f'passes_{n}_panel'] for n in versions) else 'does not pass'})" for l in agreed) or "none"))
     return 0
 
 

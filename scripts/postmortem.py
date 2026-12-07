@@ -26,7 +26,7 @@ from kongens_tale import provenance
 from kongens_tale.settlement import accepted_forms, count_occurrences, tokenize
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCES = ("baseline", "v1", "v2", "panel", "v1+panel", "v2+panel", "market")
+SOURCES = ("baseline", "v1", "v2", "panel", "v1+panel", "v2+panel", "market", "change")
 SEGMENTS = (("all", lambda r: True),
             ("said in at most one of the last ten speeches", lambda r: r["said_in_last_10"] <= 1),
             ("never said before", lambda r: r["never_said"] == 1))
@@ -81,7 +81,10 @@ def main() -> int:
                      "p": {"baseline": float(a["p_B3"]), "v1": float(a["p_E4"]), "v2": float(b["p_v2"]),
                            "panel": number(a["p_panel"]), "v1+panel": float(a["p_forecast"]),
                            "v2+panel": float(b["p_forecast"]),
-                           "market": min(0.999, 1 / float(e["odds"])) if e else None}})
+                           "market": min(0.999, 1 / float(e["odds"])) if e else None,
+                           # the change-of-monarch reference: only where the predecessor said the selection
+                           "change": number(e.get("p_change_of_monarch")) if e else None},
+                     "own": e.get("said_in_kings_new_year_speeches", "") if e else ""})
 
     out.mkdir(parents=True, exist_ok=True)
     table = scores(rows)
@@ -109,16 +112,25 @@ def main() -> int:
             print(f"{line[0]:46s} {line[1]:9s} {line[2]:4d} {line[3]:5d} {line[4]:>9s} {line[5]:>7s} {line[6]:>9s}")
         print("\nNever-said words that were said:",
               ", ".join(r["selection"] for r in rows if r["never_said"] and r["said"]) or "none")
+        print("\nBy how often the King had said the selection in his own New Year's speeches "
+              "(selections the predecessor said in at least one of the last ten):")
+        for own in sorted({r["own"] for r in rows if r["own"]}):
+            seg = [r for r in rows if r["own"] == own and r["p"]["change"] is not None]
+            if seg:
+                print(f"  {own}: {len(seg):3d} selections, {sum(r['said'] for r in seg):3d} said; expected by v1 "
+                      f"{sum(r['p']['v1'] for r in seg):.1f}, v2 {sum(r['p']['v2'] for r in seg):.1f}, panel "
+                      f"{sum(r['p']['panel'] or 0 for r in seg):.1f}, change-of-monarch reference "
+                      f"{sum(r['p']['change'] for r in seg):.1f}")
         priced = [r for r in rows if r["edge"] and r["edge"]["best_in_group"] == "1"]
         print(f"\nThe fixed betting rule at the prices of {edge_file.name} (one unit per bet, the same word once):")
         flat = sum(float(r["edge"]["odds"]) * r["said"] - 1 for r in priced) / len(priced)
         print(f"  everything priced: {len(priced)} bets, return per unit {flat:+.3f}")
-        for name in ("passes_v1", "passes_v2", "passes_v1_panel", "passes_v2_panel"):
+        for name in ("passes_v1", "passes_v2", "passes_v1_panel", "passes_v2_panel", "passes_change_of_monarch"):
             placed = [r for r in priced if r["edge"][name] == "1"]
             profit = sum(float(r["edge"]["odds"]) * r["said"] - 1 for r in placed)
-            print(f"  {name[7:]:9s}: {len(placed)} bets, {sum(r['said'] for r in placed)} won, "
+            print(f"  {name[7:]:17s}: {len(placed)} bets, {sum(r['said'] for r in placed)} won, "
                   f"return per unit {profit / len(placed) if placed else 0:+.3f}")
-            for r in sorted(placed, key=lambda r: -float(r["edge"][f"value_{name[7:]}"])):
+            for r in sorted(placed, key=lambda r: -float(r["edge"][f"value_{name[7:]}"] or 0)):
                 print(f"      {r['selection']:28s} odds {float(r['edge']['odds']):6.2f}  {'said' if r['said'] else 'not said'}")
         print("\nCount markets (model probability pulled halfway to 50%):")
         for c in read(ROOT / f"data/forecasts/{year}/count_markets.csv"):

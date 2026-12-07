@@ -1,0 +1,32 @@
+{
+  "id": "X12-curved-history",
+  "date": "2026-12-07",
+  "hypothesis": "The link between how often a word has been said and how likely it is now is not a straight line in log-odds. Squared terms for the three history rates and the gap, and the rate counted differently for words said last year, let it bend.",
+  "source_of_idea": "Locked run: favourites predicted at 89% came in at 81% and the calibration slope was below 1, which is what a straight line gives when the truth flattens at the top. The calibration step corrects the slope but not a bend.",
+  "test_years": [
+    1990,
+    2019
+  ],
+  "periods": [
+    [
+      2008,
+      2019
+    ]
+  ],
+  "base": {
+    "model": "E4",
+    "add": [
+      "properties"
+    ],
+    "calibrate": true
+  },
+  "candidate": {
+    "model": "E4",
+    "add": [
+      "properties",
+      "curves"
+    ],
+    "calibrate": true
+  },
+  "decision_rule": "Keep for a later version if log-loss skill over the base (version 2) on all selections is positive with an interval above zero in 1990-2019 and the slope on all selections is not further from 1. Written before the run."
+}

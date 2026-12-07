@@ -12,6 +12,7 @@ Every probability that was committed before the speech, on the 594 distinct sele
 | Version 2 | `data/forecasts/2026-v2/word_probabilities.csv` |
 | The language-model panel, and each version combined with it | the latest panel round before the speech |
 | The market (1 / best price) | the latest edge table before the speech |
+| The change-of-monarch reference | the same edge table (`p_change_of_monarch`) |
 
 Scores: Brier score and log loss, and how many selections were said against how many each source expected. Segments: all; said in at most one of the last ten speeches; never said before.
 
@@ -23,7 +24,8 @@ If the forecasts are refreshed before the speech (new prices, a second panel rou
 2. **How far off is the level of never-said words?** Said against expected, for each source. Both versions expect about 2 of 319; the real lists of 2020–2025 suggest 6 to 9.
 3. **Does the panel earn its weight?** Its log loss against both versions, and whether mixing it in helped. Its weight (one third) stays until this is known.
 4. **What did the fixed betting rule do?** Bets, wins and return per unit for each version, with and without the panel, against betting on everything priced. A handful of bets is luck in either direction; the number is recorded, not celebrated or mourned.
-5. **Count markets and combinations:** which lines won, against the model's probability and the joint estimate.
+5. **Do the King's own habits take over as fast as in 1972?** For selections the predecessor said, grouped by how many of his own two speeches the King said them in: said against expected by each version, the panel and the change-of-monarch reference (`results/monarch_change_words.csv`). On 7 December, of the 127 such selections the King had said in neither speech, v1 expected 19, v2 21 and the reference 17, and the panel 10; this shows who was right.
+6. **Count markets and combinations:** which lines won, against the model's probability and the joint estimate.
 
 ## What it must not be used for
 

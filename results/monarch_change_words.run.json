@@ -1,0 +1,22 @@
+{
+  "command": "scripts/monarch_change.py",
+  "run_at_utc": "2026-12-07T22:42:52Z",
+  "git": {
+    "commit": "074b2f44d0d370c1e81f59e022d249d129fc1f18",
+    "uncommitted_changes": true
+  },
+  "inputs": {
+    "fingerprint": "98693e19cac3a31d3746f07dcb64edc47a8dca4b86514b44931398dae1bf4a5d",
+    "texts_checked": 308,
+    "texts_missing": [],
+    "texts_changed": []
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39"
+  },
+  "outputs": {
+    "results/monarch_change_words.csv": "bc4fcdcb4baabf7fc83fa33b9633888d92a5c11c2a19ac43489ef3abe360e941"
+  }
+}
