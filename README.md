@@ -5,6 +5,7 @@ Predicting which words the King of Denmark will say in the New Year's speech, an
 - [PLAN.md](PLAN.md): the full plan (data collection, speech breakdown, verification, betting rules).
 - [docs/backtest.md](docs/backtest.md): backtest results so far.
 - [docs/locked-run-protocol.md](docs/locked-run-protocol.md): how the one-off test on 2020–2025 is run, fixed before it is run.
+- [docs/locked-run.md](docs/locked-run.md): what that test showed.
 - [docs/reproducibility.md](docs/reproducibility.md): how to recompute every result from a fresh copy and what cannot be recomputed.
 
 Stakes, bankroll and account details are never stored in this repo.

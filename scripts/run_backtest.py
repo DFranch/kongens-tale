@@ -55,6 +55,7 @@ def report(title: str, rows: list[bt.Row]) -> None:
 
 def main() -> int:
     first, last = (int(a) for a in sys.argv[1:3]) if len(sys.argv) >= 3 else (1990, 2019)
+    started_from = provenance.git_state()
     rows = bt.walk_forward(list(range(first, last + 1)))
     print(f"Test years {first}-{last}; vocabulary: the distinct 2026 selections (a stand-in, see docs/backtest.md)")
     segments = {"": rows, " from 2008": [r for r in rows if r.year >= 2008],
@@ -75,7 +76,7 @@ def main() -> int:
                         "log_loss_skill_vs_B3", "log_loss_skill_low", "log_loss_skill_high",
                         "previous_rung", "log_loss_skill_vs_previous", "vs_previous_low", "vs_previous_high"])
             w.writerows(TABLE)
-        provenance.write_run_record(out.with_suffix(".run.json"), "scripts/run_backtest.py", [out])
+        provenance.write_run_record(out.with_suffix(".run.json"), "scripts/run_backtest.py", [out], git=started_from)
         print(f"\nWrote {out}")
     return 0
 

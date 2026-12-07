@@ -89,12 +89,13 @@ def main() -> int:
     locked = sys.argv[1] == "--locked"
     target = ROOT / "data/forecasts" / ("locked" if locked else "dry-run")
     verify_only = locked and (target / "run.json").exists()
+    started_from = provenance.git_state()
     if locked and not verify_only:
         texts = provenance.check_texts()
         if texts["missing"] or texts["changed"]:
             print("Refused: local texts differ from their recorded checksums (run scripts/verify_inputs.py).")
             return 1
-        if provenance.git_state()["uncommitted_changes"]:
+        if started_from["uncommitted_changes"]:
             print("Refused: commit everything first, so the run record names the exact code and data used.")
             return 1
     with tempfile.TemporaryDirectory() as tmp:
@@ -110,7 +111,7 @@ def main() -> int:
             return 0 if same else 1
         (out / "report.txt").write_text(tee.kept.getvalue(), encoding="utf-8")
         provenance.write_run_record(out / "run.json", f"scripts/run_locked.py {sys.argv[1]}",
-                                    [out / "predictions.csv", out / "report.txt"])
+                                    [out / "predictions.csv", out / "report.txt"], git=started_from)
     return 0
 
 

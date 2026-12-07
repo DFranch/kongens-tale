@@ -71,6 +71,7 @@ def combine(p_model: float, p_panel: float | None) -> float:
 
 def main() -> int:
     year = int(sys.argv[1]) if len(sys.argv) > 1 else 2026
+    started_from = provenance.git_state()
     out = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / f"data/forecasts/{year}"
     out.mkdir(parents=True, exist_ok=True)
     count_markets, combos = other_markets(year)
@@ -126,7 +127,7 @@ def main() -> int:
     if out.is_relative_to(ROOT):
         provenance.write_run_record(out / "run.json", f"scripts/forecast.py {year}",
                                     [out / name for name in ("word_probabilities.csv", "count_markets.csv",
-                                                             "combinations.csv")])
+                                                             "combinations.csv")], git=started_from)
     print(f"Wrote {out}: {len(listed)} selections, {len(count_markets)} count lines, {len(combos)} combinations")
     return 0
 
