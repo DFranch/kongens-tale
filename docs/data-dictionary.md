@@ -59,6 +59,17 @@ The monarch's New Year's speeches: 1972–2025 (1979 missing), plus Frederik IX 
 
 From 2001 the text is the one published by the royal house, which is the text bookmakers settle on.
 
+## `data/raw/kings-voice/` (Phase 1)
+
+Other public speeches by Frederik X (as King since January 2024, and as Crown Prince 2018–2023) and by Queen Mary. Used to learn the King's vocabulary and the subjects he returns to. His New Year's speeches are not in this folder.
+
+| File | Contents |
+|---|---|
+| `manifest.json` | One entry per speech: `id`, `date`, `speaker`, `occasion`, `type`, `place`, `language`, link, `text_file`, `sha256`, `n_words`, `notes` |
+| `fetch_kings_voice.py` | Rebuilds `text/` from the manifest |
+| `text/` | **Not committed**; rebuilt with the script |
+| `coverage_report.md` | Counts, completeness check, gaps, and recurring 2026 subjects |
+
 ## `data/raw/government-voice/` (Phase 1)
 
 Speeches from the Prime Minister's Office, which writes the first draft of the monarch's speech.
