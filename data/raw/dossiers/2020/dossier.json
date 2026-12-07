@@ -1,0 +1,4441 @@
+{
+ "year": 2020,
+ "cutoff": "2020-12-20",
+ "collected_at": "2026-12-07",
+ "wikipedia_asof": {
+  "da_revision_id": 10548465,
+  "da_revision_timestamp": "2020-12-18T08:29:46Z",
+  "en_page": "2020 in Denmark",
+  "en_revision_id": 993868105,
+  "en_revision_timestamp": "2020-12-12T22:34:58Z"
+ },
+ "events": [
+  {
+   "id": "2020-001",
+   "date": "2020-01-01",
+   "end_date": "2020-01-03",
+   "type": "royal_duty",
+   "title": "New Year banquet and levées",
+   "description": "The Queen hosts the New Year banquet at Amalienborg, followed by New Year courts for diplomats, officers and officials at Amalienborg and Christiansborg on 2-3 January.",
+   "people": [
+    "Queen Margrethe II",
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Amalienborg",
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/gaesteliste-ved-nytaarstaffel-1-januar-2020",
+     "published": "2020-01-01"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/nytaarskur-for-diplomatiet-1",
+     "published": "2020-01-02"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/nytaarskur-paa-christiansborg-slot-1",
+     "published": "2020-01-03"
+    }
+   ]
+  },
+  {
+   "id": "2020-002",
+   "date": "2020-01-01",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "PM Frederiksen's first New Year address",
+   "description": "Mette Frederiksen's first New Year speech as prime minister focuses on welfare, climate and crime in vulnerable areas.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200102/what-did-danish-pm-mette-frederiksen-talk-about-in-her-new-year-speech",
+     "published": "2020-01-02"
+    }
+   ]
+  },
+  {
+   "id": "2020-003",
+   "date": "2020-01-03",
+   "end_date": "2020-01-10",
+   "type": "war_security",
+   "title": "US kills Iranian general Soleimani; Danish troops in Iraq exposed",
+   "description": "A US strike kills Qasem Soleimani in Baghdad, raising Middle East tension; Danish soldiers training Iraqi forces are partly relocated to Kuwait within days.",
+   "people": [
+    "Qasem Soleimani"
+   ],
+   "places": [
+    "Iraq",
+    "Iran",
+    "Kuwait"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/gallery/2020/1/3/in-pictures-us-kills-irans-qassem-soleimani-in-air-strike",
+     "published": "2020-01-03"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200108/is-denmark-going-to-withdraw-its-soldiers-from-iraq",
+     "published": "2020-01-08"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200110/danish-soldiers-leave-iraq-amid-middle-east-tensions",
+     "published": "2020-01-10"
+    }
+   ]
+  },
+  {
+   "id": "2020-004",
+   "date": "2020-01-05",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess sends greeting to Australia over bushfires",
+   "description": "Australian-born Crown Princess Mary sends a message of sympathy to Australia's prime minister as bushfires rage; Australia later declines an offer of Danish firefighters.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Australia"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsessen-sender-hilsen-til-australiens-premierminister",
+     "published": "2020-01-05"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200116/australia-declines-emergency-assistance-from-danish-fire-services",
+     "published": "2020-01-16"
+    }
+   ]
+  },
+  {
+   "id": "2020-005",
+   "date": "2020-01-06",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Crown Prince's children start school term in Switzerland",
+   "description": "The Crown Prince couple's four children begin a planned term at an international school in Switzerland, with the family based there for about twelve weeks.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Prince Christian"
+   ],
+   "places": [
+    "Switzerland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/dkh-prins-christian-prinsesse-isabella-prins-vincent-og-prinsesse-josephines-foerste-skoledag-i",
+     "published": "2020-01-06"
+    }
+   ]
+  },
+  {
+   "id": "2020-006",
+   "date": "2020-01-08",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Ukrainian airliner downed near Tehran",
+   "description": "A Ukrainian passenger jet crashes after take-off from Tehran, killing all 176 aboard; Iran later admits shooting it down by mistake amid tension with the US.",
+   "people": [],
+   "places": [
+    "Iran"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2020/1/8/no-survivors-ukrainian-jet-crashes-in-iran-with-176-on-board",
+     "published": "2020-01-08"
+    }
+   ]
+  },
+  {
+   "id": "2020-007",
+   "date": "2020-01-10",
+   "end_date": "2020-01-17",
+   "type": "anniversary",
+   "title": "Reunification centenary year opens",
+   "description": "The centenary of Southern Jutland's reunion with Denmark opens with a gala at the Royal Theatre and a festive service on 12 January attended by the Queen; Princess Benedikte opens an exhibition.",
+   "people": [
+    "Queen Margrethe II",
+    "Princess Benedikte"
+   ],
+   "places": [
+    "Copenhagen",
+    "Southern Jutland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/gallaforestilling-paa-det-kongelige-teater-i-anledning-af-100-aaret-for-genforeningen",
+     "published": "2020-01-10"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hm-dronningen-var-til-stede-ved-festgudstjeneste-i-anledning-af-100-aaret-for-genforeningen",
+     "published": "2020-01-12"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-prinsesse-benedikte-aabnede-udstillingen-100-aar-med-danmark-soenderjylland-siden-genforeningen",
+     "published": "2020-01-17"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=993868105",
+     "published": "2020-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2020-008",
+   "date": "2020-01-10",
+   "end_date": null,
+   "type": "health",
+   "title": "Government deal to hire 1,000 more nurses",
+   "description": "The government and support parties agree funding for 1,000 additional nurses in the health service.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200110/danish-government-reaches-agreement-on-1000-nurses-plan",
+     "published": "2020-01-10"
+    }
+   ]
+  },
+  {
+   "id": "2020-009",
+   "date": "2020-01-15",
+   "end_date": "2020-01-15",
+   "type": "sport",
+   "title": "Handball world champions knocked out of EURO",
+   "description": "Denmark's men, reigning world and Olympic champions, are eliminated in the EURO 2020 group stage after a loss to Iceland and a draw with Hungary.",
+   "people": [
+    "Mikkel Hansen"
+   ],
+   "places": [
+    "Malmö",
+    "Sweden"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ehfeuro.eurohandball.com/news/en/hungary-overturn-iceland-to-kick-denmark-out-of-the-competition",
+     "published": "2020-01-15"
+    }
+   ]
+  },
+  {
+   "id": "2020-010",
+   "date": "2020-01-16",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Tough new anti-jihadist proposals",
+   "description": "The government announces measures against Islamist extremism, including searches without warrant and foster care for children of extremists.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200116/danish-government-to-announce-additional-anti-jihadist-laws",
+     "published": "2020-01-16"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200116/raids-without-warrants-and-children-in-foster-care-these-are-denmarks-tough-new-anti-jihadist-proposals",
+     "published": "2020-01-16"
+    }
+   ]
+  },
+  {
+   "id": "2020-011",
+   "date": "2020-01-24",
+   "end_date": null,
+   "type": "sport",
+   "title": "Caroline Wozniacki ends her career",
+   "description": "Former world number one Caroline Wozniacki plays her last match, losing in the third round of the Australian Open.",
+   "people": [
+    "Caroline Wozniacki"
+   ],
+   "places": [
+    "Melbourne"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.boston.com/sports/tennis/2020/01/24/caroline-wozniacki-retire-lose-australian-open/",
+     "published": "2020-01-24"
+    }
+   ]
+  },
+  {
+   "id": "2020-012",
+   "date": "2020-01-28",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "China demands apology over Jyllands-Posten virus cartoon",
+   "description": "China's embassy demands an apology for a Jyllands-Posten drawing of the Chinese flag with virus particles; the prime minister replies that Denmark has free speech.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "China",
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200128/china-demands-apology-over-danish-newspapers-cartoon-flag-insult",
+     "published": "2020-01-28"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200128/we-have-free-speech-danish-pm-avoids-direct-response-to-china-over-flag-controversy",
+     "published": "2020-01-28"
+    }
+   ]
+  },
+  {
+   "id": "2020-013",
+   "date": "2020-01-30",
+   "end_date": null,
+   "type": "health",
+   "title": "New coronavirus spreads from China; WHO declares emergency",
+   "description": "As the Wuhan outbreak grows, Denmark advises caution on China travel, SAS cancels China flights and WHO declares an international public health emergency.",
+   "people": [],
+   "places": [
+    "China",
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200128/coronavirus-danish-ministry-advises-caution-over-travel-to-china",
+     "published": "2020-01-28"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200130/sas-cancels-flights-to-china-as-coronavirus-spreads",
+     "published": "2020-01-30"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=10548465",
+     "published": "2020-12-18"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200205/coronavirus-evacuated-dane-to-be-quarantined-at-aarhus-hospital",
+     "published": "2020-02-05"
+    }
+   ]
+  },
+  {
+   "id": "2020-014",
+   "date": "2020-01-31",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Britain leaves the EU",
+   "description": "The United Kingdom formally leaves the European Union; Danish papers call it a historic setback and Denmark loses a like-minded partner in Brussels.",
+   "people": [],
+   "places": [
+    "United Kingdom",
+    "EU"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200130/brexit-why-denmark-is-losing-an-eu-big-brother-with-uk-exit",
+     "published": "2020-01-30"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200131/danish-newspapers-call-brexit-historical-setback-but-also-call-for-reflection",
+     "published": "2020-01-31"
+    }
+   ]
+  },
+  {
+   "id": "2020-015",
+   "date": "2020-01-31",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Prince opens H.C. Ørsted year",
+   "description": "As patron, the Crown Prince opens HCØ2020, marking 200 years since Ørsted's discovery of electromagnetism.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsen-bliver-protektor-for-hcoe2020",
+     "published": "2020-01-07"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-kronprinsen-forestod-som-protektor-den-officielle-aabning-af-hcoe2020",
+     "published": "2020-01-31"
+    }
+   ]
+  },
+  {
+   "id": "2020-016",
+   "date": "2020-02-04",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Three Iranians accused of spying for Saudi Arabia",
+   "description": "Danish intelligence charges three Iranian Arab activists with espionage for Saudi Arabia, linked to a separatist movement.",
+   "people": [],
+   "places": [
+    "Denmark",
+    "Iran",
+    "Saudi Arabia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200204/denmark-accuses-iranian-trio-of-spying-for-saudi-arabia",
+     "published": "2020-02-04"
+    }
+   ]
+  },
+  {
+   "id": "2020-017",
+   "date": "2020-02-07",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen opens new Museum of Copenhagen",
+   "description": "The Queen opens the new Museum of Copenhagen; a Fabergé room opens at the Amalienborg Museum the same day.",
+   "people": [
+    "Queen Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hm-dronningen-aabnede-det-nye-koebenhavns-museum",
+     "published": "2020-02-07"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/aabning-af-fabergekammeret-paa-amalienborgmuseet",
+     "published": "2020-02-07"
+    }
+   ]
+  },
+  {
+   "id": "2020-018",
+   "date": "2020-02-10",
+   "end_date": "2020-02-29",
+   "type": "climate_weather",
+   "title": "Storms and the wettest February on record",
+   "description": "Repeated winter storms close bridges and raise flood warnings; with days to spare February becomes the wettest in 150 years of records.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200210/high-winds-cause-hazardous-conditions-on-denmarks-bridges",
+     "published": "2020-02-10"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200217/weather-these-are-the-areas-of-denmark-at-risk-of-flooding",
+     "published": "2020-02-17"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200224/with-five-days-to-go-february-is-already-wettest-in-denmark-for-150-years",
+     "published": "2020-02-24"
+    }
+   ]
+  },
+  {
+   "id": "2020-019",
+   "date": "2020-02-17",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Crown Prince treated for shoulder injury",
+   "description": "The Crown Prince undergoes treatment for a shoulder injury.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Switzerland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-hkh-kronprinsen-behandlet-for-skulderskade",
+     "published": "2020-02-17"
+    }
+   ]
+  },
+  {
+   "id": "2020-020",
+   "date": "2020-02-20",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Hanau shootings; Queen sends condolences",
+   "description": "After a racist gunman kills nine people in Hanau, Germany, the Queen sends condolences to the German Federal President.",
+   "people": [
+    "Queen Margrethe II"
+   ],
+   "places": [
+    "Hanau",
+    "Germany"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningen-sender-kondolence-til-tysklands-forbundspraesident",
+     "published": "2020-02-20"
+    }
+   ]
+  },
+  {
+   "id": "2020-021",
+   "date": "2020-02-24",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Creator of the LEGO minifigure dies",
+   "description": "Jens Nygaard Knudsen, designer of the LEGO minifigure, dies aged 78.",
+   "people": [
+    "Jens Nygaard Knudsen"
+   ],
+   "places": [
+    "Billund"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200224/creator-of-denmarks-iconic-lego-figure-dies-aged-78",
+     "published": "2020-02-24"
+    }
+   ]
+  },
+  {
+   "id": "2020-022",
+   "date": "2020-02-26",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "PM apologises over leaked negotiation email",
+   "description": "A mistakenly sent government email reveals negotiating tactics against opposition parties; Mette Frederiksen apologises.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200224/how-an-accidental-email-put-denmarks-government-in-a-spot-of-bother",
+     "published": "2020-02-24"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200226/danish-pm-forced-to-apologize-over-bungled-negotiations-with-opposition",
+     "published": "2020-02-26"
+    }
+   ]
+  },
+  {
+   "id": "2020-023",
+   "date": "2020-02-26",
+   "end_date": "2020-02-29",
+   "type": "royal_duty",
+   "title": "Princess Marie visits Uganda",
+   "description": "Princess Marie makes a four-day visit to Uganda focused on health and development projects.",
+   "people": [
+    "Princess Marie"
+   ],
+   "places": [
+    "Uganda"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-prinsesse-marie-besoeger-uganda",
+     "published": "2020-02-20"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-prinsesse-marie-besoeger-uganda-dag-1",
+     "published": "2020-02-26"
+    }
+   ]
+  },
+  {
+   "id": "2020-024",
+   "date": "2020-02-26",
+   "end_date": "2020-03-01",
+   "type": "sport",
+   "title": "Track cycling world titles",
+   "description": "Denmark wins world titles in the men's team pursuit and the madison at the track world championships in Berlin.",
+   "people": [
+    "Lasse Norman Hansen",
+    "Michael Mørkøv"
+   ],
+   "places": [
+    "Berlin"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=993868105",
+     "published": "2020-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2020-025",
+   "date": "2020-02-27",
+   "end_date": null,
+   "type": "health",
+   "title": "First coronavirus case in Denmark",
+   "description": "A man returning from skiing in northern Italy becomes Denmark's first confirmed COVID-19 case; a second follows the next day.",
+   "people": [],
+   "places": [
+    "Denmark",
+    "Italy"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200227/breaking-denmark-announces-first-coronavirus-case",
+     "published": "2020-02-27"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200228/second-danish-coronavirus-infection-identified",
+     "published": "2020-02-28"
+    }
+   ]
+  },
+  {
+   "id": "2020-026",
+   "date": "2020-03-06",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Prince visits Za'atari refugee camp",
+   "description": "With Save the Children, the Crown Prince visits the Za'atari camp for Syrian refugees in Jordan.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Jordan"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/sammen-med-red-barnet-besoegte-hkh-kronprinsen-zaatari-flygtningelejren-i-jordan",
+     "published": "2020-03-06"
+    }
+   ]
+  },
+  {
+   "id": "2020-027",
+   "date": "2020-03-06",
+   "end_date": null,
+   "type": "health",
+   "title": "Large events cancelled as cases rise",
+   "description": "Authorities advise against events over 1,000 people and discourage hugs and kisses as cases climb into the dozens.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200306/coronavirus-danish-health-authorities-advise-against-hugs-and-kisses-as-government-requests-cancellation-of-events",
+     "published": "2020-03-06"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200310/denmark-bans-flights-from-northern-italy-coronavirus-infections-rises-to-156",
+     "published": "2020-03-10"
+    }
+   ]
+  },
+  {
+   "id": "2020-028",
+   "date": "2020-03-11",
+   "end_date": "2020-03-13",
+   "type": "health",
+   "title": "Denmark shuts down: schools, institutions and public workplaces close",
+   "description": "In an evening press conference the prime minister announces closure of schools, universities and day care and sends public employees home, one of Europe's earliest lockdowns.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200311/denmark-to-shut-all-schools-and-universities-to-fight-virus",
+     "published": "2020-03-11"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200312/how-are-expats-in-denmark-coping-with-coronavirus-lockdown",
+     "published": "2020-03-12"
+    }
+   ]
+  },
+  {
+   "id": "2020-029",
+   "date": "2020-03-11",
+   "end_date": null,
+   "type": "health",
+   "title": "WHO declares a pandemic",
+   "description": "The World Health Organization classifies the COVID-19 outbreak as a pandemic.",
+   "people": [],
+   "places": [
+    "World"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=10548465",
+     "published": "2020-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2020-030",
+   "date": "2020-03-12",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen cancels 80th birthday celebrations",
+   "description": "Because of the epidemic the Queen cancels all public events for her 80th birthday and issues a statement on the crisis; the Crown Prince family returns from Switzerland.",
+   "people": [
+    "Queen Margrethe II",
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-hendes-majestaet-dronningens-80-aars-foedselsdag",
+     "published": "2020-01-13"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-hendes-majestaet-dronningen-aflyser-foedselsdagsfejring",
+     "published": "2020-03-12"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningens-udtalelse-om-den-aktuelle-krise",
+     "published": "2020-03-12"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-kronprinsfamilien-vender-hjem",
+     "published": "2020-03-12"
+    }
+   ]
+  },
+  {
+   "id": "2020-031",
+   "date": "2020-03-13",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Emergency epidemic law passed overnight",
+   "description": "The Folketing passes a far-reaching emergency law giving health authorities powers over testing, isolation and gatherings, with unanimous support.",
+   "people": [],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200313/denmark-passes-far-reaching-emergency-coronavirus-law",
+     "published": "2020-03-13"
+    }
+   ]
+  },
+  {
+   "id": "2020-032",
+   "date": "2020-03-14",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Borders closed to foreigners",
+   "description": "Denmark closes its borders at noon to most foreign travellers; Germany and the EU follow with their own restrictions.",
+   "people": [],
+   "places": [
+    "Danish-German border"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200313/breaking-denmark",
+     "published": "2020-03-13"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200316/germany-is-closing-border-with-denmark-on-monday",
+     "published": "2020-03-16"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200317/eu-imposes-entry-ban-for-30-days-in-bid-to-slow-coronavirus-pandemic",
+     "published": "2020-03-17"
+    }
+   ]
+  },
+  {
+   "id": "2020-033",
+   "date": "2020-03-15",
+   "end_date": null,
+   "type": "health",
+   "title": "First COVID-19 death in Denmark",
+   "description": "Denmark records its first death of a patient with coronavirus.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200315/denmark-confirms-first-death-of-coronavirus-patient",
+     "published": "2020-03-15"
+    }
+   ]
+  },
+  {
+   "id": "2020-034",
+   "date": "2020-03-15",
+   "end_date": null,
+   "type": "sport",
+   "title": "Viktor Axelsen wins All England",
+   "description": "Viktor Axelsen wins the men's singles at the All England Open, among the last big events before sport shuts down.",
+   "people": [
+    "Viktor Axelsen"
+   ],
+   "places": [
+    "Birmingham"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=993868105",
+     "published": "2020-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2020-035",
+   "date": "2020-03-16",
+   "end_date": "2020-03-30",
+   "type": "realm_greenland",
+   "title": "Greenland's first case; air traffic halted",
+   "description": "Greenland confirms its first coronavirus case and halts air traffic; Nuuk later briefly bans alcohol sales.",
+   "people": [
+    "Kim Kielsen"
+   ],
+   "places": [
+    "Greenland",
+    "Nuuk"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200316/greenland-announces-first-case-of-coronovirus-infection",
+     "published": "2020-03-16"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200318/greenland-halts-all-air-traffic-to-island-to-limit-coronavirus-spread",
+     "published": "2020-03-18"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200330/greenland-bans-sale-of-alcohol-over-coronavirus-fears",
+     "published": "2020-03-30"
+    }
+   ]
+  },
+  {
+   "id": "2020-036",
+   "date": "2020-03-17",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen addresses the nation on corona",
+   "description": "In a rare televised address the Queen urges Danes to show consideration, stay home and stand together against the epidemic.",
+   "people": [
+    "Queen Margrethe II"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-hendes-majestaet-dronningen-taler-til-befolkningen",
+     "published": "2020-03-17"
+    },
+    {
+     "url": "https://www.kongehuset.dk/taler/hendes-majestaet-dronningens-tale-om-corona-situationen-den-17-marts-2020-fredensborg-slot",
+     "published": "2020-03-17"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200318/denmarks-queen-calls-on-danes-to-stay-home-in-coronavirus-address",
+     "published": "2020-03-18"
+    }
+   ]
+  },
+  {
+   "id": "2020-037",
+   "date": "2020-03-17",
+   "end_date": null,
+   "type": "health",
+   "title": "Gatherings over ten banned; restaurants and shops close",
+   "description": "A ban on gatherings of more than ten people takes effect and restaurants, bars, gyms and many shops are closed.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200317/denmark-shuts-down-restaurants-and-cafs-and-bans-all-gatherings",
+     "published": "2020-03-17"
+    }
+   ]
+  },
+  {
+   "id": "2020-038",
+   "date": "2020-03-18",
+   "end_date": null,
+   "type": "economy",
+   "title": "Rescue packages: wage compensation and fixed costs",
+   "description": "Government and parties agree to cover up to 90 percent of wages and large shares of fixed costs to save jobs; SAS gets state guarantees.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200313/denmark-moves-to-protect-economy-from-coronavirus-impact",
+     "published": "2020-03-13"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200318/denmark-to-cover-up-to-80-percent-of-companies-fixed-costs-through-coronavirus-crisis",
+     "published": "2020-03-18"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200317/sweden-and-denmark-offer-3-billion-kronor-to-protect-sas",
+     "published": "2020-03-17"
+    }
+   ]
+  },
+  {
+   "id": "2020-039",
+   "date": "2020-03-21",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal donation to Red Cross corona effort",
+   "description": "The royal family donates to the Red Cross preparedness during the epidemic after a virtual visit by the Crown Prince; Prince Joachim's family returns to Denmark.",
+   "people": [
+    "Crown Prince Frederik",
+    "Prince Joachim"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-kronprinsen-deltog-i-virtuelt-besoeg-hos-roede-kors",
+     "published": "2020-03-20"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/donation-til-roede-kors-beredskab-i-forbindelse-med-coronasituationen",
+     "published": "2020-03-21"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-dkh-prins-joachim-og-prinsesse-marie-og-boern-er-hjemme-i-danmark",
+     "published": "2020-03-24"
+    }
+   ]
+  },
+  {
+   "id": "2020-040",
+   "date": "2020-03-24",
+   "end_date": null,
+   "type": "sport",
+   "title": "Tokyo Olympics and Euro 2020 postponed",
+   "description": "After calls including Denmark's, the Tokyo Olympics are put off to 2021; Euro 2020, partly hosted in Copenhagen, is also postponed a year.",
+   "people": [],
+   "places": [
+    "Tokyo",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200323/denmark-joins-calls-to-postpone-tokyo-olympics-until-pandemic-over",
+     "published": "2020-03-23"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=10548465",
+     "published": "2020-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2020-041",
+   "date": "2020-03-26",
+   "end_date": null,
+   "type": "economy",
+   "title": "Unemployment surges",
+   "description": "The number of newly unemployed triples within weeks of the shutdown.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200326/number-of-new-unemployed-triples-in-denmark-after-coronavirus-lockdown",
+     "published": "2020-03-26"
+    }
+   ]
+  },
+  {
+   "id": "2020-042",
+   "date": "2020-03-30",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "PM promises gradual reopening after Easter; Social Democrats surge",
+   "description": "Mette Frederiksen says a careful reopening may start after Easter as polls show strong support for her handling of the crisis.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200330/danish-pm-announces-gradual-reopening-after-easter",
+     "published": "2020-03-30"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200330/danish-pms-party-surges-in-polls-after-tough-coronavirus-action",
+     "published": "2020-03-30"
+    }
+   ]
+  },
+  {
+   "id": "2020-043",
+   "date": "2020-04-06",
+   "end_date": null,
+   "type": "culture",
+   "title": "Roskilde Festival and summer events cancelled",
+   "description": "With the ban on large gatherings extended to end of August, Roskilde's 50th festival and other summer festivals are cancelled.",
+   "people": [],
+   "places": [
+    "Roskilde"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://news.pollstar.com/2020/04/07/denmark-roskilde-festival-anniversary-tinderbox-northside-canceled/",
+     "published": "2020-04-07"
+    }
+   ]
+  },
+  {
+   "id": "2020-044",
+   "date": "2020-04-07",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Summer cruise and Reunification visit postponed",
+   "description": "The Queen's summer cruise and royal participation in the July reunification celebrations are postponed to 2021.",
+   "people": [
+    "Queen Margrethe II"
+   ],
+   "places": [
+    "Southern Jutland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-sommertogt-og-deltagelse-i-markeringen-af-genforeningen-udsaettes-til-2021",
+     "published": "2020-04-07"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-sommertogt-udsaettes-til-2021",
+     "published": "2020-05-20"
+    }
+   ]
+  },
+  {
+   "id": "2020-045",
+   "date": "2020-04-09",
+   "end_date": null,
+   "type": "economy",
+   "title": "Finance minister: one of darkest chapters",
+   "description": "The finance minister warns the economy faces one of its darkest chapters, with a deep recession expected.",
+   "people": [
+    "Nicolai Wammen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200409/denmark-in-one-of-darkest-chapters-in-its-economic-history-finance-minister",
+     "published": "2020-04-09"
+    }
+   ]
+  },
+  {
+   "id": "2020-046",
+   "date": "2020-04-09",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "80 years since German occupation",
+   "description": "On 9 April flags fly at half mast to mark 80 years since the German occupation in 1940.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/flagning-paa-halv-stang-i-anledning-af-9-april",
+     "published": "2020-04-09"
+    }
+   ]
+  },
+  {
+   "id": "2020-047",
+   "date": "2020-04-15",
+   "end_date": null,
+   "type": "health",
+   "title": "Schools and day care reopen first in Europe",
+   "description": "Denmark becomes the first European country to reopen day care and the youngest school classes under strict hygiene rules; hairdressers and similar businesses follow on 20 April.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200406/denmark-to-reopen-schools-and-kindergartens-next-week",
+     "published": "2020-04-06"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200415/denmark-opens-schools-after-lockdown-in-european-first",
+     "published": "2020-04-15"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=993868105",
+     "published": "2020-12-12"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200420/hair-salons-tattoo-parlours-reopen-in-denmark",
+     "published": "2020-04-20"
+    }
+   ]
+  },
+  {
+   "id": "2020-048",
+   "date": "2020-04-16",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen Margrethe turns 80",
+   "description": "The Queen's 80th birthday is marked without crowds: a televised thank-you speech, mass online sing-along, morning song at Fredensborg, new portraits, a coin and a medal.",
+   "people": [
+    "Queen Margrethe II"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hendes-majestaet-dronningen-taler-til-befolkningen-klokken-1900",
+     "published": "2020-04-16"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/erindringsmoent",
+     "published": "2020-04-15"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/morgensang-for-hm-dronningen-paa-80-aars-foedselsdagen",
+     "published": "2020-04-16"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200416/over-100000-danes-sing-for-queen-on-her-birthday",
+     "published": "2020-04-16"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-nyt-officielt-gallaportraet-af-hendes-majestaet-dronningen",
+     "published": "2020-09-21"
+    }
+   ]
+  },
+  {
+   "id": "2020-049",
+   "date": "2020-04-20",
+   "end_date": null,
+   "type": "economy",
+   "title": "Aviation crisis: Norwegian subsidiaries bankrupt, SAS cuts jobs",
+   "description": "Norwegian Air's Danish and Swedish pilot and crew companies go bankrupt; SAS announces up to 5,000 job cuts.",
+   "people": [],
+   "places": [
+    "Copenhagen Airport"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200420/norwegian-air-declares-banktuptcy",
+     "published": "2020-04-20"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200428/sas-to-cut-up-to-5000-jobs-amid-coronavirus-crisis",
+     "published": "2020-04-28"
+    }
+   ]
+  },
+  {
+   "id": "2020-050",
+   "date": "2020-04-23",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "US aid to Greenland stirs tension",
+   "description": "A US economic aid package for Greenland prompts debate in Copenhagen about Washington's intentions; Russia calls US moves in Greenland confrontational.",
+   "people": [],
+   "places": [
+    "Greenland",
+    "USA"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200423/us-accused-of-working-to-undermine-denmark",
+     "published": "2020-04-23"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200427/russia-slams-uss-greenland-actions-as-confrontational",
+     "published": "2020-04-27"
+    }
+   ]
+  },
+  {
+   "id": "2020-051",
+   "date": "2020-04-24",
+   "end_date": null,
+   "type": "economy",
+   "title": "Fehmarn tunnel gets final political go-ahead",
+   "description": "Danish parties approve construction of the 52-billion-krone Fehmarnbelt tunnel to Germany.",
+   "people": [],
+   "places": [
+    "Lolland",
+    "Fehmarn"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200424/danish-parties-give-green-light-for-52bn-tunnel-to-germany",
+     "published": "2020-04-24"
+    }
+   ]
+  },
+  {
+   "id": "2020-052",
+   "date": "2020-04-24",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Crown Prince couple move into Chancellery House",
+   "description": "The Crown Prince family takes up residence at the Chancellery House in Fredensborg during the epidemic.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsparret-tager-residens-i-kancellihuset",
+     "published": "2020-04-24"
+    }
+   ]
+  },
+  {
+   "id": "2020-053",
+   "date": "2020-04-29",
+   "end_date": null,
+   "type": "culture",
+   "title": "Borgen to return",
+   "description": "Netflix and DR announce a new season of the political drama Borgen.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200429/danish-tv-hit-borgen-brought-back-by-netflix",
+     "published": "2020-04-29"
+    }
+   ]
+  },
+  {
+   "id": "2020-054",
+   "date": "2020-04-29",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "Faroese football resumes",
+   "description": "The Faroe Islands restart their football league, among the first in Europe after the virus lockdown.",
+   "people": [],
+   "places": [
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200429/faroese-to-kick-off-football-league-despite-virus",
+     "published": "2020-04-29"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200511/faroes-put-on-post-covid-league-match-in-europe",
+     "published": "2020-05-11"
+    }
+   ]
+  },
+  {
+   "id": "2020-055",
+   "date": "2020-04-30",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Poet Yahya Hassan dies at 24",
+   "description": "The poet Yahya Hassan, whose debut collection sparked national debate in 2013, is found dead in Aarhus aged 24.",
+   "people": [
+    "Yahya Hassan"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200430/danish-poet-yahya-hassan-dead-at-24",
+     "published": "2020-04-30"
+    }
+   ]
+  },
+  {
+   "id": "2020-056",
+   "date": "2020-05-01",
+   "end_date": "2020-06-26",
+   "type": "terror_crime",
+   "title": "Trial over Iran-backed assassination plot",
+   "description": "A Norwegian-Iranian man goes on trial accused of helping Iranian intelligence plot to kill an exiled Arab separatist in Denmark; he is sentenced to seven years on 26 June.",
+   "people": [],
+   "places": [
+    "Roskilde",
+    "Iran"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200501/man-accused-of-iran-backed-murder-plot-in-denmark-goes-on-trial",
+     "published": "2020-05-01"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200626/denmark-jails-iranian-norwegian-for-iran-assassination-plot",
+     "published": "2020-06-26"
+    }
+   ]
+  },
+  {
+   "id": "2020-057",
+   "date": "2020-05-04",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "75 years since Liberation",
+   "description": "Danes light candles in windows on 4 May; the Queen attends a memorial ceremony and recounts her memories of the liberation in a video.",
+   "people": [
+    "Queen Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/lys-i-vinduerne-den-4-maj-0",
+     "published": "2020-05-04"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/mindehoejtidelighed-i-anledning-af-75-aaret-for-befrielsen",
+     "published": "2020-05-04"
+    },
+    {
+     "url": "https://www.kongehuset.dk/video-hm-dronningen-fortaeller-om-befrielsen",
+     "published": "2020-05-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200506/denmark-gives-wwii-resistance-fighters-extra-cash-reward",
+     "published": "2020-05-06"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-prinsesse-benedikte-var-til-stede-ved-mindegudstjeneste-og-kranselaegning-i-anledning-af",
+     "published": "2020-10-11"
+    }
+   ]
+  },
+  {
+   "id": "2020-058",
+   "date": "2020-05-07",
+   "end_date": "2020-05-18",
+   "type": "health",
+   "title": "Phase two reopening: shops, malls and older pupils",
+   "description": "A deal reopens shops and malls from 11 May and older pupils, cafés and restaurants from 18 May; gatherings of 50 and gyms follow on 8 June.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200507/denmark-to-reopen-shops-cafs-and-schools-in-new-deal",
+     "published": "2020-05-07"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200511/shopping-malls-reopen-in-denmark-with-new-rules",
+     "published": "2020-05-11"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200518/cafs-and-restaurants-reopen-in-denmark",
+     "published": "2020-05-18"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200608/denmark-allows-groups-of-50-and-reopens-pools-and-gyms",
+     "published": "2020-06-08"
+    }
+   ]
+  },
+  {
+   "id": "2020-059",
+   "date": "2020-05-11",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Joachim's family returns to France; new ladies-in-waiting",
+   "description": "Prince Joachim and Princess Marie return to France; the Queen appoints and releases ladies-in-waiting.",
+   "people": [
+    "Prince Joachim",
+    "Princess Marie"
+   ],
+   "places": [
+    "France"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-dkh-prins-joachim-og-prinsesse-marie-er-tilbage-i-frankrig",
+     "published": "2020-05-11"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-udnaevnelse-og-fritagelse-af-hofdamer-for-hm-dronningen",
+     "published": "2020-05-11"
+    }
+   ]
+  },
+  {
+   "id": "2020-060",
+   "date": "2020-05-19",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal Run 2020 cancelled",
+   "description": "The Crown Prince's Royal Run, moved to autumn and planned to include Nuuk, is cancelled for 2020.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Denmark",
+    "Nuuk"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/royal-run-i-groenland",
+     "published": "2020-01-15"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/royal-run-flyttes-til-efteraaret",
+     "published": "2020-03-25"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/royal-run-2020-aflyses",
+     "published": "2020-05-19"
+    }
+   ]
+  },
+  {
+   "id": "2020-061",
+   "date": "2020-05-22",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Row over PM's claim that health agencies backed lockdown",
+   "description": "It emerges that the Health Authority did not recommend the March shutdown as the PM had implied; leaked emails fuel criticism of government pressure.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200522/danish-pm-falsely-claimed-health-agencies-backed-lockdown",
+     "published": "2020-05-22"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200529/leaked-emails-show-how-denmarks-pm-steam-rollered-her-own-health-agency",
+     "published": "2020-05-29"
+    }
+   ]
+  },
+  {
+   "id": "2020-062",
+   "date": "2020-05-31",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "George Floyd killing sparks protests, also in Copenhagen",
+   "description": "After George Floyd's death under a Minneapolis officer, protests spread across the US; thousands demonstrate in Copenhagen in solidarity.",
+   "people": [
+    "George Floyd"
+   ],
+   "places": [
+    "Minneapolis",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2020/05/27/george-floyd-black-man-dies-after-us-police-pin-him-to-ground/",
+     "published": "2020-05-27"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200531/over-1000-protest-in-denmark-over-the-death-of-black-american-george-floyd",
+     "published": "2020-05-31"
+    }
+   ]
+  },
+  {
+   "id": "2020-063",
+   "date": "2020-06-11",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "US reopens consulate in Nuuk",
+   "description": "The United States opens a consulate in Greenland's capital, underlining its growing Arctic interest.",
+   "people": [],
+   "places": [
+    "Nuuk",
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200611/us-sets-up-consulate-in-greenland",
+     "published": "2020-06-11"
+    }
+   ]
+  },
+  {
+   "id": "2020-064",
+   "date": "2020-06-15",
+   "end_date": null,
+   "type": "economy",
+   "title": "Frozen holiday pay to be released",
+   "description": "Parties agree to pay out frozen holiday money to boost spending; payouts start in autumn, when claims reach 25 billion kroner in two days.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200615/denmark-strikes-deal-to-pay-out-20000-kroner-to-citizens",
+     "published": "2020-06-15"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200929/denmark-releases-frozen-holiday-pay-heres-how-to-check-whether-you-can-claim",
+     "published": "2020-09-29"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200930/feriepenge-danish-holiday-money-claims-reach-25-billion-kroner-in-two-days",
+     "published": "2020-09-30"
+    }
+   ]
+  },
+  {
+   "id": "2020-065",
+   "date": "2020-06-15",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Borders reopen to German, Norwegian and Icelandic tourists",
+   "description": "Denmark reopens to tourists from Germany, Norway and Iceland, producing long queues at the border; Sweden remains largely excluded.",
+   "people": [],
+   "places": [
+    "Danish-German border"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200615/queues-of-8km-as-denmark-opens-up-to-german-tourists",
+     "published": "2020-06-15"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200618/denmark-opens-to-tourists-from-every-eu-country-but-sweden",
+     "published": "2020-06-18"
+    }
+   ]
+  },
+  {
+   "id": "2020-066",
+   "date": "2020-06-15",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Centenary of Southern Jutland's handover",
+   "description": "On Valdemarsdag Denmark marks 100 years since Southern Jutland was formally handed over in 1920, with scaled-down celebrations.",
+   "people": [],
+   "places": [
+    "Southern Jutland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/video-100-aaret-for-genforeningen",
+     "published": "2020-06-15"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=993868105",
+     "published": "2020-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2020-067",
+   "date": "2020-06-16",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Children of all municipalities celebrate the Queen",
+   "description": "At Christiansborg children from every municipality present artworks for the Queen's 80th birthday; the exhibition 'The Queen's Faces' opens.",
+   "people": [
+    "Queen Margrethe II"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/boern-fra-danmarks-kommuner-fejrede-hm-dronningen",
+     "published": "2020-06-16"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/aabning-af-udstillingen-dronningens-ansigter",
+     "published": "2020-06-16"
+    }
+   ]
+  },
+  {
+   "id": "2020-068",
+   "date": "2020-06-17",
+   "end_date": null,
+   "type": "health",
+   "title": "Mink farms infected with coronavirus",
+   "description": "Coronavirus is found on North Jutland mink farms, and the first herds are culled.",
+   "people": [],
+   "places": [
+    "North Jutland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200617/danish-mink-face-slaughter-after-catching-coronavirus",
+     "published": "2020-06-17"
+    }
+   ]
+  },
+  {
+   "id": "2020-069",
+   "date": "2020-06-22",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Climate deal on energy and industry",
+   "description": "Parties agree a climate deal for energy and industry, including energy islands and a commitment to develop a CO2 tax.",
+   "people": [
+    "Dan Jørgensen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200622/danish-parties-agree-to-develop-carbon-tax-system",
+     "published": "2020-06-22"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200617/danes-to-sort-trash-into-ten-types-under-new-green-deal-2",
+     "published": "2020-06-17"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200526/denmark-proposes-giant-13gw-wind-to-jet-fuel-plant",
+     "published": "2020-05-26"
+    }
+   ]
+  },
+  {
+   "id": "2020-070",
+   "date": "2020-06-24",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Early summer heat",
+   "description": "A heatwave brings record-early warm sea temperatures and crowded beaches around Midsummer.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200623/europe-sizzles-in-heatwave-as-temperatures-rise-towards-40c",
+     "published": "2020-06-23"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200624/danish-beaches-see-record-early-swimming-temperature",
+     "published": "2020-06-24"
+    }
+   ]
+  },
+  {
+   "id": "2020-071",
+   "date": "2020-06-29",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess becomes president of WWF Denmark",
+   "description": "Crown Princess Mary is named president of WWF Verdensnaturfonden.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsessen-udnaevnt-til-praesident-for-wwf-verdensnaturfonden",
+     "published": "2020-06-29"
+    }
+   ]
+  },
+  {
+   "id": "2020-072",
+   "date": "2020-07-01",
+   "end_date": null,
+   "type": "sport",
+   "title": "Cup final halted as fans break virus rules",
+   "description": "The Danish cup final between SønderjyskE and AaB is interrupted when fans break distancing rules; SønderjyskE wins the cup.",
+   "people": [],
+   "places": [
+    "Esbjerg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200702/danish-cup-final-stopped-after-fans-break-virus-rules",
+     "published": "2020-07-02"
+    }
+   ]
+  },
+  {
+   "id": "2020-073",
+   "date": "2020-07-03",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Bornholm killing prompts racism debate",
+   "description": "Prosecutors deny that the killing of a young dark-skinned man on Bornholm was racially motivated, as demonstrations call for a reckoning with racism; the Little Mermaid is daubed 'racist fish'.",
+   "people": [],
+   "places": [
+    "Bornholm",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200703/danish-prosecutors-deny-murder-of-half-tanzanian-man-was-racist",
+     "published": "2020-07-03"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200703/racist-fish-little-mermaid-statue-vandalised-in-copenhagen",
+     "published": "2020-07-03"
+    }
+   ]
+  },
+  {
+   "id": "2020-074",
+   "date": "2020-07-09",
+   "end_date": null,
+   "type": "sport",
+   "title": "FC Midtjylland win the Superliga",
+   "description": "FC Midtjylland beat FC København 3-1 to clinch the Danish championship.",
+   "people": [],
+   "places": [
+    "Herning"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.eurosport.co.uk/football/superliga/2019-2020/midtjylland-crowned-danish-league-champions-in-front-of-4800-fans_sto7801136/story.shtml",
+     "published": "2020-07-09"
+    }
+   ]
+  },
+  {
+   "id": "2020-075",
+   "date": "2020-07-10",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "100 years since Christian X rode across the old border",
+   "description": "The centenary of the king's ride across the former border is marked in reduced form; the royal celebrations were postponed to 2021.",
+   "people": [
+    "Christian X"
+   ],
+   "places": [
+    "Christiansfeld",
+    "Southern Jutland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/100-aaret-for-genforeningen",
+     "published": "2020-07-10"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-fejring-af-100-aaret-for-genforeningen",
+     "published": "2020-03-10"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/150-aaret-for-christian-10s-foedsel",
+     "published": "2020-09-26"
+    }
+   ]
+  },
+  {
+   "id": "2020-076",
+   "date": "2020-07-15",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Prime minister marries",
+   "description": "After three postponements, Mette Frederiksen marries Bo Tengberg in Magleby Church on Møn.",
+   "people": [
+    "Mette Frederiksen",
+    "Bo Tengberg"
+   ],
+   "places": [
+    "Møn"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200625/danish-pm-postpones-wedding-for-workfor-third-time",
+     "published": "2020-06-25"
+    },
+    {
+     "url": "https://cphpost.dk/2020-07-15/news/ja-mette-frederiksen-finally-gets-married",
+     "published": "2020-07-15"
+    }
+   ]
+  },
+  {
+   "id": "2020-077",
+   "date": "2020-07-18",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "Faroese whaling season opens amid virus cases",
+   "description": "The Faroe Islands' pilot whale hunting season opens as the islands see new coronavirus cases.",
+   "people": [],
+   "places": [
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200718/faroes-whaling-season-opens-despite-virus-cases",
+     "published": "2020-07-18"
+    }
+   ]
+  },
+  {
+   "id": "2020-078",
+   "date": "2020-07-20",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Lone Dybkjær dies",
+   "description": "Former minister and MEP Lone Dybkjær of the Social Liberals dies aged 79.",
+   "people": [
+    "Lone Dybkjær"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=993868105",
+     "published": "2020-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2020-079",
+   "date": "2020-07-21",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "EU agrees recovery fund after frugal-four battle",
+   "description": "After a marathon summit, EU leaders agree a 750-billion-euro recovery plan; Denmark, as one of the 'frugal four', wins a rebate.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200711/sweden-and-denmark-step-out-of-the-shadows-as-eus-frugals",
+     "published": "2020-07-11"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200721/how-the-eu-agreed-historic-750-billion-rescue-plan-to-save-shattered-economies",
+     "published": "2020-07-21"
+    }
+   ]
+  },
+  {
+   "id": "2020-080",
+   "date": "2020-07-22",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Pompeo visits Copenhagen",
+   "description": "A year after the Greenland purchase row, US Secretary of State Pompeo meets Danish, Greenlandic and Faroese leaders, with Arctic and China issues on the agenda.",
+   "people": [
+    "Mike Pompeo",
+    "Jeppe Kofod"
+   ],
+   "places": [
+    "Copenhagen",
+    "Greenland",
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200722/pompeo-visits-denmark-one-year-on-from-greenland-farce",
+     "published": "2020-07-22"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200723/how-pompeos-visit-signalled-radical-change-in-denmarks-position-on-china",
+     "published": "2020-07-23"
+    }
+   ]
+  },
+  {
+   "id": "2020-081",
+   "date": "2020-07-22",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Felix turns 18",
+   "description": "Prince Felix, the Queen's grandson, comes of age.",
+   "people": [
+    "Prince Felix"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hh-prins-felix-18-aar",
+     "published": "2020-07-22"
+    }
+   ]
+  },
+  {
+   "id": "2020-082",
+   "date": "2020-07-24",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal Kitchen Garden opens at Graasten",
+   "description": "The Queen and Princess Benedikte open the restored Royal Kitchen Garden at Graasten Palace.",
+   "people": [
+    "Queen Margrethe II",
+    "Princess Benedikte"
+   ],
+   "places": [
+    "Gråsten"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/indvielse-af-den-kongelige-koekkenhave",
+     "published": "2020-07-24"
+    }
+   ]
+  },
+  {
+   "id": "2020-083",
+   "date": "2020-07-25",
+   "end_date": "2020-08-04",
+   "type": "royal_family",
+   "title": "Prince Joachim operated on for brain clot",
+   "description": "Prince Joachim is hospitalised in Toulouse with a blood clot in the brain and operated on; he is said to be improving and is discharged on 4 August.",
+   "people": [
+    "Prince Joachim"
+   ],
+   "places": [
+    "Toulouse",
+    "France"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-hkh-prins-joachim-indlagt-i-frankrig",
+     "published": "2020-07-25"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-hkh-prins-joachim-er-i-bedring",
+     "published": "2020-07-28"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-hkh-prins-joachim-er-udskrevet-fra-hospitalet",
+     "published": "2020-08-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200726/denmarks-prince-joachim-undergoes-brain-surgery-to-remove-clot",
+     "published": "2020-07-26"
+    }
+   ]
+  },
+  {
+   "id": "2020-084",
+   "date": "2020-07-28",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Bent Fabricius-Bjerre dies",
+   "description": "Composer and pianist Bent Fabricius-Bjerre, known for 'Alley Cat' and the Olsen-banden music, dies aged 95.",
+   "people": [
+    "Bent Fabricius-Bjerre"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=993868105",
+     "published": "2020-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2020-085",
+   "date": "2020-07-30",
+   "end_date": null,
+   "type": "health",
+   "title": "Cases rise again; masks advised on busy transport",
+   "description": "New infections reach a two-month high, linked partly to a slaughterhouse, and masks are recommended on crowded public transport.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200730/denmark-registers-highest-number-of-new-coronavirus-cases-for-two-months",
+     "published": "2020-07-30"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200731/denmark-changes-face-mask-guidelines-now-advised-on-busy-public-transport",
+     "published": "2020-07-31"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200809/danish-abattoir-closed-over-coronavirus-cluster",
+     "published": "2020-08-09"
+    }
+   ]
+  },
+  {
+   "id": "2020-086",
+   "date": "2020-08-03",
+   "end_date": null,
+   "type": "sport",
+   "title": "Danish Tour de France start moved to 2022",
+   "description": "Because of the pandemic the Copenhagen Grand Départ is moved from 2021 to 2022.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200803/danish-tour-de-france-stages-postponed-until-2022",
+     "published": "2020-08-03"
+    }
+   ]
+  },
+  {
+   "id": "2020-087",
+   "date": "2020-08-04",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Beirut port explosion",
+   "description": "A huge explosion of stored ammonium nitrate devastates Beirut's port area, killing scores; Denmark offers assistance.",
+   "people": [],
+   "places": [
+    "Beirut",
+    "Lebanon"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2020/08/04/898969935/massive-explosion-rocks-beirut-damaging-buildings-and-shattering-windows",
+     "published": "2020-08-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200805/denmark-ready-to-offer-assistance-to-lebanon-after-explosion-minister",
+     "published": "2020-08-05"
+    }
+   ]
+  },
+  {
+   "id": "2020-088",
+   "date": "2020-08-07",
+   "end_date": null,
+   "type": "health",
+   "title": "Aarhus outbreak; masks on public transport",
+   "description": "A surge in Aarhus leads to mandatory masks on public transport there, a pause in reopening and advice against travel to Spain; Aarhus Festuge is cancelled.",
+   "people": [],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200807/denmark-aarhus-coronavirus-outbreak-face-masks-become-mandatory-on-public-transport",
+     "published": "2020-08-07"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200807/denmark-advises-against-travel-to-spain-and-postpones-part-of-re-opening",
+     "published": "2020-08-07"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200813/aarhus-fest-week-cancelled-due-to-coronavirus-outbreak",
+     "published": "2020-08-13"
+    }
+   ]
+  },
+  {
+   "id": "2020-089",
+   "date": "2020-08-14",
+   "end_date": null,
+   "type": "economy",
+   "title": "Record GDP fall in second quarter",
+   "description": "GDP falls by about 7 percent in the second quarter, the biggest drop on record, though less than in most of Europe.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200814/denmarks-economy-suffers-historic-drop-in-second-quarter",
+     "published": "2020-08-14"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200707/denmarks-economy-hit-less-hard-by-coronavirus-than-every-country-in-eu-but-poland-commission",
+     "published": "2020-07-07"
+    }
+   ]
+  },
+  {
+   "id": "2020-090",
+   "date": "2020-08-17",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "August heatwave with tropical nights",
+   "description": "A heatwave brings tropical nights before ending in thunderstorms.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200814/tropical-nights-in-store-for-denmark-as-hot-weather-notches-upwards",
+     "published": "2020-08-14"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200817/denmarks-heatwave-to-come-to-thunderous-conclusion",
+     "published": "2020-08-17"
+    }
+   ]
+  },
+  {
+   "id": "2020-091",
+   "date": "2020-08-18",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Government unveils early retirement plan",
+   "description": "The government presents its 'Arne pension' plan giving worn-out workers with long careers the right to retire early.",
+   "people": [
+    "Mette Frederiksen",
+    "Peter Hummelgaard"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200818/danish-government-unveils-major-new-pensions-plan",
+     "published": "2020-08-18"
+    }
+   ]
+  },
+  {
+   "id": "2020-092",
+   "date": "2020-08-18",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "Greenland ice sheet past tipping point, study says",
+   "description": "Research suggests Greenland's ice sheet has passed a point of no return; Copenhagen researchers find Arctic sea ice melting faster than forecast.",
+   "people": [],
+   "places": [
+    "Greenland",
+    "Arctic"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200818/climate-change-sends-melting-greenland-ice-past-tipping-point",
+     "published": "2020-08-18"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200819/arctic-sea-ice-melting-faster-than-forecast-copenhagen-researchers-find",
+     "published": "2020-08-19"
+    }
+   ]
+  },
+  {
+   "id": "2020-093",
+   "date": "2020-08-21",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Prince inaugurates Asnæs biomass plant",
+   "description": "The Crown Prince inaugurates the converted Asnæs power station in Kalundborg.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Kalundborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/indvielse-af-asnaesvaerket",
+     "published": "2020-08-21"
+    }
+   ]
+  },
+  {
+   "id": "2020-094",
+   "date": "2020-08-22",
+   "end_date": null,
+   "type": "health",
+   "title": "Masks mandatory on public transport nationwide",
+   "description": "Face masks become compulsory on all public transport; Denmark also secures AstraZeneca vaccine doses through the EU.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200815/denmark-makes-masks-compulsory-on-public-transport",
+     "published": "2020-08-15"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200821/denmarks-face-mask-requirement-comes-into-force-these-are-the-rules-you-need-to-know",
+     "published": "2020-08-21"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200822/denmark-to-get-vaccine-doses-for-24m-people-in-astrazeneca-deal",
+     "published": "2020-08-22"
+    }
+   ]
+  },
+  {
+   "id": "2020-095",
+   "date": "2020-08-22",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess speaks at Copenhagen Pride",
+   "description": "Crown Princess Mary gives a speech at the Copenhagen Pride show, the first royal to do so.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/taler/hkh-kronprinsessens-tale-ved-copenhagen-pride-show-2020-den-22-august-2020",
+     "published": "2020-08-22"
+    }
+   ]
+  },
+  {
+   "id": "2020-096",
+   "date": "2020-08-22",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Singer Ulla Pia dies",
+   "description": "Popular singer Ulla Pia, Denmark's 1966 Eurovision entrant, dies.",
+   "people": [
+    "Ulla Pia"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=993868105",
+     "published": "2020-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2020-097",
+   "date": "2020-08-24",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Defence intelligence chief suspended",
+   "description": "The head of the Defence Intelligence Service and other officials are sent home after a watchdog criticises the service; reports link it to data-sharing with the US NSA.",
+   "people": [
+    "Lars Findsen",
+    "Trine Bramsen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200824/why-suspension-of-intelligence-chief-is-a-shock-in-pragmatic-denmark",
+     "published": "2020-08-24"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200828/danish-intelligence-scandal-related-data-sharing-with-us-agency-according-to-media",
+     "published": "2020-08-28"
+    }
+   ]
+  },
+  {
+   "id": "2020-098",
+   "date": "2020-08-27",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "First Crown Prince Frederik International Business Awards",
+   "description": "The Crown Prince presents the new royal award for Danish companies' international work.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/ny-kongelig-pris-skal-haedre-danske-virksomheders-internationale-virke",
+     "published": "2020-01-30"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsen-uddelte-ny-kongelig-pris",
+     "published": "2020-08-27"
+    }
+   ]
+  },
+  {
+   "id": "2020-099",
+   "date": "2020-08-31",
+   "end_date": null,
+   "type": "economy",
+   "title": "2021 budget bill with corona reserve",
+   "description": "The government presents its 2021 budget proposal with a large reserve for the pandemic; wage compensation is replaced by a work-sharing scheme.",
+   "people": [
+    "Nicolai Wammen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200831/danish-government-presents-corona-war-chest-2021-budget-proposal",
+     "published": "2020-08-31"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200831/new-scheme-replaces-danish-wage-compensation-for-corona-hit-firms",
+     "published": "2020-08-31"
+    }
+   ]
+  },
+  {
+   "id": "2020-100",
+   "date": "2020-09-01",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Russian jet violates Danish airspace near Bornholm",
+   "description": "Denmark summons Russia's ambassador after a Russian fighter enters Danish airspace during a NATO exercise.",
+   "people": [
+    "Jeppe Kofod"
+   ],
+   "places": [
+    "Bornholm"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200902/denmark-summons-russian-envoy-over-airspace-violation",
+     "published": "2020-09-02"
+    }
+   ]
+  },
+  {
+   "id": "2020-101",
+   "date": "2020-09-05",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Flag day for Danes deployed abroad",
+   "description": "The national flag day honours Danish soldiers and personnel who have served abroad, with royal participation.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/flagdag-for-danmarks-udsendte-2020",
+     "published": "2020-09-05"
+    }
+   ]
+  },
+  {
+   "id": "2020-102",
+   "date": "2020-09-07",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Alternativet splits; Independent Greens formed",
+   "description": "Founder Uffe Elbæk and other MPs leave Alternativet to form the Independent Greens.",
+   "people": [
+    "Uffe Elbæk"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200907/danish-parliamentarians-split-off-to-form-green-anti-racist-party",
+     "published": "2020-09-07"
+    }
+   ]
+  },
+  {
+   "id": "2020-103",
+   "date": "2020-09-08",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Maersk tanker stuck with rescued migrants",
+   "description": "A Maersk tanker holding 27 rescued migrants waits weeks at sea as Malta refuses entry; Denmark urges a solution.",
+   "people": [],
+   "places": [
+    "Mediterranean",
+    "Malta"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200908/denmark-says-tunisia-should-take-in-migrants-stranded-on-maersk-tanker",
+     "published": "2020-09-08"
+    }
+   ]
+  },
+  {
+   "id": "2020-104",
+   "date": "2020-09-09",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Peter Madsen confesses in documentary",
+   "description": "In a documentary, convicted submarine killer Peter Madsen admits murdering journalist Kim Wall in 2017.",
+   "people": [
+    "Peter Madsen",
+    "Kim Wall"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200909/danish-convicted-submarine-killer-admits-murder-of-swedish-journalist",
+     "published": "2020-09-09"
+    }
+   ]
+  },
+  {
+   "id": "2020-105",
+   "date": "2020-09-14",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess at WHO Europe regional committee",
+   "description": "Crown Princess Mary speaks at the WHO European regional committee meeting held from Copenhagen.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/taler/hrh-the-crown-princess-speech-at-who-rc70-copenhagen-14-september-2020",
+     "published": "2020-09-14"
+    }
+   ]
+  },
+  {
+   "id": "2020-106",
+   "date": "2020-09-14",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "250 years of press freedom",
+   "description": "2020 marks 250 years since Struensee introduced freedom of the press in Denmark-Norway in 1770.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=993868105",
+     "published": "2020-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2020-107",
+   "date": "2020-09-15",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Joachim starts as defence attaché in Paris",
+   "description": "Prince Joachim takes up his post as defence attaché at the Danish embassy in Paris.",
+   "people": [
+    "Prince Joachim"
+   ],
+   "places": [
+    "Paris"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/privat-til-redaktionerne-hkh-prins-joachims-jobstart-i-paris",
+     "published": "2020-09-15"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-prins-joachims-jobstart-i-paris",
+     "published": "2020-09-18"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-prins-joachim-modtog-diplom-ved-ecole-militaire-i-paris",
+     "published": "2020-06-26"
+    }
+   ]
+  },
+  {
+   "id": "2020-108",
+   "date": "2020-09-18",
+   "end_date": null,
+   "type": "health",
+   "title": "Second wave: early closing and nightlife curbs",
+   "description": "With cases at April levels, bars and restaurants must close at 10pm, first in Copenhagen and then nationwide; masks required in restaurants.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Copenhagen",
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200915/new-danish-restrictions-10pm-closing-and-face-masks-for-copenhagen-nightlife",
+     "published": "2020-09-15"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200918/early-closing-times-nationwide-these-are-denmarks-new-covid-19-measures",
+     "published": "2020-09-18"
+    },
+    {
+     "url": "https://www.thelocal.dk/20200925/denmark-records-highest-ever-daily-total-of-new-covid-19-cases",
+     "published": "2020-09-25"
+    }
+   ]
+  },
+  {
+   "id": "2020-109",
+   "date": "2020-09-29",
+   "end_date": null,
+   "type": "health",
+   "title": "Global COVID-19 deaths pass one million",
+   "description": "The worldwide death toll of the pandemic passes one million.",
+   "people": [],
+   "places": [
+    "World"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=10548465",
+     "published": "2020-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2020-110",
+   "date": "2020-10-05",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "#MeToo wave sweeps Denmark",
+   "description": "Since TV host Sofie Linde's revelation in late August, thousands sign protests over sexual harassment in media, politics and business, dominating the news.",
+   "people": [
+    "Sofie Linde"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20200911/why-denmark-is-facing-questions-over-a-cultural-of-sexual-harassment-in-the-workplace",
+     "published": "2020-09-11"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201005/why-denmark-is-in-the-midst-of-an-epic-metoo-reckoning-three-years-later",
+     "published": "2020-10-05"
+    }
+   ]
+  },
+  {
+   "id": "2020-111",
+   "date": "2020-10-06",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Opening of the Folketing",
+   "description": "The royal family attends the opening of parliament, where the PM announces a plan against youth crime among some immigrant groups.",
+   "people": [
+    "Mette Frederiksen",
+    "Queen Margrethe II"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/folketingets-aabning-3",
+     "published": "2020-10-06"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201006/what-did-danish-pm-frederiksen-say-at-opening-of-parliament",
+     "published": "2020-10-06"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201008/denmark-announces-youth-crime-plan-aimed-at-people-with-immigrant-backgrounds",
+     "published": "2020-10-08"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/statsraad-0",
+     "published": "2020-10-07"
+    }
+   ]
+  },
+  {
+   "id": "2020-112",
+   "date": "2020-10-08",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Morten Østergaard resigns as Social Liberal leader",
+   "description": "Social Liberal leader Morten Østergaard steps down after admitting sexually harassing a party colleague.",
+   "people": [
+    "Morten Østergaard",
+    "Sofie Carsten Nielsen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201008/leader-of-danish-political-party-steps-down-over-sexual-harassment-case",
+     "published": "2020-10-08"
+    }
+   ]
+  },
+  {
+   "id": "2020-113",
+   "date": "2020-10-11",
+   "end_date": null,
+   "type": "sport",
+   "title": "Danish cycling double and rowing gold",
+   "description": "Mads Pedersen wins Gent-Wevelgem and Casper Pedersen Paris-Tours on the same day; Sverri Nielsen wins European single-sculls gold.",
+   "people": [
+    "Mads Pedersen",
+    "Casper Pedersen",
+    "Sverri Nielsen"
+   ],
+   "places": [
+    "Belgium",
+    "France"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=993868105",
+     "published": "2020-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2020-114",
+   "date": "2020-10-12",
+   "end_date": null,
+   "type": "culture",
+   "title": "Danish documentary infiltrates North Korea",
+   "description": "'The Mole', in which a Danish cook spent ten years infiltrating North Korean circles, alleges arms-sale schemes and alarms Nordic governments.",
+   "people": [
+    "Mads Brügger",
+    "Ulrich Larsen"
+   ],
+   "places": [
+    "North Korea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201011/danish-cook-spent-ten-years-infiltrating-north-korea",
+     "published": "2020-10-11"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201013/why-sweden-and-denmark-are-so-alarmed-over-shock-north-korea-documentary",
+     "published": "2020-10-13"
+    }
+   ]
+  },
+  {
+   "id": "2020-115",
+   "date": "2020-10-14",
+   "end_date": null,
+   "type": "health",
+   "title": "Mass culling of infected mink in North Jutland",
+   "description": "Authorities extend culling to all mink near infected farms in North Jutland as the virus spreads among herds.",
+   "people": [
+    "Mogens Jensen"
+   ],
+   "places": [
+    "North Jutland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201014/why-denmark-is-culling-millions-of-minks-due-to-coronavirus",
+     "published": "2020-10-14"
+    }
+   ]
+  },
+  {
+   "id": "2020-116",
+   "date": "2020-10-15",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Christian turns 15",
+   "description": "The Crown Prince's eldest son turns 15.",
+   "people": [
+    "Prince Christian"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-prins-christian-15-aar",
+     "published": "2020-10-15"
+    }
+   ]
+  },
+  {
+   "id": "2020-117",
+   "date": "2020-10-19",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Copenhagen's Lord Mayor Frank Jensen resigns",
+   "description": "Frank Jensen resigns as Lord Mayor and Social Democratic deputy leader after accusations of sexual harassment.",
+   "people": [
+    "Frank Jensen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201019/metoo-in-denmark-copenhagen-mayor-resigns-over-sexual-harassment-scandals",
+     "published": "2020-10-19"
+    }
+   ]
+  },
+  {
+   "id": "2020-118",
+   "date": "2020-10-20",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Peter Madsen escapes prison briefly",
+   "description": "Peter Madsen takes a hostage and escapes Herstedvester prison with a fake bomb before being caught nearby.",
+   "people": [
+    "Peter Madsen"
+   ],
+   "places": [
+    "Albertslund"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201020/danish-submarine-killer-arrested-after-failed-prison-escape",
+     "published": "2020-10-20"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201021/how-did-danish-submarine-murderer-escape-from-prison-and-what-are-the-consequences",
+     "published": "2020-10-21"
+    }
+   ]
+  },
+  {
+   "id": "2020-119",
+   "date": "2020-10-20",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "New Year banquet and courts for 2021 cancelled",
+   "description": "The royal house cancels the 2021 New Year banquet and courts because of the epidemic.",
+   "people": [
+    "Queen Margrethe II"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-aflysning-af-nytaarstaffel-og-nytaarskure-i-2021",
+     "published": "2020-10-20"
+    }
+   ]
+  },
+  {
+   "id": "2020-120",
+   "date": "2020-10-23",
+   "end_date": null,
+   "type": "health",
+   "title": "Assembly limit cut to ten; masks in all shops",
+   "description": "With record case numbers, gatherings are cut to ten people and face masks become mandatory in shops and public indoor spaces.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201022/denmark-breaks-record-for-number-of-new-covid-19-cases",
+     "published": "2020-10-22"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201023/denmark-announces-new-coronavirus-restrictions-heres-what-you-need-to-know",
+     "published": "2020-10-23"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201029/denmarks-extended-face-mask-requirement-takes-effect-these-are-the-rules-you-need-to-know",
+     "published": "2020-10-29"
+    }
+   ]
+  },
+  {
+   "id": "2020-121",
+   "date": "2020-10-29",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Mohammed cartoon row with France",
+   "description": "After the murder of a French teacher and attacks in France, Denmark backs France in the cartoon dispute; a far-right party's plan to publish cartoons is blocked.",
+   "people": [],
+   "places": [
+    "France",
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201029/denmark-stands-by-france-in-new-mohammed-cartoon-row",
+     "published": "2020-10-29"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201030/danish-far-right-party-to-publish-mohammed-cartoons",
+     "published": "2020-10-30"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201102/danish-far-right-party-denied-permission-to-publish-mohammed-cartoons",
+     "published": "2020-11-02"
+    }
+   ]
+  },
+  {
+   "id": "2020-122",
+   "date": "2020-10-30",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Crown Prince family returns to Amalienborg; royal awards in Randers",
+   "description": "The Crown Prince couple move back to Amalienborg and present their annual awards in Randers.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Amalienborg",
+    "Randers"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsparret-tager-residens-paa-amalienborg",
+     "published": "2020-10-30"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/modtagere-af-kronprinsparrets-priser-2020-0",
+     "published": "2020-10-31"
+    }
+   ]
+  },
+  {
+   "id": "2020-123",
+   "date": "2020-11-02",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Prince leads digital business mission to the Netherlands",
+   "description": "The postponed Netherlands trade mission goes ahead online, opened by the Crown Prince.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Netherlands"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsparret-rejser-paa-erhvervsfremstoed-til-nederlandene",
+     "published": "2020-07-13"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/erhvervsfremstoed-til-nederlandene-udskydes",
+     "published": "2020-09-01"
+    },
+    {
+     "url": "https://www.kongehuset.dk/taler/tale-hkh-kronprinsens-aabningstale-i-forbindelse-med-virtuelt-erhvervsfremstoed-til-nederlandene-den",
+     "published": "2020-11-02"
+    }
+   ]
+  },
+  {
+   "id": "2020-124",
+   "date": "2020-11-04",
+   "end_date": null,
+   "type": "health",
+   "title": "All mink to be culled over mutated virus",
+   "description": "The PM announces that all 15-17 million Danish mink must be killed after a mutated coronavirus strain (cluster 5) is found to have spread to people.",
+   "people": [
+    "Mette Frederiksen",
+    "Kåre Mølbak"
+   ],
+   "places": [
+    "Denmark",
+    "North Jutland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201104/denmark-to-cull-millions-of-minks-over-mutated-coronavirus",
+     "published": "2020-11-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201105/how-serious-is-denmarks-mink-coronavirus-mutation-and-outbreak",
+     "published": "2020-11-05"
+    }
+   ]
+  },
+  {
+   "id": "2020-125",
+   "date": "2020-11-05",
+   "end_date": "2020-11-19",
+   "type": "health",
+   "title": "North Jutland municipalities locked down",
+   "description": "Seven North Jutland municipalities face strict local restrictions to stop the mink variant; the UK bars travellers from Denmark.",
+   "people": [],
+   "places": [
+    "North Jutland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201105/denmark-tightens-north-jutland-restrictions-in-response-to-coronavirus-mutation",
+     "published": "2020-11-05"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201107/uk-bans-entry-from-denmark-after-covid-mink-outbreak",
+     "published": "2020-11-07"
+    }
+   ]
+  },
+  {
+   "id": "2020-126",
+   "date": "2020-11-07",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Biden wins US presidential election",
+   "description": "Joe Biden is projected winner of the 3 November election over Donald Trump; Danish leaders welcome the result.",
+   "people": [
+    "Joe Biden",
+    "Donald Trump"
+   ],
+   "places": [
+    "USA"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201105/how-are-americans-in-denmark-reacting-to-the-us-election",
+     "published": "2020-11-05"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2020/11/7/joe-biden-wins-us-election-ap",
+     "published": "2020-11-07"
+    }
+   ]
+  },
+  {
+   "id": "2020-127",
+   "date": "2020-11-10",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Mink cull order lacked legal basis",
+   "description": "The government admits there was no legal basis for ordering healthy mink herds culled, sparking a political crisis.",
+   "people": [
+    "Mette Frederiksen",
+    "Mogens Jensen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201110/danish-government-under-increasing-pressure-over-illegal-mink-directive",
+     "published": "2020-11-10"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201117/danish-parties-agree-on-law-to-complete-culling-of-countrys-mink",
+     "published": "2020-11-17"
+    }
+   ]
+  },
+  {
+   "id": "2020-128",
+   "date": "2020-11-16",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark sole host of women's handball EURO",
+   "description": "Norway withdraws as co-host because of virus rules, leaving Denmark to host the whole women's EURO in December.",
+   "people": [],
+   "places": [
+    "Herning",
+    "Kolding"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201116/norway-backs-out-of-co-hosting-euro-handball-champs-with-denmark-over-covid",
+     "published": "2020-11-16"
+    }
+   ]
+  },
+  {
+   "id": "2020-129",
+   "date": "2020-11-18",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Food minister Mogens Jensen resigns over mink",
+   "description": "Mogens Jensen resigns after mistakes in the mink case; Rasmus Prehn takes over and is received by the Queen.",
+   "people": [
+    "Mogens Jensen",
+    "Rasmus Prehn",
+    "Queen Margrethe II"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201118/danish-minister-resigns-over-mistakes-in-response-to-coronavirus-mink-outbreak",
+     "published": "2020-11-18"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hm-dronningen-modtog-tiltraedende-ministre",
+     "published": "2020-11-19"
+    }
+   ]
+  },
+  {
+   "id": "2020-130",
+   "date": "2020-11-24",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Joachim and Princess Marie's copper wedding",
+   "description": "The couple mark 12.5 years of marriage.",
+   "people": [
+    "Prince Joachim",
+    "Princess Marie"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/dkh-prins-joachim-og-prinsesse-maries-kobberbryllup",
+     "published": "2020-11-24"
+    }
+   ]
+  },
+  {
+   "id": "2020-131",
+   "date": "2020-11-26",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Culled mink rise from mass graves",
+   "description": "Gases push dead mink up out of mass graves at military areas in West Jutland, raising fears for groundwater.",
+   "people": [],
+   "places": [
+    "Holstebro",
+    "West Jutland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201126/denmarks-culled-minks-rise-from-mass-grave",
+     "published": "2020-11-26"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201128/denmark-considers-exhuming-mink-carcasses",
+     "published": "2020-11-28"
+    }
+   ]
+  },
+  {
+   "id": "2020-132",
+   "date": "2020-11-27",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "PM breaks down during mink farm visit",
+   "description": "After tractor protests by mink breeders, Mette Frederiksen visits a mink farm near Kolding and apologises in tears for the handling of the cull.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Kolding"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201127/danish-pm-apologises-for-handling-of-mink-crisis-during-far-farm-visit",
+     "published": "2020-11-27"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201121/hundreds-of-danish-mink-breeders-stage-tractor-demos",
+     "published": "2020-11-21"
+    }
+   ]
+  },
+  {
+   "id": "2020-133",
+   "date": "2020-11-27",
+   "end_date": null,
+   "type": "health",
+   "title": "Vaccination plan presented",
+   "description": "The Health Authority presents a vaccination plan; the first vaccines could be offered in December, prioritising the elderly and vulnerable.",
+   "people": [
+    "Søren Brostrøm"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201127/denmark-presents-covid-19-vaccination-plan-first-vaccines-could-be-offered-in-december",
+     "published": "2020-11-27"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201119/denmark-to-receive-coronavirus-vaccines-through-eu-scheme",
+     "published": "2020-11-19"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201125/denmark-reaches-sad-coronavirus-milestone-as-800-deaths-passed",
+     "published": "2020-11-25"
+    }
+   ]
+  },
+  {
+   "id": "2020-134",
+   "date": "2020-11-30",
+   "end_date": "2020-12-19",
+   "type": "realm_greenland",
+   "title": "Royal digital Advent calendar on the Realm",
+   "description": "The royal house launches a digital Christmas calendar about the Commonwealth of the Realm, featuring the Queen's Greenlandic national dress and Faroese Christmas traditions.",
+   "people": [
+    "Queen Margrethe II"
+   ],
+   "places": [
+    "Greenland",
+    "Faroe Islands"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-digital-julekalender-om-rigsfaellesskabet",
+     "published": "2020-11-30"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/det-traditionelle-faeroeske-julemaaltid",
+     "published": "2020-12-05"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningens-groenlandske-nationaldragt",
+     "published": "2020-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2020-135",
+   "date": "2020-12-03",
+   "end_date": "2020-12-20",
+   "type": "sport",
+   "title": "Women's handball EURO in Denmark; fourth place",
+   "description": "Denmark hosts the women's EURO alone, behind closed doors; the team reaches the semi-final but loses to Norway and then the bronze match to Croatia on 20 December.",
+   "people": [],
+   "places": [
+    "Herning",
+    "Kolding"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=993868105",
+     "published": "2020-12-12"
+    },
+    {
+     "url": "https://www.croatiaweek.com/2020-womens-handball-euro-croatia-wins-bronze-medal/",
+     "published": "2020-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2020-136",
+   "date": "2020-12-04",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "End to new North Sea oil and gas exploration",
+   "description": "Parliament agrees to cancel future licensing rounds and end North Sea oil and gas extraction by 2050; a separate deal targets 775,000 green cars by 2030.",
+   "people": [
+    "Dan Jørgensen"
+   ],
+   "places": [
+    "North Sea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201204/danish-parliament-blocks-new-north-sea-oil-extraction",
+     "published": "2020-12-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201204/denmark-announces-plan-to-put-775000-electric-cars-on-roads-by-2030",
+     "published": "2020-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2020-137",
+   "date": "2020-12-06",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Finance Act for 2021 agreed",
+   "description": "The government agrees the 2021 budget with the Social Liberals, SF, Enhedslisten and Alternativet, including elder care, education and nature funding.",
+   "people": [
+    "Nicolai Wammen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://fm.dk/media/18373/aftaler-om-finansloven-for-2021_web.pdf",
+     "published": "2020-12-06"
+    }
+   ]
+  },
+  {
+   "id": "2020-138",
+   "date": "2020-12-06",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Prince visits NATO exercise",
+   "description": "The Crown Prince visits the NATO command exercise Steadfast Jupiter-Jackal 2020.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-kronprinsen-besoegte-nato-oevelsen-steadfast-jupiter-jackal-2020",
+     "published": "2020-12-06"
+    }
+   ]
+  },
+  {
+   "id": "2020-139",
+   "date": "2020-12-07",
+   "end_date": "2020-12-11",
+   "type": "royal_family",
+   "title": "Prince Christian tests positive for COVID-19",
+   "description": "Prince Christian tests positive after a school outbreak; the Crown Prince family isolates and later tests negative.",
+   "people": [
+    "Prince Christian",
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-hkh-prins-christian-er-i-dag-testet-positiv-for-covid-19",
+     "published": "2020-12-07"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-kronprinsparret-og-deres-tre-yngste-boern-er-testet-negative-for-covid-19",
+     "published": "2020-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2020-140",
+   "date": "2020-12-07",
+   "end_date": "2020-12-10",
+   "type": "health",
+   "title": "Partial lockdown in 38, then 69 municipalities",
+   "description": "Restaurants, cultural venues and upper schools close in 38 municipalities; days later it is extended to 31 more as cases spike.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201207/latest-denmark-announces-partial-covid-19-lockdown-until-2021",
+     "published": "2020-12-07"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201210/new-denmark-extends-lockdown-to-31-more-municipalities-and-covid-19-cases-spike",
+     "published": "2020-12-10"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201209/copenhagens-tivoli-cancels-popular-christmas-season-as-lockdown-takes-effect",
+     "published": "2020-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2020-141",
+   "date": "2020-12-09",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Apology to Greenlandic children of 1951 experiment",
+   "description": "The prime minister formally apologises to the 22 Greenlandic children sent to Denmark in 1951 in a social experiment.",
+   "people": [
+    "Mette Frederiksen",
+    "Kim Kielsen"
+   ],
+   "places": [
+    "Greenland",
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201209/denmark-apologises-for-children-taken-from-greenland-in-1950s",
+     "published": "2020-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2020-142",
+   "date": "2020-12-09",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Russian charged with spying",
+   "description": "A Russian man is charged with spying on Danish energy technology for Russian intelligence.",
+   "people": [],
+   "places": [
+    "Denmark",
+    "Russia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201209/denmark-charges-russian-with-spying-for-moscow",
+     "published": "2020-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2020-143",
+   "date": "2020-12-12",
+   "end_date": null,
+   "type": "culture",
+   "title": "'Druk' sweeps European Film Awards",
+   "description": "Thomas Vinterberg's 'Another Round' wins best film, director, screenplay and actor for Mads Mikkelsen.",
+   "people": [
+    "Thomas Vinterberg",
+    "Mads Mikkelsen"
+   ],
+   "places": [
+    "Europe"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=993868105",
+     "published": "2020-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2020-144",
+   "date": "2020-12-14",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Inquiry: Støjberg's asylum order illegal",
+   "description": "The Instruction Commission concludes former minister Inger Støjberg's 2016 order separating asylum couples was illegal and that she misled parliament.",
+   "people": [
+    "Inger Støjberg"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201214/former-minister-misled-danish-parliament-in-scandal-over-illegal-asylum-directive",
+     "published": "2020-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2020-145",
+   "date": "2020-12-14",
+   "end_date": null,
+   "type": "culture",
+   "title": "Art academy head sacked over royal bust stunt",
+   "description": "The rector of the Royal Danish Academy of Fine Arts is dismissed after a replica bust of Frederik V was thrown into the harbour in a colonialism protest.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201214/denmarks-top-art-school-head-sacked-over-royal-bust-stunt",
+     "published": "2020-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2020-146",
+   "date": "2020-12-16",
+   "end_date": null,
+   "type": "health",
+   "title": "Nationwide lockdown announced for Christmas",
+   "description": "Restrictions extend to the whole country, and from 25 December shops, schools and services close in a national lockdown until 3 January.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201215/update-denmark-extends-coronavirus-partial-lockdown-to-entire-country",
+     "published": "2020-12-15"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201216/new-denmark-announces-national-lockdown-from-christmas-day",
+     "published": "2020-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2020-147",
+   "date": "2020-12-17",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Consent-based rape law passed",
+   "description": "Parliament adopts a law defining sex without consent as rape.",
+   "people": [
+    "Nick Hækkerup"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201217/danish-parliament-passes-rape-law-requiring-sexual-consent",
+     "published": "2020-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2020-148",
+   "date": "2020-12-17",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal house changes Christmas and New Year plans",
+   "description": "The Queen will spend Christmas at Marselisborg instead of Schackenborg, and the 4 January New Year court is cancelled; greetings move online.",
+   "people": [
+    "Queen Margrethe II"
+   ],
+   "places": [
+    "Aarhus",
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-kongehuset-aendrer-i-jule-og-nytaarsplaner",
+     "published": "2020-12-17"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/digital-gratulationsliste-i-forbindelse-med-nytaaret",
+     "published": "2020-12-18"
+    },
+    {
+     "url": "https://www.kongehuset.dk/video-julehilsen-fra-kronprinsfamilien-0",
+     "published": "2020-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2020-149",
+   "date": "2020-12-17",
+   "end_date": null,
+   "type": "health",
+   "title": "Vaccination to start 27 December",
+   "description": "Denmark expects to begin COVID-19 vaccinations on 27 December with the Pfizer-BioNTech vaccine.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201217/coronavirus-denmark-hopes-to-begin-vaccine-programme-on-december-27th",
+     "published": "2020-12-17"
+    }
+   ]
+  }
+ ],
+ "late_events": [
+  {
+   "id": "2020-L01",
+   "date": "2020-12-21",
+   "end_date": null,
+   "type": "health",
+   "title": "Flights from UK banned over new variant",
+   "description": "Denmark suspends flights from Britain over a new virus variant; Sweden bars travellers from Denmark.",
+   "people": [],
+   "places": [
+    "United Kingdom",
+    "Sweden"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201221/denmark-bans-flights-from-uk-over-new-covid-19-strain",
+     "published": "2020-12-21"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201221/sweden-blocks-travel-from-denmark-over-virus-fears",
+     "published": "2020-12-21"
+    }
+   ]
+  },
+  {
+   "id": "2020-L02",
+   "date": "2020-12-21",
+   "end_date": null,
+   "type": "health",
+   "title": "EU approves Pfizer-BioNTech vaccine",
+   "description": "The European Medicines Agency recommends the first COVID-19 vaccine for the EU.",
+   "people": [],
+   "places": [
+    "EU"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201221/eu-medical-regulator-approves-pfizer-vaccine-for-use",
+     "published": "2020-12-21"
+    }
+   ]
+  },
+  {
+   "id": "2020-L03",
+   "date": "2020-12-21",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Mink: exhumation plan and farming ban",
+   "description": "Parties agree to dig up buried mink and ban mink farming in 2021; coercive vaccination is dropped from the new epidemic bill.",
+   "people": [],
+   "places": [
+    "West Jutland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201221/denmark-to-exhume-millions-of-minks-culled-over-virus",
+     "published": "2020-12-21"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201222/denmark-introduces-year-long-ban-on-mink-farming-after-cull",
+     "published": "2020-12-22"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201221/denmark-scraps-provision-for-enforced-vaccination-in-new-epidemic-bill",
+     "published": "2020-12-21"
+    }
+   ]
+  },
+  {
+   "id": "2020-L04",
+   "date": "2020-12-22",
+   "end_date": null,
+   "type": "health",
+   "title": "Hospital patients quadruple",
+   "description": "COVID-19 hospital admissions have quadrupled in a month, straining hospitals.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201222/danish-hospitals-challenged-as-number-of-covid-19-patients-quadruples",
+     "published": "2020-12-22"
+    }
+   ]
+  },
+  {
+   "id": "2020-L05",
+   "date": "2020-12-24",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Royal Christmas under restrictions",
+   "description": "The Queen spends Christmas Eve at Marselisborg with Prince Joachim's family; Prince Joachim's family sends a Christmas greeting.",
+   "people": [
+    "Queen Margrethe II",
+    "Prince Joachim"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-kongehuset-aendrer-i-jule-og-nytaarsplaner",
+     "published": "2020-12-17"
+    },
+    {
+     "url": "https://www.kongehuset.dk/video-julehilsen-fra-dkh-prins-joachim-og-prinsesse-marie-og-boern",
+     "published": "2020-12-23"
+    }
+   ]
+  },
+  {
+   "id": "2020-L06",
+   "date": "2020-12-24",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "EU and UK agree post-Brexit trade deal",
+   "description": "A last-minute trade deal averts a no-deal Brexit; fisheries access is a key concern for Danish fishermen.",
+   "people": [],
+   "places": [
+    "Brussels",
+    "London"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201224/eu-and-uk-reach-a-trade-deal",
+     "published": "2020-12-24"
+    }
+   ]
+  },
+  {
+   "id": "2020-L07",
+   "date": "2020-12-25",
+   "end_date": null,
+   "type": "health",
+   "title": "National lockdown takes effect",
+   "description": "Shops, schools and many services close across Denmark from Christmas Day.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201216/new-denmark-announces-national-lockdown-from-christmas-day",
+     "published": "2020-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2020-L08",
+   "date": "2020-12-27",
+   "end_date": null,
+   "type": "health",
+   "title": "First Danish vaccinations",
+   "description": "The first Pfizer doses arrive and a 79-year-old man becomes the first person vaccinated in Denmark.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201226/first-doses-of-pfizers-covid-19-vaccine-arrive-in-denmark",
+     "published": "2020-12-26"
+    },
+    {
+     "url": "https://www.thelocal.dk/20201227/79-year-old-man-first-to-get-covid-19-vaccine-in-denmark",
+     "published": "2020-12-27"
+    }
+   ]
+  },
+  {
+   "id": "2020-L09",
+   "date": "2020-12-29",
+   "end_date": null,
+   "type": "health",
+   "title": "Lockdown extended to mid-January",
+   "description": "The government extends the national lockdown by two weeks.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201229/breaking-denmark-extends-lockdown-by-two-weeks",
+     "published": "2020-12-29"
+    }
+   ]
+  },
+  {
+   "id": "2020-L10",
+   "date": "2020-12-30",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Inger Støjberg quits as Venstre deputy leader",
+   "description": "Former minister Inger Støjberg resigns as Venstre's deputy leader after the asylum-directive findings.",
+   "people": [
+    "Inger Støjberg",
+    "Jakob Ellemann-Jensen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20201230/former-minister-resigns-as-liberal-partys-deputy-head",
+     "published": "2020-12-30"
+    }
+   ]
+  }
+ ],
+ "lookahead": [
+  {
+   "date": "2021-01-14",
+   "title": "Queen's 49th year on the throne; golden jubilee approaches in 2022",
+   "why_relevant": "Arithmetic: accession 14 January 1972; 50 years falls in January 2022.",
+   "source_url": "https://da.wikipedia.org/w/index.php?oldid=10548465",
+   "source_published": "2020-12-18"
+  },
+  {
+   "date": "2021-01-04",
+   "title": "New Year court at Christiansborg cancelled; New Year banquet and courts 2021 cancelled",
+   "why_relevant": "Royal New Year traditions suspended by the epidemic",
+   "source_url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-kongehuset-aendrer-i-jule-og-nytaarsplaner",
+   "source_published": "2020-12-17"
+  },
+  {
+   "date": "2021-01-03",
+   "title": "National lockdown due to last until 3 January at least",
+   "why_relevant": "Pandemic restrictions frame the start of 2021",
+   "source_url": "https://www.thelocal.dk/20201216/new-denmark-announces-national-lockdown-from-christmas-day",
+   "source_published": "2020-12-16"
+  },
+  {
+   "date": "2020-12-27",
+   "title": "COVID-19 vaccination programme to begin",
+   "why_relevant": "Hope of vaccines ending the pandemic in 2021",
+   "source_url": "https://www.thelocal.dk/20201217/coronavirus-denmark-hopes-to-begin-vaccine-programme-on-december-27th",
+   "source_published": "2020-12-17"
+  },
+  {
+   "date": "2021-01-01",
+   "title": "End of Brexit transition period",
+   "why_relevant": "UK leaves single market; consequences for Danish trade, fishing and Britons in Denmark",
+   "source_url": "https://www.thelocal.dk/20201218/brexit-brits-in-denmark-must-apply-for-new-residence-status-on-these-dates",
+   "source_published": "2020-12-18"
+  },
+  {
+   "date": "2021-06",
+   "title": "Reunification centenary royal celebrations and summer cruise moved to 2021",
+   "why_relevant": "Royal participation in Genforening events postponed from 2020",
+   "source_url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-sommertogt-og-deltagelse-i-markeringen-af-genforeningen-udsaettes-til-2021",
+   "source_published": "2020-04-07"
+  },
+  {
+   "date": "2021-06-11",
+   "title": "Euro 2020 football championship, partly in Copenhagen",
+   "why_relevant": "Postponed one year; Copenhagen is a host city",
+   "source_url": "https://da.wikipedia.org/w/index.php?oldid=10548465",
+   "source_published": "2020-12-18"
+  },
+  {
+   "date": "2021-07-23",
+   "title": "Tokyo Olympics",
+   "why_relevant": "Postponed from 2020",
+   "source_url": "https://da.wikipedia.org/w/index.php?oldid=10548465",
+   "source_published": "2020-12-18"
+  },
+  {
+   "date": "2022-07-01",
+   "title": "Tour de France Grand Départ in Copenhagen",
+   "why_relevant": "Moved from 2021 to 2022",
+   "source_url": "https://www.thelocal.dk/20200803/danish-tour-de-france-stages-postponed-until-2022",
+   "source_published": "2020-08-03"
+  },
+  {
+   "date": "2021-11-16",
+   "title": "Municipal and regional elections",
+   "why_relevant": "Arithmetic: held every four years on the third Tuesday of November (last in 2017).",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2021-05",
+   "title": "300 years since Hans Egede's arrival in Greenland",
+   "why_relevant": "Arithmetic: Egede arrived in 1721; a Realm anniversary.",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2021",
+   "title": "Possible impeachment case against Inger Støjberg",
+   "why_relevant": "Instruction Commission found her asylum order illegal; parliament to consider consequences",
+   "source_url": "https://www.thelocal.dk/20201214/former-minister-misled-danish-parliament-in-scandal-over-illegal-asylum-directive",
+   "source_published": "2020-12-14"
+  },
+  {
+   "date": "2021",
+   "title": "Ban on mink farming and mink commission",
+   "why_relevant": "Aftermath of the mink cull crisis",
+   "source_url": "https://www.thelocal.dk/20201117/danish-parties-agree-on-law-to-complete-culling-of-countrys-mink",
+   "source_published": "2020-11-17"
+  }
+ ],
+ "government": {
+  "prime_minister": "Mette Frederiksen",
+  "parties": [
+   "Socialdemokratiet"
+  ],
+  "election_date": null,
+  "changes_at_pm_office_or_court": [
+   "2020-11-18: Food minister Mogens Jensen resigns over mink case; Rasmus Prehn appointed (received by the Queen 19 Nov)",
+   "Single-party Social Democratic minority government supported by Radikale Venstre, SF and Enhedslisten"
+  ],
+  "source_urls": [
+   "https://da.wikipedia.org/wiki/Regeringen_Mette_Frederiksen_I",
+   "https://www.thelocal.dk/20201118/danish-minister-resigns-over-mistakes-in-response-to-coronavirus-mink-outbreak"
+  ]
+ },
+ "tone": {
+  "crisis_level": 3,
+  "dominant_kinds": [
+   "health_crisis",
+   "economic_strain",
+   "uncertainty",
+   "political_division",
+   "national_celebration"
+  ],
+  "valence": -1,
+  "rationale": "The pandemic dominated the whole year: spring shutdown, recession, a second wave and a nationwide Christmas lockdown. The mink cull scandal and MeToo resignations divided politics. Bright spots were the Queen's 80th birthday, the reunification centenary, rapid recovery and approaching vaccines."
+ },
+ "open_questions": [
+  "Greenland and Faroese domestic politics (e.g. Siumut leadership change in late November) not sourced; search budget ran out.",
+  "Exact publication dates for the EHF and fm.dk sources are inferred from the event dates.",
+  "Danish-language outlets (DR, TV 2, Altinget) used little; most dated sources are The Local Denmark."
+ ]
+}

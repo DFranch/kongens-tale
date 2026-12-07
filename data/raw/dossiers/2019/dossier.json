@@ -1,0 +1,3951 @@
+{
+ "year": 2019,
+ "cutoff": "2019-12-20",
+ "collected_at": "2026-12-07",
+ "wikipedia_asof": {
+  "da_revision_id": 10092418,
+  "da_revision_timestamp": "2019-10-14T12:33:31Z",
+  "en_page": "2019 in Denmark",
+  "en_revision_id": 931239183,
+  "en_revision_timestamp": "2019-12-17T20:36:21Z"
+ },
+ "events": [
+  {
+   "id": "2019-001",
+   "date": "2019-01-01",
+   "end_date": "2019-01-02",
+   "type": "climate_weather",
+   "title": "Storm Alfrida hits Denmark",
+   "description": "Storm Alfrida sweeps eastern Denmark on New Year's night with hurricane-force gusts, closing the Great Belt Bridge to road traffic and causing damage.",
+   "people": [],
+   "places": [
+    "Denmark",
+    "Great Belt"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/indland/blaesten-lukker-storebaeltsbroen",
+     "published": "2019-01-02"
+    }
+   ]
+  },
+  {
+   "id": "2019-002",
+   "date": "2019-01-01",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen's New Year banquet",
+   "description": "The Queen holds the traditional New Year banquet at Amalienborg for the government, Folketing leaders and court.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/gaesteliste-ved-nytaarstaffel-1-januar-2019",
+     "published": "2019-01-01"
+    }
+   ]
+  },
+  {
+   "id": "2019-003",
+   "date": "2019-01-02",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Great Belt Bridge train disaster",
+   "description": "An InterCity passenger train is struck by a semi-trailer blown off a passing freight train on the Great Belt bridge; eight die, Denmark's worst rail accident in over 30 years. The Queen sends condolences.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Great Belt Bridge",
+    "Nyborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://edition.cnn.com/2019/01/02/europe/denmark-train-crash-intl/index.html",
+     "published": "2019-01-02"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/world-europe-46734728",
+     "published": "2019-01-02"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=886474234",
+     "published": "2019-03-06"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/kondolence-fra-hm-dronningen-i-forbindelse-med-togulykke-paa-storebaeltsbroen",
+     "published": "2019-01-02"
+    }
+   ]
+  },
+  {
+   "id": "2019-004",
+   "date": "2019-01-03",
+   "end_date": "2019-01-04",
+   "type": "royal_duty",
+   "title": "New Year courts",
+   "description": "New Year courts for the Supreme Court, Guards officers and the diplomatic corps, then for officials at Christiansborg.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Amalienborg",
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/nytaarskur-for-diplomatiet-0",
+     "published": "2019-01-03"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/nytaarskur-paa-christiansborg-slot-0",
+     "published": "2019-01-04"
+    }
+   ]
+  },
+  {
+   "id": "2019-005",
+   "date": "2019-01-08",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Ban on semi-trailer wagons after bridge crash",
+   "description": "The Danish transport authority bans the type of semi-trailer freight wagon involved in the Great Belt crash and tightens rules for freight trains on the bridge.",
+   "people": [],
+   "places": [
+    "Great Belt Bridge"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/DA/Presse/Nyhedsarkiv/Jernbanesikkerhed/2019/01/Forbud-mod-saettevogne-og-nye-vilkaar-for-godstog-pa-Storebaeltsbroen.aspx",
+     "published": "2019-01-08"
+    },
+    {
+     "url": "https://nyheder.tv2.dk/2019-01-08-trafikstyrelsen-skaerper-regler-efter-ulykke-paa-storebaeltsbroen",
+     "published": "2019-01-08"
+    }
+   ]
+  },
+  {
+   "id": "2019-006",
+   "date": "2019-01-14",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Mary Foundation backs Afghan women's shelter",
+   "description": "The Mary Foundation announces support for a crisis centre for women in Afghanistan.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Afghanistan"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/mary-fonden-stoetter-kvindekrisecenter-i-afghanistan",
+     "published": "2019-01-14"
+    }
+   ]
+  },
+  {
+   "id": "2019-007",
+   "date": "2019-01-15",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Commons rejects Theresa May's Brexit deal",
+   "description": "The British House of Commons heavily defeats the government's Brexit withdrawal agreement, deepening uncertainty over the UK's exit from the EU.",
+   "people": [
+    "Theresa May"
+   ],
+   "places": [
+    "United Kingdom"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=878868048",
+     "published": "2019-01-17"
+    }
+   ]
+  },
+  {
+   "id": "2019-008",
+   "date": "2019-01-23",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Venezuela crisis: Guaidó declares himself president",
+   "description": "Opposition leader Juan Guaidó declares himself interim president of Venezuela; Denmark and other EU states later back him against Nicolás Maduro.",
+   "people": [
+    "Juan Guaidó",
+    "Nicolás Maduro"
+   ],
+   "places": [
+    "Venezuela"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=885004854",
+     "published": "2019-02-25"
+    }
+   ]
+  },
+  {
+   "id": "2019-009",
+   "date": "2019-01-23",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess in Davos for fashion sustainability agenda",
+   "description": "Crown Princess Mary launches the CEO Agenda 2019 on sustainable fashion at the World Economic Forum in Davos.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Davos"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsessen-i-davos",
+     "published": "2019-01-23"
+    }
+   ]
+  },
+  {
+   "id": "2019-010",
+   "date": "2019-01-27",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark wins men's handball World Championship",
+   "description": "Co-host Denmark goes unbeaten through the World Championship from 10 January and beats Norway 31-22 in the final in Herning for its first men's world title; Mikkel Hansen named MVP; crowds celebrate in Copenhagen.",
+   "people": [
+    "Mikkel Hansen",
+    "Niklas Landin",
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Herning",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.dailynewsegypt.com/2019/01/27/denmark-wins-first-world-handball-title-beating-norway",
+     "published": "2019-01-27"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=931239183",
+     "published": "2019-12-17"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/aabningskamp-i-vm-i-herrehaandbold",
+     "published": "2019-01-10"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/vm-i-herrehaandbold-2019",
+     "published": "2019-01-27"
+    }
+   ]
+  },
+  {
+   "id": "2019-011",
+   "date": "2019-01-28",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Denmark again ranked least corrupt country",
+   "description": "Transparency International's Corruption Perceptions Index ranks Denmark as the world's least corrupt country.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=902997011",
+     "published": "2019-06-22"
+    }
+   ]
+  },
+  {
+   "id": "2019-012",
+   "date": "2019-01-29",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Author Jane Aamund dies",
+   "description": "Novelist and journalist Jane Aamund, author of the 'Klinkevals' novels, dies aged 82.",
+   "people": [
+    "Jane Aamund"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.berlingske.dk/kultur/jane-aamund-er-doed-den-kaerlige-forfatter-skrev-som-det-passede-hende",
+     "published": "2019-01-29"
+    }
+   ]
+  },
+  {
+   "id": "2019-013",
+   "date": "2019-01-30",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Joachim admitted to French war college",
+   "description": "Prince Joachim is admitted to a year of military staff education in France from autumn 2019; the family will move to Paris.",
+   "people": [
+    "Prince Joachim",
+    "Princess Marie"
+   ],
+   "places": [
+    "Paris",
+    "France"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-prins-joachim-optaget-paa-militaeruddannelse-i-frankrig",
+     "published": "2019-01-30"
+    }
+   ]
+  },
+  {
+   "id": "2019-014",
+   "date": "2019-01-30",
+   "end_date": null,
+   "type": "culture",
+   "title": "Denmark–South Korea culture year opens",
+   "description": "Crown Princess Mary, patron of the 2019 Denmark–Korea culture year marking 60 years of relations, opens the year.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen",
+    "South Korea"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsessen-bliver-protektor-for-kulturaaret-2019-mellem-danmark-og-sydkorea",
+     "published": "2019-01-29"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/aabning-af-danmark-sydkorea-kulturaaret",
+     "published": "2019-01-30"
+    }
+   ]
+  },
+  {
+   "id": "2019-015",
+   "date": "2019-02-05",
+   "end_date": null,
+   "type": "health",
+   "title": "Queen patron of Danish rheumatism hospital",
+   "description": "The Queen becomes patron of the new Danish Rheumatism Hospital in Sønderborg and attends its inauguration.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Sønderborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningen-bliver-protektor-for-dansk-gigthospital",
+     "published": "2019-02-05"
+    }
+   ]
+  },
+  {
+   "id": "2019-016",
+   "date": "2019-02-11",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess visits her British regiment",
+   "description": "Crown Princess Mary visits the 1st Battalion of the Princess of Wales's Royal Regiment, of which she is colonel-in-chief.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "United Kingdom"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/besoeg-hos-1-bataljon-ved-princess-of-waless-royal-regiment",
+     "published": "2019-02-11"
+    }
+   ]
+  },
+  {
+   "id": "2019-017",
+   "date": "2019-02-15",
+   "end_date": "2019-02-18",
+   "type": "politics_domestic",
+   "title": "New parties race for ballot signatures",
+   "description": "A majority in parliament moves to close a loophole after Klaus Riskær Pedersen's party and Stram Kurs broke rules collecting voter declarations; Riskær's party gathers 20,000 signatures in days.",
+   "people": [
+    "Klaus Riskær Pedersen",
+    "Rasmus Paludan"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/politik/riskaer-og-stram-kurs-har-brudt-reglerne-flertal-vil-lukke-smutvej-til",
+     "published": "2019-02-15"
+    },
+    {
+     "url": "https://www.dr.dk/nyheder/politik/20109-stiller-sig-bag-klaus-riskaer-har-underskrifter-i-hus-paa-lyntid",
+     "published": "2019-02-18"
+    }
+   ]
+  },
+  {
+   "id": "2019-018",
+   "date": "2019-02-17",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark wins European mixed team badminton title",
+   "description": "Denmark wins the European Mixed Team Badminton Championships, beating Germany 3-0 in the final.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=931239183",
+     "published": "2019-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2019-019",
+   "date": "2019-02-19",
+   "end_date": null,
+   "type": "economy",
+   "title": "Danske Bank ordered out of Estonia",
+   "description": "After the money-laundering scandal, Estonia's regulator gives Danske Bank eight months to close its branch; the bank exits the Baltics and Russia.",
+   "people": [],
+   "places": [
+    "Estonia",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://news.err.ee/912124/financial-authority-danske-has-eight-months-to-shut-up-shop-in-estonia",
+     "published": "2019-02-19"
+    },
+    {
+     "url": "https://www.berlingske.dk/content/item/1345914",
+     "published": "2019-02-19"
+    }
+   ]
+  },
+  {
+   "id": "2019-020",
+   "date": "2019-02-20",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Memorial concert one year after Prince Henrik's death",
+   "description": "The royal family holds a memorial concert in Fredensborg Palace Chapel marking the first anniversary of Prince Henrik's death.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik",
+    "Prince Joachim",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-mindekoncert-for-prins-henrik-i-fredensborg-slotskirke",
+     "published": "2019-01-15"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/mindekoncert-for-prins-henrik-i-fredensborg-slotskirke",
+     "published": "2019-01-15"
+    }
+   ]
+  },
+  {
+   "id": "2019-021",
+   "date": "2019-02-21",
+   "end_date": null,
+   "type": "sport",
+   "title": "Copenhagen confirmed as Tour de France 2021 start",
+   "description": "Copenhagen is presented as host of the Tour de France Grand Départ in 2021; Crown Prince Frederik speaks at the city hall press conference.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/taler/hkh-kronprinsens-tale-ved-pressemoede-om-tour-de-france-grand-depart-paa-koebenhavns-raadhus-den-21",
+     "published": "2019-02-21"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/tour-de-france-grand-depart-i-danmark",
+     "published": "2019-02-21"
+    }
+   ]
+  },
+  {
+   "id": "2019-022",
+   "date": "2019-03-03",
+   "end_date": "2019-03-04",
+   "type": "realm_greenland",
+   "title": "Danish–Greenlandic business mission to Canada",
+   "description": "Crown Prince Frederik leads a joint Danish and Greenlandic trade promotion in Canada, opening a Greenland Day.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Canada",
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-hkh-kronprinsen-paa-dansk-groenlandsk-erhvervsfremstoed-i-canada",
+     "published": "2019-02-07"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/dansk-groenlandsk-erhvervsfremstoed-i-canada-dag-1",
+     "published": "2019-03-03"
+    }
+   ]
+  },
+  {
+   "id": "2019-023",
+   "date": "2019-03-09",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Amalienborg 225 years as royal residence",
+   "description": "The royal house marks 225 years since Amalienborg became the royal residence after the 1794 Christiansborg fire.",
+   "people": [],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/amalienborg-225-aar-som-kongelig-residens",
+     "published": "2019-03-09"
+    }
+   ]
+  },
+  {
+   "id": "2019-024",
+   "date": "2019-03-10",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Ethiopian Airlines Boeing 737 MAX crash",
+   "description": "An Ethiopian Airlines Boeing 737 MAX crashes after take-off from Addis Ababa, killing all 157 aboard; the aircraft type is grounded worldwide.",
+   "people": [],
+   "places": [
+    "Ethiopia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=887438866",
+     "published": "2019-03-12"
+    }
+   ]
+  },
+  {
+   "id": "2019-025",
+   "date": "2019-03-11",
+   "end_date": "2019-03-14",
+   "type": "royal_duty",
+   "title": "Crown Princess on trade promotion in Texas",
+   "description": "Crown Princess Mary leads Danish promotions in Austin (SXSW) and Houston (CERAWeek energy conference).",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Austin",
+    "Houston",
+    "USA"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-hkh-kronprinsessen-paa-dansk-fremstoed-i-texas",
+     "published": "2019-02-08"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/fremstoed-i-texas-dag-1",
+     "published": "2019-03-11"
+    }
+   ]
+  },
+  {
+   "id": "2019-026",
+   "date": "2019-03-15",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Christchurch mosque massacre",
+   "description": "A gunman kills 51 people at two mosques in Christchurch, New Zealand; the Queen sends condolences to the governor-general.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Christchurch",
+    "New Zealand"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=907620239",
+     "published": "2019-07-24"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningen-sender-kondolence-til-new-zealands-generalguvernoer",
+     "published": "2019-03-15"
+    }
+   ]
+  },
+  {
+   "id": "2019-027",
+   "date": "2019-03-18",
+   "end_date": "2019-03-20",
+   "type": "royal_duty",
+   "title": "Queen's state visit to Argentina",
+   "description": "The Queen makes a state visit to Argentina with a business delegation, visiting Buenos Aires and Tandil, home of a Danish emigrant community.",
+   "people": [
+    "Margrethe II",
+    "Mauricio Macri"
+   ],
+   "places": [
+    "Argentina",
+    "Buenos Aires",
+    "Tandil"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-statsbesoeg-i-argentina",
+     "published": "2019-01-17"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/statsbesoeg-i-argentina-dag-1",
+     "published": "2019-03-18"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/tilbage-til-tandil",
+     "published": "2019-03-20"
+    }
+   ]
+  },
+  {
+   "id": "2019-028",
+   "date": "2019-03-25",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Former PM's widow Egone Baunsgaard dies",
+   "description": "Egone Baunsgaard, widow of former prime minister Hilmar Baunsgaard, dies aged 96.",
+   "people": [
+    "Egone Baunsgaard"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "http://nyheder.tv2.dk/samfund/2019-03-25-tidligere-statsministerfrue-er-dod-hun-blev-96-ar",
+     "published": "2019-03-25"
+    }
+   ]
+  },
+  {
+   "id": "2019-029",
+   "date": "2019-03-26",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Artist Master Fatman dies",
+   "description": "Entertainer and artist Master Fatman (Morten Lindberg) dies aged 53.",
+   "people": [
+    "Master Fatman"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "http://nyheder.tv2.dk/2019-03-26-master-fatman-er-doed",
+     "published": "2019-03-26"
+    }
+   ]
+  },
+  {
+   "id": "2019-030",
+   "date": "2019-03-26",
+   "end_date": "2019-03-28",
+   "type": "royal_duty",
+   "title": "Crown Princess visits Ethiopia",
+   "description": "Crown Princess Mary visits Ethiopia, meeting the president and focusing on women's and girls' health and rights.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Ethiopia",
+    "Addis Ababa"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsessen-paa-besoeg-i-etiopien",
+     "published": "2019-03-28"
+    }
+   ]
+  },
+  {
+   "id": "2019-031",
+   "date": "2019-03-31",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Home Guard 70th anniversary",
+   "description": "The Danish Home Guard marks its 70th anniversary; Crown Princess Mary is promoted to captain in the Home Guard.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hjemmevaernets-70-aars-jubilaeum",
+     "published": "2019-03-31"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsessen-udnaevnt-til-kaptajn",
+     "published": "2019-03-31"
+    }
+   ]
+  },
+  {
+   "id": "2019-032",
+   "date": "2019-04-04",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "NATO 70th anniversary marked",
+   "description": "Denmark, a founding member, marks 70 years since NATO's founding in 1949 with an event attended by the royal house.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/markering-af-70-aaret-for-natos-oprettelse",
+     "published": "2019-04-04"
+    }
+   ]
+  },
+  {
+   "id": "2019-033",
+   "date": "2019-04-05",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Rasmus Paludan convicted of racism",
+   "description": "Stram Kurs leader Rasmus Paludan is convicted under the racism clause and given a suspended sentence.",
+   "people": [
+    "Rasmus Paludan"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.bt.dk/content/item/1282224",
+     "published": "2019-04-05"
+    }
+   ]
+  },
+  {
+   "id": "2019-034",
+   "date": "2019-04-09",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Crown Prince visits frigate with French carrier group",
+   "description": "Crown Prince Frederik visits the frigate Niels Juel, sailing with the French carrier Charles de Gaulle's strike group.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "France"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/besoeg-paa-fregatten-niels-juel-og-hangarskibet-charles-de-gaulle",
+     "published": "2019-04-09"
+    }
+   ]
+  },
+  {
+   "id": "2019-035",
+   "date": "2019-04-10",
+   "end_date": null,
+   "type": "culture",
+   "title": "Giant pandas' enclosure opens at Copenhagen Zoo",
+   "description": "The panda facility for two giant pandas on loan from China is inaugurated at Copenhagen Zoo, of which Crown Princess Mary is patron.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen",
+    "China"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/indvielse-af-pandaanlaegget",
+     "published": "2019-04-10"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsessen-bliver-protektor-for-zoologisk-have-koebenhavn",
+     "published": "2019-03-11"
+    }
+   ]
+  },
+  {
+   "id": "2019-036",
+   "date": "2019-04-14",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Riots on Nørrebro after Paludan demonstration",
+   "description": "After Rasmus Paludan throws a Koran at a demonstration, riots break out in Nørrebro and other parts of Copenhagen; cars burn and 23 are arrested. Police later ban his demonstrations temporarily.",
+   "people": [
+    "Rasmus Paludan"
+   ],
+   "places": [
+    "Nørrebro",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/indland/rasmus-paludan-angrebet-under-demonstration-paa-noerrebro",
+     "published": "2019-04-14"
+    },
+    {
+     "url": "https://www.euronews.com/2019/04/15/danish-police-arrest-23-after-unrest-in-copenhagen",
+     "published": "2019-04-15"
+    },
+    {
+     "url": "https://www.berlingske.dk/samfund/politikreds-forlaenger-forbud-mod-demonstrationer-der-er-en-alvorlig",
+     "published": "2019-04-19"
+    }
+   ]
+  },
+  {
+   "id": "2019-037",
+   "date": "2019-04-15",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Fire ravages Notre-Dame de Paris",
+   "description": "A fire destroys the roof and spire of Notre-Dame cathedral in Paris.",
+   "people": [],
+   "places": [
+    "Paris"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=903819104",
+     "published": "2019-06-28"
+    }
+   ]
+  },
+  {
+   "id": "2019-038",
+   "date": "2019-04-16",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen's 79th birthday",
+   "description": "Crowds gather at Marselisborg in Aarhus for the Queen's 79th birthday.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hendes-majestaet-dronningens-79-aars-foedselsdag",
+     "published": "2019-04-14"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hm-dronningens-foedselsdag-1",
+     "published": "2019-04-16"
+    }
+   ]
+  },
+  {
+   "id": "2019-039",
+   "date": "2019-04-21",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Easter bombings in Sri Lanka kill three Danish children",
+   "description": "Suicide bombers attack churches and hotels in Sri Lanka, killing over 250; three of the four children of billionaire Anders Holch Povlsen are among the dead. The Queen sends condolences.",
+   "people": [
+    "Anders Holch Povlsen",
+    "Margrethe II"
+   ],
+   "places": [
+    "Sri Lanka",
+    "Colombo"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=901036025",
+     "published": "2019-06-09"
+    },
+    {
+     "url": "https://www.thejakartapost.com/news/2019/04/22/danish-billionaire-loses-three-children-in-sri-lanka-blasts.html",
+     "published": "2019-04-22"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningen-sender-kondolence-i-forbindelse-med-terrorangreb-i-sri-lanka",
+     "published": "2019-04-21"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/begravelse-af-de-tre-danske-ofre-for-terrorangrebet-i-sri-lanka",
+     "published": "2019-05-04"
+    }
+   ]
+  },
+  {
+   "id": "2019-040",
+   "date": "2019-04-27",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Stram Kurs qualifies for general election",
+   "description": "Rasmus Paludan's anti-Islam party Stram Kurs collects enough voter declarations to stand in the general election.",
+   "people": [
+    "Rasmus Paludan"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/politik/rasmus-paludans-parti-har-underskrifter-nok-til-blive-opstillingsberettiget-til",
+     "published": "2019-04-27"
+    },
+    {
+     "url": "https://nyheder.tv2.dk/politik/2019-04-27-stram-kurs-har-faaet-underskrifter-nok-til-at-stille-op-til-folketinget",
+     "published": "2019-04-27"
+    }
+   ]
+  },
+  {
+   "id": "2019-041",
+   "date": "2019-04-28",
+   "end_date": null,
+   "type": "sport",
+   "title": "Fuglsang wins Liège–Bastogne–Liège",
+   "description": "Jakob Fuglsang wins the classic Liège–Bastogne–Liège; in June he also wins the Critérium du Dauphiné.",
+   "people": [
+    "Jakob Fuglsang"
+   ],
+   "places": [
+    "Belgium"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=931239183",
+     "published": "2019-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2019-042",
+   "date": "2019-04-29",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Princess Benedikte turns 75",
+   "description": "The Queen hosts a dinner at Amalienborg for Princess Benedikte's 75th birthday.",
+   "people": [
+    "Princess Benedikte",
+    "Margrethe II"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-prinsesse-benedikte-fylder-75-aar",
+     "published": "2019-04-29"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/middag-i-anledning-af-hkh-prinsesse-benediktes-75-aars-foedselsdag",
+     "published": "2019-04-29"
+    }
+   ]
+  },
+  {
+   "id": "2019-043",
+   "date": "2019-04-30",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Japan's emperor abdicates",
+   "description": "Emperor Akihito abdicates and Naruhito becomes emperor; the Queen sends congratulations.",
+   "people": [
+    "Akihito",
+    "Naruhito",
+    "Margrethe II"
+   ],
+   "places": [
+    "Japan"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=923382872",
+     "published": "2019-10-28"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/hm-dronningen-sender-lykoenskning-til-hm-kejser-naruhito-af-japan",
+     "published": "2019-05-01"
+    }
+   ]
+  },
+  {
+   "id": "2019-044",
+   "date": "2019-05-04",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen at Grand Duke Jean's funeral",
+   "description": "The Queen and Queen Anne-Marie attend the state funeral of Grand Duke Jean of Luxembourg.",
+   "people": [
+    "Margrethe II",
+    "Grand Duke Jean"
+   ],
+   "places": [
+    "Luxembourg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hm-dronningen-og-hm-dronning-anne-marie-deltog-i-statsbegravelsen-af-hkh-storhertug-jean-af",
+     "published": "2019-05-04"
+    }
+   ]
+  },
+  {
+   "id": "2019-045",
+   "date": "2019-05-07",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "General election called for 5 June",
+   "description": "Prime Minister Lars Løkke Rasmussen calls a general election for Constitution Day, 5 June, overlapping the European election campaign.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=899477535",
+     "published": "2019-05-30"
+    },
+    {
+     "url": "https://www.thedanishparliament.dk/en/news/2019/05/general-election-2019",
+     "published": "2019-05-07"
+    }
+   ]
+  },
+  {
+   "id": "2019-046",
+   "date": "2019-05-07",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Henrik's collections to auction",
+   "description": "The royal house announces that parts of the late Prince Henrik's private collections will be sold at auction.",
+   "people": [
+    "Prince Henrik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-prins-henriks-samlinger-paa-auktion",
+     "published": "2019-05-07"
+    }
+   ]
+  },
+  {
+   "id": "2019-047",
+   "date": "2019-05-13",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Christian Democrat leader steps down mid-campaign",
+   "description": "Christian Democrats leader Stig Grenov steps aside during the campaign citing stress; Isabella Arendt takes over.",
+   "people": [
+    "Stig Grenov",
+    "Isabella Arendt"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/politik/folketingsvalg/stig-grenov-paa-pressemoede-mange-aars-dobbeltarbejde-har-givet-mig",
+     "published": "2019-05-13"
+    },
+    {
+     "url": "https://politiken.dk/indland/politik/FV19/art7193707/Kristendemokraterne-skifter-formand-under-valgkampen",
+     "published": "2019-05-13"
+    }
+   ]
+  },
+  {
+   "id": "2019-048",
+   "date": "2019-05-14",
+   "end_date": "2019-05-15",
+   "type": "culture",
+   "title": "Copenhagen Fashion Summit with Crown Princess",
+   "description": "Crown Princess Mary takes part in the Copenhagen Fashion Summit on sustainable fashion.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/copenhagen-fashion-summit-2019",
+     "published": "2019-05-14"
+    }
+   ]
+  },
+  {
+   "id": "2019-049",
+   "date": "2019-05-16",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Løkke floats a Liberal–Social Democrat government",
+   "description": "In a new book Lars Løkke Rasmussen opens the door to a government with the Social Democrats, upsetting his centre-right partners; Mette Frederiksen rejects it.",
+   "people": [
+    "Lars Løkke Rasmussen",
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.berlingske.dk/politik/loekke-smider-bombe-midt-i-valgkampen-aabner-for-regering-med-venstre-og",
+     "published": "2019-05-16"
+    },
+    {
+     "url": "https://nyheder.tv2.dk/politik/2019-05-16-blaa-blok-slaar-revner-baade-konservative-og-la-laegger-afstand-til-loekke",
+     "published": "2019-05-16"
+    }
+   ]
+  },
+  {
+   "id": "2019-050",
+   "date": "2019-05-16",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal house publishes 2018 annual report",
+   "description": "The royal house's annual report for 2018 is published.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-kongehusets-aarsrapport-2018",
+     "published": "2019-05-16"
+    }
+   ]
+  },
+  {
+   "id": "2019-051",
+   "date": "2019-05-18",
+   "end_date": null,
+   "type": "culture",
+   "title": "Eurovision in Tel Aviv",
+   "description": "The Netherlands wins the Eurovision Song Contest in Tel Aviv; Denmark's entry is Leonora's 'Love Is Forever'.",
+   "people": [
+    "Leonora"
+   ],
+   "places": [
+    "Tel Aviv"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=901973333",
+     "published": "2019-06-15"
+    }
+   ]
+  },
+  {
+   "id": "2019-052",
+   "date": "2019-05-20",
+   "end_date": "2019-05-22",
+   "type": "royal_duty",
+   "title": "Crown couple's official visit to South Korea",
+   "description": "Crown Prince Frederik and Crown Princess Mary visit Seoul with a business delegation, visit the DMZ and become honorary citizens of Seoul.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Moon Jae-in"
+   ],
+   "places": [
+    "Seoul",
+    "South Korea"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-kronprinsparret-paa-officielt-besoeg-i-sydkorea",
+     "published": "2019-03-05"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/officielt-besoeg-i-sydkorea-dag-1",
+     "published": "2019-05-20"
+    }
+   ]
+  },
+  {
+   "id": "2019-053",
+   "date": "2019-05-26",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "European election: Venstre surges, DF collapses",
+   "description": "In the European Parliament election Venstre doubles to four seats while the Danish People's Party falls from four to one; the People's Movement against the EU loses its seat.",
+   "people": [
+    "Lars Løkke Rasmussen",
+    "Kristian Thulesen Dahl"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://politiken.dk/indland/art7222218/Dansk-Folkeparti-smelter-helt-sammen-Venstre-fordobler-sine-mandater",
+     "published": "2019-05-26"
+    },
+    {
+     "url": "https://www.dr.dk/nyheder/politik/ep-valg/alle-stemmer-optalt-venstre-overrasker-med-kanonvalg-df-i-kaempe-nedtur",
+     "published": "2019-05-27"
+    },
+    {
+     "url": "http://dst.dk/valg/Valg1684426/valgopg/valgopgHL.htm",
+     "published": "2019-05-27"
+    }
+   ]
+  },
+  {
+   "id": "2019-054",
+   "date": "2019-05-28",
+   "end_date": "2019-05-31",
+   "type": "royal_duty",
+   "title": "Royal yacht summer cruise to Køge and Nyborg",
+   "description": "The Queen's summer cruise aboard Dannebrog visits Køge and Nyborg municipalities.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Køge",
+    "Nyborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kongeskibet-dannebrogs-sommertogt-i-maj-2019",
+     "published": "2019-05-27"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/sommertogt-i-koege-kommune-dag-1",
+     "published": "2019-05-28"
+    }
+   ]
+  },
+  {
+   "id": "2019-055",
+   "date": "2019-05-29",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Crown Prince has a slipped disc",
+   "description": "The royal house says Crown Prince Frederik has a herniated disc and must cancel engagements.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/hkh-kronprinsen-har-faaet-konstateret-en-diskusprolaps",
+     "published": "2019-05-29"
+    }
+   ]
+  },
+  {
+   "id": "2019-056",
+   "date": "2019-05-30",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Questions over suspected killer in Østerbro",
+   "description": "A man suspected of killings in Østerbro prompts debate on why the system failed to monitor him after earlier release.",
+   "people": [],
+   "places": [
+    "Østerbro",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2019-05-30/news/crime-round-up-serial-killer-failed-by-the-system/",
+     "published": "2019-05-30"
+    }
+   ]
+  },
+  {
+   "id": "2019-057",
+   "date": "2019-06-01",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "Royal Run comes to the Faroe Islands",
+   "description": "A Royal Run event is held in the Faroe Islands ahead of the main runs.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Faroe Islands",
+    "Tórshavn"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/royal-run-paa-faeroeerne",
+     "published": "2019-06-01"
+    }
+   ]
+  },
+  {
+   "id": "2019-058",
+   "date": "2019-06-04",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Løkke switches to centre-government goal",
+   "description": "On the eve of the vote Løkke says his first priority is now a government across the centre, angering Liberal Alliance and the Conservatives.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.berlingske.dk/politik/loekke-med-ny-melding-foersteprioritet-er-nu-en-regering-hen-over-midten",
+     "published": "2019-06-04"
+    }
+   ]
+  },
+  {
+   "id": "2019-059",
+   "date": "2019-06-05",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Red bloc wins general election",
+   "description": "The red bloc wins 91 seats; the Social Democrats stay largest, Venstre gains, the Danish People's Party halves to 16 seats, Liberal Alliance collapses and Stram Kurs fails to enter. Climate dominated the campaign.",
+   "people": [
+    "Mette Frederiksen",
+    "Lars Løkke Rasmussen",
+    "Kristian Thulesen Dahl",
+    "Anders Samuelsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=901456418",
+     "published": "2019-06-12"
+    },
+    {
+     "url": "https://www.reuters.com/article/us-denmark-election/centre-left-looks-set-to-win-denmark-election-on-welfare-pledges-idUSKCN1T52Z6",
+     "published": "2019-06-05"
+    },
+    {
+     "url": "https://www.dr.dk/nyheder/politik/folketingsvalg/stram-kurs-og-kristendemokraterne-kommer-ikke-i-folketinget",
+     "published": "2019-06-05"
+    },
+    {
+     "url": "https://www.altinget.dk/artikel/183360-her-er-valgresultatet",
+     "published": "2019-06-06"
+    }
+   ]
+  },
+  {
+   "id": "2019-060",
+   "date": "2019-06-05",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Greenland and Faroe seats split",
+   "description": "Left-leaning parties win both Greenland seats, while the Faroe Islands return one red and one blue member, as North Atlantic seats again count in the balance.",
+   "people": [],
+   "places": [
+    "Greenland",
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/samfund/2019-06-06-rode-partier-vinder-valget-pa-gronland",
+     "published": "2019-06-06"
+    },
+    {
+     "url": "https://www.fyens.dk/indland/Roed-og-blaa-blok-faar-et-mandat-hver-paa-Faeroeerne/artikel/3356163",
+     "published": "2019-06-06"
+    }
+   ]
+  },
+  {
+   "id": "2019-061",
+   "date": "2019-06-06",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Løkke resigns; Frederiksen to lead talks",
+   "description": "Lars Løkke Rasmussen hands in the government's resignation; at Amalienborg a majority recommends Mette Frederiksen as royal investigator to lead government talks. Anders Samuelsen quits as Liberal Alliance leader.",
+   "people": [
+    "Lars Løkke Rasmussen",
+    "Mette Frederiksen",
+    "Margrethe II",
+    "Anders Samuelsen"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=901997721",
+     "published": "2019-06-15"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-socialdemokratiets-formand-mette-frederiksen-udpeget-som-forhandlingsleder",
+     "published": "2019-06-06"
+    },
+    {
+     "url": "https://www.berlingske.dk/politik/anders-samuelsen-traekker-sig-som-leder-for-liberal-alliance-nu-skal",
+     "published": "2019-06-06"
+    }
+   ]
+  },
+  {
+   "id": "2019-062",
+   "date": "2019-06-07",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Joachim turns 50",
+   "description": "Prince Joachim celebrates his 50th birthday with a concert and a dinner hosted by the Queen.",
+   "people": [
+    "Prince Joachim",
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-prins-joachim-fylder-50-aar",
+     "published": "2019-06-07"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/koncert-i-anledning-af-prins-joachims-50-aars-foedselsdag",
+     "published": "2019-06-03"
+    }
+   ]
+  },
+  {
+   "id": "2019-063",
+   "date": "2019-06-08",
+   "end_date": null,
+   "type": "sport",
+   "title": "Holger Rune wins junior French Open",
+   "description": "Sixteen-year-old Holger Rune wins the boys' singles at the French Open and is celebrated in Denmark.",
+   "people": [
+    "Holger Rune"
+   ],
+   "places": [
+    "Paris"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=931239183",
+     "published": "2019-12-17"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/fejring-af-holger-rune",
+     "published": "2019-06-13"
+    }
+   ]
+  },
+  {
+   "id": "2019-064",
+   "date": "2019-06-09",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Alex Vanopslagh new Liberal Alliance leader",
+   "description": "After the party's election collapse, Alex Vanopslagh becomes Liberal Alliance's political leader.",
+   "people": [
+    "Alex Vanopslagh"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/politik/folketingsvalg/alex-vanopslagh-bliver-liberal-alliances-nye-politiske-leder",
+     "published": "2019-06-09"
+    }
+   ]
+  },
+  {
+   "id": "2019-065",
+   "date": "2019-06-09",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Mass protests begin in Hong Kong",
+   "description": "Hundreds of thousands march in Hong Kong against an extradition bill, starting months of protests.",
+   "people": [],
+   "places": [
+    "Hong Kong"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=902589577",
+     "published": "2019-06-19"
+    }
+   ]
+  },
+  {
+   "id": "2019-066",
+   "date": "2019-06-10",
+   "end_date": null,
+   "type": "sport",
+   "title": "Royal Run in three cities",
+   "description": "Tens of thousands run with Crown Prince Frederik in the second Royal Run on Whit Monday in Aalborg, Aarhus and Copenhagen.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Aalborg",
+    "Aarhus",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/royal-run-vender-tilbage",
+     "published": "2019-01-16"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/royal-run-i-koebenhavnfrederiksberg-0",
+     "published": "2019-06-10"
+    }
+   ]
+  },
+  {
+   "id": "2019-067",
+   "date": "2019-06-12",
+   "end_date": null,
+   "type": "sport",
+   "title": "Kasper Hjulmand named next national coach",
+   "description": "The football association names Kasper Hjulmand to succeed Åge Hareide as men's national coach from summer 2020.",
+   "people": [
+    "Kasper Hjulmand",
+    "Åge Hareide"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://sport.tv2.dk/fodbold/2019-06-12-kasper-hjulmand-er-danmarks-naeste-landstraener",
+     "published": "2019-06-12"
+    },
+    {
+     "url": "https://www.dbu.dk/nyheder/2019/juni/hjulmand-ny-landstraener-for-herrelandsholdet-fra-sommeren-2020/",
+     "published": "2019-06-12"
+    }
+   ]
+  },
+  {
+   "id": "2019-068",
+   "date": "2019-06-15",
+   "end_date": "2019-06-16",
+   "type": "anniversary",
+   "title": "800 years of the Dannebrog: Queen in Tallinn",
+   "description": "The Queen visits Estonia to mark 800 years since the Dannebrog by legend fell from the sky at Lyndanisse (Tallinn) in 1219.",
+   "people": [
+    "Margrethe II",
+    "Kersti Kaljulaid"
+   ],
+   "places": [
+    "Tallinn",
+    "Estonia"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/hendes-majestaet-dronningen-besoeger-estland",
+     "published": "2019-04-15"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/fejring-af-800-aarsdagen-for-dannebrogs-fald",
+     "published": "2019-06-15"
+    }
+   ]
+  },
+  {
+   "id": "2019-069",
+   "date": "2019-06-23",
+   "end_date": "2019-06-24",
+   "type": "royal_duty",
+   "title": "Crown Princess in Paris",
+   "description": "Crown Princess Mary opens an exhibition, speaks at a health conference and lunches at the Élysée in Paris.",
+   "people": [
+    "Crown Princess Mary",
+    "Emmanuel Macron"
+   ],
+   "places": [
+    "Paris"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsessen-besoeger-paris-den-23-24-juni",
+     "published": "2019-06-18"
+    }
+   ]
+  },
+  {
+   "id": "2019-070",
+   "date": "2019-06-25",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Agreement on Social Democratic minority government",
+   "description": "After record-long talks Mette Frederiksen agrees a 'political understanding' with the Social Liberals, SF and the Red-Green Alliance, including a 70% climate target for 2030.",
+   "people": [
+    "Mette Frederiksen",
+    "Morten Østergaard",
+    "Pia Olsen Dyhr",
+    "Pernille Skipper"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/politik/ECE11466474/mette-frederiksen-har-landet-en-aftale-om-ny-regering/",
+     "published": "2019-06-25"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-regeringsdannelse",
+     "published": "2019-06-26"
+    }
+   ]
+  },
+  {
+   "id": "2019-071",
+   "date": "2019-06-27",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Mette Frederiksen becomes prime minister",
+   "description": "The Queen receives the new Social Democratic one-party government; Mette Frederiksen, 41, becomes Denmark's youngest prime minister.",
+   "people": [
+    "Mette Frederiksen",
+    "Margrethe II"
+   ],
+   "places": [
+    "Amalienborg",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=904402030",
+     "published": "2019-07-01"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/modtagelse-af-danmarks-nye-regering",
+     "published": "2019-06-27"
+    },
+    {
+     "url": "https://www.regeringen.dk/nyheder/kongelig-resolution-af-27-juni-2019/",
+     "published": "2019-06-27"
+    }
+   ]
+  },
+  {
+   "id": "2019-072",
+   "date": "2019-06-27",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Jacob A. Riis Museum opens in Ribe",
+   "description": "Princess Benedikte becomes patron of and opens the new Jacob A. Riis Museum in Ribe.",
+   "people": [
+    "Princess Benedikte"
+   ],
+   "places": [
+    "Ribe"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/aabning-af-jacob-a-riis-museum-i-ribe",
+     "published": "2019-06-27"
+    }
+   ]
+  },
+  {
+   "id": "2019-073",
+   "date": "2019-06-29",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Actor Jesper Langberg dies",
+   "description": "Actor Jesper Langberg, known from the TV series 'Matador', dies aged 79.",
+   "people": [
+    "Jesper Langberg"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/kultur/skuespiller-jesper-langberg-er-doed",
+     "published": "2019-06-29"
+    }
+   ]
+  },
+  {
+   "id": "2019-074",
+   "date": "2019-06-29",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "75 years since the Hvidsten group executions",
+   "description": "Wreath-laying and memorial service mark 75 years since the resistance Hvidsten group was executed in 1944.",
+   "people": [],
+   "places": [
+    "Hvidsten"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kranselaegning-og-mindegudstjeneste-i-anledning-af-75-aaret-for-hvidstengruppens-henrettelse",
+     "published": "2019-06-29"
+    }
+   ]
+  },
+  {
+   "id": "2019-075",
+   "date": "2019-07-01",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Britta Nielsen held in custody until verdict",
+   "description": "Britta Nielsen, accused of embezzling over 100 million kroner from the National Board of Social Services, is kept in custody until her verdict.",
+   "people": [
+    "Britta Nielsen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "http://www.nordjyske.dk/nyheder/britta-nielsen-bliver-bag-tremmer-frem-til-dom-i-svindelsag/d0d25e5d-abcf-3e51-85f2-970e1e05ad70",
+     "published": "2019-07-01"
+    }
+   ]
+  },
+  {
+   "id": "2019-076",
+   "date": "2019-07-04",
+   "end_date": null,
+   "type": "culture",
+   "title": "Radio24syv's successor station chosen",
+   "description": "The new national talk-radio channel replacing Radio24syv is named Radio 4 and based in Aarhus, as Radio24syv's licence ends.",
+   "people": [],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://fyens.dk/artikel/ny-landsd%C3%A6kkende-radio-f%C3%A5r-hoveds%C3%A6de-i-aarhus-radio24syvs-afl%C3%B8ser-skal-hedde-radio-4",
+     "published": "2019-07-04"
+    }
+   ]
+  },
+  {
+   "id": "2019-077",
+   "date": "2019-07-16",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Von der Leyen elected Commission president",
+   "description": "The European Parliament narrowly elects Ursula von der Leyen as president of the European Commission.",
+   "people": [
+    "Ursula von der Leyen"
+   ],
+   "places": [
+    "Strasbourg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=907100060",
+     "published": "2019-07-20"
+    }
+   ]
+  },
+  {
+   "id": "2019-078",
+   "date": "2019-07-21",
+   "end_date": null,
+   "type": "culture",
+   "title": "Queen's new chasuble for Graasten chapel",
+   "description": "A chasuble designed by the Queen is taken into use at Graasten Palace Chapel during her summer stay.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Gråsten"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningens-messehagel-til-graasten-slotskirke",
+     "published": "2019-07-21"
+    }
+   ]
+  },
+  {
+   "id": "2019-079",
+   "date": "2019-07-24",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Boris Johnson becomes UK prime minister",
+   "description": "Boris Johnson succeeds Theresa May, vowing to take Britain out of the EU by 31 October.",
+   "people": [
+    "Boris Johnson"
+   ],
+   "places": [
+    "United Kingdom"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=908040202",
+     "published": "2019-07-27"
+    }
+   ]
+  },
+  {
+   "id": "2019-080",
+   "date": "2019-07-25",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Family therapist Jesper Juul dies",
+   "description": "Internationally known family therapist and author Jesper Juul dies aged 71.",
+   "people": [
+    "Jesper Juul"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/indland/familieterapeut-jesper-juul-er-dod-71-ar",
+     "published": "2019-07-26"
+    }
+   ]
+  },
+  {
+   "id": "2019-081",
+   "date": "2019-07-29",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "Faroese election called",
+   "description": "The Faroese prime minister calls a Løgting election for 31 August in his opening speech.",
+   "people": [
+    "Aksel V. Johannesen"
+   ],
+   "places": [
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/politik/ECE11523328/F%C3%A6r%C3%B8sk-lagmand-udskriver-valg-i-%C3%A5bningstale/",
+     "published": "2019-07-29"
+    }
+   ]
+  },
+  {
+   "id": "2019-082",
+   "date": "2019-07-31",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Trump state visit to Denmark announced",
+   "description": "The royal house announces that US President Donald Trump will make a state visit to Denmark on 2–3 September at the Queen's invitation.",
+   "people": [
+    "Margrethe II",
+    "Donald Trump"
+   ],
+   "places": [
+    "Copenhagen",
+    "USA"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-usas-praesident-paa-besoeg-i-danmark",
+     "published": "2019-07-31"
+    }
+   ]
+  },
+  {
+   "id": "2019-083",
+   "date": "2019-08-05",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Crown Prince family sails on royal yacht",
+   "description": "The Crown Prince family joins the royal yacht Dannebrog for a summer cruise.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsfamilien-paa-sejlads-med-kongeskibet-dannebrog",
+     "published": "2019-08-05"
+    }
+   ]
+  },
+  {
+   "id": "2019-084",
+   "date": "2019-08-15",
+   "end_date": "2019-08-18",
+   "type": "realm_greenland",
+   "title": "Trump wants to buy Greenland",
+   "description": "Reports that President Trump wants the US to buy Greenland draw derision; Greenland says it is open for business, not for sale; Mette Frederiksen in Nuuk calls the idea absurd.",
+   "people": [
+    "Donald Trump",
+    "Mette Frederiksen",
+    "Kim Kielsen"
+   ],
+   "places": [
+    "Greenland",
+    "Nuuk",
+    "USA"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=911848505",
+     "published": "2019-08-21"
+    },
+    {
+     "url": "https://www.bbc.com/news/world-us-canada-49367792",
+     "published": "2019-08-16"
+    },
+    {
+     "url": "https://sermitsiaq.ag/node/215476",
+     "published": "2019-08-18"
+    }
+   ]
+  },
+  {
+   "id": "2019-085",
+   "date": "2019-08-19",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "JYSK founder Lars Larsen dies",
+   "description": "Lars Larsen, founder of the JYSK retail chain and one of Denmark's richest and best-known businessmen, dies aged 71 shortly after announcing his illness.",
+   "people": [
+    "Lars Larsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/penge/lars-larsen-er-doed",
+     "published": "2019-08-19"
+    }
+   ]
+  },
+  {
+   "id": "2019-086",
+   "date": "2019-08-20",
+   "end_date": "2019-08-21",
+   "type": "politics_international",
+   "title": "Trump cancels state visit over Greenland",
+   "description": "Trump calls off his state visit to Denmark because the prime minister will not discuss selling Greenland; the royal house expresses surprise and keeps the Queen's public audience on 2 September.",
+   "people": [
+    "Donald Trump",
+    "Mette Frederiksen",
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen",
+    "USA",
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=912506626",
+     "published": "2019-08-26"
+    },
+    {
+     "url": "https://www.bbc.com/news/world-us-canada-49416740",
+     "published": "2019-08-20"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/offentlig-audiens-den-2-september-gennemfoeres-som-tidligere-planlagt",
+     "published": "2019-08-21"
+    },
+    {
+     "url": "https://www.nytimes.com/2019/08/21/world/europe/greenland-denmark-trump.html",
+     "published": "2019-08-21"
+    }
+   ]
+  },
+  {
+   "id": "2019-087",
+   "date": "2019-08-22",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Horns Rev 3 offshore wind farm inaugurated",
+   "description": "Crown Prince Frederik inaugurates the Horns Rev 3 offshore wind farm in the North Sea.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "North Sea",
+    "Esbjerg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-kronprinsen-forestod-indvielsen-af-havmoelleparken-horns-rev-3",
+     "published": "2019-08-22"
+    }
+   ]
+  },
+  {
+   "id": "2019-088",
+   "date": "2019-08-24",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "US plans consulate in Nuuk",
+   "description": "The United States says it will reopen a consulate in Nuuk amid increased interest in Greenland.",
+   "people": [],
+   "places": [
+    "Nuuk",
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://apnews.com/5119c18eba764c98b1ccb988f2b59bb5",
+     "published": "2019-08-24"
+    }
+   ]
+  },
+  {
+   "id": "2019-089",
+   "date": "2019-08-31",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Løkke quits as Venstre leader",
+   "description": "After a power struggle following the election defeat, Lars Løkke Rasmussen resigns as Venstre chairman with immediate effect, as does deputy Kristian Jensen.",
+   "people": [
+    "Lars Løkke Rasmussen",
+    "Kristian Jensen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.information.dk/indland/2019/08/saa-gik-laengere-lars-loekke-traekker-formand-venstre",
+     "published": "2019-08-31"
+    },
+    {
+     "url": "https://politiken.dk/indland/politik/art7360376/Alt-tyder-p%C3%A5-at-Ellemann-tager-magten-og-St%C3%B8jberg-bliver-n%C3%A6vnt-som-ny-n%C3%A6stformand",
+     "published": "2019-08-31"
+    }
+   ]
+  },
+  {
+   "id": "2019-090",
+   "date": "2019-08-31",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Crown family at Norwegian princess's confirmation",
+   "description": "Crown Prince Frederik, Crown Princess Mary and Prince Christian attend the confirmation of Princess Ingrid Alexandra of Norway.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Prince Christian"
+   ],
+   "places": [
+    "Oslo"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/dkh-kronprinsen-kronprinsessen-og-prins-christian-deltog-i-hkh-prinsesse-ingrid-alexandras",
+     "published": "2019-08-31"
+    }
+   ]
+  },
+  {
+   "id": "2019-091",
+   "date": "2019-08-31",
+   "end_date": null,
+   "type": "culture",
+   "title": "Statue of Bernhard Arp Sindberg unveiled",
+   "description": "A statue is unveiled of Bernhard Arp Sindberg, the Dane who sheltered Chinese civilians during the 1937 Nanjing massacre.",
+   "people": [
+    "Bernhard Arp Sindberg"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/afsloering-af-statue-af-bernhard-arp-sindberg",
+     "published": "2019-08-31"
+    }
+   ]
+  },
+  {
+   "id": "2019-092",
+   "date": "2019-09-03",
+   "end_date": "2019-09-06",
+   "type": "royal_duty",
+   "title": "Queen's official visit to Schleswig-Holstein and the Danish minority",
+   "description": "Sailing on Dannebrog, the Queen visits Schleswig-Holstein and the Danish minority in South Schleswig, speaking in Flensburg and Schleswig.",
+   "people": [
+    "Margrethe II",
+    "Daniel Günther"
+   ],
+   "places": [
+    "Flensburg",
+    "Schleswig",
+    "Germany"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/hendes-majestaet-dronningen-besoeger-sydslesvig",
+     "published": "2019-05-13"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-officielt-besoeg-i-slesvig-holsten-og-besoeg-hos-det-danske-mindretal",
+     "published": "2019-08-01"
+    },
+    {
+     "url": "https://www.kongehuset.dk/taler/hendes-majestaet-dronningens-tale-paa-flensborg-raadhus-tirsdag-den-3-september-2019",
+     "published": "2019-09-03"
+    }
+   ]
+  },
+  {
+   "id": "2019-093",
+   "date": "2019-09-05",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Flag day for Denmark's deployed personnel",
+   "description": "The crown couple takes part in the annual flag day honouring soldiers and personnel deployed abroad and the fallen.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kronprinsparret-deltog-i-aktiviteter-i-forbindelse-med-flagdag-for-danmarks-udsendte",
+     "published": "2019-09-05"
+    }
+   ]
+  },
+  {
+   "id": "2019-094",
+   "date": "2019-09-08",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Holmen's Church 400 years",
+   "description": "A festive service and reception mark the 400th anniversary of Holmens Kirke in Copenhagen.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/festgudstjeneste-og-reception-i-anledning-af-holmens-kirkes-400-aars-jubilaeum",
+     "published": "2019-09-08"
+    }
+   ]
+  },
+  {
+   "id": "2019-095",
+   "date": "2019-09-16",
+   "end_date": "2019-09-18",
+   "type": "politics_international",
+   "title": "Swedish crown princess couple visits Copenhagen",
+   "description": "Crown Princess Victoria and Prince Daniel of Sweden visit Copenhagen hosted by the Danish crown couple, focusing on business and sustainability.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Crown Princess Victoria",
+    "Prince Daniel"
+   ],
+   "places": [
+    "Copenhagen",
+    "Sweden"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsparret-vaerter-for-svensk-kongeligt-besoeg",
+     "published": "2019-08-22"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kongeligt-besoeg-fra-sverige",
+     "published": "2019-09-16"
+    }
+   ]
+  },
+  {
+   "id": "2019-096",
+   "date": "2019-09-16",
+   "end_date": null,
+   "type": "health",
+   "title": "WHO Europe regional committee in Copenhagen",
+   "description": "Crown Princess Mary addresses the 69th session of the WHO Regional Committee for Europe in Copenhagen.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsessen-deltager-i-whos-69-regionalkomitemoede-i-koebenhavn",
+     "published": "2019-09-16"
+    }
+   ]
+  },
+  {
+   "id": "2019-097",
+   "date": "2019-09-20",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Queen unveils memorial to WWII Danish soldiers",
+   "description": "The Queen unveils a memorial in Mindelunden, Ryvangen, to Danish soldiers who died in Danish and Allied service 1940-45.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Hellerup",
+    "Mindelunden"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hm-dronningen-afsloerede-et-nyt-mindesmaerke-for-danske-soldater-der-mistede-livet-i-dansk-og",
+     "published": "2019-09-20"
+    }
+   ]
+  },
+  {
+   "id": "2019-098",
+   "date": "2019-09-20",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Global climate strike",
+   "description": "Millions join youth-led climate strikes worldwide, including in Danish cities, ahead of the UN climate summit.",
+   "people": [
+    "Greta Thunberg"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=917192789",
+     "published": "2019-09-22"
+    }
+   ]
+  },
+  {
+   "id": "2019-099",
+   "date": "2019-09-21",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Ellemann-Jensen elected Venstre leader",
+   "description": "Jakob Ellemann-Jensen is elected Venstre chairman unopposed at an extraordinary meeting; Inger Støjberg wins the vice-chair vote.",
+   "people": [
+    "Jakob Ellemann-Jensen",
+    "Inger Støjberg"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/politik/ECE11632375/jakob-ellemannjensen-er-valgt-som-ny-formand-for-venstre/",
+     "published": "2019-09-21"
+    },
+    {
+     "url": "https://nyheder.tv2.dk/politik/2019-09-21-inger-stoejberg-valgt-som-naestformand-for-venstre",
+     "published": "2019-09-21"
+    }
+   ]
+  },
+  {
+   "id": "2019-100",
+   "date": "2019-09-23",
+   "end_date": null,
+   "type": "economy",
+   "title": "Thomas Cook collapses",
+   "description": "British travel group Thomas Cook collapses, stranding some 600,000 travellers; its Nordic arm, including Danish Spies, continues operating.",
+   "people": [],
+   "places": [
+    "United Kingdom"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=920919341",
+     "published": "2019-10-12"
+    }
+   ]
+  },
+  {
+   "id": "2019-101",
+   "date": "2019-09-26",
+   "end_date": null,
+   "type": "culture",
+   "title": "Queen designs Tivoli's 'Snow Queen' ballet",
+   "description": "The Queen attends costume fittings for Tivoli's coming Snow Queen ballet, for which she designed sets and costumes; exhibition 'En dronning værdig' opens.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen",
+    "Tivoli"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hm-dronningen-deltog-i-kostumeproever-paa-tivolis-kommende-balletforestilling-snedronningen",
+     "published": "2019-09-26"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/pressemoede-om-snedronningen",
+     "published": "2019-11-19"
+    }
+   ]
+  },
+  {
+   "id": "2019-102",
+   "date": "2019-09-28",
+   "end_date": null,
+   "type": "economy",
+   "title": "Crown Princess Mary's Bridge opens at Frederikssund",
+   "description": "Crown Princess Mary inaugurates the new Roskilde Fjord bridge at Frederikssund named after her.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Frederikssund"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-kronprinsessen-forestod-den-officielle-indvielse-af-kronprinsesse-marys-bro",
+     "published": "2019-09-28"
+    }
+   ]
+  },
+  {
+   "id": "2019-103",
+   "date": "2019-09-29",
+   "end_date": null,
+   "type": "economy",
+   "title": "Copenhagen Metro City Circle Line opens",
+   "description": "The Queen opens the M3 Cityringen, 17 new metro stations under central Copenhagen and Frederiksberg, after nearly a decade of construction.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen",
+    "Frederiksberg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hm-dronningen-var-til-stede-ved-aabningen-af-metrolinjen-m3-cityringen",
+     "published": "2019-09-29"
+    },
+    {
+     "url": "https://www.kongehuset.dk/taler/hendes-majestaet-dronningens-tale-ved-aabningen-af-m3-cityringen-den-29-september-2019",
+     "published": "2019-09-29"
+    }
+   ]
+  },
+  {
+   "id": "2019-104",
+   "date": "2019-09-29",
+   "end_date": null,
+   "type": "sport",
+   "title": "Mads Pedersen becomes road world champion",
+   "description": "Mads Pedersen wins the men's road race at the World Championships in Harrogate, the first Danish man to do so.",
+   "people": [
+    "Mads Pedersen"
+   ],
+   "places": [
+    "Harrogate"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=919240843",
+     "published": "2019-10-02"
+    },
+    {
+     "url": "https://sport.tv2.dk/cykling/2019-09-29-mads-pedersen-vinder-vm-i-landevejscykling",
+     "published": "2019-09-29"
+    }
+   ]
+  },
+  {
+   "id": "2019-105",
+   "date": "2019-10-01",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Folketing opens with Frederiksen's first opening speech",
+   "description": "The Folketing opens in the presence of the royal family; Mette Frederiksen gives her first opening speech as prime minister.",
+   "people": [
+    "Mette Frederiksen",
+    "Margrethe II"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/folketingets-aabning-2",
+     "published": "2019-10-01"
+    }
+   ]
+  },
+  {
+   "id": "2019-106",
+   "date": "2019-10-02",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Crown Princess Mary may act as regent",
+   "description": "Crown Princess Mary is given the right to act as regent (rigsforstander) when the Queen and Crown Prince are abroad.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-hkh-kronprinsessen-bliver-rigsforstander",
+     "published": "2019-10-02"
+    }
+   ]
+  },
+  {
+   "id": "2019-107",
+   "date": "2019-10-03",
+   "end_date": "2019-10-04",
+   "type": "royal_duty",
+   "title": "Crown Princess visits Morocco",
+   "description": "Crown Princess Mary visits Morocco, opening a youth dialogue festival and visiting schools with the Mary Foundation.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Morocco"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-hkh-kronprinsessen-besoeger-marokko-den-3-4-oktober",
+     "published": "2019-09-19"
+    }
+   ]
+  },
+  {
+   "id": "2019-108",
+   "date": "2019-10-07",
+   "end_date": "2019-10-09",
+   "type": "royal_duty",
+   "title": "Crown couple's trade mission to France",
+   "description": "Crown Prince Frederik and Crown Princess Mary lead a Danish business promotion in France.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "France",
+    "Paris"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-kronprinsparret-paa-erhvervsfremstoed-til-frankrig",
+     "published": "2019-07-01"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/erhvervsfremstoed-i-frankrig-dag-1",
+     "published": "2019-10-07"
+    }
+   ]
+  },
+  {
+   "id": "2019-109",
+   "date": "2019-10-08",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Queen hosts Italian president",
+   "description": "The Queen receives Italian President Sergio Mattarella for lunch during his visit to Denmark.",
+   "people": [
+    "Margrethe II",
+    "Sergio Mattarella"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hm-dronningen-modtog-italiens-praesident-til-frokost",
+     "published": "2019-10-08"
+    }
+   ]
+  },
+  {
+   "id": "2019-110",
+   "date": "2019-10-09",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Turkey invades northern Syria",
+   "description": "Turkey launches an offensive against Kurdish forces in northern Syria after US troops pull back, raising fears for IS prisoners.",
+   "people": [
+    "Recep Tayyip Erdoğan"
+   ],
+   "places": [
+    "Syria",
+    "Turkey"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=928256127",
+     "published": "2019-11-27"
+    }
+   ]
+  },
+  {
+   "id": "2019-111",
+   "date": "2019-10-10",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Crown Prince's children to attend school in Switzerland",
+   "description": "The royal house announces the crown couple's four children will spend about 12 weeks at a boarding school in Switzerland from January 2020.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Prince Christian",
+    "Princess Isabella",
+    "Prince Vincent",
+    "Princess Josephine"
+   ],
+   "places": [
+    "Switzerland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-kronprinsparrets-fire-boern-tager-paa-skoleophold-i-schweiz",
+     "published": "2019-10-10"
+    }
+   ]
+  },
+  {
+   "id": "2019-112",
+   "date": "2019-10-11",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Wave of explosions in Copenhagen area",
+   "description": "A series of explosions continues in Greater Copenhagen, linked by police to gang conflicts after August blasts at the Tax Agency and Nordhavn police station; a Swede is charged over the Nordhavn bomb.",
+   "people": [],
+   "places": [
+    "Copenhagen",
+    "Nordhavn"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2019-10-11/general/local-round-up-bombings-continue-but-nobody-injured-yet/",
+     "published": "2019-10-11"
+    }
+   ]
+  },
+  {
+   "id": "2019-113",
+   "date": "2019-10-15",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Queen's Greenland watercolours raise money",
+   "description": "Sale of the Queen's Greenland watercolours raises 100,000 kroner for an association of Greenlandic children.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningens-groenlandsakvareller-indbringer-100000-kroner-til-foreningen-groenlandske-boern",
+     "published": "2019-10-15"
+    }
+   ]
+  },
+  {
+   "id": "2019-114",
+   "date": "2019-10-20",
+   "end_date": "2019-10-26",
+   "type": "royal_duty",
+   "title": "Princess Benedikte visits Brazil",
+   "description": "Princess Benedikte visits Brazil, opening a Princess Benedikte Institute.",
+   "people": [
+    "Princess Benedikte"
+   ],
+   "places": [
+    "Brazil"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-prinsesse-benedikte-besoeger-brasilien-den-20-26-oktober",
+     "published": "2019-10-20"
+    }
+   ]
+  },
+  {
+   "id": "2019-115",
+   "date": "2019-10-22",
+   "end_date": null,
+   "type": "culture",
+   "title": "Radio24syv loses its channel",
+   "description": "In a surprise decision the Radio and TV Board awards the national talk-radio DAB channel to Loud, ending Radio24syv, which shuts on 31 October.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://politiken.dk/kultur/art7452876/Roskilde-Festival-Nationalmuseet-og-Vega-vinder-udbuddet",
+     "published": "2019-10-22"
+    },
+    {
+     "url": "https://www.information.dk/telegram/2019/10/portraet-forfaerdelig-flabet-fantastisk-farvel-24syv-0",
+     "published": "2019-10-31"
+    }
+   ]
+  },
+  {
+   "id": "2019-116",
+   "date": "2019-10-22",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown couple at Japan's enthronement",
+   "description": "Crown Prince Frederik and Crown Princess Mary attend Emperor Naruhito's enthronement ceremony in Tokyo.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Emperor Naruhito"
+   ],
+   "places": [
+    "Tokyo",
+    "Japan"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kronprinsparret-overvaerede-tronskifteceremoni-i-japan",
+     "published": "2019-10-22"
+    }
+   ]
+  },
+  {
+   "id": "2019-117",
+   "date": "2019-10-27",
+   "end_date": null,
+   "type": "war_security",
+   "title": "IS leader al-Baghdadi killed",
+   "description": "US special forces raid in Syria ends with the death of Islamic State leader Abu Bakr al-Baghdadi.",
+   "people": [
+    "Abu Bakr al-Baghdadi"
+   ],
+   "places": [
+    "Syria"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=924534824",
+     "published": "2019-11-04"
+    }
+   ]
+  },
+  {
+   "id": "2019-118",
+   "date": "2019-10-29",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Fredensborg concert celebrating the Realm",
+   "description": "The Queen hosts a Fredensborg concert devoted to the community of the Realm with Greenlandic and Faroese artists.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Fredensborg",
+    "Greenland",
+    "Faroe Islands"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/fredensborgkoncert-i-rigsfaellesskabets-tegn",
+     "published": "2019-10-29"
+    }
+   ]
+  },
+  {
+   "id": "2019-119",
+   "date": "2019-10-30",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Denmark approves Nord Stream 2 route",
+   "description": "The Danish Energy Agency permits the Russian Nord Stream 2 gas pipeline south-east of Bornholm, removing the last hurdle; Putin praises the decision.",
+   "people": [
+    "Vladimir Putin"
+   ],
+   "places": [
+    "Bornholm",
+    "Baltic Sea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.dw.com/en/denmark-gives-go-ahead-for-nord-stream-2-russian-pipeline-segment/a-51050205",
+     "published": "2019-10-30"
+    },
+    {
+     "url": "https://cphpost.dk/2019-11-15/news/international-round-upputins-pipeline-praise/",
+     "published": "2019-11-15"
+    }
+   ]
+  },
+  {
+   "id": "2019-120",
+   "date": "2019-10-30",
+   "end_date": null,
+   "type": "culture",
+   "title": "Crown Princess patron of Copenhagen 2021 WorldPride",
+   "description": "Crown Princess Mary becomes patron of Copenhagen 2021, the WorldPride and EuroGames event.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsessen-bliver-protektor-for-copenhagen-2021",
+     "published": "2019-10-30"
+    }
+   ]
+  },
+  {
+   "id": "2019-121",
+   "date": "2019-11-01",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Border control with Sweden and IS citizenship law",
+   "description": "The government announces temporary border controls with Sweden from 12 November after Swedish-linked bombings, and fast-tracks a law to strip dual-national IS fighters of citizenship.",
+   "people": [
+    "Mette Frederiksen",
+    "Mattias Tesfaye",
+    "Nick Hækkerup"
+   ],
+   "places": [
+    "Øresund",
+    "Sweden"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2019-11-01/news/international-round-up-state-eyes-foreign-fighter-shortcut/",
+     "published": "2019-11-01"
+    }
+   ]
+  },
+  {
+   "id": "2019-122",
+   "date": "2019-11-02",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown couple's awards presented in Odense",
+   "description": "The Crown Prince Couple's Awards and Stjernedrys prizes are presented at a televised show in Odense.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Odense"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/modtagere-af-kronprinsparrets-priser-2019",
+     "published": "2019-11-02"
+    }
+   ]
+  },
+  {
+   "id": "2019-123",
+   "date": "2019-11-09",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Jewish graves desecrated in Randers",
+   "description": "On the anniversary of Kristallnacht more than 80 Jewish headstones are vandalised in Randers, prompting national condemnation.",
+   "people": [],
+   "places": [
+    "Randers"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2019-11-15/news/national-round-up-anti-semites-leave-ugly-stain-on-country/",
+     "published": "2019-11-15"
+    }
+   ]
+  },
+  {
+   "id": "2019-124",
+   "date": "2019-11-12",
+   "end_date": "2019-11-13",
+   "type": "royal_duty",
+   "title": "Crown Princess at Nairobi population summit",
+   "description": "Crown Princess Mary opens the Nairobi Summit on ICPD25 on sexual and reproductive health and rights, which Denmark co-hosted.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Nairobi",
+    "Kenya"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-hkh-kronprinsessen-besoeger-nairobi-i-november",
+     "published": "2019-10-29"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-kronprinsessen-deltog-i-den-officielle-aabning-af-nairobi-summit",
+     "published": "2019-11-12"
+    }
+   ]
+  },
+  {
+   "id": "2019-125",
+   "date": "2019-11-13",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen's reception for local communities",
+   "description": "The Queen holds a reception at Fredensborg for residents and associations from the surrounding municipalities.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/omegnsreception-paa-fredensborg-slot",
+     "published": "2019-11-13"
+    }
+   ]
+  },
+  {
+   "id": "2019-126",
+   "date": "2019-11-18",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark qualifies for Euro 2020",
+   "description": "Denmark draws 1-1 away to Ireland to finish second in its group and qualify for Euro 2020, with all three group matches to be played in Parken.",
+   "people": [
+    "Åge Hareide"
+   ],
+   "places": [
+    "Dublin",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.dbu.dk/nyheder/2019/november/danmark-spiller-alle-tre-gruppekampe-ved-euro2020-i-parken/",
+     "published": "2019-11-22"
+    }
+   ]
+  },
+  {
+   "id": "2019-127",
+   "date": "2019-11-25",
+   "end_date": "2019-11-26",
+   "type": "politics_international",
+   "title": "Crown couple in Poland for 100 years of relations",
+   "description": "The crown couple visits Poland to mark 100 years since diplomatic relations were re-established.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Warsaw",
+    "Poland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-kronprinsparret-besoeger-polen",
+     "published": "2019-11-08"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kronprinsparret-deltager-i-markeringen-af-100-aaret-for-genetableringen-af-de-diplomatiske",
+     "published": "2019-11-25"
+    }
+   ]
+  },
+  {
+   "id": "2019-128",
+   "date": "2019-11-30",
+   "end_date": null,
+   "type": "sport",
+   "title": "Euro 2020 draw: Denmark gets Belgium, Russia and Finland",
+   "description": "Denmark is drawn against Belgium, Russia and Finland at Euro 2020, with group games in Copenhagen in June 2020.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.dbu.dk/nyheder/2019/november/danmark-moeder-belgien-rusland-og-finland-til-em/",
+     "published": "2019-11-30"
+    }
+   ]
+  },
+  {
+   "id": "2019-129",
+   "date": "2019-12-02",
+   "end_date": "2019-12-05",
+   "type": "royal_duty",
+   "title": "Crown Princess visits Indonesia with UNFPA",
+   "description": "Crown Princess Mary visits Indonesia, marking 70 years of diplomatic relations and working with the UN Population Fund.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Indonesia",
+    "Jakarta"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-hkh-kronprinsessen-besoeger-indonesien",
+     "published": "2019-11-15"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/besoeg-i-indonesien-dag-1",
+     "published": "2019-12-02"
+    }
+   ]
+  },
+  {
+   "id": "2019-130",
+   "date": "2019-12-04",
+   "end_date": "2019-12-17",
+   "type": "politics_international",
+   "title": "Nord Stream 2 laid in Danish waters; US sanctions",
+   "description": "Pipe-laying for Nord Stream 2 begins in Danish waters, while the US Congress approves sanctions on companies building the pipeline.",
+   "people": [],
+   "places": [
+    "Bornholm",
+    "Baltic Sea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.spglobal.com/platts/en/market-insights/latest-news/natural-gas/120419-nord-stream-2-construction-in-danish-waters-under-way-contractor",
+     "published": "2019-12-04"
+    },
+    {
+     "url": "https://www.dw.com/en/us-senate-approves-nord-stream-2-russia-germany-pipeline-sanctions/a-51711980",
+     "published": "2019-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2019-131",
+   "date": "2019-12-06",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Broad agreement on Danish climate law",
+   "description": "Eight parties agree a binding climate law committing Denmark to cut greenhouse gas emissions 70% by 2030 and reach climate neutrality by 2050.",
+   "people": [
+    "Mette Frederiksen",
+    "Dan Jørgensen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.klimanyt.dk/2019/12/07/erhvervsorganisationer-klimaloven-er-en-god-nyhed-for-danmark/",
+     "published": "2019-12-07"
+    }
+   ]
+  },
+  {
+   "id": "2019-132",
+   "date": "2019-12-06",
+   "end_date": null,
+   "type": "sport",
+   "title": "Caroline Wozniacki announces retirement",
+   "description": "Former world number one Caroline Wozniacki says she will retire after the 2020 Australian Open.",
+   "people": [
+    "Caroline Wozniacki"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.cbssports.com/tennis/news/caroline-wozniacki-29-says-she-will-retire-following-2020-australian-open/",
+     "published": "2019-12-06"
+    }
+   ]
+  },
+  {
+   "id": "2019-133",
+   "date": "2019-12-08",
+   "end_date": null,
+   "type": "sport",
+   "title": "Rasmus Højgaard wins on European Tour",
+   "description": "Eighteen-year-old Rasmus Højgaard wins the Mauritius Open, one of the youngest European Tour winners.",
+   "people": [
+    "Rasmus Højgaard"
+   ],
+   "places": [
+    "Mauritius"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=931239183",
+     "published": "2019-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2019-134",
+   "date": "2019-12-09",
+   "end_date": null,
+   "type": "health",
+   "title": "New acute centre in Viborg",
+   "description": "Crown Princess Mary inaugurates a new emergency centre at Viborg Regional Hospital.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Viborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-kronprinsessen-forestod-indvielse-af-nyt-akutcenter-paa-regionshospitalet-viborg",
+     "published": "2019-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2019-135",
+   "date": "2019-12-11",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Queen receives new army and air force officers",
+   "description": "The Queen receives newly commissioned officers from the Army and, on 20 December, the Air Force.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hm-dronningen-modtog-nye-officerer-fra-haeren",
+     "published": "2019-12-11"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hm-dronningen-modtog-nye-officerer-fra-flyvevaabnet-0",
+     "published": "2019-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2019-136",
+   "date": "2019-12-12",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Conservative landslide in UK election",
+   "description": "Boris Johnson's Conservatives win a large majority, clearing the way for Brexit on 31 January 2020.",
+   "people": [
+    "Boris Johnson"
+   ],
+   "places": [
+    "United Kingdom"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=930786396",
+     "published": "2019-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2019-137",
+   "date": "2019-12-12",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Crown Prince family Christmas greeting",
+   "description": "The Crown Prince family publishes its Christmas greeting.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/julehilsen-fra-kronprinsfamilien",
+     "published": "2019-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2019-138",
+   "date": "2019-12-15",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Actress Anna Karina dies",
+   "description": "Danish-born French New Wave star Anna Karina dies in Paris aged 79.",
+   "people": [
+    "Anna Karina"
+   ],
+   "places": [
+    "Paris"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/kultur/film/ECE11825438/skuespilleren-anna-karina-er-doed/",
+     "published": "2019-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2019-139",
+   "date": "2019-12-18",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Final report on Great Belt crash",
+   "description": "The accident investigation board concludes the semi-trailer that hit the train had not been properly locked to its wagon.",
+   "people": [],
+   "places": [
+    "Great Belt Bridge"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ing.dk/artikel/endelig-rapport-storebaeltsulykke-saettevognen-var-ikke-laast-ordentligt-fast-231023",
+     "published": "2019-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2019-140",
+   "date": "2019-12-18",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Trump impeached",
+   "description": "The US House of Representatives impeaches President Trump for abuse of power and obstruction of Congress.",
+   "people": [
+    "Donald Trump"
+   ],
+   "places": [
+    "USA"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=931618944",
+     "published": "2019-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2019-141",
+   "date": "2019-12-18",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "Chinese pressure over Faroese 5G",
+   "description": "Reports that China's ambassador linked a Faroese trade deal to Huawei's 5G bid stir controversy; Danish intelligence names the Arctic and Greenland a top priority.",
+   "people": [],
+   "places": [
+    "Faroe Islands",
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2019-12-18/news/international-round-up-chinese-deny-faroese-ambition/",
+     "published": "2019-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2019-142",
+   "date": "2019-12-20",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Prince Joachim visits Danish helicopters in Mali",
+   "description": "On a French war-college tour of bases in Chad, Niger and Mali, Prince Joachim visits the Danish helicopter detachment in Gao supporting Operation Barkhane.",
+   "people": [
+    "Prince Joachim"
+   ],
+   "places": [
+    "Chad",
+    "Niger",
+    "Mali"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/rundrejse-til-franske-militaerbaser-i-chad-niger-og-mali",
+     "published": "2019-12-20"
+    }
+   ]
+  }
+ ],
+ "late_events": [
+  {
+   "id": "2019-L01",
+   "date": "2019-12-24",
+   "end_date": "2019-12-26",
+   "type": "royal_family",
+   "title": "Royal family's Christmas",
+   "description": "The royal family spends Christmas at Marselisborg in Aarhus with church services, as announced in November.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/den-kongelige-families-jul-2019",
+     "published": "2019-11-19"
+    }
+   ]
+  },
+  {
+   "id": "2019-L02",
+   "date": "2019-12-28",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal Guard New Year's Eve arrangements announced",
+   "description": "The royal house publishes arrangements for the Royal Life Guards' New Year's Eve parade.",
+   "people": [],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/livgarden-nytaarsaften-2019",
+     "published": "2019-12-28"
+    }
+   ]
+  }
+ ],
+ "lookahead": [
+  {
+   "date": "2020-01",
+   "title": "Crown Prince couple's four children start 12 weeks at a Swiss boarding school",
+   "why_relevant": "Royal family news early in the new year",
+   "source_url": "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-kronprinsparrets-fire-boern-tager-paa-skoleophold-i-schweiz",
+   "source_published": "2019-10-10"
+  },
+  {
+   "date": "2020-01",
+   "title": "New Year courts 2020",
+   "why_relevant": "Royal New Year traditions announced in advance",
+   "source_url": "https://www.kongehuset.dk/nyheder/nytaarskure-2020",
+   "source_published": "2019-09-19"
+  },
+  {
+   "date": "2020-01-31",
+   "title": "United Kingdom due to leave the EU",
+   "why_relevant": "Conservative majority on 12 Dec 2019 secures Brexit by 31 January",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=930786396",
+   "source_published": "2019-12-14"
+  },
+  {
+   "date": "2020-01",
+   "title": "Caroline Wozniacki's farewell tournament at the Australian Open",
+   "why_relevant": "Announced retirement of Denmark's best-known tennis player",
+   "source_url": "https://www.cbssports.com/tennis/news/caroline-wozniacki-29-says-she-will-retire-following-2020-australian-open/",
+   "source_published": "2019-12-06"
+  },
+  {
+   "date": "2020-04-09",
+   "title": "80 years since the German occupation of Denmark",
+   "why_relevant": "Round anniversary; simple arithmetic from 9 April 1940",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2020-04-16",
+   "title": "Queen Margrethe II turns 80",
+   "why_relevant": "Royal milestone; simple arithmetic (born 16 April 1940); 79th birthday marked in 2019",
+   "source_url": "https://www.kongehuset.dk/nyheder/hendes-majestaet-dronningens-79-aars-foedselsdag",
+   "source_published": "2019-04-14"
+  },
+  {
+   "date": "2020-05-05",
+   "title": "75 years since the liberation of Denmark",
+   "why_relevant": "Round anniversary; simple arithmetic from 4-5 May 1945",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2020-06",
+   "title": "Royal Run 2020 in new host cities",
+   "why_relevant": "Royal sporting event announced",
+   "source_url": "https://www.kongehuset.dk/nyheder/vaertsbyer-for-royal-run-2020",
+   "source_published": "2019-10-30"
+  },
+  {
+   "date": "2020-06",
+   "title": "Euro 2020: Denmark plays Finland, Belgium and Russia in Parken",
+   "why_relevant": "Home European Championship matches in Copenhagen",
+   "source_url": "https://www.dbu.dk/nyheder/2019/november/danmark-moeder-belgien-rusland-og-finland-til-em/",
+   "source_published": "2019-11-30"
+  },
+  {
+   "date": "2020-07",
+   "title": "Centenary of Reunification with North Schleswig",
+   "why_relevant": "Major national anniversary (1920 reunification); royal house already flags it",
+   "source_url": "https://www.kongehuset.dk/nyheder/for-snart-100-aar-siden-blev-danmark-og-nordslesvig-genforenet",
+   "source_published": "2019-09-02"
+  },
+  {
+   "date": "2020-07-24",
+   "title": "Tokyo Olympics; Denmark's men's handball team qualified as world champions",
+   "why_relevant": "World title secured Olympic place",
+   "source_url": "https://www.dailynewsegypt.com/2019/01/27/denmark-wins-first-world-handball-title-beating-norway",
+   "source_published": "2019-01-27"
+  },
+  {
+   "date": "2021-07",
+   "title": "Tour de France Grand Départ in Copenhagen",
+   "why_relevant": "Announced February 2019 with the Crown Prince",
+   "source_url": "https://www.kongehuset.dk/foto-video/tour-de-france-grand-depart-i-danmark",
+   "source_published": "2019-02-21"
+  }
+ ],
+ "government": {
+  "prime_minister": "Mette Frederiksen",
+  "parties": [
+   "Socialdemokratiet"
+  ],
+  "election_date": "2019-06-05",
+  "changes_at_pm_office_or_court": [
+   "Lars Løkke Rasmussen (Venstre-led VLAK government) replaced by Mette Frederiksen's Social Democratic one-party government on 27 June 2019, supported by Radikale Venstre, SF and Enhedslisten",
+   "Venstre leadership: Løkke resigns 31 Aug; Jakob Ellemann-Jensen chairman from 21 Sep 2019",
+   "Crown Princess Mary authorised to act as regent from 2 Oct 2019",
+   "Faroe Islands: Løgting election 31 Aug 2019 (new government not sourced)"
+  ],
+  "source_urls": [
+   "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-regeringsdannelse",
+   "https://www.regeringen.dk/nyheder/kongelig-resolution-af-27-juni-2019/",
+   "https://jyllands-posten.dk/politik/ECE11632375/jakob-ellemannjensen-er-valgt-som-ny-formand-for-venstre/",
+   "https://www.kongehuset.dk/presse/meddelelser/pressemeddelelse-hkh-kronprinsessen-bliver-rigsforstander"
+  ]
+ },
+ "tone": {
+  "crisis_level": 1,
+  "dominant_kinds": [
+   "political_division",
+   "national_celebration",
+   "security_threat",
+   "uncertainty",
+   "mourning"
+  ],
+  "valence": 0,
+  "rationale": "Year opened with the Great Belt train disaster, then a double election that changed government and shook DF and Venstre. Trump's Greenland purchase idea and cancelled state visit, Nørrebro riots and a bombing wave brought tension; handball world title, Mads Pedersen's rainbow jersey, Cityringen and the climate law were bright spots."
+ },
+ "open_questions": [
+  "Faroese election result (31 Aug) and new Faroese government not sourced",
+  "Copenhagen bombings of 6 Aug (Tax Agency) and 10 Aug (Nordhavn police) only covered via an October round-up",
+  "Weather records (warm February, wet autumn), Finance Act 2020 and economy statistics not captured for lack of fetched source",
+  "Death-notice publication dates for some DR/Berlingske items assumed equal to the day of death",
+  "Wikipedia Portal:Current events pages fetched only for selected days; remaining days not scanned"
+ ]
+}

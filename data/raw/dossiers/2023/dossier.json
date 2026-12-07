@@ -1,0 +1,4053 @@
+{
+ "year": 2023,
+ "cutoff": "2023-12-20",
+ "collected_at": "2026-12-07",
+ "wikipedia_asof": {
+  "da_revision_id": 11625093,
+  "da_revision_timestamp": "2023-12-12T14:27:42Z",
+  "en_page": "2023 in Denmark",
+  "en_revision_id": 1190901812,
+  "en_revision_timestamp": "2023-12-20T14:26:59Z"
+ },
+ "events": [
+  {
+   "id": "2023-001",
+   "date": "2023-01-01",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Lise Nørgaard dies aged 105",
+   "description": "Author and journalist Lise Nørgaard, creator of the beloved TV series Matador, dies at 105; widely mourned as a national cultural figure.",
+   "people": [
+    "Lise Nørgaard"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/samfund/2023-01-02-lise-noergaard-er-doed",
+     "published": "2023-01-02"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-002",
+   "date": "2023-01-01",
+   "end_date": "2023-01-04",
+   "type": "royal_duty",
+   "title": "New Year banquet and courts; gold coach ride",
+   "description": "The Queen hosts the New Year banquet at Amalienborg and holds New Year courts in early January, riding in the gold coach to Christiansborg.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Amalienborg",
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/gaesteliste-ved-nytaarskur--og-taffel-paa-amalienborg-den-1-januar-2023",
+     "published": "2023-01-01"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronningen-koerer-i-guldkareten-fra-amalienborg-til-christiansborg-slot",
+     "published": "2023-01-02"
+    }
+   ]
+  },
+  {
+   "id": "2023-003",
+   "date": "2023-01-01",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Joachim's children lose prince titles",
+   "description": "The September 2022 decision takes effect: Nikolai, Felix, Henrik and Athena become counts and countess of Monpezat only, after a public family dispute in the autumn.",
+   "people": [
+    "Margrethe II",
+    "Prince Joachim",
+    "Count Nikolai",
+    "Count Felix",
+    "Count Henrik",
+    "Countess Athena"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-004",
+   "date": "2023-01-08",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Bolsonaro supporters storm Brazil's Congress",
+   "description": "Supporters of ex-president Bolsonaro storm Brazil's Congress, Supreme Court and presidential palace a week after Lula's inauguration.",
+   "people": [],
+   "places": [
+    "Brasília"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_January_8",
+     "published": "2023-01-08"
+    }
+   ]
+  },
+  {
+   "id": "2023-005",
+   "date": "2023-01-10",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Pernille Vermund steps down as Nye Borgerlige leader",
+   "description": "Nye Borgerlige founder Pernille Vermund announces she will resign as leader; Lars Boje Mathiesen takes over on 7 February, leaving the party in turmoil.",
+   "people": [
+    "Pernille Vermund",
+    "Lars Boje Mathiesen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/politik/2023-01-10-vermund-siger-farvel-her-er-eksperternes-bud-paa-hendes-efterfoelger",
+     "published": "2023-01-10"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-006",
+   "date": "2023-01-11",
+   "end_date": "2023-01-16",
+   "type": "royal_family",
+   "title": "Former King Constantine II of Greece dies",
+   "description": "Constantine II, husband of the Queen's sister Anne-Marie, dies; the Queen and royal family attend his funeral in Athens on 16 January.",
+   "people": [
+    "Constantine II",
+    "Queen Anne-Marie",
+    "Margrethe II"
+   ],
+   "places": [
+    "Athens"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-kong-konstantin-ii-af-graekenland-er-doed",
+     "published": "2023-01-11"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kong-konstantin-ii-af-graekenlands-begravelse",
+     "published": "2023-01-16"
+    }
+   ]
+  },
+  {
+   "id": "2023-007",
+   "date": "2023-01-15",
+   "end_date": null,
+   "type": "sport",
+   "title": "Viktor Axelsen wins Malaysia Open",
+   "description": "World number one Viktor Axelsen opens the season by winning the Malaysia Open men's singles.",
+   "people": [
+    "Viktor Axelsen"
+   ],
+   "places": [
+    "Kuala Lumpur"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://sport.tv2.dk/badminton/2023-01-15-axelsen-vinder-stor-turnering-efter-magtdemonstration",
+     "published": "2023-01-15"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-008",
+   "date": "2023-01-17",
+   "end_date": null,
+   "type": "culture",
+   "title": "Copenhagen opens year as UNESCO-UIA World Capital of Architecture",
+   "description": "Crown Prince Frederik, as patron, opens Copenhagen's year as World Capital of Architecture 2023.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-k-h-kronprinsen-bliver-protektor-for-world-capital-of-architecture-i-2023",
+     "published": "2023-01-04"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-k-h-kronprinsen-deltog-som-protektor-i-den-officielle-aabning-af-”unesco-uia-world-capital-of-architecture-2023",
+     "published": "2023-01-17"
+    }
+   ]
+  },
+  {
+   "id": "2023-009",
+   "date": "2023-01-18",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Realm leaders keep joint foreign-policy committee",
+   "description": "The PM, Faroese lagmand Aksel V. Johannesen and Greenland premier Múte B. Egede agree to continue the joint foreign, security and defence contact committee; Greenland takes the chair.",
+   "people": [
+    "Mette Frederiksen",
+    "Aksel V. Johannesen",
+    "Múte B. Egede"
+   ],
+   "places": [
+    "Copenhagen",
+    "Greenland",
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/moede-mellem-statsministeren-lagmanden-og-formand-for-naalakkersuisut/",
+     "published": "2023-01-18"
+    }
+   ]
+  },
+  {
+   "id": "2023-010",
+   "date": "2023-01-21",
+   "end_date": "2023-01-23",
+   "type": "politics_international",
+   "title": "Paludan Quran burning in Stockholm blocks Sweden's NATO bid",
+   "description": "Danish-Swedish activist Rasmus Paludan burns a Quran outside Turkey's embassy in Stockholm; Erdoğan says Turkey will not back Sweden's NATO membership.",
+   "people": [
+    "Rasmus Paludan",
+    "Recep Tayyip Erdoğan"
+   ],
+   "places": [
+    "Stockholm",
+    "Ankara"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_January_21",
+     "published": "2023-01-21"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_January_23",
+     "published": "2023-01-23"
+    }
+   ]
+  },
+  {
+   "id": "2023-011",
+   "date": "2023-01-21",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Ritt Bjerregaard dies",
+   "description": "Former Social Democratic minister, EU commissioner and Copenhagen lord mayor Ritt Bjerregaard dies aged 81.",
+   "people": [
+    "Ritt Bjerregaard"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/politik/2023-01-21-ritt-bjerregaard-er-dod",
+     "published": "2023-01-22"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-012",
+   "date": "2023-01-29",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark wins third straight men's handball world title",
+   "description": "Denmark beats France 34-29 in the final in Stockholm, becoming the first men's team to win three consecutive world championships.",
+   "people": [
+    "Mikkel Hansen",
+    "Mathias Gidsel"
+   ],
+   "places": [
+    "Stockholm"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://sport.tv2.dk/haandbold/2023-01-29-danmark-vinder-vm-for-tredje-gang-i-streg-efter-drama",
+     "published": "2023-01-29"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_January_29",
+     "published": "2023-01-29"
+    },
+    {
+     "url": "https://www.instagram.com/p/CoAu6HrALrq/",
+     "published": "2023-01-29"
+    }
+   ]
+  },
+  {
+   "id": "2023-013",
+   "date": "2023-01-30",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Ministers visit Kyiv; 19 Caesar guns for Ukraine",
+   "description": "The PM, defence and foreign ministers meet President Zelensky in Kyiv, following Denmark's donation of all 19 of its CAESAR artillery systems.",
+   "people": [
+    "Mette Frederiksen",
+    "Jakob Ellemann-Jensen",
+    "Lars Løkke Rasmussen",
+    "Volodymyr Zelensky"
+   ],
+   "places": [
+    "Kyiv"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/statsministeren-vicestatsminister-og-forsvarsministeren-og-udenrigsministeren-moeder-praesident-zelenskyy/",
+     "published": "2023-01-30"
+    }
+   ]
+  },
+  {
+   "id": "2023-014",
+   "date": "2023-01-31",
+   "end_date": null,
+   "type": "economy",
+   "title": "Coop to close Irma supermarket chain",
+   "description": "Coop announces that the 137-year-old Irma chain will close from 1 April, with stores converted to other Coop brands.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/penge/lukker-efter-137-aar-det-sker-der-med-din-lokale-irma",
+     "published": "2023-01-31"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-015",
+   "date": "2023-01-31",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Poet Henrik Nordbrandt dies",
+   "description": "Henrik Nordbrandt, one of Denmark's leading poets, dies aged 77.",
+   "people": [
+    "Henrik Nordbrandt"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/indland/forfatter-henrik-nordbrandt-er-doed-77-aar-gammel",
+     "published": "2023-01-31"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-016",
+   "date": "2023-02-03",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Government seminar and press conference",
+   "description": "After its first seminar at KolleKolle, the new SVM government holds a press conference with the PM and party leaders on its priorities.",
+   "people": [
+    "Mette Frederiksen",
+    "Jakob Ellemann-Jensen",
+    "Lars Løkke Rasmussen",
+    "Sophie Løhde"
+   ],
+   "places": [
+    "Værløse"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/pressemoede-efter-regeringsseminar-februar-2023/",
+     "published": "2023-02-03"
+    }
+   ]
+  },
+  {
+   "id": "2023-017",
+   "date": "2023-02-06",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Earthquakes devastate Turkey and Syria",
+   "description": "Two powerful earthquakes kill tens of thousands in southern Turkey and northern Syria; the Queen sends a statement of sympathy and Danish aid is mobilised.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Turkey",
+    "Syria"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_February_6",
+     "published": "2023-02-06"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/udtalelse-fra-h-m-dronningen-i-forbindelse-med-jordskaelv-i-tyrkiet-og-syrien",
+     "published": "2023-02-07"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-018",
+   "date": "2023-02-06",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Jakob Ellemann-Jensen goes on sick leave",
+   "description": "Deputy PM and defence minister Jakob Ellemann-Jensen goes on indefinite sick leave; economy minister Troels Lund Poulsen becomes acting defence minister.",
+   "people": [
+    "Jakob Ellemann-Jensen",
+    "Troels Lund Poulsen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/jakob-ellemann-jensen-paa-orlov/",
+     "published": "2023-02-06"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-019",
+   "date": "2023-02-08",
+   "end_date": "2023-03-02",
+   "type": "royal_family",
+   "title": "Queen Margrethe undergoes back surgery",
+   "description": "The palace announces the Queen will have major back surgery; she is operated on at Rigshospitalet on 22 February and discharged on 2 March. Her summer cruise is later postponed.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Rigshospitalet",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronningen-skal-opereres",
+     "published": "2023-02-08"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronningen-er-blevet-opereret",
+     "published": "2023-02-22"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronningen-er-udskrevet-fra-rigshospitalet",
+     "published": "2023-03-02"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-udsaettelse-af-sommertogt-og-bybesoeg",
+     "published": "2023-03-28"
+    }
+   ]
+  },
+  {
+   "id": "2023-020",
+   "date": "2023-02-11",
+   "end_date": null,
+   "type": "culture",
+   "title": "Faroese singer Reiley wins Melodi Grand Prix",
+   "description": "Faroese artist Reiley wins Dansk Melodi Grand Prix in Næstved with 'Breaking My Heart' and will represent Denmark at Eurovision.",
+   "people": [
+    "Reiley"
+   ],
+   "places": [
+    "Næstved",
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://underholdning.tv2.dk/2023-02-12-historisk-grandprix-sejr-jeg-vil-gore-danmark-stolt",
+     "published": "2023-02-12"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-021",
+   "date": "2023-02-17",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Storm Otto hits Denmark",
+   "description": "Storm Otto brings hurricane-force gusts, disrupting trains, bridges and ferries at the start of the winter holidays and damaging property across the country.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://vejr.tv2.dk/live/2023-02-17-stormen-otto-rammer-danmark",
+     "published": "2023-02-17"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11442205",
+     "published": "2023-04-07"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-022",
+   "date": "2023-02-18",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Britt Bendixen and Leo Nielsen die",
+   "description": "TV dance personality Britt Bendixen and Leo Nielsen of the folk-pop duo Sussi og Leo both die on the same day.",
+   "people": [
+    "Britt Bendixen",
+    "Leo Nielsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/samfund/2023-02-18-britt-bendixen-er-doed",
+     "published": "2023-02-18"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-023",
+   "date": "2023-02-18",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "PM attends Munich Security Conference",
+   "description": "Mette Frederiksen joins the Munich Security Conference, focused on Russia's war against Ukraine and European security.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Munich"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/statsministeren-deltager-i-sikkerhedskonference-i-muenchen/",
+     "published": "2023-02-17"
+    }
+   ]
+  },
+  {
+   "id": "2023-024",
+   "date": "2023-02-24",
+   "end_date": null,
+   "type": "war_security",
+   "title": "One year of Russia's war in Ukraine",
+   "description": "On the anniversary of the invasion, a Folketing service is held with the royal family present and the Crown Prince visits wounded Ukrainian veterans; Poland's PM visits Copenhagen the day before.",
+   "people": [
+    "Crown Prince Frederik",
+    "Mateusz Morawiecki",
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Copenhagen",
+    "Ukraine"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/folketingets-gudstjeneste-i-forbindelse-med-aarsdagen-for-ruslands-invasion-af-ukraine",
+     "published": "2023-02-24"
+    },
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/statsministeren-faar-besoeg-af-polens-premierminister/",
+     "published": "2023-02-22"
+    }
+   ]
+  },
+  {
+   "id": "2023-025",
+   "date": "2023-02-26",
+   "end_date": "2023-03-01",
+   "type": "royal_duty",
+   "title": "Crown couple's official visit to India",
+   "description": "Crown Prince Frederik and Crown Princess Mary visit Agra and New Delhi with a large business delegation focused on green and sustainable partnership.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "New Delhi",
+    "Agra",
+    "India"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsparret-paa-officielt-besoeg-i-indien",
+     "published": "2023-02-21"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kronprinsparrets-besoeg-i-indien---dag-1",
+     "published": "2023-02-26"
+    }
+   ]
+  },
+  {
+   "id": "2023-026",
+   "date": "2023-02-28",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Folketing abolishes Store Bededag",
+   "description": "After months of protest from unions and opposition, parliament votes 95-68 to scrap the Great Prayer Day holiday from 2024 to fund higher defence spending.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/politik/2023-02-28-regeringens-mest-upopulaere-forslag-er-vedtaget-store-bededag-er-fortid",
+     "published": "2023-02-28"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-027",
+   "date": "2023-02-28",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Train collision in Greece kills 57",
+   "description": "A head-on train collision near Tempi in Greece kills 57 people.",
+   "people": [],
+   "places": [
+    "Greece"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-028",
+   "date": "2023-03-06",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Defence ministry bans TikTok on work phones",
+   "description": "The Ministry of Defence bans TikTok on official devices over security concerns.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://apnews.com/article/denmark-tiktok-ban-defense-ministry-c3f434fa46401ea93329e1f5cb132432",
+     "published": "2023-03-06"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-029",
+   "date": "2023-03-06",
+   "end_date": "2023-03-07",
+   "type": "politics_international",
+   "title": "PM visits Albania and Croatia on migration",
+   "description": "Mette Frederiksen visits the Albanian and Croatian prime ministers to discuss the rise in migrants on the Western Balkans route.",
+   "people": [
+    "Mette Frederiksen",
+    "Edi Rama",
+    "Andrej Plenković"
+   ],
+   "places": [
+    "Tirana",
+    "Zagreb"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/statsministeren-rejser-til-albanien-og-kroatien/",
+     "published": "2023-03-03"
+    }
+   ]
+  },
+  {
+   "id": "2023-030",
+   "date": "2023-03-08",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "First CO2 stored under the North Sea",
+   "description": "The Greensand project stores CO2 in a depleted North Sea oil field for the first time, a ceremony attended by the Crown Prince.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "North Sea",
+    "Esbjerg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/den-foerste-lagring-af-co2-i-nordsoeens-undergrund",
+     "published": "2023-03-08"
+    }
+   ]
+  },
+  {
+   "id": "2023-031",
+   "date": "2023-03-09",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Stephanie Lose appointed acting economy minister",
+   "description": "Venstre deputy leader Stephanie Lose enters government as minister without portfolio to run the economy ministry during Ellemann-Jensen's leave.",
+   "people": [
+    "Stephanie Lose",
+    "Troels Lund Poulsen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/aendringer-i-regeringen-marts-2023/",
+     "published": "2023-03-09"
+    }
+   ]
+  },
+  {
+   "id": "2023-032",
+   "date": "2023-03-10",
+   "end_date": "2023-03-19",
+   "type": "economy",
+   "title": "Bank turmoil: SVB collapses, Credit Suisse rescued",
+   "description": "Silicon Valley Bank fails and Credit Suisse is taken over by UBS, unsettling markets and raising banking-stability worries.",
+   "people": [],
+   "places": [
+    "United States",
+    "Switzerland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_March_10",
+     "published": "2023-03-10"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_March_19",
+     "published": "2023-03-19"
+    }
+   ]
+  },
+  {
+   "id": "2023-033",
+   "date": "2023-03-10",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Nye Borgerlige ousts leader Lars Boje Mathiesen",
+   "description": "After a month as leader, Lars Boje Mathiesen is removed and expelled from Nye Borgerlige in a dispute over pay and campaign money; he becomes an independent.",
+   "people": [
+    "Lars Boje Mathiesen",
+    "Pernille Vermund"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/politik/forstaa-pengeslagsmaalet-bag-det-dramatiske-opgoer-i-nye-borgerlige",
+     "published": "2023-03-10"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-034",
+   "date": "2023-03-15",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Ukraine Fund launched at Marienborg",
+   "description": "Government and a broad majority create a Ukraine Fund to frame long-term Danish military, business and civil support for Ukraine.",
+   "people": [
+    "Mette Frederiksen",
+    "Lars Løkke Rasmussen",
+    "Troels Lund Poulsen"
+   ],
+   "places": [
+    "Marienborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/lancering-af-ukrainefonden-paa-marienborg/",
+     "published": "2023-03-15"
+    }
+   ]
+  },
+  {
+   "id": "2023-035",
+   "date": "2023-03-17",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Joachim and Princess Marie to move to Washington",
+   "description": "Prince Joachim will become defence-industry attaché at the Danish embassy in Washington from 1 September; parliament is asked to approve his annuity abroad.",
+   "people": [
+    "Prince Joachim",
+    "Princess Marie"
+   ],
+   "places": [
+    "Washington D.C."
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/d-k-h-prins-joachim-og-prinsesse-marie-flytter-til-washington-d-c",
+     "published": "2023-03-17"
+    },
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/beslutningsforslag-om-aarpenge-til-hkh-prins-joachim-1/",
+     "published": "2023-03-17"
+    }
+   ]
+  },
+  {
+   "id": "2023-036",
+   "date": "2023-03-24",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Mink case: police chief cleared",
+   "description": "An inquiry finds national police chief Thorkild Fogde committed no misconduct over the mink cull; the basis for the warning given to the PM's permanent secretary is revisited.",
+   "people": [
+    "Thorkild Fogde",
+    "Barbara Bertelsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/ansaettelsesretlig-opfoelgning-paa-minkkommissionens-beretning/",
+     "published": "2023-03-24"
+    }
+   ]
+  },
+  {
+   "id": "2023-037",
+   "date": "2023-03-28",
+   "end_date": null,
+   "type": "health",
+   "title": "Government presents health-care reform plans",
+   "description": "The government holds a press conference on the future health service, launching reform of the hospital and primary care system.",
+   "people": [
+    "Mette Frederiksen",
+    "Sophie Løhde"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/pressemoede-om-fremtidens-sundhedsvaesen/",
+     "published": "2023-03-27"
+    }
+   ]
+  },
+  {
+   "id": "2023-038",
+   "date": "2023-03-30",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Donald Trump indicted in New York",
+   "description": "A New York grand jury indicts former US president Donald Trump over hush-money payments, the first criminal charge against a former president.",
+   "people": [
+    "Donald Trump"
+   ],
+   "places": [
+    "New York"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-039",
+   "date": "2023-04-01",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Entertainer Dario Campeotto dies",
+   "description": "Singer and actor Dario Campeotto, a Danish entertainment star since the 1960s, dies aged 83.",
+   "people": [
+    "Dario Campeotto"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-040",
+   "date": "2023-04-04",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Finland joins NATO",
+   "description": "Finland becomes NATO's 31st member, while Sweden's bid remains blocked by Turkey and Hungary.",
+   "people": [],
+   "places": [
+    "Finland",
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_April_4",
+     "published": "2023-04-04"
+    }
+   ]
+  },
+  {
+   "id": "2023-041",
+   "date": "2023-04-15",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Kidnapped 13-year-old Filippa found alive",
+   "description": "A 13-year-old girl abducted near Kirkerup is found alive after a huge search; the 32-year-old suspect is later also charged with the 2016 murder of Emilie Meng.",
+   "people": [
+    "Filippa",
+    "Emilie Meng"
+   ],
+   "places": [
+    "Kirkerup",
+    "Korsør",
+    "Slagelse"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/krimi/2023-04-16-pressemoede-tog-uventet-drejning-filippa-fundet-i-live",
+     "published": "2023-04-16"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11546881",
+     "published": "2023-09-01"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-042",
+   "date": "2023-04-16",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen's 83rd birthday",
+   "description": "The Queen marks her 83rd birthday at Amalienborg; crowds and the Hussar Regiment's mounted squadron mark the day on the palace square.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/fejring-af-h-m-dronningens-foedselsdag-1-4",
+     "published": "2023-04-16"
+    }
+   ]
+  },
+  {
+   "id": "2023-043",
+   "date": "2023-04-17",
+   "end_date": "2023-04-28",
+   "type": "royal_duty",
+   "title": "Crown Princess visits Milan and the South Pacific",
+   "description": "Crown Princess Mary opens a Danish design event in Milan, then visits Vanuatu, Fiji and Sydney on climate and ocean themes.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Milan",
+    "Vanuatu",
+    "Fiji",
+    "Sydney"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-k-h-kronprinsessen-besoeger-milano-den-17-april-2023",
+     "published": "2023-03-29"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-k-h-kronprinsessen-besoeger-vanuatu-fiji-og-australien",
+     "published": "2023-04-14"
+    }
+   ]
+  },
+  {
+   "id": "2023-044",
+   "date": "2023-04-19",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Crown Prince visits Danish troops in Latvia",
+   "description": "Crown Prince Frederik visits the Danish battalion at Camp Valdemar in Latvia, part of NATO's forward presence.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Latvia"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-k-h-kronprinsen-besoeger-de-danske-soldater-i-camp-valdemar-i-letland",
+     "published": "2023-04-19"
+    }
+   ]
+  },
+  {
+   "id": "2023-045",
+   "date": "2023-04-19",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Green Marienborg meeting: offshore wind boost",
+   "description": "The government gathers business and experts at Marienborg and announces a major expansion of offshore wind and climate measures; North Sea leaders meet in Ostend on 24 April.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Marienborg",
+    "Ostend"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/groent-marienborgmoede/",
+     "published": "2023-04-19"
+    },
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/topmoede-skruer-op-for-vindenergien-fra-nordsoeen/",
+     "published": "2023-04-24"
+    }
+   ]
+  },
+  {
+   "id": "2023-046",
+   "date": "2023-04-23",
+   "end_date": null,
+   "type": "sport",
+   "title": "Holger Rune wins BMW Open in Munich",
+   "description": "Holger Rune wins the Munich ATP title; he later climbs to world number four, the best ranking ever for a Danish man.",
+   "people": [
+    "Holger Rune"
+   ],
+   "places": [
+    "Munich"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-047",
+   "date": "2023-04-24",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Delayed 2023 Finance Act agreed",
+   "description": "The government agrees the 2023 budget with SF, Liberal Alliance, Radikale and Danish People's Party, months late because of the election.",
+   "people": [
+    "Nicolai Wammen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/politik/2023-04-24-bredt-flertal-lander-ny-finanslov",
+     "published": "2023-04-24"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-048",
+   "date": "2023-04-30",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Trade union chief Lizette Risgaard resigns",
+   "description": "Head of the trade-union confederation FH Lizette Risgaard steps down after allegations of sexual harassment.",
+   "people": [
+    "Lizette Risgaard"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/politik/2023-04-30-lizette-risgaard-traekker-sig-som-formand",
+     "published": "2023-04-30"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-049",
+   "date": "2023-05-01",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "May Day without Social Democrat speakers",
+   "description": "Unions hold May Day without inviting Social Democrat leaders, in protest at the abolition of Store Bededag and in the shadow of Risgaard's resignation.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/samfund/2023-05-01-1-maj-bliver-paa-mange-maader-anderledes-i-aar",
+     "published": "2023-05-01"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-050",
+   "date": "2023-05-03",
+   "end_date": null,
+   "type": "other",
+   "title": "National siren and phone alert test",
+   "description": "Emergency authorities and police test a new national warning system; the sirens and phone alerts do not work as many expected.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://politiken.dk/indland/art9334904/Test-af-ny-sirene-forl%C3%B8b-ikke-som-mange-forventede.-Styrelse-har-et-bud-p%C3%A5-%C3%A5rsagen",
+     "published": "2023-05-03"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-051",
+   "date": "2023-05-03",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Nordic-Ukrainian summit in Helsinki",
+   "description": "Mette Frederiksen joins Nordic leaders and President Zelensky in Helsinki to discuss continued military and civil support for Ukraine.",
+   "people": [
+    "Mette Frederiksen",
+    "Volodymyr Zelensky"
+   ],
+   "places": [
+    "Helsinki"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/ukrainsk-nordisk-topmoede-i-helsinki-med-praesident-zelenskyy/",
+     "published": "2023-05-03"
+    }
+   ]
+  },
+  {
+   "id": "2023-052",
+   "date": "2023-05-05",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Last Store Bededag holiday",
+   "description": "Denmark marks Store Bededag as a public holiday for the last time after 337 years.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/samfund/2023-05-05-farvel-til-store-bededag-efter-337-aar",
+     "published": "2023-05-05"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-053",
+   "date": "2023-05-06",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown couple attend coronation of Charles III",
+   "description": "Crown Prince Frederik and Crown Princess Mary represent Denmark at the coronation of King Charles III and Queen Camilla in London.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Charles III"
+   ],
+   "places": [
+    "London"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kroning-af-d-m-kong-charles-3-og-dronning-camilla",
+     "published": "2023-05-06"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-054",
+   "date": "2023-05-12",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Greenlandic MP speaks Greenlandic in Folketing",
+   "description": "In a Realm debate Siumut MP Aki-Matilda Høegh-Dam speaks only Greenlandic and refuses to switch to Danish, sparking a debate on languages in parliament.",
+   "people": [
+    "Aki-Matilda Høegh-Dam"
+   ],
+   "places": [
+    "Christiansborg",
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-055",
+   "date": "2023-05-15",
+   "end_date": null,
+   "type": "economy",
+   "title": "Truck blockades against new road toll",
+   "description": "Hauliers block roads across the country in protest at the planned kilometre-based truck tax, causing major traffic chaos.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/samfund/2023-05-15-lastbiler-blokerer-veje-flere-steder-i-landet",
+     "published": "2023-05-15"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-056",
+   "date": "2023-05-23",
+   "end_date": null,
+   "type": "health",
+   "title": "Government presents health package",
+   "description": "The PM presents a health package at Rigshospitalet, including measures on cancer treatment waits and staff.",
+   "people": [
+    "Mette Frederiksen",
+    "Sophie Løhde",
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Rigshospitalet"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/pressemoede-om-sundhedspakke/",
+     "published": "2023-05-22"
+    }
+   ]
+  },
+  {
+   "id": "2023-057",
+   "date": "2023-05-24",
+   "end_date": "2023-05-25",
+   "type": "royal_duty",
+   "title": "Crown Prince visits Niger",
+   "description": "Crown Prince Frederik visits Niamey to highlight Danish development cooperation in the Sahel.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Niamey",
+    "Niger"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-h-k-h-kronprinsens-besoeg-i-niamey-i-niger-den-24--25-maj-2023",
+     "published": "2023-05-25"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/besoeg-i-niamey-i-niger",
+     "published": "2023-05-25"
+    }
+   ]
+  },
+  {
+   "id": "2023-058",
+   "date": "2023-05-24",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "High commissioner to the Faroe Islands reappointed",
+   "description": "Lene Moyell Johansen is reappointed as the Danish state's high commissioner (rigsombudsmand) in the Faroe Islands from 1 August.",
+   "people": [
+    "Lene Moyell Johansen"
+   ],
+   "places": [
+    "Tórshavn",
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/genudnaevnelse-af-rigsombudsmand-paa-faeroeerne/",
+     "published": "2023-05-24"
+    }
+   ]
+  },
+  {
+   "id": "2023-059",
+   "date": "2023-05-24",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Tina Turner dies",
+   "description": "US-born singer Tina Turner dies in Switzerland aged 83.",
+   "people": [
+    "Tina Turner"
+   ],
+   "places": [
+    "Switzerland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-060",
+   "date": "2023-05-29",
+   "end_date": null,
+   "type": "sport",
+   "title": "FC Copenhagen win the double",
+   "description": "FCK secure the Superliga title after beating Viborg, having won the cup final against AaB on 18 May.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://sport.tv2.dk/fodbold/2023-05-29-fck-er-dansk-mester",
+     "published": "2023-05-29"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-061",
+   "date": "2023-05-29",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal Run in five cities",
+   "description": "Tens of thousands run with the Crown Prince in Aabenraa, Herning, Nyborg, Nykøbing Falster and Copenhagen on Whit Monday; the Queen follows from Fredensborg.",
+   "people": [
+    "Crown Prince Frederik",
+    "Margrethe II"
+   ],
+   "places": [
+    "Aabenraa",
+    "Herning",
+    "Nyborg",
+    "Nykøbing Falster",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/royal-run-i-herning",
+     "published": "2023-05-29"
+    },
+    {
+     "url": "https://www.instagram.com/reel/Cs1wRYPg1t0/?utm_source=ig_web_copy_link&igshid=MzRlODBiNWFlZA==",
+     "published": "2023-05-30"
+    }
+   ]
+  },
+  {
+   "id": "2023-062",
+   "date": "2023-05-31",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Son born to Prince Gustav and Princess Carina",
+   "description": "Princess Benedikte's son Prince Gustav and Princess Carina of Sayn-Wittgenstein-Berleburg have a son; he is christened in Berleburg on 26 August.",
+   "people": [
+    "Princess Benedikte",
+    "Prince Gustav",
+    "Princess Carina"
+   ],
+   "places": [
+    "Bad Berleburg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/d-h-prins-gustav-og-prinsesse-carina-har-faaet-en-soen",
+     "published": "2023-05-31"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/barnedaab-i-berleburg",
+     "published": "2023-08-26"
+    }
+   ]
+  },
+  {
+   "id": "2023-063",
+   "date": "2023-06-01",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Princess Isabella to start at Øregård Gymnasium",
+   "description": "The palace announces that Princess Isabella will begin upper secondary school at Øregård Gymnasium in Hellerup after the summer.",
+   "people": [
+    "Princess Isabella"
+   ],
+   "places": [
+    "Hellerup"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-k-h-prinsesse-isabella-begynder-paa-øregaard-gymnasium",
+     "published": "2023-06-01"
+    }
+   ]
+  },
+  {
+   "id": "2023-064",
+   "date": "2023-06-02",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Iran releases Danish prisoner",
+   "description": "Iran frees a Danish citizen and two Austrian-Iranian dual nationals in a deal mediated by Oman.",
+   "people": [],
+   "places": [
+    "Iran"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_June_2",
+     "published": "2023-06-02"
+    }
+   ]
+  },
+  {
+   "id": "2023-065",
+   "date": "2023-06-02",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Train disaster in India",
+   "description": "Nearly 300 people die in a three-train collision in Odisha, India.",
+   "people": [],
+   "places": [
+    "India"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/udland/2023-06-03-taet-paa-300-doede-efter-togulykke-i-indien",
+     "published": "2023-06-03"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-066",
+   "date": "2023-06-05",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "CEPOS economist Mads Lundby Hansen dies",
+   "description": "Mads Lundby Hansen, chief economist at the liberal think tank CEPOS and a prominent debater, dies aged 53.",
+   "people": [
+    "Mads Lundby Hansen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/samfund/2023-06-05-chefoekonom-i-cepos-er-doed",
+     "published": "2023-06-05"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-067",
+   "date": "2023-06-05",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "PM meets President Biden at the White House",
+   "description": "Mette Frederiksen meets Joe Biden amid speculation she could become NATO secretary-general; talks cover Ukraine, the Arctic and green transition.",
+   "people": [
+    "Mette Frederiksen",
+    "Joe Biden"
+   ],
+   "places": [
+    "Washington D.C."
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/statsministeren-besoeger-usa-s-praesident/",
+     "published": "2023-05-23"
+    }
+   ]
+  },
+  {
+   "id": "2023-068",
+   "date": "2023-06-06",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Kakhovka dam destroyed in Ukraine",
+   "description": "The Kakhovka dam on the Dnipro is destroyed, flooding large areas of southern Ukraine at the start of Ukraine's counter-offensive.",
+   "people": [],
+   "places": [
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_June_6",
+     "published": "2023-06-06"
+    }
+   ]
+  },
+  {
+   "id": "2023-069",
+   "date": "2023-06-06",
+   "end_date": "2023-06-07",
+   "type": "realm_greenland",
+   "title": "PM in Greenland for security talks",
+   "description": "Mette Frederiksen visits Greenland for the Realm's foreign, security and defence contact committee, focusing on the Arctic after Russia's invasion of Ukraine.",
+   "people": [
+    "Mette Frederiksen",
+    "Múte B. Egede"
+   ],
+   "places": [
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/statsministeren-besoeger-groenland-for-at-tale-sikkerhedspolitik/",
+     "published": "2023-05-31"
+    }
+   ]
+  },
+  {
+   "id": "2023-070",
+   "date": "2023-06-08",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Singer Peter Belli dies",
+   "description": "Rock and pop singer Peter Belli, a Danish music fixture for six decades, dies aged 79.",
+   "people": [
+    "Peter Belli"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-071",
+   "date": "2023-06-12",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "MP Mette Gjerskov dies",
+   "description": "Social Democrat MP and former agriculture minister Mette Gjerskov dies aged 56 while in office.",
+   "people": [
+    "Mette Gjerskov"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-072",
+   "date": "2023-06-12",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Silvio Berlusconi dies",
+   "description": "Former Italian prime minister Silvio Berlusconi dies aged 86.",
+   "people": [
+    "Silvio Berlusconi"
+   ],
+   "places": [
+    "Italy"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-073",
+   "date": "2023-06-15",
+   "end_date": "2023-06-17",
+   "type": "politics_domestic",
+   "title": "Folkemødet on Bornholm",
+   "description": "The annual political festival Folkemødet takes place in Allinge on Bornholm.",
+   "people": [],
+   "places": [
+    "Bornholm"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-074",
+   "date": "2023-06-15",
+   "end_date": "2023-06-18",
+   "type": "royal_duty",
+   "title": "Official visit of King Harald and Queen Sonja of Norway",
+   "description": "Norway's King and Queen arrive by royal yacht; the two remaining royal ships meet. Gala dinner at Amalienborg, followed by visits to Aarhus and Lejre.",
+   "people": [
+    "Margrethe II",
+    "King Harald V",
+    "Queen Sonja",
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen",
+    "Aarhus",
+    "Lejre"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-officielt-besoeg-fra-norge",
+     "published": "2023-06-08"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kongeskibene-norge-og-dannebrog",
+     "published": "2023-06-13"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-modtog-d-m-kong-harald-og-dronning-sonja-af-norge",
+     "published": "2023-06-15"
+    }
+   ]
+  },
+  {
+   "id": "2023-075",
+   "date": "2023-06-17",
+   "end_date": null,
+   "type": "sport",
+   "title": "Mattias Skjelmose wins Tour de Suisse",
+   "description": "Mattias Skjelmose wins the Tour de Suisse; a week earlier Jonas Vingegaard won the Critérium du Dauphiné.",
+   "people": [
+    "Mattias Skjelmose",
+    "Jonas Vingegaard"
+   ],
+   "places": [
+    "Switzerland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-076",
+   "date": "2023-06-24",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Wagner mutiny in Russia",
+   "description": "Wagner mercenaries led by Yevgeny Prigozhin seize Rostov and march towards Moscow before halting under a deal.",
+   "people": [
+    "Yevgeny Prigozhin",
+    "Vladimir Putin"
+   ],
+   "places": [
+    "Russia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_June_24",
+     "published": "2023-06-24"
+    }
+   ]
+  },
+  {
+   "id": "2023-077",
+   "date": "2023-06-26",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "No annuity for Prince Christian before 21",
+   "description": "The palace and PM's office decide Prince Christian will receive no annuity until he turns 21 in 2026, unless he becomes heir before then.",
+   "people": [
+    "Prince Christian"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/prins-christians-aarpenge-1",
+     "published": "2023-06-26"
+    },
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/aarpenge-til-hans-kongelige-hoejhed-prins-christian/",
+     "published": "2023-06-26"
+    }
+   ]
+  },
+  {
+   "id": "2023-078",
+   "date": "2023-06-29",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Quran burning in Stockholm sparks embassy storming",
+   "description": "A Quran is burned outside Stockholm's main mosque; protesters storm the Swedish embassy compound in Baghdad, beginning a summer of diplomatic crises.",
+   "people": [],
+   "places": [
+    "Stockholm",
+    "Baghdad"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_June_28",
+     "published": "2023-06-28"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_June_29",
+     "published": "2023-06-29"
+    }
+   ]
+  },
+  {
+   "id": "2023-079",
+   "date": "2023-07-11",
+   "end_date": "2023-07-12",
+   "type": "war_security",
+   "title": "NATO summit in Vilnius",
+   "description": "The PM attends NATO's Vilnius summit; Turkey agrees to forward Sweden's accession and allies pledge support to Ukraine.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Vilnius"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/statsministeren-deltager-i-nato-topmoede-i-vilnius/",
+     "published": "2023-07-10"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_July_10",
+     "published": "2023-07-10"
+    }
+   ]
+  },
+  {
+   "id": "2023-080",
+   "date": "2023-07-13",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Nordic leaders meet Biden in Helsinki",
+   "description": "Mette Frederiksen joins a Nordic-US summit in Helsinki with Joe Biden on Ukraine, NATO and green transition.",
+   "people": [
+    "Mette Frederiksen",
+    "Joe Biden"
+   ],
+   "places": [
+    "Helsinki"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/statsministeren-deltager-i-nordisk-topmoede-med-usa-s-praesident/",
+     "published": "2023-07-02"
+    }
+   ]
+  },
+  {
+   "id": "2023-081",
+   "date": "2023-07-15",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Margrethe II becomes Denmark's longest-reigning monarch",
+   "description": "The Royal House marks that Queen Margrethe has become the longest-reigning monarch in Danish history; a private dinner is held at Koldinghus.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Denmark",
+    "Kolding"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronningen-bliver-den-laengst-siddende-regerende-monark-i-danmarkshistorien",
+     "published": "2023-07-15"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/privat-middag-paa-koldinghus",
+     "published": "2023-07-15"
+    }
+   ]
+  },
+  {
+   "id": "2023-082",
+   "date": "2023-07-22",
+   "end_date": "2023-07-31",
+   "type": "politics_international",
+   "title": "Quran burnings in Copenhagen trigger diplomatic crisis",
+   "description": "Repeated Quran burnings outside Iraqi, Egyptian and Turkish embassies spark protests in Iraq, attacks on Danish Refugee Council offices in Basra and summonses of Danish envoys.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Copenhagen",
+    "Baghdad",
+    "Basra"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_July_22",
+     "published": "2023-07-22"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_July_24",
+     "published": "2023-07-24"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_July_25",
+     "published": "2023-07-25"
+    }
+   ]
+  },
+  {
+   "id": "2023-083",
+   "date": "2023-07-22",
+   "end_date": null,
+   "type": "sport",
+   "title": "Women's football team at World Cup",
+   "description": "Denmark's women play at the World Cup in Australia and New Zealand, reaching the last 16 where they lose to hosts Australia on 7 August.",
+   "people": [],
+   "places": [
+    "Australia"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.instagram.com/p/Cu888KEg3uU/?igshid=MzRlODBiNWFlZA==",
+     "published": "2023-07-21"
+    }
+   ]
+  },
+  {
+   "id": "2023-084",
+   "date": "2023-07-23",
+   "end_date": null,
+   "type": "sport",
+   "title": "Jonas Vingegaard wins second Tour de France",
+   "description": "Vingegaard defends his title, dominating the decisive time trial; Danes Mads Pedersen and Kasper Asgreen also win stages. The Crown Prince congratulates him.",
+   "people": [
+    "Jonas Vingegaard",
+    "Mads Pedersen",
+    "Kasper Asgreen",
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Paris",
+    "France"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.feltet.dk/nyheder/vingegaard_vinder_touren_-_meeus_tager_sidste_stik_i_paris/",
+     "published": "2023-07-23"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-085",
+   "date": "2023-07-26",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Military coup in Niger",
+   "description": "President Mohamed Bazoum is ousted by the army in Niger, a key Western partner in the Sahel that the Crown Prince visited in May.",
+   "people": [
+    "Mohamed Bazoum"
+   ],
+   "places": [
+    "Niger"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-086",
+   "date": "2023-07-31",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Ellemann-Jensen returns to defence ministry",
+   "description": "Jakob Ellemann-Jensen ends his sick leave and resumes leadership of the defence ministry; Stephanie Lose leaves government.",
+   "people": [
+    "Jakob Ellemann-Jensen",
+    "Stephanie Lose"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/vicestatsministeren-og-forsvarsministeren-overtager-igen-ledelsen-af-forsvarsministeriet/",
+     "published": "2023-07-31"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11624023",
+     "published": "2023-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2023-087",
+   "date": "2023-08-07",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Storm Hans brings high waves",
+   "description": "Storm Hans sweeps Scandinavia, with waves of up to eight metres off Denmark during an unusually wet summer.",
+   "people": [],
+   "places": [
+    "Denmark",
+    "Sweden",
+    "Norway"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_August_7",
+     "published": "2023-08-07"
+    }
+   ]
+  },
+  {
+   "id": "2023-088",
+   "date": "2023-08-13",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Christiansfeld celebrates 250 years",
+   "description": "The Crown couple join celebrations of the 250th anniversary of the Moravian town Christiansfeld, a UNESCO World Heritage site.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Christiansfeld"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kronprinsparret-deltog-i-fejring-af-christiansfelds-250-aars-byjubilaeum",
+     "published": "2023-08-13"
+    }
+   ]
+  },
+  {
+   "id": "2023-089",
+   "date": "2023-08-20",
+   "end_date": "2023-08-21",
+   "type": "war_security",
+   "title": "Zelensky visits Denmark; F-16s pledged",
+   "description": "President Zelensky visits Skrydstrup air base and Christiansborg; Denmark pledges 19 F-16s to Ukraine after US approval. The Queen hosts a lunch for the presidential couple.",
+   "people": [
+    "Volodymyr Zelensky",
+    "Olena Zelenska",
+    "Mette Frederiksen",
+    "Margrethe II"
+   ],
+   "places": [
+    "Skrydstrup",
+    "Christiansborg",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/praesident-zelenskyy-besoeger-danmark/",
+     "published": "2023-08-20"
+    },
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/besoeg-paa-flyvestation-skrydstrup/",
+     "published": "2023-08-18"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/gaesteliste-ved-frokost-paa-christiansborg-slot-i-anledning-af-det-officielle-besoeg-af-h-e-ukraines-praesident-volodymyr-zelenskyy-og-foerstedame-olena-volodymyrivna-zelenska",
+     "published": "2023-08-21"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_August_17",
+     "published": "2023-08-17"
+    }
+   ]
+  },
+  {
+   "id": "2023-090",
+   "date": "2023-08-21",
+   "end_date": "2023-08-27",
+   "type": "sport",
+   "title": "Badminton World Championships in Copenhagen",
+   "description": "Copenhagen hosts the BWF World Championships with Crown Prince Frederik as patron.",
+   "people": [
+    "Crown Prince Frederik",
+    "Viktor Axelsen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-k-h-kronprinsen-bliver-protektor-for-vm-i-badminton-2023",
+     "published": "2023-08-18"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-091",
+   "date": "2023-08-22",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Ellemann-Jensen and Lund Poulsen swap ministries",
+   "description": "Three weeks after returning, Jakob Ellemann-Jensen becomes economy minister while Troels Lund Poulsen takes over defence.",
+   "people": [
+    "Jakob Ellemann-Jensen",
+    "Troels Lund Poulsen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/aendringer-i-regeringen-august-2023/",
+     "published": "2023-08-22"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-092",
+   "date": "2023-08-23",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Wagner chief Prigozhin killed in plane crash",
+   "description": "Yevgeny Prigozhin dies when his jet crashes north of Moscow, two months after his mutiny.",
+   "people": [
+    "Yevgeny Prigozhin"
+   ],
+   "places": [
+    "Russia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_August_23",
+     "published": "2023-08-23"
+    }
+   ]
+  },
+  {
+   "id": "2023-093",
+   "date": "2023-08-26",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "Andreas Mogensen launches to the ISS",
+   "description": "Danish astronaut Andreas Mogensen launches as pilot of SpaceX Crew-7 for a six-month mission, the first non-American to pilot a Dragon.",
+   "people": [
+    "Andreas Mogensen"
+   ],
+   "places": [
+    "International Space Station",
+    "Florida"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-094",
+   "date": "2023-08-27",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Entertainer Eddie Skoller dies",
+   "description": "Swedish-Danish entertainer and singer Eddie Skoller dies aged 79.",
+   "people": [
+    "Eddie Skoller"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-095",
+   "date": "2023-08-29",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "80 years since 29 August 1943",
+   "description": "Princess Benedikte attends a ceremony marking 80 years since the break with the German occupiers and the scuttling of the Danish fleet.",
+   "people": [
+    "Princess Benedikte"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-k-h-prinsesse-benedikte-deltog-i-markering-af-80-aars-dagen-for-begivenhederne-den-29-august-1943",
+     "published": "2023-08-29"
+    }
+   ]
+  },
+  {
+   "id": "2023-096",
+   "date": "2023-08-29",
+   "end_date": "2023-09-01",
+   "type": "royal_duty",
+   "title": "Queen's delayed summer cruise",
+   "description": "After surgery delayed it, the Queen sails on Dannebrog to Vordingborg, Randers and Fredericia, with fireworks and receptions; she also opens a cartoon museum and Aarhus Festival.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Vordingborg",
+    "Randers",
+    "Fredericia",
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-h-m-dronningens-sommertogter-og-bybesoeg-2023",
+     "published": "2023-08-23"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/sommertogt-i-vordingborg-kommune",
+     "published": "2023-08-29"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/sommertogt-i-fredericia-kommune",
+     "published": "2023-09-01"
+    }
+   ]
+  },
+  {
+   "id": "2023-097",
+   "date": "2023-09-01",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Joachim starts work in Washington",
+   "description": "Prince Joachim begins as defence-industry attaché at the Danish embassy in Washington.",
+   "people": [
+    "Prince Joachim"
+   ],
+   "places": [
+    "Washington D.C."
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/privat-til-redaktionerne-h-k-h-prins-joachims-jobstart-i-washington-d-c",
+     "published": "2023-08-29"
+    }
+   ]
+  },
+  {
+   "id": "2023-098",
+   "date": "2023-09-05",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Flag day for deployed personnel",
+   "description": "Denmark's annual flag day honours soldiers and personnel deployed abroad, with a parade on Christiansborg Palace Square.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/flagdag-for-danmarks-udsendte-2023",
+     "published": "2023-09-05"
+    }
+   ]
+  },
+  {
+   "id": "2023-099",
+   "date": "2023-09-05",
+   "end_date": null,
+   "type": "economy",
+   "title": "Viking Link power cable completed",
+   "description": "The 765-km Viking Link interconnector between Denmark and Britain, built by Energinet and National Grid, is completed.",
+   "people": [],
+   "places": [
+    "Jutland",
+    "United Kingdom"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_September_5",
+     "published": "2023-09-05"
+    }
+   ]
+  },
+  {
+   "id": "2023-100",
+   "date": "2023-09-06",
+   "end_date": null,
+   "type": "war_security",
+   "title": "PM addresses Ukraine's parliament in Kyiv",
+   "description": "Mette Frederiksen visits Kyiv, meets Zelensky and speaks in the Verkhovna Rada, pledging continued Danish military support.",
+   "people": [
+    "Mette Frederiksen",
+    "Volodymyr Zelensky"
+   ],
+   "places": [
+    "Kyiv"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/statsministeren-har-besoegt-ukraine/",
+     "published": "2023-09-06"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-101",
+   "date": "2023-09-06",
+   "end_date": null,
+   "type": "culture",
+   "title": "Premiere of 'Ehrengard' with the Queen's designs",
+   "description": "Bille August's Karen Blixen film Ehrengard, with decoupage designs by the Queen, premieres with the Queen and Crown Princess present.",
+   "people": [
+    "Margrethe II",
+    "Crown Princess Mary",
+    "Bille August"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-og-h-k-h-kronprinsessen-var-til-stede-ved-gallapremieren-paa-ehrengard",
+     "published": "2023-09-06"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hendes-majestaet-dronningen-og-”ehrengard”",
+     "published": "2023-08-30"
+    }
+   ]
+  },
+  {
+   "id": "2023-102",
+   "date": "2023-09-08",
+   "end_date": "2023-09-11",
+   "type": "disaster_accident",
+   "title": "Earthquake in Morocco and floods in Libya",
+   "description": "An earthquake kills nearly 3,000 in Morocco and floods after dam failures kill thousands in Derna, Libya; the Queen sends condolences.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Morocco",
+    "Libya"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronningen-sender-kondolence-til-h-m-kongen-af-marokko",
+     "published": "2023-09-10"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronningen-sender-kondolence-til-formanden-for-libyens-praesidentraad",
+     "published": "2023-09-15"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_September_8",
+     "published": "2023-09-08"
+    }
+   ]
+  },
+  {
+   "id": "2023-103",
+   "date": "2023-09-12",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Government presents new gang package",
+   "description": "The PM and ministers present a new package of measures against criminal gangs at Copenhagen police HQ.",
+   "people": [
+    "Mette Frederiksen",
+    "Peter Hummelgaard"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/pressemoede-om-ny-bandepakke/",
+     "published": "2023-09-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-104",
+   "date": "2023-09-14",
+   "end_date": "2023-09-15",
+   "type": "royal_duty",
+   "title": "Queen at Swedish King's golden jubilee",
+   "description": "The Queen attends celebrations in Stockholm of King Carl XVI Gustaf's 50 years on the throne.",
+   "people": [
+    "Margrethe II",
+    "Carl XVI Gustaf"
+   ],
+   "places": [
+    "Stockholm"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/markering-af-h-m-kong-carl-xvi-gustaf-af-sveriges-50-aars-regeringsjubilaeum",
+     "published": "2023-09-11"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/fejring-af-h-m-kong-carl-xvi-gustafs-50-aars-regeringsjubilaeum",
+     "published": "2023-09-14"
+    }
+   ]
+  },
+  {
+   "id": "2023-105",
+   "date": "2023-09-18",
+   "end_date": "2023-09-21",
+   "type": "politics_international",
+   "title": "PM and Crown Prince at UN General Assembly",
+   "description": "Mette Frederiksen and Crown Prince Frederik attend the opening of the UN General Assembly and SDG summit in New York.",
+   "people": [
+    "Mette Frederiksen",
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "New York"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/statsministeren-deltager-i-aabningen-af-fn-s-generalforsamling/",
+     "published": "2023-09-18"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-k-h-kronprinsen-deltager-i-aabningen-af-fn’s-generalforsamling-i-new-york",
+     "published": "2023-08-31"
+    }
+   ]
+  },
+  {
+   "id": "2023-106",
+   "date": "2023-10-01",
+   "end_date": null,
+   "type": "war_security",
+   "title": "First F-35 fighter jets arrive",
+   "description": "Denmark receives its first F-35 fighters at Skrydstrup in a ceremony attended by the Crown Prince.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Skrydstrup"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-k-h-kronprinsen-deltog-i-modtagelsesceremoni-for-det-foerste-f-35-fly",
+     "published": "2023-10-01"
+    }
+   ]
+  },
+  {
+   "id": "2023-107",
+   "date": "2023-10-03",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Opening of the Folketing",
+   "description": "The Folketing opens its new session with the royal family present; the PM delivers the opening speech.",
+   "people": [
+    "Mette Frederiksen",
+    "Margrethe II"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/folketingets-aabning-2023",
+     "published": "2023-10-03"
+    }
+   ]
+  },
+  {
+   "id": "2023-108",
+   "date": "2023-10-07",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Hamas attacks Israel; war in Gaza begins",
+   "description": "Hamas kills about 1,200 people in southern Israel and takes hostages; Israel declares war and bombs Gaza. Danish Jews hold a ceremony attended by the Queen on 14 October.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Israel",
+    "Gaza",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_October_7",
+     "published": "2023-10-07"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-var-til-stede-ved-en-hoejtidelighed-i-koebenhavns-synagoge",
+     "published": "2023-10-14"
+    }
+   ]
+  },
+  {
+   "id": "2023-109",
+   "date": "2023-10-09",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "80 years since the rescue of the Danish Jews",
+   "description": "The Queen attends ceremonies marking 80 years since Danes helped most Danish Jews escape to Sweden in October 1943.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/mindeceremoni-i-anledning-af-markeringen-af-80-aaret-for-redningen-af-de-danske-joeder-i-oktober-1943",
+     "published": "2023-10-09"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/saerforestilling-i-anledning-af-80-aaret-for-redningen-af-de-danske-joeder-i-oktober-1943",
+     "published": "2023-10-08"
+    }
+   ]
+  },
+  {
+   "id": "2023-110",
+   "date": "2023-10-10",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Government school summit",
+   "description": "The PM opens a summit on the folkeskole at Peder Lykke School, debating more freedom and varied teaching.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Amager"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/topmoede-om-folkeskolen/",
+     "published": "2023-10-09"
+    }
+   ]
+  },
+  {
+   "id": "2023-111",
+   "date": "2023-10-15",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Christian turns 18",
+   "description": "The heir's son is celebrated with a balcony appearance, gala dinner at Christiansborg and the Order of the Elephant; the day becomes a flag day and Greenland issues a stamp.",
+   "people": [
+    "Prince Christian",
+    "Margrethe II",
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Amalienborg",
+    "Christiansborg",
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/gallataffel-i-anledning-af-h-k-h-prins-christians-18-aars-foedselsdag",
+     "published": "2023-10-15"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-k-h-prins-christian-tildeles-elefantordenen",
+     "published": "2023-10-15"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/nyt-groenlandsk-frimaerke-i-anledning-af-h-k-h-prins-christians-18-aars-foedselsdag",
+     "published": "2023-10-11"
+    },
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/gave-til-hkh-prins-christians-18-aars-foedselsdag/",
+     "published": "2023-10-15"
+    }
+   ]
+  },
+  {
+   "id": "2023-112",
+   "date": "2023-10-16",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Terror attack in Brussels kills Swedish fans",
+   "description": "A gunman kills two Swedish football supporters in Brussels before a Belgium-Sweden match.",
+   "people": [],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_October_16",
+     "published": "2023-10-16"
+    }
+   ]
+  },
+  {
+   "id": "2023-113",
+   "date": "2023-10-20",
+   "end_date": "2023-10-21",
+   "type": "climate_weather",
+   "title": "Worst Baltic storm surge since 1904",
+   "description": "An easterly storm drives record water levels into southern Denmark; Aabenraa, Sønderborg, Lolland, Møn and Stevns are flooded, dikes breached and boats sunk.",
+   "people": [],
+   "places": [
+    "Aabenraa",
+    "Sønderborg",
+    "Lolland",
+    "Møn",
+    "Stevns",
+    "Rødvig"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11620350",
+     "published": "2023-12-05"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    },
+    {
+     "url": "https://www.dmi.dk/nyheder/2023/varste-stormflod-lange/",
+     "published": "2023-10-21"
+    }
+   ]
+  },
+  {
+   "id": "2023-114",
+   "date": "2023-10-23",
+   "end_date": "2023-10-25",
+   "type": "royal_duty",
+   "title": "Crown Princess in New York and North Carolina",
+   "description": "Crown Princess Mary speaks at the UN on small states and attends the World Anti-Bullying Forum in North Carolina.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "New York",
+    "North Carolina"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-h-k-h-kronprinsessens-besoeg-i-new-york-og-north-carolina",
+     "published": "2023-10-23"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-k-h-kronprinsessen-i-north-carolina-til-world-anti-bullying-forum-2023",
+     "published": "2023-10-25"
+    }
+   ]
+  },
+  {
+   "id": "2023-115",
+   "date": "2023-10-23",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Jakob Ellemann-Jensen quits politics",
+   "description": "The Venstre leader resigns as deputy PM and leaves politics; Troels Lund Poulsen becomes deputy PM, economy and defence minister.",
+   "people": [
+    "Jakob Ellemann-Jensen",
+    "Troels Lund Poulsen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/aendringer-i-regeringen-oktober-2023/",
+     "published": "2023-10-23"
+    },
+    {
+     "url": "https://nyheder.tv2.dk/politik/2023-10-23-jakob-ellemann-traekker-sig-fra-dansk-politik",
+     "published": "2023-10-23"
+    }
+   ]
+  },
+  {
+   "id": "2023-116",
+   "date": "2023-10-23",
+   "end_date": "2023-10-25",
+   "type": "politics_international",
+   "title": "PM visits Japan",
+   "description": "Mette Frederiksen meets Prime Minister Kishida in Tokyo on Ukraine, the Middle East and Indo-Pacific security.",
+   "people": [
+    "Mette Frederiksen",
+    "Fumio Kishida"
+   ],
+   "places": [
+    "Tokyo"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/statsministeren-skal-tale-geopolitik-med-japans-premierminister-kishida/",
+     "published": "2023-10-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-117",
+   "date": "2023-10-24",
+   "end_date": null,
+   "type": "sport",
+   "title": "Vingegaard receives Vélo d'Or",
+   "description": "Jonas Vingegaard is the first Dane to win the Vélo d'Or as the year's best rider.",
+   "people": [
+    "Jonas Vingegaard"
+   ],
+   "places": [
+    "Paris"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11625093",
+     "published": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-118",
+   "date": "2023-11-01",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Leak cases against Hjort Frederiksen and Findsen dropped",
+   "description": "Prosecutors drop the cases against ex-defence minister Claus Hjort Frederiksen and ex-spy chief Lars Findsen because key classified evidence cannot be used in court.",
+   "people": [
+    "Claus Hjort Frederiksen",
+    "Lars Findsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_November_1",
+     "published": "2023-11-01"
+    }
+   ]
+  },
+  {
+   "id": "2023-119",
+   "date": "2023-11-04",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown couple's awards presented in Esbjerg",
+   "description": "The Crown Prince Couple's Awards for culture, social work and more are presented in Esbjerg.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Esbjerg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/modtagere-af-kronprinsparrets-priser-2023",
+     "published": "2023-11-04"
+    }
+   ]
+  },
+  {
+   "id": "2023-120",
+   "date": "2023-11-06",
+   "end_date": "2023-11-08",
+   "type": "royal_duty",
+   "title": "State visit from Spain",
+   "description": "King Felipe VI and Queen Letizia make a state visit; they receive the Order of the Elephant, attend a gala at Christiansborg and a business conference.",
+   "people": [
+    "Margrethe II",
+    "Felipe VI",
+    "Queen Letizia",
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Copenhagen",
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-statsbesoeg-fra-spanien",
+     "published": "2023-10-09"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/d-m-kongen-og-dronningen-af-spanien-tildeles-elefantordenen",
+     "published": "2023-11-06"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-121",
+   "date": "2023-11-08",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Søren Krarup dies",
+   "description": "Priest, author and former Danish People's Party MP Søren Krarup, a central figure in the national-conservative debate, dies aged 86.",
+   "people": [
+    "Søren Krarup"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-122",
+   "date": "2023-11-09",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Actor Jørgen Reenberg dies",
+   "description": "Actor Jørgen Reenberg, long a leading figure at the Royal Theatre, dies aged 96.",
+   "people": [
+    "Jørgen Reenberg"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-123",
+   "date": "2023-11-13",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Christian joins the Council of State",
+   "description": "Now of age, Prince Christian takes his seat in the Council of State for the first time.",
+   "people": [
+    "Prince Christian",
+    "Margrethe II"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/prins-christian-i-statsraadet",
+     "published": "2023-11-13"
+    }
+   ]
+  },
+  {
+   "id": "2023-124",
+   "date": "2023-11-18",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Troels Lund Poulsen elected Venstre leader",
+   "description": "Venstre elects defence minister Troels Lund Poulsen as party leader after Ellemann-Jensen's exit.",
+   "people": [
+    "Troels Lund Poulsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/politik/2023-11-18-troels-lund-poulsen-er-valgt-som-venstres-nye-formand",
+     "published": "2023-11-18"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-125",
+   "date": "2023-11-19",
+   "end_date": null,
+   "type": "sport",
+   "title": "Nicolai Højgaard wins DP World Tour Championship",
+   "description": "Golfer Nicolai Højgaard wins the season finale of the European tour in Dubai.",
+   "people": [
+    "Nicolai Højgaard"
+   ],
+   "places": [
+    "Dubai"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-126",
+   "date": "2023-11-23",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Venstre reshuffle in government",
+   "description": "Stephanie Lose becomes economy minister, businesswoman Mia Wagner replaces Marie Bjerre as digital and equality minister, and Morten Dahlin becomes minister for cities and rural areas.",
+   "people": [
+    "Stephanie Lose",
+    "Mia Wagner",
+    "Marie Bjerre",
+    "Morten Dahlin"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/aendringer-i-regeringen-november-2023/",
+     "published": "2023-11-23"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11624023",
+     "published": "2023-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2023-127",
+   "date": "2023-11-24",
+   "end_date": "2023-11-30",
+   "type": "war_security",
+   "title": "Gaza truce and hostage releases",
+   "description": "A temporary Israel-Hamas truce begins, with hostages exchanged for Palestinian prisoners and more aid entering Gaza.",
+   "people": [],
+   "places": [
+    "Gaza",
+    "Israel"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_November_24",
+     "published": "2023-11-24"
+    }
+   ]
+  },
+  {
+   "id": "2023-128",
+   "date": "2023-11-29",
+   "end_date": "2023-12-17",
+   "type": "realm_greenland",
+   "title": "Greenland's women at handball World Championship",
+   "description": "Greenland's women's team plays at the World Championship co-hosted by Denmark; the Crown Prince sends a greeting and visits Denmark's team beforehand.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Greenland",
+    "Denmark",
+    "Norway",
+    "Sweden"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.instagram.com/p/C0OyTfhtQKj/?utm_source=ig_web_copy_link&igshid=MzRlODBiNWFlZA==",
+     "published": "2023-11-29"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-k-h-kronprinsen-besoegte-landsholdet-foer-vm-i-haandbold-2023",
+     "published": "2023-11-24"
+    }
+   ]
+  },
+  {
+   "id": "2023-129",
+   "date": "2023-11-30",
+   "end_date": null,
+   "type": "culture",
+   "title": "Queen's 'Snow Queen' ballet returns to Tivoli",
+   "description": "The Queen attends the re-premiere of the Christmas ballet The Snow Queen in Tivoli, with her own set and costume designs.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Tivoli",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-til-repremiere-paa-snedronningen-i-tivoli",
+     "published": "2023-11-30"
+    }
+   ]
+  },
+  {
+   "id": "2023-130",
+   "date": "2023-12-01",
+   "end_date": "2023-12-07",
+   "type": "politics_domestic",
+   "title": "Mia Wagner collapses and resigns",
+   "description": "New minister Mia Wagner goes on sick leave after fainting; on 7 December she leaves government after two weeks and Marie Bjerre returns.",
+   "people": [
+    "Mia Wagner",
+    "Marie Bjerre"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/digitaliserings-og-ligestillingsministeren-paa-sygeorlov/",
+     "published": "2023-12-01"
+    },
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/aendringer-i-regeringen-december-2023/",
+     "published": "2023-12-07"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11624023",
+     "published": "2023-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2023-131",
+   "date": "2023-12-05",
+   "end_date": "2023-12-06",
+   "type": "royal_duty",
+   "title": "Crown Prince at COP28 in Dubai",
+   "description": "Crown Prince Frederik attends COP28, speaking on green shipping; the summit later agrees to transition away from fossil fuels.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Dubai"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-h-k-h-kronprinsens-deltagelse-i-cop28-i-dubai",
+     "published": "2023-12-01"
+    },
+    {
+     "url": "https://www.kongehuset.dk/taler/h-k-h-kronprinsens-tale-ved-cop28-next-generation-global-shipping---high-level-opening-session",
+     "published": "2023-12-06"
+    }
+   ]
+  },
+  {
+   "id": "2023-132",
+   "date": "2023-12-06",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Sanjay Shah extradited from Dubai",
+   "description": "Sanjay Shah, accused of masterminding a 12.7-billion-kroner dividend-tax fraud against the Danish treasury, is extradited from the UAE.",
+   "people": [
+    "Sanjay Shah"
+   ],
+   "places": [
+    "Dubai",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/live/krimi/2023-12-06-sanjay-shah-udleveres-til-danmark",
+     "published": "2023-12-06"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11592624",
+     "published": "2023-11-03"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-133",
+   "date": "2023-12-07",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Law against desecrating holy scriptures passed",
+   "description": "After the summer's Quran burnings, the Folketing makes improper treatment of religious texts a criminal offence, despite free-speech objections.",
+   "people": [
+    "Peter Hummelgaard"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.france24.com/en/europe/20231207-denmark-adopts-law-banning-burning-of-koran-and-other-holy-texts",
+     "published": "2023-12-07"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_December_7",
+     "published": "2023-12-07"
+    }
+   ]
+  },
+  {
+   "id": "2023-134",
+   "date": "2023-12-09",
+   "end_date": null,
+   "type": "culture",
+   "title": "Mads Mikkelsen wins European Film Award",
+   "description": "Mads Mikkelsen is named best European actor for Bastarden (The Promised Land).",
+   "people": [
+    "Mads Mikkelsen"
+   ],
+   "places": [
+    "Berlin"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-135",
+   "date": "2023-12-12",
+   "end_date": null,
+   "type": "sport",
+   "title": "FC Copenhagen reach Champions League knockouts",
+   "description": "FCK beat Galatasaray 1-0 to finish second in their group ahead of Galatasaray and Manchester United.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-136",
+   "date": "2023-12-13",
+   "end_date": "2023-12-15",
+   "type": "war_security",
+   "title": "Nordic leaders meet Zelensky in Oslo",
+   "description": "Mette Frederiksen and Nordic leaders meet Zelensky in Oslo; the EU summit then agrees to open accession talks with Ukraine.",
+   "people": [
+    "Mette Frederiksen",
+    "Volodymyr Zelensky"
+   ],
+   "places": [
+    "Oslo",
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/nordisk-ukrainsk-topmoede-om-sikkerhed/",
+     "published": "2023-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2023-137",
+   "date": "2023-12-14",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Arrests over Hamas-linked terror plot",
+   "description": "Police arrest several people in Denmark, Germany and the Netherlands over alleged plans to attack Jewish targets; some are said to have links to Hamas.",
+   "people": [],
+   "places": [
+    "Denmark",
+    "Germany",
+    "Netherlands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/indland/ECE16688459/dommer-lukker-doerene-to-maend-og-en-ung-kvinde-anholdt-for-terrorplaner-flere-mistaenkte-er-paa-fri-fod/",
+     "published": "2023-12-14"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_December_14",
+     "published": "2023-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2023-138",
+   "date": "2023-12-15",
+   "end_date": null,
+   "type": "economy",
+   "title": "Maersk halts Red Sea shipping after Houthi attacks",
+   "description": "After a missile narrowly misses one of its ships, Maersk pauses all container transits through the Red Sea, raising fears for global trade.",
+   "people": [],
+   "places": [
+    "Red Sea",
+    "Yemen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_December_14",
+     "published": "2023-12-14"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2023_December_15",
+     "published": "2023-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2023-139",
+   "date": "2023-12-17",
+   "end_date": null,
+   "type": "sport",
+   "title": "Axelsen wins World Tour Finals again",
+   "description": "Viktor Axelsen wins the BWF World Tour Finals for the third year running.",
+   "people": [
+    "Viktor Axelsen"
+   ],
+   "places": [
+    "Hangzhou"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+     "published": "2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2023-140",
+   "date": "2023-12-19",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Defence cooperation agreement with the US presented",
+   "description": "The PM and defence minister present a defence cooperation agreement with the US allowing American forces and equipment at Danish air bases.",
+   "people": [
+    "Mette Frederiksen",
+    "Troels Lund Poulsen"
+   ],
+   "places": [
+    "Copenhagen",
+    "Karup",
+    "Skrydstrup",
+    "Aalborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2023/pressemoede-om-forsvarssamarbejdet-med-usa/",
+     "published": "2023-12-19"
+    }
+   ]
+  }
+ ],
+ "late_events": [
+  {
+   "id": "2023-L01",
+   "date": "2023-12-23",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen Silvia of Sweden turns 80",
+   "description": "The Royal House congratulates Queen Silvia of Sweden on her 80th birthday; the Queen had attended a birthday concert in Stockholm on 30 November.",
+   "people": [
+    "Queen Silvia",
+    "Margrethe II"
+   ],
+   "places": [
+    "Stockholm"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.instagram.com/p/C1L0fEENjbV/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+     "published": "2023-12-23"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/koncert-i-anledning-af-h-m-dronning-silvia-af-sveriges-80-aars-foedselsdag",
+     "published": "2023-11-30"
+    }
+   ]
+  },
+  {
+   "id": "2023-L02",
+   "date": "2023-12-24",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Royal family's Christmas",
+   "description": "The Queen spends Christmas at Marselisborg Palace in Aarhus, and the Royal House marks the fourth Sunday of Advent there.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Marselisborg",
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.instagram.com/p/C1O3IJCA3om/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+     "published": "2023-12-24"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/den-kongelige-families-jul-2023",
+     "published": "2023-11-24"
+    }
+   ]
+  }
+ ],
+ "lookahead": [
+  {
+   "date": "2024-01-01",
+   "title": "New Year banquet and New Year courts 2024",
+   "why_relevant": "Annual royal New Year ceremonies, already scheduled",
+   "source_url": "https://www.kongehuset.dk/nyheder/nytaarstaffel-og--kure-2024",
+   "source_published": "2023-09-05"
+  },
+  {
+   "date": "2024-04-26",
+   "title": "First year without Store Bededag holiday",
+   "why_relevant": "Abolition passed on 28 Feb 2023 takes effect; the date is the fourth Friday after Easter 2024 (arithmetic)",
+   "source_url": "https://nyheder.tv2.dk/politik/2023-02-28-regeringens-mest-upopulaere-forslag-er-vedtaget-store-bededag-er-fortid",
+   "source_published": "2023-02-28"
+  },
+  {
+   "date": "2024-04-18",
+   "title": "160 years since the Battle of Dybbøl",
+   "why_relevant": "Round anniversary of 18 April 1864 (arithmetic)",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2024-04-29",
+   "title": "Princess Benedikte turns 80",
+   "why_relevant": "Round royal birthday; born 29 April 1944 (arithmetic)",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2024-05-20",
+   "title": "Royal Run 2024",
+   "why_relevant": "Host towns announced; held on Whit Monday, 20 May 2024 (arithmetic from Easter 31 March)",
+   "source_url": "https://www.kongehuset.dk/nyheder/vaertsbyer-royal-run-202",
+   "source_published": "2023-09-07"
+  },
+  {
+   "date": "2024-06-05",
+   "title": "175 years of the June Constitution",
+   "why_relevant": "Round anniversary of the 1849 constitution on Constitution Day (arithmetic)",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2024-06-07",
+   "title": "Prince Joachim turns 55",
+   "why_relevant": "Royal milestone birthday; born 7 June 1969 (arithmetic)",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2024-06-17",
+   "title": "80 years since Iceland's independence from Denmark",
+   "why_relevant": "Round anniversary of 17 June 1944 (arithmetic)",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2024-08-28",
+   "title": "Paris 2024 Paralympics open (Olympics 26 July)",
+   "why_relevant": "Princess Benedikte marked 365 days to the Paris Paralympics on 28 August 2023",
+   "source_url": "https://www.kongehuset.dk/foto-video/h-k-h-prinsesse-benedikte-deltog-i-reception-i-anledning-af-365-dage-til-de-paralympiske-lege-i-paris",
+   "source_published": "2023-08-28"
+  },
+  {
+   "date": "2024-02",
+   "title": "Andreas Mogensen due back from the ISS",
+   "why_relevant": "Six-month mission that began 26 August 2023 is due to end around February-March 2024",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1190901812",
+   "source_published": "2023-12-20"
+  },
+  {
+   "date": "2024-01-04",
+   "title": "80 years since Kaj Munk was killed",
+   "why_relevant": "Round anniversary of the murder of the priest and playwright on 4 January 1944 (arithmetic)",
+   "source_url": "",
+   "source_published": ""
+  }
+ ],
+ "government": {
+  "prime_minister": "Mette Frederiksen",
+  "parties": [
+   "Socialdemokratiet",
+   "Venstre",
+   "Moderaterne"
+  ],
+  "election_date": null,
+  "changes_at_pm_office_or_court": [
+   "6 Feb: Jakob Ellemann-Jensen on sick leave; Troels Lund Poulsen acting defence minister",
+   "9 Mar: Stephanie Lose acting economy minister (left 1 Aug when Ellemann-Jensen returned)",
+   "22 Aug: Ellemann-Jensen economy minister, Lund Poulsen defence minister",
+   "23 Oct: Ellemann-Jensen leaves government; Lund Poulsen deputy PM, economy and defence minister",
+   "18 Nov: Lund Poulsen elected Venstre leader",
+   "23 Nov: Stephanie Lose economy minister; Mia Wagner digital and equality minister; Morten Dahlin minister for cities and rural areas",
+   "7 Dec: Mia Wagner resigns; Marie Bjerre returns",
+   "1 Sep: Prince Joachim starts as defence-industry attaché in Washington"
+  ],
+  "source_urls": [
+   "https://stm.dk/presse/pressemeddelelser/2023/jakob-ellemann-jensen-paa-orlov/",
+   "https://stm.dk/presse/pressemeddelelser/2023/aendringer-i-regeringen-august-2023/",
+   "https://stm.dk/presse/pressemeddelelser/2023/aendringer-i-regeringen-oktober-2023/",
+   "https://stm.dk/presse/pressemeddelelser/2023/aendringer-i-regeringen-november-2023/",
+   "https://stm.dk/presse/pressemeddelelser/2023/aendringer-i-regeringen-december-2023/",
+   "https://da.wikipedia.org/w/index.php?oldid=11624023"
+  ]
+ },
+ "tone": {
+  "crisis_level": 2,
+  "dominant_kinds": [
+   "war",
+   "security_threat",
+   "political_division",
+   "uncertainty",
+   "national_celebration"
+  ],
+  "valence": -1,
+  "rationale": "Ukraine war and Danish arms aid (F-16s), the Hamas attack and Gaza war, Quran-burning crises and a Hamas-linked terror plot, Store Bededag fight and Venstre turmoil, a record storm surge. Positives: handball world title, Vingegaard, Prince Christian's 18th birthday, Mogensen in space, Sanjay Shah extradited."
+ },
+ "open_questions": [
+  "Women's handball World Championship (co-hosted by Denmark, final 17 Dec): Denmark's final placing not confirmed from a pre-cutoff source.",
+  "Ørsted's US offshore-wind write-down and share fall (Nov) and Novo Nordisk's rise to Europe's most valuable company (Sep) were not sourced, so they are left out.",
+  "Greenland time-zone change (25 Mar) and Greenland's draft constitution (Apr) were not sourced, so they are left out.",
+  "Exact dates of Count Henrik's confirmation and the Danish-owned tanker hijacked in the Gulf of Guinea (late March) are unclear.",
+  "Unusually wet summer and autumn weather was not documented with a DMI source."
+ ]
+}

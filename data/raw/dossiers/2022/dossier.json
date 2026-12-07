@@ -1,0 +1,4143 @@
+{
+ "year": 2022,
+ "cutoff": "2022-12-20",
+ "collected_at": "2026-12-07",
+ "wikipedia_asof": {
+  "da_revision_id": 11355143,
+  "da_revision_timestamp": "2022-12-15T06:24:27Z",
+  "en_page": "2022 in Denmark",
+  "en_revision_id": 1127187990,
+  "en_revision_timestamp": "2022-12-13T10:29:11Z"
+ },
+ "events": [
+  {
+   "id": "2022-001",
+   "date": "2022-01-07",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Jubilee gala dinner at Rosenborg cancelled",
+   "description": "The planned gala banquet at Rosenborg Palace for the Queen's 50-year reign jubilee is cancelled because of the omicron wave; celebrations are moved to later in the year.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Rosenborg",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-gallataffel-paa-rosenborg-slot-aflyses",
+     "published": "2022-01-07"
+    }
+   ]
+  },
+  {
+   "id": "2022-002",
+   "date": "2022-01-07",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Claus Hjort Frederiksen will not stand again",
+   "description": "Former defence minister Claus Hjort Frederiksen (V) says he will not run at the next general election, citing his wife's serious illness.",
+   "people": [
+    "Claus Hjort Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/politik/2022-01-07-claus-hjort-genopstiller-ikke-til-folketinget-kone-alvorligt-syg",
+     "published": "2022-01-07"
+    }
+   ]
+  },
+  {
+   "id": "2022-003",
+   "date": "2022-01-14",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen Margrethe's 50-year reign jubilee marked in scaled-down form",
+   "description": "On the 50th anniversary of her accession the Queen lays a wreath at Roskilde Cathedral, holds a council of state and is honoured at a Folketing ceremony; larger festivities postponed by the pandemic.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Roskilde",
+    "Christiansborg",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-hendes-majestaet-dronningens-50-aars-regeringsjubilaeum-1",
+     "published": "2022-01-10"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/folketingets-officielle-markering-af-h-m-dronningens-50-aars-regeringsjubilaeum",
+     "published": "2022-01-14"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kranselaegning-ved-roskilde-domkirke-1",
+     "published": "2022-01-14"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/erindringsmoent-i-anledning-af-h-m-dronningens-50-aars-regeringsjubilaeum",
+     "published": "2022-01-11"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/nyt-groenlandsk-og-faeroesk-frimaerke",
+     "published": "2022-01-11"
+    }
+   ]
+  },
+  {
+   "id": "2022-004",
+   "date": "2022-01-14",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Claus Hjort Frederiksen charged over leaking state secrets",
+   "description": "Former defence minister Claus Hjort Frederiksen says he has been charged under the treason and secrecy provisions over alleged disclosure of classified intelligence information.",
+   "people": [
+    "Claus Hjort Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-005",
+   "date": "2022-01-16",
+   "end_date": null,
+   "type": "health",
+   "title": "Cultural venues reopen despite omicron surge",
+   "description": "Denmark reopens cinemas, theatres, museums and zoos and lets limited crowds into sports events even as omicron infection numbers keep rising.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://apnews.com/article/coronavirus-pandemic-business-health-pandemics-81d8c8cd11aa54d7e3019f7eecf2ff33",
+     "published": "2022-01-16"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_January_16",
+     "published": "2022-01-16"
+    }
+   ]
+  },
+  {
+   "id": "2022-006",
+   "date": "2022-01-23",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Morten Messerschmidt elected Danish People's Party leader",
+   "description": "Morten Messerschmidt wins the DF leadership after Kristian Thulesen Dahl stepped down following poor local election results; the choice triggers a wave of departures.",
+   "people": [
+    "Morten Messerschmidt",
+    "Kristian Thulesen Dahl"
+   ],
+   "places": [
+    "Herning"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/politik/morten-messerschmidt-er-valgt-som-ny-formand-dansk-folkeparti",
+     "published": "2022-01-23"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-007",
+   "date": "2022-01-26",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Mali junta demands withdrawal of Danish special forces",
+   "description": "Mali's military government demands that Denmark withdraw its newly deployed troops from the European Takuba task force; Denmark subsequently pulls the contingent out.",
+   "people": [],
+   "places": [
+    "Mali"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.msn.com/en-us/news/world/mali-tells-danish-troops-to-leave-european-special-force/ar-AATajUt",
+     "published": "2022-01-26"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_January_26",
+     "published": "2022-01-26"
+    }
+   ]
+  },
+  {
+   "id": "2022-008",
+   "date": "2022-01-27",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen and Crown Prince receive Ukraine's foreign minister",
+   "description": "Amid the Russian troop build-up, the Queen and Crown Prince receive Ukrainian foreign minister Dmytro Kuleba during his visit to Copenhagen.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik",
+    "Dmytro Kuleba"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/privat-til-redaktionerne-h-m-dronningen-og-h-k-h-kronprinsen-modtager-ukraines-udenrigsminister",
+     "published": "2022-01-25"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/modtagelse-af-ukraines-udenrigsminister",
+     "published": "2022-01-27"
+    }
+   ]
+  },
+  {
+   "id": "2022-009",
+   "date": "2022-01-29",
+   "end_date": "2022-01-30",
+   "type": "climate_weather",
+   "title": "Storm Malik hits Denmark",
+   "description": "Storm Malik sweeps across Denmark overnight 29-30 January with hurricane-force gusts, felled trees, power cuts and traffic disruption.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-010",
+   "date": "2022-01-30",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark wins bronze at men's handball European Championship",
+   "description": "Denmark takes bronze at the men's European handball championship as Sweden win; it is Lasse Svan's last match for the national team.",
+   "people": [
+    "Lasse Svan"
+   ],
+   "places": [
+    "Budapest"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-011",
+   "date": "2022-01-31",
+   "end_date": null,
+   "type": "war_security",
+   "title": "PM briefs nation on Ukraine crisis",
+   "description": "Prime Minister Mette Frederiksen holds a press conference on the escalating Russia-Ukraine crisis and Danish contributions to NATO deterrence.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-012",
+   "date": "2022-01-31",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Flemming Quist Møller dies",
+   "description": "Cartoonist, author and creator of the animated \"Cykelmyggen Egon\" and \"Jungledyret Hugo\", Flemming Quist Møller dies aged 79.",
+   "people": [
+    "Flemming Quist Møller"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-013",
+   "date": "2022-02-01",
+   "end_date": null,
+   "type": "health",
+   "title": "All COVID-19 restrictions lifted",
+   "description": "COVID-19 ceases to be classed as a socially critical disease and Denmark drops all domestic restrictions, among the first countries in Europe to do so.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-014",
+   "date": "2022-02-02",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess Mary Center opened; children's hospital named after her",
+   "description": "Crown Princess Mary opens a knowledge centre on ageing named after her, and the new children's and maternity hospital at Rigshospitalet is named Mary Elizabeths Hospital.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/åbning-af-videnscenteret-crown-princess-mary-center",
+     "published": "2022-02-02"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/”mary-elizabeths-hospital---riget-for-boern-unge-og-gravide”",
+     "published": "2022-02-01"
+    }
+   ]
+  },
+  {
+   "id": "2022-015",
+   "date": "2022-02-03",
+   "end_date": "2022-02-04",
+   "type": "politics_domestic",
+   "title": "Transport minister Benny Engelbrecht resigns; reshuffle",
+   "description": "Benny Engelbrecht resigns over withheld CO2 figures in the infrastructure plan; next day Trine Bramsen becomes transport minister, Morten Bødskov defence minister and Jeppe Bruus tax minister.",
+   "people": [
+    "Benny Engelbrecht",
+    "Trine Bramsen",
+    "Morten Bødskov",
+    "Jeppe Bruus"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/politik/benny-engelbrecht-traekker-sig-som-transportminister",
+     "published": "2022-02-03"
+    },
+    {
+     "url": "https://www.berlingske.dk/politik/overblik-her-er-ministerrokaden",
+     "published": "2022-02-04"
+    }
+   ]
+  },
+  {
+   "id": "2022-016",
+   "date": "2022-02-04",
+   "end_date": "2022-02-20",
+   "type": "sport",
+   "title": "Beijing Winter Olympics open",
+   "description": "Denmark sends 62 athletes to the Beijing Winter Olympics; the men's ice hockey team is hit by COVID cases on arrival.",
+   "people": [],
+   "places": [
+    "Beijing"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_February_2",
+     "published": "2022-02-02"
+    }
+   ]
+  },
+  {
+   "id": "2022-017",
+   "date": "2022-02-05",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Crown Princess Mary turns 50",
+   "description": "The Crown Princess celebrates her 50th birthday with new official portraits, exhibitions, a commemorative stamp and a TV 2 birthday show attended by the family.",
+   "people": [
+    "Crown Princess Mary",
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Copenhagen",
+    "Koldinghus",
+    "Frederiksborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/nyt-frimaerke-i-anledning-af-h-k-h-kronprinsessens-50-aars-foedselsdag",
+     "published": "2022-02-04"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-k-h-kronprinsessens-50-aars-foedselsdag",
+     "published": "2022-02-05"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kronprinsfamilien-overvaerede-tv-2’s-foedselsdagsshow-”mary-50-–-vi-fejrer-danmarks-kronprinsesse”-1",
+     "published": "2022-02-06"
+    }
+   ]
+  },
+  {
+   "id": "2022-018",
+   "date": "2022-02-09",
+   "end_date": "2022-02-13",
+   "type": "royal_family",
+   "title": "Queen Margrethe tests positive for COVID-19",
+   "description": "The Queen tests positive with mild symptoms and isolates at Amalienborg; she leaves isolation on 13 February. Princess Benedikte tests positive days later.",
+   "people": [
+    "Margrethe II",
+    "Princess Benedikte"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-hendes-majestaet-dronningen-er-testet-positiv-for-covid-19",
+     "published": "2022-02-09"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronningen-kan-ophaeve-sin-isolation",
+     "published": "2022-02-13"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_February_9",
+     "published": "2022-02-09"
+    }
+   ]
+  },
+  {
+   "id": "2022-019",
+   "date": "2022-02-18",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Frigate recalled from Gulf of Guinea for NATO readiness",
+   "description": "Denmark recalls the frigate Esbern Snare from anti-piracy duty off West Africa at NATO's request to bolster deterrence in Europe.",
+   "people": [],
+   "places": [
+    "Gulf of Guinea",
+    "Baltic Sea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20220218/denmark-recalls-frigate-from-africa-over-ukraine-crisis/",
+     "published": "2022-02-18"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_February_18",
+     "published": "2022-02-18"
+    }
+   ]
+  },
+  {
+   "id": "2022-020",
+   "date": "2022-02-21",
+   "end_date": "2022-02-26",
+   "type": "politics_domestic",
+   "title": "MPs quit Danish People's Party in protest at new leader",
+   "description": "Liselott Blixt, Karina Adsbøl, Bent Bøgsted and Lise Bech leave DF, followed by Hans Kristian Skibby and Marie Krarup, shrinking the group sharply.",
+   "people": [
+    "Liselott Blixt",
+    "Karina Adsbøl",
+    "Bent Bøgsted",
+    "Lise Bech",
+    "Marie Krarup"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-021",
+   "date": "2022-02-23",
+   "end_date": "2022-02-23",
+   "type": "royal_duty",
+   "title": "Duchess of Cambridge visits Copenhagen",
+   "description": "The Duchess of Cambridge is received by the Queen and Crown Princess and visits early-childhood projects and the Danner crisis centre with Mary.",
+   "people": [
+    "Margrethe II",
+    "Crown Princess Mary",
+    "Catherine, Duchess of Cambridge"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-h-m-dronningen-og-h-k-h-kronprinsessen-modtager-h-k-h-hertuginden-af-cambridge",
+     "published": "2022-02-04"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-og-h-k-h-kronprinsessen-modtog-h-k-h-hertuginden-af-cambridge",
+     "published": "2022-02-23"
+    }
+   ]
+  },
+  {
+   "id": "2022-022",
+   "date": "2022-02-23",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Britta Schall Holberg dies",
+   "description": "Former Venstre interior and agriculture minister Britta Schall Holberg dies aged 80.",
+   "people": [
+    "Britta Schall Holberg"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-023",
+   "date": "2022-02-24",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Russia launches full-scale invasion of Ukraine",
+   "description": "Russia invades Ukraine from several directions. The Danish government condemns the attack, raises readiness and joins EU sanctions; the war dominates Danish news for the rest of the year.",
+   "people": [
+    "Vladimir Putin",
+    "Volodymyr Zelenskyy",
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_February_24",
+     "published": "2022-02-24"
+    }
+   ]
+  },
+  {
+   "id": "2022-024",
+   "date": "2022-02-27",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Denmark sends weapons to Ukraine; volunteers allowed",
+   "description": "Mette Frederiksen announces 2,700 shoulder-fired anti-tank weapons for Ukraine and says Danes may volunteer to fight for Ukraine's international legion.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Copenhagen",
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/indland/danmark-sender-vaaben-til-ukraine-vi-ser-en-enestaaende-heroisk-indsats-fra",
+     "published": "2022-02-27"
+    },
+    {
+     "url": "https://jyllands-posten.dk/indland/ECE13777063/mette-frederiksen-ikke-ulovligt-at-kaempe-paa-ukraines-side/",
+     "published": "2022-02-27"
+    },
+    {
+     "url": "https://www.reuters.com/world/europe/ukraine-receives-harpoon-missiles-howitzers-says-defence-minister-2022-05-28/",
+     "published": "2022-05-28"
+    }
+   ]
+  },
+  {
+   "id": "2022-025",
+   "date": "2022-03",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Denmark takes in Ukrainian refugees",
+   "description": "Tens of thousands of Ukrainians fleeing the war arrive in Denmark; a special law gives them residence and access to work and school outside ordinary asylum rules.",
+   "people": [],
+   "places": [
+    "Denmark",
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-026",
+   "date": "2022-03-04",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal family lays flowers at Ukrainian embassy",
+   "description": "Members of the royal family lay flowers at the Ukrainian embassy in Copenhagen in sympathy with Ukraine; the Queen later donates to war victims via the Red Cross.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/blomster-ved-den-ukrainske-ambassade",
+     "published": "2022-03-04"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-donation-til-ofre-for-krigen-i-ukraine-1",
+     "published": "2022-03-12"
+    }
+   ]
+  },
+  {
+   "id": "2022-027",
+   "date": "2022-03-05",
+   "end_date": null,
+   "type": "culture",
+   "title": "Reddi wins Dansk Melodi Grand Prix",
+   "description": "The band Reddi wins the Danish Eurovision selection with \"The Show\"; the song is knocked out in the semi-final in Turin in May.",
+   "people": [
+    "Reddi"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-028",
+   "date": "2022-03-06",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "National compromise on security policy; referendum called",
+   "description": "Five parties agree to lift defence spending to 2% of GDP by 2033, phase out Russian gas and hold a referendum on 1 June on the EU defence opt-out.",
+   "people": [
+    "Mette Frederiksen",
+    "Jakob Ellemann-Jensen",
+    "Sofie Carsten Nielsen",
+    "Pia Olsen Dyhr",
+    "Søren Pape Poulsen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-029",
+   "date": "2022-03-12",
+   "end_date": null,
+   "type": "other",
+   "title": "National collection \"Sammen om Ukraine\" raises record sum",
+   "description": "A nationwide fundraiser for Ukrainian war victims broadcast on TV raises about DKK 165 million.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/2022-03-12-overvaeldende-opbakning-saa-meget-samlede-danskerne-ind-til-ukraine",
+     "published": "2022-03-12"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-030",
+   "date": "2022-03-13",
+   "end_date": null,
+   "type": "sport",
+   "title": "Nanna Koerstz Madsen first Dane to win on the LPGA Tour",
+   "description": "Golfer Nanna Koerstz Madsen wins the Honda LPGA Thailand, the first Danish win on the LPGA/PGA tours.",
+   "people": [
+    "Nanna Koerstz Madsen"
+   ],
+   "places": [
+    "Thailand"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/sporten/golf/dansk-golfspiller-i-historisk-triumf-efter-kaempe-drama",
+     "published": "2022-03-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-031",
+   "date": "2022-03-14",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Lars Løkke's Moderaterne qualify for elections",
+   "description": "The Moderates, founded by former PM Lars Løkke Rasmussen, collect enough signatures to stand in the next general election.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-032",
+   "date": "2022-03-20",
+   "end_date": null,
+   "type": "sport",
+   "title": "Viktor Axelsen wins All England",
+   "description": "Badminton world number one Viktor Axelsen wins the All England title.",
+   "people": [
+    "Viktor Axelsen"
+   ],
+   "places": [
+    "Birmingham"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-033",
+   "date": "2022-03-22",
+   "end_date": null,
+   "type": "economy",
+   "title": "Maersk withdraws completely from Russia",
+   "description": "Danish shipping group Maersk announces a full exit from Russia, as Danish firms including Carlsberg wind down Russian operations.",
+   "people": [],
+   "places": [
+    "Russia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://trans.info/en/russia-maersk-281292",
+     "published": "2022-03-22"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_March_22",
+     "published": "2022-03-22"
+    }
+   ]
+  },
+  {
+   "id": "2022-034",
+   "date": "2022-03-28",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Princess Isabella to start at Herlufsholm",
+   "description": "The Crown Prince couple announce that Princess Isabella will start at Herlufsholm boarding school after the summer.",
+   "people": [
+    "Princess Isabella",
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Herlufsholm",
+    "Næstved"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-h-k-h-prinsesse-isabella-begynder-paa-herlufsholm",
+     "published": "2022-03-28"
+    }
+   ]
+  },
+  {
+   "id": "2022-035",
+   "date": "2022-03-29",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Zelenskyy addresses the Folketing",
+   "description": "President Volodymyr Zelenskyy speaks to the Folketing by video link, describing the war and thanking Danes for their support.",
+   "people": [
+    "Volodymyr Zelenskyy"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.ft.dk/da/aktuelt/nyheder/2022/03/ukrainsk-praesident-taler-til-folketinget",
+     "published": "2022-03-29"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-036",
+   "date": "2022-04-03",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Bucha atrocities revealed",
+   "description": "Images of killed civilians in Bucha after Russia's withdrawal from the Kyiv area shock Danish audiences and fuel calls for war-crimes investigations and tougher sanctions.",
+   "people": [],
+   "places": [
+    "Bucha",
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/video/al9nMFlsTnVJbGFoc1BkWk5mYTB0WXRyczBUQmhlN2g",
+     "published": "2022-04-03"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-037",
+   "date": "2022-04-03",
+   "end_date": "2022-04-07",
+   "type": "royal_duty",
+   "title": "Princess Marie's patronage trip to Cambodia",
+   "description": "Princess Marie visits Cambodia for five days as patron of development work, focusing on mine clearance, health and women's rights.",
+   "people": [
+    "Princess Marie"
+   ],
+   "places": [
+    "Cambodia"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-h-k-h-prinsesse-maries-protektionsrejse-til-cambodja",
+     "published": "2022-03-31"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/besoeg-i-cambodja---dag-1",
+     "published": "2022-04-03"
+    }
+   ]
+  },
+  {
+   "id": "2022-038",
+   "date": "2022-04-05",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Denmark expels Russian diplomats",
+   "description": "Denmark expels Russian embassy staff accused of intelligence activity, alongside several other European countries reacting to Bucha.",
+   "people": [
+    "Jeppe Kofod"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.politico.eu/article/italy-denmark-expel-russian-diplomats-over-security-concerns/",
+     "published": "2022-04-05"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_April_5",
+     "published": "2022-04-05"
+    }
+   ]
+  },
+  {
+   "id": "2022-039",
+   "date": "2022-04-16",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen's 82nd birthday celebrated in Aarhus",
+   "description": "The royal family appears on the garden steps of Marselisborg Palace for the Queen's 82nd birthday, the first public birthday celebration since the pandemic.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Aarhus",
+    "Marselisborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/den-kongelige-familie-viser-sig-paa-verandaen-i-anledning-af-h-m-dronningens-82-aars-foedselsdag",
+     "published": "2022-04-16"
+    }
+   ]
+  },
+  {
+   "id": "2022-040",
+   "date": "2022-04-21",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Mette Frederiksen visits Kyiv",
+   "description": "The prime minister travels to Kyiv with Spain's Pedro Sánchez to meet President Zelenskyy and pledges more Danish support.",
+   "people": [
+    "Mette Frederiksen",
+    "Pedro Sánchez",
+    "Volodymyr Zelenskyy"
+   ],
+   "places": [
+    "Kyiv"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-041",
+   "date": "2022-04-22",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "New super-hospital at Gødstrup inaugurated",
+   "description": "Regionshospitalet Gødstrup in West Jutland, one of the new super-hospitals, is formally inaugurated with royal participation.",
+   "people": [],
+   "places": [
+    "Gødstrup",
+    "Herning"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/indvielse-af-regionshospitalet-goedstrup-og-psykiatrien-goedstrup",
+     "published": "2022-04-22"
+    }
+   ]
+  },
+  {
+   "id": "2022-042",
+   "date": "2022-04-25",
+   "end_date": "2022-04-27",
+   "type": "royal_duty",
+   "title": "Crown Princess Mary visits Bangladesh",
+   "description": "Crown Princess Mary visits Bangladesh, including Rohingya refugee camps in Cox's Bazar, focusing on women's and girls' health and rights.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Bangladesh"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-h-k-h-kronprinsessens-besoeg-i-bangladesh",
+     "published": "2022-04-24"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/bangladesh-dag-1",
+     "published": "2022-04-25"
+    }
+   ]
+  },
+  {
+   "id": "2022-043",
+   "date": "2022-04-27",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Programme for September jubilee celebrations announced",
+   "description": "The court announces the postponed reign jubilee festivities for September: gala performance, church service, carriage ride and gala dinner.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-markeringer-i-jubilaeumsaaret",
+     "published": "2022-04-27"
+    }
+   ]
+  },
+  {
+   "id": "2022-044",
+   "date": "2022-04-30",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Princess Isabella confirmed",
+   "description": "Princess Isabella, aged 15, is confirmed in Fredensborg Palace Chapel with the royal family present.",
+   "people": [
+    "Princess Isabella",
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Margrethe II"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/blomsterdekorationer-ved-h-k-h-prinsesse-isabellas-konfirmation",
+     "published": "2022-04-30"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/h-k-h-prinsesse-isabellas-konfirmation",
+     "published": "2022-03-07"
+    }
+   ]
+  },
+  {
+   "id": "2022-045",
+   "date": "2022-05-02",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Justice minister Nick Hækkerup quits; Tesfaye takes over",
+   "description": "Nick Hækkerup leaves politics for a job at Danish Brewers; Mattias Tesfaye becomes justice minister and Kaare Dybvad Bek immigration minister.",
+   "people": [
+    "Nick Hækkerup",
+    "Mattias Tesfaye"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/politik/nick-haekkerup-stopper-som-justistminister",
+     "published": "2022-05-02"
+    }
+   ]
+  },
+  {
+   "id": "2022-046",
+   "date": "2022-05-03",
+   "end_date": "2022-05-04",
+   "type": "politics_international",
+   "title": "Indian PM Modi visits; India-Nordic summit",
+   "description": "Narendra Modi makes an official visit, dines with the royal family and attends the second India-Nordic summit in Copenhagen on green partnership and Ukraine.",
+   "people": [
+    "Narendra Modi",
+    "Mette Frederiksen",
+    "Margrethe II",
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/officielt-besoeg-fra-indien",
+     "published": "2022-04-27"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/gaesteliste-ved-officiel-middag-i-anledning-af-h-e-indiens-premierminister-narendra-modis-officielle-besoeg-i-danmark",
+     "published": "2022-05-03"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-047",
+   "date": "2022-05-04",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Zelenskyy addresses Danes on Liberation Day",
+   "description": "On the 77th anniversary of Denmark's liberation Zelenskyy speaks to the Danish people by video and asks them to light candles in windows for Ukraine too.",
+   "people": [
+    "Volodymyr Zelenskyy"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/samfund/2022-05-04-zelenskyj-tak-til-danmark-aere-til-ukraine",
+     "published": "2022-05-04"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-048",
+   "date": "2022-05-05",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Herlufsholm bullying documentary; royal statement",
+   "description": "A TV 2 documentary exposes violence and abusive hierarchies at Herlufsholm, where Prince Christian is a pupil; the Crown Prince couple say they are deeply affected.",
+   "people": [
+    "Prince Christian",
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Herlufsholm",
+    "Næstved"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.instagram.com/p/CdLnPyMK4LR/",
+     "published": "2022-05-05"
+    }
+   ]
+  },
+  {
+   "id": "2022-049",
+   "date": "2022-05-13",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Nobel physicist Ben Mottelson dies",
+   "description": "Ben Roy Mottelson, Danish-American nuclear physicist and 1975 Nobel laureate at the Niels Bohr Institute, dies aged 95.",
+   "people": [
+    "Ben Mottelson"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-050",
+   "date": "2022-05-16",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "TV personality Sidney Lee dies",
+   "description": "TV and radio personality Sidney Lee dies suddenly aged 42.",
+   "people": [
+    "Sidney Lee"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/seneste/tv-personligheden-sidney-lee-er-doed",
+     "published": "2022-05-16"
+    }
+   ]
+  },
+  {
+   "id": "2022-051",
+   "date": "2022-05-17",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Fredensborg Palace turns 300",
+   "description": "The 300th anniversary of Fredensborg Palace is marked with the Queen present; festivities continue through the year.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/fredensborg-slots-300-aars-jubilaeum",
+     "published": "2022-05-17"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-og-h-k-h-prinsesse-benedikte-overvaerede-slotsdysten-i-anledning-af-fredensborg-slots-300-aars-jubilaeum",
+     "published": "2022-10-11"
+    }
+   ]
+  },
+  {
+   "id": "2022-052",
+   "date": "2022-05-18",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "North Sea summit in Esbjerg",
+   "description": "Denmark hosts Germany, the Netherlands, Belgium and the European Commission; the Esbjerg Declaration targets a tenfold rise in North Sea offshore wind by 2050.",
+   "people": [
+    "Mette Frederiksen",
+    "Olaf Scholz",
+    "Mark Rutte",
+    "Alexander De Croo",
+    "Ursula von der Leyen"
+   ],
+   "places": [
+    "Esbjerg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-053",
+   "date": "2022-05-21",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Tivoli celebrates the reign jubilee",
+   "description": "Tivoli marks the Queen's 50 years on the throne with a ballet gala and festivities attended by the royal family.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Tivoli",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/tivoli-markerer-h-m-dronningens-50-aars-regeringsjubilaeum",
+     "published": "2022-05-21"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/den-kongelige-familie-overvaerede-balletgalla-i-tivoli",
+     "published": "2022-05-21"
+    }
+   ]
+  },
+  {
+   "id": "2022-054",
+   "date": "2022-05-22",
+   "end_date": null,
+   "type": "sport",
+   "title": "FC Copenhagen win the Superliga",
+   "description": "F.C. Copenhagen secure their 14th Danish championship.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-055",
+   "date": "2022-05-23",
+   "end_date": null,
+   "type": "health",
+   "title": "First monkeypox case in Denmark",
+   "description": "Health authorities confirm the first Danish case of monkeypox and offer Bavarian Nordic vaccines to close contacts.",
+   "people": [
+    "Magnus Heunicke"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/world/europe/denmark-registers-first-case-monkeypox-infection-health-ministry-2022-05-23/",
+     "published": "2022-05-23"
+    },
+    {
+     "url": "https://www.reuters.com/world/europe/denmark-provide-vaccines-close-contacts-monkeypox-cases-2022-05-24/",
+     "published": "2022-05-24"
+    }
+   ]
+  },
+  {
+   "id": "2022-056",
+   "date": "2022-05-28",
+   "end_date": null,
+   "type": "other",
+   "title": "Odense light rail opens",
+   "description": "Odense Letbane opens for passengers after a long and troubled construction period.",
+   "people": [],
+   "places": [
+    "Odense"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/indland/ECE14080390/odense-letbane-aabnede-for-passagerer-efter-14-aars-problematisk-tilloeb/",
+     "published": "2022-05-28"
+    }
+   ]
+  },
+  {
+   "id": "2022-057",
+   "date": "2022-05-30",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Foundation stone laid for Mary Elizabeths Hospital",
+   "description": "Crown Princess Mary lays the foundation stone of the new hospital for children, young people and pregnant women at Rigshospitalet.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-k-h-kronprinsessen-lagde-grundstenen-til-mary-elizabeths-hospital---riget-for-boern-unge-og-gravide",
+     "published": "2022-05-30"
+    }
+   ]
+  },
+  {
+   "id": "2022-058",
+   "date": "2022-05-31",
+   "end_date": null,
+   "type": "economy",
+   "title": "Gazprom halts gas supplies to Ørsted",
+   "description": "Russia's Gazprom says it will stop gas deliveries to Denmark's Ørsted from 1 June after the company refused to pay in roubles.",
+   "people": [],
+   "places": [
+    "Denmark",
+    "Russia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/seneste/rusland-stopper-med-levere-gas-til-oersted",
+     "published": "2022-05-31"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-059",
+   "date": "2022-06-01",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Danes vote to scrap EU defence opt-out",
+   "description": "In a referendum 66.9% vote to abolish the 30-year-old opt-out from EU defence cooperation, a clear shift driven by the war in Ukraine.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/politik/exitpoll-stort-flertal-har-stemt-afskaffe-forsvarsforbeholdet",
+     "published": "2022-06-01"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2022/6/1/exit-polls-danish-voters-want-back-joining-eus-defence-policy",
+     "published": "2022-06-01"
+    }
+   ]
+  },
+  {
+   "id": "2022-060",
+   "date": "2022-06-01",
+   "end_date": "2022-06-04",
+   "type": "royal_duty",
+   "title": "Queen's summer cruise with Dannebrog",
+   "description": "The Queen visits Helsingør, Anholt and Aarhus on the royal yacht, and surprises the men's national football team.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Helsingør",
+    "Anholt",
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-h-m-dronningens-sommertogter-2022",
+     "published": "2022-05-31"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/sommertogt-i-helsingoer-kommune",
+     "published": "2022-06-01"
+    },
+    {
+     "url": "https://www.instagram.com/p/CeQu9h5gXB7/",
+     "published": "2022-06-01"
+    }
+   ]
+  },
+  {
+   "id": "2022-061",
+   "date": "2022-06-06",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal Run in five cities",
+   "description": "Around 90,000 runners take part in Royal Run on Whit Monday in Aalborg, Aarhus, Kolding, Næstved and Copenhagen with the Crown Prince family.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Aalborg",
+    "Aarhus",
+    "Kolding",
+    "Næstved",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/royal-run-2022-i-aalborg",
+     "published": "2022-06-06"
+    },
+    {
+     "url": "https://www.instagram.com/p/Cebs7GFgguV/",
+     "published": "2022-06-05"
+    }
+   ]
+  },
+  {
+   "id": "2022-062",
+   "date": "2022-06-14",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Hans Island dispute with Canada settled",
+   "description": "Denmark/Greenland and Canada agree to split Hans Island between Greenland and Nunavut, ending the decades-long \"Whisky War\".",
+   "people": [
+    "Jeppe Kofod",
+    "Múte B. Egede",
+    "Mélanie Joly"
+   ],
+   "places": [
+    "Hans Island",
+    "Greenland",
+    "Ottawa"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.bbc.com/news/world-europe-61801682",
+     "published": "2022-06-14"
+    },
+    {
+     "url": "https://www.reuters.com/world/americas/canada-denmark-divide-small-arctic-island-ending-ownership-dispute-2022-06-14/",
+     "published": "2022-06-14"
+    }
+   ]
+  },
+  {
+   "id": "2022-063",
+   "date": "2022-06-17",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Russian warship violates Danish waters off Bornholm",
+   "description": "A Russian corvette twice enters Danish territorial waters north of Bornholm while politicians gather for Folkemødet; the foreign minister calls it an unacceptable provocation.",
+   "people": [
+    "Jeppe Kofod"
+   ],
+   "places": [
+    "Bornholm"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/world/2022/jun/17/unacceptable-russian-warship-accused-of-violating-danish-waters",
+     "published": "2022-06-17"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-064",
+   "date": "2022-06-18",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Uffe Ellemann-Jensen dies",
+   "description": "Former foreign minister and Venstre leader Uffe Ellemann-Jensen, a central figure in Danish foreign policy at the end of the Cold War, dies aged 80.",
+   "people": [
+    "Uffe Ellemann-Jensen",
+    "Jakob Ellemann-Jensen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-065",
+   "date": "2022-06-20",
+   "end_date": "2022-06-21",
+   "type": "royal_duty",
+   "title": "Crown Prince couple lead business delegation to the Netherlands",
+   "description": "The Crown Prince couple lead a Danish business promotion in the Netherlands on green energy, health tech and climate adaptation.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "The Hague",
+    "Rotterdam",
+    "Leiden"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-kronprinsparrets-besoeg-i-nederlandene",
+     "published": "2022-06-16"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kronprinsparrets-besoeg-i-nederlandene---dag-1",
+     "published": "2022-06-20"
+    }
+   ]
+  },
+  {
+   "id": "2022-066",
+   "date": "2022-06-22",
+   "end_date": null,
+   "type": "health",
+   "title": "Fourth COVID vaccine dose for over-50s announced",
+   "description": "The prime minister announces an autumn vaccination programme offering a fourth dose to everyone over 50.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/world/europe/denmark-offer-fourth-covid-vaccine-dose-people-over-50-years-2022-06-22/",
+     "published": "2022-06-22"
+    }
+   ]
+  },
+  {
+   "id": "2022-067",
+   "date": "2022-06-23",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Inger Støjberg launches Danmarksdemokraterne",
+   "description": "Former immigration minister Inger Støjberg founds the Denmark Democrats, which collects over 50,000 voter declarations in about a day.",
+   "people": [
+    "Inger Støjberg"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/politik/2022-06-24-inger-stoejberg-har-faaet-mere-end-50000-vaelgererklaeringer",
+     "published": "2022-06-24"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-068",
+   "date": "2022-06-24",
+   "end_date": "2022-06-29",
+   "type": "politics_domestic",
+   "title": "Skaarup, Espersen and Thulesen Dahl leave Danish People's Party",
+   "description": "Peter Skaarup, Søren Espersen and former leader Kristian Thulesen Dahl quit DF within days, deepening the party's crisis.",
+   "people": [
+    "Peter Skaarup",
+    "Søren Espersen",
+    "Kristian Thulesen Dahl"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/politik/ECE14187423/peter-skaarup-forlader-dansk-folkeparti/",
+     "published": "2022-06-24"
+    },
+    {
+     "url": "https://www.avisen.dk/thulesen-dahl-faerdig-i-df_696837.aspx",
+     "published": "2022-06-29"
+    }
+   ]
+  },
+  {
+   "id": "2022-069",
+   "date": "2022-06-25",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Shooting in Oslo during Pride; Queen sends condolences",
+   "description": "A gunman kills two people at gay bars in Oslo on Pride night; Queen Margrethe sends condolences to King Harald.",
+   "people": [
+    "Margrethe II",
+    "Harald V"
+   ],
+   "places": [
+    "Oslo"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronningen-sender-kondolence-til-h-m-kongen-af-norge",
+     "published": "2022-06-25"
+    }
+   ]
+  },
+  {
+   "id": "2022-070",
+   "date": "2022-06-25",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "FLUGT refugee museum and Prince Henrik sculpture exhibition open",
+   "description": "The Queen inaugurates FLUGT, the refugee museum in Oksbøl, and opens an exhibition of Prince Henrik's sculptures.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Oksbøl"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/indvielse-af-flugt---danmarks-internationale-flugtmuseum",
+     "published": "2022-06-25"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/åbning-af-udstillingen-af-prins-henriks-skulpturer-eventyrlig-dialog",
+     "published": "2022-06-25"
+    }
+   ]
+  },
+  {
+   "id": "2022-071",
+   "date": "2022-06-25",
+   "end_date": "2022-07-02",
+   "type": "culture",
+   "title": "Roskilde Festival returns",
+   "description": "Roskilde Festival is held for the first time since 2019, its 50th anniversary, after two pandemic cancellations.",
+   "people": [],
+   "places": [
+    "Roskilde"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-072",
+   "date": "2022-06-26",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Christian taken out of Herlufsholm",
+   "description": "After weeks of public debate and a sharply critical preliminary ruling by the education authority, the Crown Prince couple decide Prince Christian leaves Herlufsholm and Princess Isabella will not start there.",
+   "people": [
+    "Prince Christian",
+    "Princess Isabella",
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Herlufsholm",
+    "Næstved"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/udmelding-fra-kronprinsparret-den-17-juni-2022",
+     "published": "2022-06-17"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/udmelding-fra-kronprinsparret-den-26-juni-2022",
+     "published": "2022-06-26"
+    }
+   ]
+  },
+  {
+   "id": "2022-073",
+   "date": "2022-06-26",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Greenlandic flag designer Thue Christiansen dies",
+   "description": "Teacher, artist and politician Thue Christiansen, who designed the Greenlandic flag, dies aged 82.",
+   "people": [
+    "Thue Christiansen"
+   ],
+   "places": [
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-074",
+   "date": "2022-06-30",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Mink Commission criticises the prime minister",
+   "description": "The commission on the 2020 mink cull finds that Mette Frederiksen grossly misled the public and criticises officials, but finds no knowing breach of the law by her.",
+   "people": [
+    "Mette Frederiksen",
+    "Mogens Jensen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20220630/danish-pm-grossly-misled-during-2020-mink-announcement/",
+     "published": "2022-06-30"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-075",
+   "date": "2022-07-01",
+   "end_date": "2022-07-03",
+   "type": "sport",
+   "title": "Tour de France Grand Départ in Denmark",
+   "description": "The Tour starts with a time trial in Copenhagen followed by stages Roskilde-Nyborg and Vejle-Sønderborg, drawing huge crowds; the Crown Prince presents the first yellow jersey.",
+   "people": [
+    "Crown Prince Frederik",
+    "Magnus Cort"
+   ],
+   "places": [
+    "Copenhagen",
+    "Roskilde",
+    "Nyborg",
+    "Vejle",
+    "Sønderborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/tour-de-france-kom-forbi-amalienborg",
+     "published": "2022-07-01"
+    },
+    {
+     "url": "https://www.instagram.com/p/CfetyVVDC1d/?igshid=YmMyMTA2M2Y=",
+     "published": "2022-07-01"
+    }
+   ]
+  },
+  {
+   "id": "2022-076",
+   "date": "2022-07-03",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Shooting at Field's shopping centre",
+   "description": "A 22-year-old gunman kills three people and wounds several others at Field's in Copenhagen. Police find no sign of terrorism.",
+   "people": [],
+   "places": [
+    "Copenhagen",
+    "Amager"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.bbc.com/news/world-europe-62030919",
+     "published": "2022-07-03"
+    },
+    {
+     "url": "https://www.theguardian.com/world/2022/jul/03/several-wounded-in-shooting-at-copenhagen-shopping-centre-say-police",
+     "published": "2022-07-03"
+    }
+   ]
+  },
+  {
+   "id": "2022-077",
+   "date": "2022-07-03",
+   "end_date": "2022-07-05",
+   "type": "royal_duty",
+   "title": "Royal statement and memorial service after Field's shooting",
+   "description": "The Queen and Crown Prince couple express grief over the Field's shooting; the royal family attends a memorial service on 5 July.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/udtalelse-fra-h-m-dronningen-og-kronprinsparret",
+     "published": "2022-07-03"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/mindehoejtidelighed-for-ofrene-ved-skyderiet-i-field-s",
+     "published": "2022-07-05"
+    }
+   ]
+  },
+  {
+   "id": "2022-078",
+   "date": "2022-07-05",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Folketing reprimands PM over the mink case",
+   "description": "A majority including her own party gives Mette Frederiksen a formal reprimand (næse) after the Mink Commission report; impeachment is rejected.",
+   "people": [
+    "Mette Frederiksen",
+    "Mogens Jensen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/politik/2022-07-05-mette-frederiksen-faar-officielt-naese",
+     "published": "2022-07-05"
+    },
+    {
+     "url": "https://www.reuters.com/world/europe/danish-pm-avoids-impeachment-over-illegal-mink-cull-2022-07-05/",
+     "published": "2022-07-05"
+    }
+   ]
+  },
+  {
+   "id": "2022-079",
+   "date": "2022-07-08",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Shinzo Abe assassinated",
+   "description": "Former Japanese prime minister Shinzo Abe is shot dead during a campaign speech; the Queen sends condolences to Emperor Naruhito.",
+   "people": [
+    "Shinzo Abe",
+    "Margrethe II"
+   ],
+   "places": [
+    "Nara",
+    "Japan"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronningen-sender-kondolence-til-h-m-kejser-naruhito-af-japan",
+     "published": "2022-07-09"
+    }
+   ]
+  },
+  {
+   "id": "2022-080",
+   "date": "2022-07-15",
+   "end_date": null,
+   "type": "culture",
+   "title": "Exhibition of the Queen's art opens in France",
+   "description": "Princess Marie opens \"Margrethe II de Danemark, artiste-Reine\", an exhibition of the Queen's artistic work in France; the Queen visits it in August.",
+   "people": [
+    "Princess Marie",
+    "Margrethe II"
+   ],
+   "places": [
+    "France"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/taler/h-k-h-prinsesse-maries-tale-ved-aabning-af-udstillingen-”margrethe-ii-de-danemark-artiste-reine”-den-15-juli-2022",
+     "published": "2022-07-15"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-deltog-i-vernissage-af-udstillingen-margrethe-ii-de-danemark-artiste-reine",
+     "published": "2022-08-17"
+    }
+   ]
+  },
+  {
+   "id": "2022-081",
+   "date": "2022-07-18",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Singer Povl Dissing dies",
+   "description": "Folk and blues singer Povl Dissing, known for \"Michelangelo\" and \"Den gamle mand og havet\", dies aged 84.",
+   "people": [
+    "Povl Dissing"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-082",
+   "date": "2022-07-20",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Hottest July day on record",
+   "description": "Abed on Lolland reaches 35.9 C, the highest July temperature ever measured in Denmark, during a European heatwave.",
+   "people": [],
+   "places": [
+    "Lolland",
+    "Abed"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/indland/det-er-ikke-nogen-lille-vejrrekord-det-her-det-er-vejrhistorie-varmeste-julidag",
+     "published": "2022-07-20"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_July_20",
+     "published": "2022-07-20"
+    }
+   ]
+  },
+  {
+   "id": "2022-083",
+   "date": "2022-07-24",
+   "end_date": null,
+   "type": "sport",
+   "title": "Jonas Vingegaard wins the Tour de France",
+   "description": "Jonas Vingegaard wins the Tour de France and the polka-dot jersey, the first Danish win since Bjarne Riis in 1996.",
+   "people": [
+    "Jonas Vingegaard",
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Paris",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-k-h-kronprinsen-overvaerede-afslutningen-af-aarets-tour-de-france-i-paris",
+     "published": "2022-07-24"
+    }
+   ]
+  },
+  {
+   "id": "2022-084",
+   "date": "2022-08-07",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Christian and Princess Isabella change schools",
+   "description": "The court announces Prince Christian will start at Ordrup Gymnasium and Princess Isabella at Ingrid Jespersens Gymnasieskole after leaving the Herlufsholm track.",
+   "people": [
+    "Prince Christian",
+    "Princess Isabella"
+   ],
+   "places": [
+    "Gentofte",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-skolestart",
+     "published": "2022-08-07"
+    }
+   ]
+  },
+  {
+   "id": "2022-085",
+   "date": "2022-08-08",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Nordic defence ministers deepen cooperation",
+   "description": "Denmark, Norway and Sweden agree closer military cooperation including shared use of infrastructure and airspace, citing Russian pressure in the Baltic region.",
+   "people": [
+    "Morten Bødskov"
+   ],
+   "places": [
+    "Scandinavia",
+    "Baltic Sea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://avisendanmark.dk/artikel/nordiske-forsvarsministre-vi-bliver-st%C3%A6rkere-sammen",
+     "published": "2022-08-08"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-086",
+   "date": "2022-08-09",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Monkeypox reaches Greenland",
+   "description": "Two civilian employees at Thule Air Base test positive for monkeypox, the first cases in Greenland.",
+   "people": [],
+   "places": [
+    "Thule Air Base",
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/indland/ECE14294742/abekopper-er-naaet-til-groenland/",
+     "published": "2022-08-09"
+    }
+   ]
+  },
+  {
+   "id": "2022-087",
+   "date": "2022-08-15",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Søren Pape Poulsen declares himself PM candidate",
+   "description": "Conservative leader Søren Pape Poulsen announces he will run as candidate for prime minister, challenging Venstre for leadership of the blue bloc.",
+   "people": [
+    "Søren Pape Poulsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-088",
+   "date": "2022-08-23",
+   "end_date": "2022-08-25",
+   "type": "realm_greenland",
+   "title": "Crown Princess Mary visits Nuuk",
+   "description": "Crown Princess Mary spends three days in Nuuk focusing on children's welfare, grief support and nature, including a grief conference and a children's crisis centre.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Nuuk",
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-h-k-h-kronprinsessens-besoeg-i-groenland-1",
+     "published": "2022-08-12"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-k-h-kronprinsessens-besoeg-i-groenland-–-dag-1",
+     "published": "2022-08-23"
+    }
+   ]
+  },
+  {
+   "id": "2022-089",
+   "date": "2022-08-28",
+   "end_date": null,
+   "type": "sport",
+   "title": "Viktor Axelsen becomes world champion again",
+   "description": "Viktor Axelsen wins the men's singles at the badminton World Championships in Tokyo.",
+   "people": [
+    "Viktor Axelsen"
+   ],
+   "places": [
+    "Tokyo"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://sport.tv2.dk/badminton/2022-08-28-axelsen-er-verdensmester",
+     "published": "2022-08-28"
+    }
+   ]
+  },
+  {
+   "id": "2022-090",
+   "date": "2022-08-29",
+   "end_date": "2022-08-31",
+   "type": "royal_duty",
+   "title": "Armed forces present jubilee gift; summer cruise to Slagelse and Lolland",
+   "description": "The Danish Defence presents its official gift for the reign jubilee, and the Queen continues her summer cruise to Slagelse, Skælskør and Lolland waters.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Slagelse",
+    "Skælskør",
+    "Lolland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-modtog-forsvarets-officielle-gave-i-anledning-af-50-aars-regeringsjubilaeet",
+     "published": "2022-08-29"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-h-m-dronningens-sensommertogt-2022",
+     "published": "2022-08-25"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-besoegte-toender-kommune",
+     "published": "2022-08-06"
+    }
+   ]
+  },
+  {
+   "id": "2022-091",
+   "date": "2022-08-30",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Mikhail Gorbachev dies",
+   "description": "The last Soviet leader Mikhail Gorbachev, who ended the Cold War, dies aged 91.",
+   "people": [
+    "Mikhail Gorbachev"
+   ],
+   "places": [
+    "Moscow"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_August_30",
+     "published": "2022-08-30"
+    }
+   ]
+  },
+  {
+   "id": "2022-092",
+   "date": "2022-09",
+   "end_date": null,
+   "type": "economy",
+   "title": "Energy prices and inflation squeeze households",
+   "description": "Gas and electricity prices soar after Russia cuts supplies and consumer inflation reaches levels not seen since the early 1980s; aid packages and energy savings dominate the autumn debate.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    },
+    {
+     "url": "https://www.altinget.dk/artikel/mette-frederiksen-hyldede-haarder-jelved-og-dam-i-aabningstalen-valget-venter-hun-med",
+     "published": "2022-10-04"
+    }
+   ]
+  },
+  {
+   "id": "2022-093",
+   "date": "2022-09-04",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Thorkild Simonsen dies",
+   "description": "Former Social Democratic interior minister and long-serving Aarhus mayor Thorkild Simonsen dies aged 96.",
+   "people": [
+    "Thorkild Simonsen"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-094",
+   "date": "2022-09-05",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Flag day for Denmark's deployed personnel",
+   "description": "Parade on Christiansborg Palace Square honours soldiers and personnel who have served abroad, with royal participation.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/markering-af-flagdag-for-danmarks-udsendte-1",
+     "published": "2022-09-05"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/video-parade-paa-christiansborg-slotsplads-i-anledning-af-flagdag-for-danmarks-udsendte",
+     "published": "2022-09-05"
+    }
+   ]
+  },
+  {
+   "id": "2022-095",
+   "date": "2022-09-07",
+   "end_date": "2022-09-12",
+   "type": "war_security",
+   "title": "Ukraine's Kharkiv counteroffensive",
+   "description": "Ukrainian forces break through in Kharkiv oblast and retake large areas within days, a turning point covered widely in Denmark.",
+   "people": [],
+   "places": [
+    "Kharkiv",
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_September_9",
+     "published": "2022-09-09"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_September_11",
+     "published": "2022-09-11"
+    }
+   ]
+  },
+  {
+   "id": "2022-096",
+   "date": "2022-09-08",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Queen Elizabeth II dies",
+   "description": "Queen Elizabeth II dies at Balmoral aged 96. Queen Margrethe, her third cousin and fellow long-reigning monarch, sends condolences; flags fly at half mast at Amalienborg.",
+   "people": [
+    "Elizabeth II",
+    "Charles III",
+    "Margrethe II"
+   ],
+   "places": [
+    "Balmoral",
+    "London",
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronningen-sender-kondolence-3",
+     "published": "2022-09-08"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/flagning-paa-halv-stang-paa-amalienborg",
+     "published": "2022-09-09"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_September_8",
+     "published": "2022-09-08"
+    }
+   ]
+  },
+  {
+   "id": "2022-097",
+   "date": "2022-09-09",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Jubilee celebrations scaled back after Elizabeth's death",
+   "description": "The Queen cancels the carriage procession and balcony appearance and postpones the City Hall reception, while keeping the gala, church service and banquet in adjusted form.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-tilpasset-markering-af-h-m-dronningens-50-aars-regeringsjubilaeum",
+     "published": "2022-09-09"
+    }
+   ]
+  },
+  {
+   "id": "2022-098",
+   "date": "2022-09-10",
+   "end_date": "2022-09-11",
+   "type": "royal_duty",
+   "title": "Reign jubilee celebrated with gala, service and banquet",
+   "description": "With Nordic heads of state present, the jubilee is marked by a gala at the Royal Theatre, a service in Copenhagen Cathedral, lunch on Dannebrog and a gala banquet at Christiansborg where the Queen and Crown Prince speak.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik",
+    "Harald V",
+    "Carl XVI Gustaf"
+   ],
+   "places": [
+    "Copenhagen",
+    "Christiansborg",
+    "Vor Frue Kirke"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/gallaforestilling-i-det-kongelige-teater-i-anledning-af-h-m-dronningens-50-aars-regeringsjubilaeum",
+     "published": "2022-09-10"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/gudstjeneste-i-vor-frue-kirke-i-anledning-af-h-m-dronningens-50-aars-regeringsjubilaeum",
+     "published": "2022-09-11"
+    },
+    {
+     "url": "https://www.kongehuset.dk/taler/h-m-dronningens-tale-ved-gallataffel-paa-christiansborg-slot-den-11-september-2022-i-anledning-af-50-aars-regeringsjubilaeet",
+     "published": "2022-09-11"
+    }
+   ]
+  },
+  {
+   "id": "2022-099",
+   "date": "2022-09-11",
+   "end_date": "2022-09-14",
+   "type": "politics_international",
+   "title": "Right-wing bloc wins Swedish election",
+   "description": "The right-wing bloc including the Sweden Democrats wins the Swedish election; Magdalena Andersson resigns and Ulf Kristersson later forms a government.",
+   "people": [
+    "Magdalena Andersson",
+    "Ulf Kristersson"
+   ],
+   "places": [
+    "Sweden"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/udland/blaa-blok-vinder-valget-i-sverige-nu-er-det-matematisk-umuligt-de-roede",
+     "published": "2022-09-14"
+    }
+   ]
+  },
+  {
+   "id": "2022-100",
+   "date": "2022-09-19",
+   "end_date": "2022-09-19",
+   "type": "royal_duty",
+   "title": "Queen and Crown Prince attend Elizabeth II's state funeral",
+   "description": "Queen Margrethe and Crown Prince Frederik attend the lying-in-state, a Buckingham Palace reception and the state funeral in Westminster Abbey.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik",
+    "Charles III"
+   ],
+   "places": [
+    "London"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-og-h-k-h-kronprinsen-besoegte-westminster-hall",
+     "published": "2022-09-18"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/dronning-elizabeth-ii-s-statsbegravelse",
+     "published": "2022-09-19"
+    }
+   ]
+  },
+  {
+   "id": "2022-101",
+   "date": "2022-09-20",
+   "end_date": "2022-09-22",
+   "type": "royal_duty",
+   "title": "Crown Prince couple at UN General Assembly; Security Council bid launched",
+   "description": "The Crown Prince couple attend the UN General Assembly week in New York and launch Denmark's candidacy for a Security Council seat in 2025-2026.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "New York"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsparret-deltager-i-aabningen-af-fn’s-generalforsamling-i-new-york-1",
+     "published": "2022-08-19"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kronprinsparrets-besoeg-i-new-york---dag-1",
+     "published": "2022-09-20"
+    }
+   ]
+  },
+  {
+   "id": "2022-102",
+   "date": "2022-09-21",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Russia announces partial mobilisation",
+   "description": "Putin orders a partial mobilisation of reservists and threatens nuclear escalation, prompting Russians to flee abroad.",
+   "people": [
+    "Vladimir Putin"
+   ],
+   "places": [
+    "Russia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_September_21",
+     "published": "2022-09-21"
+    }
+   ]
+  },
+  {
+   "id": "2022-103",
+   "date": "2022-09-21",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen tests positive for COVID-19 again",
+   "description": "The court announces the Queen tested positive after returning from the funeral in London and cancels engagements.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-h-m-dronningen-er-testet-positiv-for-covid-19-20",
+     "published": "2022-09-21"
+    },
+    {
+     "url": "https://www.theguardian.com/uk-news/2022/sep/21/denmark-queen-margrethe-tests-positive-covid-queen-elizabeth-funeral",
+     "published": "2022-09-21"
+    }
+   ]
+  },
+  {
+   "id": "2022-104",
+   "date": "2022-09-23",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Jubilee dinner for government and Folketing",
+   "description": "The Queen hosts an evening party at Christiansborg for the government, Folketing and Danish MEPs to mark her jubilee, with Les Lanciers danced in the Great Hall.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/aftenselskab-paa-christiansborg-slot-for-regeringen-folketinget-og-europa-parlamentets-danske-medlemmer",
+     "published": "2022-09-23"
+    }
+   ]
+  },
+  {
+   "id": "2022-105",
+   "date": "2022-09-26",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Nord Stream pipelines sabotaged off Bornholm",
+   "description": "Explosions rupture Nord Stream 1 and 2 in the Baltic near Bornholm; the PM calls it deliberate sabotage, the navy patrols and police open an investigation.",
+   "people": [
+    "Mette Frederiksen",
+    "Morten Bødskov"
+   ],
+   "places": [
+    "Bornholm",
+    "Baltic Sea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/politik/mette-frederiksen-myndigheder-vurderer-laekager-var-bevidst-sabotage",
+     "published": "2022-09-27"
+    },
+    {
+     "url": "https://www.euronews.com/my-europe/2022/09/27/denmark-and-sweden-issue-navigation-warnings-over-nord-stream-gas-leaks",
+     "published": "2022-09-27"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-106",
+   "date": "2022-09-27",
+   "end_date": null,
+   "type": "economy",
+   "title": "Baltic Pipe gas pipeline inaugurated",
+   "description": "Leaders of Poland, Norway and Denmark open the Baltic Pipe carrying Norwegian gas via Denmark to Poland, the same day the Nord Stream leaks are found.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark",
+    "Poland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.euronews.com/2022/09/27/baltic-pipe-norway-poland-gas-pipeline-opens-in-key-move-to-cut-dependency-on-russia",
+     "published": "2022-09-27"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_September_27",
+     "published": "2022-09-27"
+    }
+   ]
+  },
+  {
+   "id": "2022-107",
+   "date": "2022-09-28",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen strips Prince Joachim's children of royal titles",
+   "description": "The Queen decides that from 1 January 2023 Joachim's four children will be counts and countess of Monpezat, not princes and princess, to let them shape their own lives.",
+   "people": [
+    "Margrethe II",
+    "Prince Joachim",
+    "Count Nikolai",
+    "Count Felix",
+    "Count Henrik",
+    "Countess Athena"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-ændringer-i-titler-og-tiltaleformer-i-den-kongelige-familie",
+     "published": "2022-09-28"
+    },
+    {
+     "url": "https://www.dr.dk/nyheder/indland/prins-joachims-boern-faar-frataget-deres-titler-ualmindeligt-haardt-og-unoedvendigt",
+     "published": "2022-09-28"
+    }
+   ]
+  },
+  {
+   "id": "2022-108",
+   "date": "2022-09-29",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Joachim says his children have been hurt",
+   "description": "Prince Joachim tells the press his children are being treated unfairly and that the family was given only days of notice, opening a rare public conflict in the royal family.",
+   "people": [
+    "Prince Joachim",
+    "Princess Marie"
+   ],
+   "places": [
+    "Paris",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kristeligt-dagblad.dk/danmark/prins-joachim-om-titler-mine-boern-bliver-gjort-fortraed",
+     "published": "2022-09-29"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-109",
+   "date": "2022-09-29",
+   "end_date": null,
+   "type": "war_security",
+   "title": "PM condemns Russian annexation referendums",
+   "description": "Mette Frederiksen calls the staged referendums in four occupied Ukrainian regions illegitimate; Russia proclaims annexation on 30 September.",
+   "people": [
+    "Mette Frederiksen",
+    "Vladimir Putin"
+   ],
+   "places": [
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.berlingske.dk/politik/mette-frederiksen-fordoemmer-folkeafstemninger-i-ukraine",
+     "published": "2022-09-29"
+    }
+   ]
+  },
+  {
+   "id": "2022-110",
+   "date": "2022-10-03",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen says she underestimated hurt over titles",
+   "description": "In a personal statement the Queen says the decision is needed to future-proof the monarchy but that she underestimated how affected her younger son's family feels, and is sorry.",
+   "people": [
+    "Margrethe II",
+    "Prince Joachim"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/udmelding-fra-h-m-dronningen",
+     "published": "2022-10-03"
+    }
+   ]
+  },
+  {
+   "id": "2022-111",
+   "date": "2022-10-03",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Defence foresight warns of a darker future",
+   "description": "A government foresight analysis to 2035 warns of a new iron curtain, a rapidly shifting balance of power and a growing Russian threat.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/indland/ny-dyster-fremtidsanalyse-det-minder-om-opspillet-til-1-verdenskrig",
+     "published": "2022-10-03"
+    }
+   ]
+  },
+  {
+   "id": "2022-112",
+   "date": "2022-10-04",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Opening of the Folketing amid energy crisis",
+   "description": "At the opening of parliament, attended by the Queen, the PM speaks of the energy crisis, war and rising prices and pays tribute to retiring veterans; an election is widely expected.",
+   "people": [
+    "Mette Frederiksen",
+    "Margrethe II",
+    "Marianne Jelved",
+    "Bertel Haarder",
+    "Henrik Dam Kristensen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/artikel/mette-frederiksen-hyldede-haarder-jelved-og-dam-i-aabningstalen-valget-venter-hun-med",
+     "published": "2022-10-04"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/folketingets-aabning-4",
+     "published": "2022-10-04"
+    }
+   ]
+  },
+  {
+   "id": "2022-113",
+   "date": "2022-10-05",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "General election called for 1 November",
+   "description": "Under pressure from the Social Liberals over the mink case, Mette Frederiksen calls an early election and proposes a broad government across the centre.",
+   "people": [
+    "Mette Frederiksen",
+    "Sofie Carsten Nielsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/world/2022/oct/05/denmark-prime-minister-mette-frederiksen-general-election",
+     "published": "2022-10-05"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_October_5",
+     "published": "2022-10-05"
+    }
+   ]
+  },
+  {
+   "id": "2022-114",
+   "date": "2022-10-05",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "Morten Meldal wins Nobel Prize in Chemistry",
+   "description": "University of Copenhagen chemist Morten Meldal shares the Nobel Prize in Chemistry for click chemistry with Carolyn Bertozzi and Barry Sharpless.",
+   "people": [
+    "Morten Meldal"
+   ],
+   "places": [
+    "Copenhagen",
+    "Stockholm"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.nobelprize.org/prizes/chemistry/2022/press-release/",
+     "published": "2022-10-05"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-115",
+   "date": "2022-10-07",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Armed man attacks Iranian embassy grounds in Copenhagen",
+   "description": "An armed intruder damages cars at the Iranian embassy in Copenhagen; Tehran criticises Danish police amid tension over the Iran protests.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.tasnimnews.com/en/news/2022/10/07/2784638/iran-censures-danish-police-s-belated-response-t",
+     "published": "2022-10-07"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_October_7",
+     "published": "2022-10-07"
+    }
+   ]
+  },
+  {
+   "id": "2022-116",
+   "date": "2022-10-08",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Crimean bridge blast and Russian missile strikes",
+   "description": "An explosion damages the Kerch bridge to Crimea; Russia responds with waves of missile strikes on Ukrainian cities and energy infrastructure.",
+   "people": [],
+   "places": [
+    "Crimea",
+    "Kyiv"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_October_8",
+     "published": "2022-10-08"
+    }
+   ]
+  },
+  {
+   "id": "2022-117",
+   "date": "2022-10-20",
+   "end_date": "2022-10-25",
+   "type": "politics_international",
+   "title": "Liz Truss resigns; Rishi Sunak takes over",
+   "description": "After market turmoil Liz Truss resigns after 45 days; Rishi Sunak becomes prime minister on 24-25 October.",
+   "people": [
+    "Liz Truss",
+    "Rishi Sunak"
+   ],
+   "places": [
+    "London"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/udland/live-pressemoede-i-downing-street",
+     "published": "2022-10-20"
+    },
+    {
+     "url": "https://nyheder.tv2.dk/live/2022-10-24-rishi-sunak-er-ny-premierminister-i-storbritannien-jeg-vil-arbejde-dag-ud-og-dag-ind",
+     "published": "2022-10-24"
+    }
+   ]
+  },
+  {
+   "id": "2022-118",
+   "date": "2022-10-28",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Record late-October warmth",
+   "description": "Temperatures reach 19.5 C, the warmest ever measured so late in the year in Denmark.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://vejr.tv2.dk/2022-10-28-rekordvarme-for-aarstiden-det-har-ikke-foer-vaeret-saa-varmt-saa-sent-paa-aaret",
+     "published": "2022-10-28"
+    }
+   ]
+  },
+  {
+   "id": "2022-119",
+   "date": "2022-10-31",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "Faroese vote in Folketing election",
+   "description": "The Faroes vote a day early, as 1 November is a day of remembrance for those lost at sea, electing Anna Falkenberg (Union Party) and Sjúrður Skaale (Social Democrats), one seat per bloc.",
+   "people": [
+    "Anna Falkenberg",
+    "Sjúrður Skaale"
+   ],
+   "places": [
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/politik/2022-10-31-valget-paa-faeroeerne-er-afgjort-et-mandat-til-hver-blok",
+     "published": "2022-10-31"
+    },
+    {
+     "url": "https://nyheder.tv2.dk/politik/2022-10-08-faeringerne-vil-stemme-31-oktober",
+     "published": "2022-10-08"
+    }
+   ]
+  },
+  {
+   "id": "2022-120",
+   "date": "2022-10-31",
+   "end_date": "2022-11-03",
+   "type": "royal_duty",
+   "title": "Crown Prince couple lead green business delegation to Vietnam",
+   "description": "The Crown Prince couple visit Hanoi with 36 Danish companies to mark 50 years of diplomatic relations, focusing on wind energy and energy efficiency.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Hanoi",
+    "Ho Chi Minh City"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-kronprinsparrets-besoeg-i-vietnam",
+     "published": "2022-10-31"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kronprinsparrets-besoeg-i-vietnam---dag-1",
+     "published": "2022-11-01"
+    }
+   ]
+  },
+  {
+   "id": "2022-121",
+   "date": "2022-11-01",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "General election: red bloc narrowly keeps majority",
+   "description": "Social Democrats win 50 seats, their best since 2001; red bloc gets 90 seats incl. North Atlantic seats. Moderaterne (16) and Danmarksdemokraterne (14) surge, Venstre slumps and DF collapses to 5.",
+   "people": [
+    "Mette Frederiksen",
+    "Lars Løkke Rasmussen",
+    "Inger Støjberg",
+    "Jakob Ellemann-Jensen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.ft.dk/da/aktuelt/nyheder/2022/11/valgresultat-2022",
+     "published": "2022-11-02"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_November_1",
+     "published": "2022-11-01"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-122",
+   "date": "2022-11-01",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Greenland's two MPs tip the balance",
+   "description": "Aaja Chemnitz Larsen (IA) and Aki-Matilda Høegh-Dam (Siumut) are re-elected; their support for the red bloc gives it the 90-seat majority.",
+   "people": [
+    "Aaja Chemnitz Larsen",
+    "Aki-Matilda Høegh-Dam"
+   ],
+   "places": [
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://knr.gl/da/nyheder/alle-stemmer-er-talt-op-%E2%80%93-og-gr%C3%B8nland-kan-ende-med-spille-en-afg%C3%B8rende-rolle%C2%A0",
+     "published": "2022-11-02"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-123",
+   "date": "2022-11-02",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen's round: Frederiksen appointed to lead negotiations",
+   "description": "After the party leaders' audiences at Amalienborg, the Queen accepts the government's resignation and asks Mette Frederiksen to lead talks on a broad government.",
+   "people": [
+    "Margrethe II",
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-forhandlingsleder-udpeget",
+     "published": "2022-11-02"
+    },
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-hendes-majestaet-dronningen-modtog-statsministeren",
+     "published": "2022-11-02"
+    }
+   ]
+  },
+  {
+   "id": "2022-124",
+   "date": "2022-11-02",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Sofie Carsten Nielsen resigns as Social Liberal leader",
+   "description": "After the Social Liberals lose more than half their seats, leader Sofie Carsten Nielsen steps down.",
+   "people": [
+    "Sofie Carsten Nielsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.berlingske.dk/politik/sofie-carsten-nielsen-gaar-af-som-leder-for-de-radikale",
+     "published": "2022-11-02"
+    }
+   ]
+  },
+  {
+   "id": "2022-125",
+   "date": "2022-11-06",
+   "end_date": null,
+   "type": "sport",
+   "title": "Holger Rune wins Paris Masters",
+   "description": "19-year-old Holger Rune beats Novak Djokovic in the Paris Masters final after defeating five top-10 players, entering the world top 10.",
+   "people": [
+    "Holger Rune",
+    "Novak Djokovic"
+   ],
+   "places": [
+    "Paris"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://edition.cnn.com/2022/11/06/tennis/holger-rune-paris-masters-tennis-spt-intl/index.html",
+     "published": "2022-11-06"
+    },
+    {
+     "url": "https://www.dr.dk/sporten/tennis/udlandet-maaber-over-holger-runes-triumf-han-kunne-have-set-finalen-fra-sin-sofa",
+     "published": "2022-11-07"
+    }
+   ]
+  },
+  {
+   "id": "2022-126",
+   "date": "2022-11-11",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Ukraine retakes Kherson",
+   "description": "Russian forces withdraw from Kherson city and Ukrainian troops enter to celebrations.",
+   "people": [],
+   "places": [
+    "Kherson",
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_November_11",
+     "published": "2022-11-11"
+    }
+   ]
+  },
+  {
+   "id": "2022-127",
+   "date": "2022-11-12",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Postponed jubilee celebration at Copenhagen City Hall",
+   "description": "The Queen rides in the golden-wedding carriage from Amalienborg to City Hall, appears on the balcony and speaks at a lunch, completing the postponed jubilee programme.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/ny-dato-til-fejring-paa-koebenhavns-raadhus",
+     "published": "2022-10-18"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronningen-koerer-i-guldbryllupskareten-fra-amalienborg-til-koebenhavns-raadhus",
+     "published": "2022-11-11"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/den-kongelige-familie-ankommer-til-officiel-frokost-paa-koebenhavns-raadhus",
+     "published": "2022-11-12"
+    }
+   ]
+  },
+  {
+   "id": "2022-128",
+   "date": "2022-11-15",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "400 years of Jewish history in Denmark",
+   "description": "The Queen marks 400 years since Christian IV invited Jews to settle in Denmark, visiting the Danish Jewish Museum and the Copenhagen synagogue.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/markering-af-400-aaret-for-danmarks-joediske-historie",
+     "published": "2022-11-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-129",
+   "date": "2022-11-15",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Missile lands in Poland near Ukrainian border",
+   "description": "A missile kills two people in Przewodów, Poland, briefly raising fears of NATO involvement before it is judged a stray Ukrainian air-defence missile.",
+   "people": [],
+   "places": [
+    "Przewodów",
+    "Poland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_November_15",
+     "published": "2022-11-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-130",
+   "date": "2022-11-16",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Søren Gade elected Speaker of the Folketing",
+   "description": "Venstre's Søren Gade is elected Speaker, succeeding Henrik Dam Kristensen.",
+   "people": [
+    "Søren Gade",
+    "Henrik Dam Kristensen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.berlingske.dk/politik/folketinget-vaelger-venstres-soeren-gade-som-formand",
+     "published": "2022-11-16"
+    }
+   ]
+  },
+  {
+   "id": "2022-131",
+   "date": "2022-11-20",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark takes silver at women's handball Euro",
+   "description": "Denmark's women reach the European Championship final in Ljubljana but lose to Norway and take silver.",
+   "people": [],
+   "places": [
+    "Ljubljana"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.instagram.com/p/ClMa1phAc2E/?hl=da",
+     "published": "2022-11-20"
+    }
+   ]
+  },
+  {
+   "id": "2022-132",
+   "date": "2022-11-21",
+   "end_date": null,
+   "type": "sport",
+   "title": "DBU drops OneLove armband at Qatar World Cup",
+   "description": "Facing FIFA sanctions, Denmark and six other teams abandon plans to wear the OneLove armband, sharpening Danish criticism of FIFA and the Qatar tournament.",
+   "people": [],
+   "places": [
+    "Qatar"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/sport/fodbold/ECE14610189/danmark-dropper-one-loveanfoererbind-ved-vm/",
+     "published": "2022-11-21"
+    }
+   ]
+  },
+  {
+   "id": "2022-133",
+   "date": "2022-11-22",
+   "end_date": "2022-11-30",
+   "type": "sport",
+   "title": "Denmark eliminated in World Cup group stage",
+   "description": "Highly rated Denmark draw 0-0 with Tunisia, lose 1-2 to France and 0-1 to Australia and go out in the group stage.",
+   "people": [
+    "Kasper Hjulmand",
+    "Christian Eriksen"
+   ],
+   "places": [
+    "Qatar"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    },
+    {
+     "url": "https://www.instagram.com/p/ClQ2OteDCHT/?hl=da",
+     "published": "2022-11-22"
+    }
+   ]
+  },
+  {
+   "id": "2022-134",
+   "date": "2022-11-23",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Singer Hugo Helmig dies aged 24",
+   "description": "Pop singer Hugo Helmig, known for \"Please Don't Lie\", dies suddenly aged 24.",
+   "people": [
+    "Hugo Helmig"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+     "published": "2022-12-13"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+     "published": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-135",
+   "date": "2022-12-04",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen attends service at the Danish Church in London",
+   "description": "Queen Margrethe attends a festive service at the Danish Church in London.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "London"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-deltog-i-festgudstjeneste-i-den-danske-kirke-i-london",
+     "published": "2022-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2022-136",
+   "date": "2022-12-09",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Qatargate corruption scandal in the European Parliament",
+   "description": "Belgian police arrest European Parliament vice-president Eva Kaili in an investigation into bribes linked to Qatar.",
+   "people": [
+    "Eva Kaili"
+   ],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_December_9",
+     "published": "2022-12-09"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_December_10",
+     "published": "2022-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2022-137",
+   "date": "2022-12-13",
+   "end_date": "2022-12-15",
+   "type": "politics_domestic",
+   "title": "SVM government across the centre agreed",
+   "description": "After six weeks of talks Mette Frederiksen tells the Queen she can form a government of Social Democrats, Venstre and Moderaterne; the new cabinet is presented on 15 December.",
+   "people": [
+    "Mette Frederiksen",
+    "Jakob Ellemann-Jensen",
+    "Lars Løkke Rasmussen",
+    "Margrethe II"
+   ],
+   "places": [
+    "Amalienborg",
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/pressemeddelelse-regeringsdannelse-1",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-138",
+   "date": "2022-12-13",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Amalienborg Prize 2022 presented",
+   "description": "The Queen's Amalienborg Prize for contributions to Danish society is presented at Amalienborg.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/uddeling-af-amalienborgprisen-2022",
+     "published": "2022-12-08"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/overraekkelse-af-amalienborgprisen-2022",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-139",
+   "date": "2022-12-18",
+   "end_date": null,
+   "type": "sport",
+   "title": "Argentina wins the World Cup",
+   "description": "Argentina beat France on penalties after a 3-3 final in Qatar; Lionel Messi wins his first World Cup.",
+   "people": [
+    "Lionel Messi",
+    "Kylian Mbappé"
+   ],
+   "places": [
+    "Qatar"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_December_18",
+     "published": "2022-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2022-140",
+   "date": "2022-12-19",
+   "end_date": null,
+   "type": "economy",
+   "title": "EU agrees gas price cap",
+   "description": "EU energy ministers agree a cap on wholesale gas prices after months of record energy bills.",
+   "people": [],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_December_19",
+     "published": "2022-12-19"
+    }
+   ]
+  }
+ ],
+ "late_events": [
+  {
+   "id": "2022-L01",
+   "date": "2022-12-21",
+   "end_date": "2022-12-30",
+   "type": "royal_family",
+   "title": "Queen takes Christmas residence at Marselisborg",
+   "description": "The Queen moves to Marselisborg Palace in Aarhus for Christmas (21-30 December), as announced in November.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/den-kongelige-families-jul-2022",
+     "published": "2022-11-23"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/vagtskifte-paa-marselisborg-7",
+     "published": "2022-12-21"
+    }
+   ]
+  },
+  {
+   "id": "2022-L02",
+   "date": "2022-12-21",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Zelenskyy visits Washington",
+   "description": "President Zelenskyy makes his first trip abroad since the invasion, meeting President Biden and addressing the US Congress.",
+   "people": [
+    "Volodymyr Zelenskyy",
+    "Joe Biden"
+   ],
+   "places": [
+    "Washington"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_December_21",
+     "published": "2022-12-21"
+    }
+   ]
+  },
+  {
+   "id": "2022-L03",
+   "date": "2022-12-23",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Shooting at Kurdish cultural centre in Paris",
+   "description": "A gunman kills three people at a Kurdish cultural centre in Paris, followed by riots.",
+   "people": [],
+   "places": [
+    "Paris"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_December_23",
+     "published": "2022-12-23"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_December_24",
+     "published": "2022-12-24"
+    }
+   ]
+  },
+  {
+   "id": "2022-L04",
+   "date": "2022-12-28",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "New gala portraits for the reign jubilee",
+   "description": "The court publishes new official gala portraits of the Queen marking her 50 years on the throne.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/nye-gallaportraetter-i-anledning-af-h-m-dronningens-50-aars-regeringsjubilaeum",
+     "published": "2022-12-28"
+    }
+   ]
+  },
+  {
+   "id": "2022-L05",
+   "date": "2022-12-29",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Pelé dies",
+   "description": "Brazilian football legend Pelé dies aged 82.",
+   "people": [
+    "Pelé"
+   ],
+   "places": [
+    "Brazil"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2022_December_29",
+     "published": "2022-12-29"
+    }
+   ]
+  }
+ ],
+ "lookahead": [
+  {
+   "date": "2023-01-01",
+   "title": "Prince Joachim's children lose their prince/princess titles",
+   "why_relevant": "Title change announced 28 Sept 2022 takes effect; continuing family tension",
+   "source_url": "https://www.kongehuset.dk/presse/pressemeddelelse-ændringer-i-titler-og-tiltaleformer-i-den-kongelige-familie",
+   "source_published": "2022-09-28"
+  },
+  {
+   "date": "2023-01-01",
+   "title": "New Year banquet; New Year courts 3-4 January with gold coach to Christiansborg",
+   "why_relevant": "Annual royal New Year ceremonies, programme published in September",
+   "source_url": "https://www.kongehuset.dk/nyheder/nytaarstaffel-og--kure-2023",
+   "source_published": "2022-09-13"
+  },
+  {
+   "date": "2023-01-01",
+   "title": "50 years of Danish membership of the EC/EU",
+   "why_relevant": "Simple arithmetic: Denmark joined the EC on 1 January 1973; recently scrapped defence opt-out adds topicality",
+   "source_url": "https://da.wikipedia.org/w/index.php?oldid=11355143",
+   "source_published": "2022-12-15"
+  },
+  {
+   "date": "2023-01-14",
+   "title": "Queen Margrethe's 51st year on the throne begins",
+   "why_relevant": "Simple arithmetic from the 50-year jubilee on 14 January 2022",
+   "source_url": "https://www.kongehuset.dk/presse/pressemeddelelse-hendes-majestaet-dronningens-50-aars-regeringsjubilaeum-1",
+   "source_published": "2022-01-10"
+  },
+  {
+   "date": "2023-05-29",
+   "title": "Royal Run 2023 (Whit Monday) in newly announced host cities",
+   "why_relevant": "Host cities announced Nov 2022; Whit Monday 2023 follows from Easter on 9 April (arithmetic)",
+   "source_url": "https://www.instagram.com/p/Cku4q1EgDcp/",
+   "source_published": "2022-11-09"
+  },
+  {
+   "date": "2023-05-26",
+   "title": "Crown Prince Frederik turns 55",
+   "why_relevant": "Simple arithmetic: born 26 May 1968",
+   "source_url": "https://www.instagram.com/p/CeAo6TejH2Z/",
+   "source_published": "2022-05-26"
+  },
+  {
+   "date": "2023-08-29",
+   "title": "80th anniversary of 29 August 1943 and, in October, the rescue of the Danish Jews",
+   "why_relevant": "Simple arithmetic; 400 years of Jewish history in Denmark was marked in Nov 2022",
+   "source_url": "https://www.kongehuset.dk/foto-video/markering-af-400-aaret-for-danmarks-joediske-historie",
+   "source_published": "2022-11-15"
+  },
+  {
+   "date": "2023-10-15",
+   "title": "Prince Christian turns 18 and comes of age",
+   "why_relevant": "Simple arithmetic: he turned 17 on 15 Oct 2022; coming of age of the second in line",
+   "source_url": "https://www.kongehuset.dk/foto-video/h-k-h-prins-christian-17-aar",
+   "source_published": "2022-10-15"
+  },
+  {
+   "date": "2024-06",
+   "title": "UN vote on Denmark's Security Council candidacy for 2025-2026",
+   "why_relevant": "Candidacy launched by the Crown Prince couple at UNGA in Sept 2022; campaign runs through 2023",
+   "source_url": "https://www.kongehuset.dk/nyheder/kronprinsparret-deltager-i-aabningen-af-fn’s-generalforsamling-i-new-york-1",
+   "source_published": "2022-08-19"
+  },
+  {
+   "date": "2023",
+   "title": "First year of the SVM government across the centre",
+   "why_relevant": "New S-V-M government formed 15 Dec 2022 with an untested centre coalition",
+   "source_url": "https://www.kongehuset.dk/presse/pressemeddelelse-regeringsdannelse-1",
+   "source_published": "2022-12-13"
+  }
+ ],
+ "government": {
+  "prime_minister": "Mette Frederiksen",
+  "parties": [
+   "Socialdemokratiet",
+   "Venstre",
+   "Moderaterne"
+  ],
+  "election_date": "2022-11-01",
+  "changes_at_pm_office_or_court": [
+   "2022-02-04: reshuffle after Benny Engelbrecht resigns (Bramsen transport, Bødskov defence, Bruus tax)",
+   "2022-05-02: Mattias Tesfaye replaces Nick Hækkerup as justice minister",
+   "2022-07-05: PM given formal reprimand by the Folketing over the mink case",
+   "2022-10-05: early general election called for 1 November",
+   "2022-11-02: government resigns after election; Frederiksen appointed to lead negotiations (caretaker)",
+   "2022-12-13: Frederiksen tasked by the Queen to form an S-V-M government; presented 15 December (Frederiksen II)",
+   "2022-09-28: Queen changes titles of Prince Joachim's children from 1 Jan 2023"
+  ],
+  "source_urls": [
+   "https://www.kongehuset.dk/presse/pressemeddelelse-forhandlingsleder-udpeget",
+   "https://www.kongehuset.dk/presse/pressemeddelelse-regeringsdannelse-1",
+   "https://en.wikipedia.org/w/index.php?oldid=1127187990",
+   "https://www.dr.dk/nyheder/politik/nick-haekkerup-stopper-som-justistminister"
+  ]
+ },
+ "tone": {
+  "crisis_level": 3,
+  "dominant_kinds": [
+   "war",
+   "security_threat",
+   "economic_strain",
+   "national_celebration",
+   "political_division"
+  ],
+  "valence": -1,
+  "rationale": "Russia's invasion of Ukraine, Nord Stream sabotage off Bornholm, soaring energy prices and inflation, and the Field's shooting set a grave tone; the Queen's 50-year jubilee, Tour de France start and Vingegaard's win were bright spots. A royal title rift and a hard-fought election ended in a new centre government."
+ },
+ "open_questions": [
+  "Abolition of Store Bededag in the new government platform (mid-December) could not be sourced from a reachable page dated before the cutoff.",
+  "Faroese Løgting election (8 December) and Greenland events (coalition changes, IUD-campaign revelations) not confirmed from reachable sources.",
+  "Exact inflation peak and energy-aid packages not sourced from dst.dk/stm.dk (sites not reachable for listing).",
+  "Date of the special law for Ukrainian refugees (March) not confirmed; event dated by month only.",
+  "Lars Findsen / intelligence leak case details beyond Claus Hjort Frederiksen charge not covered."
+ ]
+}

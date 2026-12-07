@@ -25,6 +25,17 @@ Rules for these files:
 - `null` means "not established". A gap is never filled with a guess.
 - No stakes, bankroll or account details, and no long copied text.
 
+### `history/market_history.json`, `history/summary.md`
+
+Fragments of the word lists and prices bookmakers offered for the 2015–2022 speeches, recovered from press releases and news articles (227 rows, 183 with a price). No year has a full list; `year_notes` says how much of each list was recovered. Whether a word was said is deliberately not recorded here; outcomes come only from the settlement matcher.
+
+| Field | Meaning |
+|---|---|
+| `odds[].speech_year`, `bookmaker`, `market`, `selection`, `odds` | As printed by the source; `odds` is null where the source gave no price |
+| `odds[].observed_date`, `source_url`, `source_published`, `published_before_speech` | When and where the price was seen |
+| `year_notes[]` | Per year and bookmaker: reported list size, rows recovered, completeness |
+| `open_questions[]` | What could not be reached, and where the full lists probably are |
+
 ## `data/raw/production-process/` (Phase 1)
 
 How the speech is drafted, edited and approved.
@@ -203,3 +214,36 @@ One row per speech, field and value: how much of the speech carries each label.
 
 For `field` = `headline_theme`, `share_paragraphs` is the share of annotators (0.5 or 1.0) who named the theme, and `share_tokens` is empty. A paragraph can carry up to two themes and three topics, so those shares can add to more than 1.
 
+### `word_tags/A.json`, `word_tags/B.json`, `word_tags.csv`
+
+Two independent taggings of the 594 distinct 2026 selections by meaning: `type` (ritual, value, event, name, personal, forward, function, other), up to two codebook `themes` and `topics`, `entity` kind for names, and an English gloss. The CSV puts the two passes side by side. The taggers saw no speech text and no odds.
+
+Agreement between the passes: type 0.91 (kappa 0.89); topics mean overlap 0.91; themes 0.87. Most type differences are between `function` and `event` or `value`.
+
+
+### `word_tags/past.json`
+
+One tagging, in the same format, of the 297 selections that were on bookmaker lists in 2016–2025 but are not on the 2026 lists. Used only when a model is tested on an earlier year's real list.
+
+### `event_tags/<year>.json`
+
+One object per event in that year's dossier (`data/raw/dossiers/<year>/dossier.json`), in dossier order:
+
+| Field | Meaning |
+|---|---|
+| `id` | The event's id in the dossier |
+| `topics` | One or two codebook topics the event is about |
+| `themes_evoked` | Up to two codebook themes a speaker would naturally connect with the event |
+| `danish_terms` | Three to six Danish words the news used for the event at the time |
+
+The tagger saw the dossier and the codebook only, no speech text.
+
+## `data/forecasts/`
+
+| Folder | Content |
+|---|---|
+| `dry-run/predictions.csv` | Rehearsal of the locked run on development years 2014–2019: one row per selection and year with each model's probability, the price it was offered at (stand-in or real), whether it was said, and whether the betting rule would have bet |
+| `locked/predictions.csv` | The same for the locked years 2020–2025, written once by `scripts/run_locked.py --locked` |
+| `<year>/` | The forecast for a speech not yet given, written by `scripts/forecast.py`: `word_probabilities.csv`, `count_markets.csv`, `combinations.csv` |
+
+Columns of `predictions.csv`: `vocabulary` (`stand-in` = the 2026 selections at realistic synthetic prices; `real` = selections with a published pre-speech price that year), `year`, `selection`, `said`, `never_said`, `odds`, `bet`, and `p_<model>`.

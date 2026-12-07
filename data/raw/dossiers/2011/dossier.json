@@ -1,0 +1,3595 @@
+{
+ "year": 2011,
+ "cutoff": "2011-12-20",
+ "collected_at": "2026-12-07",
+ "wikipedia_asof": {
+  "da_revision_id": 5611367,
+  "da_revision_timestamp": "2011-12-20T00:23:48Z",
+  "en_page": "2011 in Denmark",
+  "en_revision_id": 465208085,
+  "en_revision_timestamp": "2011-12-11T00:53:36Z"
+ },
+ "events": [
+  {
+   "id": "2011-001",
+   "date": "2011-01-01",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Singer Flemming \"Bamse\" Jørgensen dies",
+   "description": "Popular singer, composer and actor Bamse dies aged 63 on New Year's Day, prompting widespread national tributes.",
+   "people": [
+    "Flemming \"Bamse\" Jørgensen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-002",
+   "date": "2011-01-01",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "PM's New Year address proposes ending early retirement scheme",
+   "description": "Prime Minister Lars Løkke Rasmussen uses his New Year speech to propose phasing out the efterløn early-retirement scheme, opening a months-long political fight.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "http://borsen.dk/nyheder/politik/artikel/1/198467/fakta_statsministerens_nytaarstale_2011.html",
+     "published": "2011-01-01"
+    },
+    {
+     "url": "http://www.dr.dk/Nyheder/Politik/2011/01/12/135542.htm",
+     "published": "2011-01-12"
+    }
+   ]
+  },
+  {
+   "id": "2011-003",
+   "date": "2011-01-01",
+   "end_date": "2011-01-05",
+   "type": "royal_duty",
+   "title": "New Year levée, banquet and gold coach ride",
+   "description": "The Queen and Prince Consort host the New Year banquet at Amalienborg and later ride in the gold coach to Christiansborg for the New Year courts.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Amalienborg",
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/gaesteliste-til-nytaarskur-og-taffel-2011",
+     "published": "2011-01-01"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/aendring-i-ruten-ved-karetkoersel-den-5-januar",
+     "published": "2011-01-04"
+    }
+   ]
+  },
+  {
+   "id": "2011-004",
+   "date": "2011-01-02",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Author Ernst Bruun Olsen dies",
+   "description": "Playwright and author Ernst Bruun Olsen, known for Teenagerlove, dies aged 87.",
+   "people": [
+    "Ernst Bruun Olsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-005",
+   "date": "2011-01-02",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Empty regional train derails near Østerport",
+   "description": "An empty regional train derails north of Østerport station in Copenhagen; no passengers aboard.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-006",
+   "date": "2011-01-04",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Details emerge of terror plot against Jyllands-Posten",
+   "description": "Following late-December arrests, more is revealed about an alleged plan to attack Jyllands-Posten's Copenhagen newsroom.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-007",
+   "date": "2011-01-05",
+   "end_date": null,
+   "type": "culture",
+   "title": "Cavling Prize for reporting on wounded soldiers",
+   "description": "Three Jyllands-Posten journalists receive the Cavling Prize for a series on physically and mentally injured Danish soldiers.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-008",
+   "date": "2011-01-08",
+   "end_date": "2011-01-14",
+   "type": "royal_family",
+   "title": "Crown Princess Mary gives birth to twins",
+   "description": "Crown Princess Mary gives birth to a prince and a princess at Rigshospitalet; the family leaves hospital on 14 January.",
+   "people": [
+    "Crown Princess Mary",
+    "Crown Prince Frederik",
+    "Prince Vincent",
+    "Princess Josephine"
+   ],
+   "places": [
+    "Rigshospitalet",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/det-blev-en-prins-og-en-prinsesse",
+     "published": "2011-01-08"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/dkh-kronprinsen-og-kronprinsessen-forlader-rigshospitalet",
+     "published": "2011-01-13"
+    }
+   ]
+  },
+  {
+   "id": "2011-009",
+   "date": "2011-01-10",
+   "end_date": "2011-03-08",
+   "type": "politics_domestic",
+   "title": "Stateless persons scandal hits integration minister",
+   "description": "Revelations that young stateless people born in Denmark were unlawfully refused citizenship for years put Integration Minister Birthe Rønn Hornbech under mounting pressure.",
+   "people": [
+    "Birthe Rønn Hornbech"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "http://www.information.dk/256001",
+     "published": "2011-01-10"
+    },
+    {
+     "url": "http://politiken.dk/politik/ECE1192285/eksperter-er-i-oproer-over-grotesk-opfoersel-fra-roenn/",
+     "published": "2011-02-10"
+    },
+    {
+     "url": "http://www.dr.dk/Nyheder/Politik/2011/02/24/171351.htm",
+     "published": "2011-02-24"
+    }
+   ]
+  },
+  {
+   "id": "2011-010",
+   "date": "2011-01-13",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Lene Espersen resigns as Conservative leader",
+   "description": "Foreign Minister Lene Espersen steps down as Conservative party leader after months of criticism and poor polls.",
+   "people": [
+    "Lene Espersen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "http://politiken.dk/politik/ECE1166861/lene-espersen-jeg-traeder-tilbage/",
+     "published": "2011-01-13"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=465208085",
+     "published": "2011-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2011-011",
+   "date": "2011-01-14",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Lars Barfoed becomes Conservative leader",
+   "description": "Justice Minister Lars Barfoed is unanimously chosen as the new leader of the Conservative People's Party.",
+   "people": [
+    "Lars Barfoed"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "http://politiken.dk/politik/ECE1167545/lars-barfoed-enstemmigt-valgt-til-ny-konservativ-leder/",
+     "published": "2011-01-14"
+    }
+   ]
+  },
+  {
+   "id": "2011-012",
+   "date": "2011-01-14",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Tunisia's President Ben Ali flees",
+   "description": "Zine El Abidine Ben Ali leaves Tunisia after 23 years in power, the first fall of the Arab Spring.",
+   "people": [
+    "Zine El Abidine Ben Ali"
+   ],
+   "places": [
+    "Tunisia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-013",
+   "date": "2011-01-16",
+   "end_date": null,
+   "type": "culture",
+   "title": "Hævnen wins Golden Globe",
+   "description": "Susanne Bier's In a Better World (Hævnen) wins the Golden Globe for best foreign-language film.",
+   "people": [
+    "Susanne Bier"
+   ],
+   "places": [
+    "Los Angeles"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=465208085",
+     "published": "2011-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2011-014",
+   "date": "2011-01-19",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Trial opens of man who attacked Kurt Westergaard",
+   "description": "The Somali man accused of attacking cartoonist Kurt Westergaard with an axe in January 2010 goes on trial in Aarhus.",
+   "people": [
+    "Kurt Westergaard",
+    "Muhudiin Mohamed Geele"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "http://www.aljazeera.com/news/europe/2011/01/2011119131720717399.html",
+     "published": "2011-01-19"
+    }
+   ]
+  },
+  {
+   "id": "2011-015",
+   "date": "2011-01-25",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Henriette Kjær quits Conservative posts",
+   "description": "Henriette Kjær steps down as Conservative political spokesperson and group chair amid the party's crisis.",
+   "people": [
+    "Henriette Kjær"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-016",
+   "date": "2011-01-25",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Uprising begins in Egypt",
+   "description": "Mass protests against President Mubarak begin in Egypt; within days the regime cuts internet and SMS networks.",
+   "people": [
+    "Hosni Mubarak"
+   ],
+   "places": [
+    "Egypt",
+    "Cairo"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-017",
+   "date": "2011-01-26",
+   "end_date": null,
+   "type": "culture",
+   "title": "Rasmus Kofoed wins Bocuse d'Or",
+   "description": "Danish chef Rasmus Kofoed wins gold at the Bocuse d'Or world cooking contest in Lyon.",
+   "people": [
+    "Rasmus Kofoed"
+   ],
+   "places": [
+    "Lyon"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.bloomberg.com/news/2011-01-26/chefs-boulud-keller-lead-troops-into-french-culinary-joust-richard-vines.html",
+     "published": "2011-01-26"
+    }
+   ]
+  },
+  {
+   "id": "2011-018",
+   "date": "2011-01-27",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Politiken editor Tøger Seidenfaden dies",
+   "description": "Tøger Seidenfaden, editor-in-chief of Politiken and prominent debater, dies aged 53.",
+   "people": [
+    "Tøger Seidenfaden"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=465208085",
+     "published": "2011-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2011-019",
+   "date": "2011-01-30",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark takes handball World Championship silver",
+   "description": "Denmark's men lose the World Championship final to France after extra time in Malmö, winning silver.",
+   "people": [],
+   "places": [
+    "Malmö",
+    "Sweden"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-020",
+   "date": "2011-02-01",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Prince opens Aarhus University international centre",
+   "description": "The Crown Prince inaugurates Aarhus University's international centre, speaking on intercultural understanding.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/taler/aabning-af-internationalt-center",
+     "published": "2011-02-01"
+    }
+   ]
+  },
+  {
+   "id": "2011-021",
+   "date": "2011-02-03",
+   "end_date": "2011-02-06",
+   "type": "royal_duty",
+   "title": "Queen's official visit to Bahrain",
+   "description": "The Queen and Prince Consort make an official visit to Bahrain focused on decades of Danish archaeology and business ties, days before protests erupt there.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Bahrain"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/officielt-besoeg-i-bahrain",
+     "published": "2011-01-18"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/officielt-besog-i-bahrain-februar-2011",
+     "published": "2011-01-28"
+    }
+   ]
+  },
+  {
+   "id": "2011-022",
+   "date": "2011-02-04",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Westergaard attacker sentenced to nine years",
+   "description": "The Somali attacker of Kurt Westergaard is sentenced to nine years in prison and expulsion for attempted murder and terrorism.",
+   "people": [
+    "Muhudiin Mohamed Geele",
+    "Kurt Westergaard"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-023",
+   "date": "2011-02-06",
+   "end_date": null,
+   "type": "economy",
+   "title": "Amagerbanken collapses",
+   "description": "Amagerbanken, Denmark's eleventh-largest bank, fails and is taken over by Finansiel Stabilitet; senior creditors take losses, rattling the banking sector.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    },
+    {
+     "url": "http://www.dr.dk/Nyheder/Penge/2011/02/07/110954.htm",
+     "published": "2011-02-07"
+    },
+    {
+     "url": "http://epn.dk/brancher/finans/bank/article2330804.ece",
+     "published": "2011-02-09"
+    }
+   ]
+  },
+  {
+   "id": "2011-024",
+   "date": "2011-02-06",
+   "end_date": null,
+   "type": "culture",
+   "title": "Maria Rørbye Rønn named DR director general",
+   "description": "Maria Rørbye Rønn becomes the new director general of DR, succeeding Kenneth Plummer.",
+   "people": [
+    "Maria Rørbye Rønn"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-025",
+   "date": "2011-02-11",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Mubarak resigns",
+   "description": "After more than two weeks of nationwide protests, Hosni Mubarak steps down as president of Egypt.",
+   "people": [
+    "Hosni Mubarak"
+   ],
+   "places": [
+    "Egypt"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-026",
+   "date": "2011-02-11",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Dragon boat capsizes on Præstø Fjord",
+   "description": "A dragon boat with two teachers and 13 pupils from Lundby Efterskole capsizes in icy Præstø Fjord; the pupils are rescued severely hypothermic, one teacher goes missing.",
+   "people": [],
+   "places": [
+    "Præstø Fjord",
+    "Præstø"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "http://jp.dk/indland/article2338363.ece",
+     "published": "2011-02-12"
+    },
+    {
+     "url": "http://www.dr.dk/Nyheder/Indland/2011/02/16/162152.htm",
+     "published": "2011-02-16"
+    },
+    {
+     "url": "http://www.bt.dk/danmark/forsvundet-laerer-mindes-i-praestoe",
+     "published": "2011-02-26"
+    }
+   ]
+  },
+  {
+   "id": "2011-027",
+   "date": "2011-02-15",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Uprising breaks out in Libya",
+   "description": "Revolt against Muammar Gaddafi begins in Libya; by March he has lost control of the east.",
+   "people": [
+    "Muammar Gaddafi"
+   ],
+   "places": [
+    "Libya"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-028",
+   "date": "2011-02-22",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Earthquake strikes Christchurch",
+   "description": "A deadly earthquake hits Christchurch, New Zealand.",
+   "people": [],
+   "places": [
+    "Christchurch",
+    "New Zealand"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-029",
+   "date": "2011-02-24",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Danish family taken hostage by Somali pirates",
+   "description": "Pirates hijack a sailing yacht carrying a Danish couple, their three children and two crew members in the Indian Ocean.",
+   "people": [],
+   "places": [
+    "Somalia",
+    "Indian Ocean"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.telegraph.co.uk/news/worldnews/piracy/8353250/Danish-familys-yacht-hijacked-off-Somali-coast.html",
+     "published": "2011-02-28"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-030",
+   "date": "2011-02-26",
+   "end_date": null,
+   "type": "culture",
+   "title": "A Friend in London wins Melodi Grand Prix",
+   "description": "A Friend in London wins the Danish Melodi Grand Prix with \"New Tomorrow\" and will represent Denmark at Eurovision.",
+   "people": [
+    "A Friend in London"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-031",
+   "date": "2011-02-27",
+   "end_date": null,
+   "type": "culture",
+   "title": "Susanne Bier's Hævnen wins Oscar",
+   "description": "In a Better World (Hævnen) wins the Academy Award for best foreign-language film.",
+   "people": [
+    "Susanne Bier"
+   ],
+   "places": [
+    "Los Angeles"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    },
+    {
+     "url": "http://politiken.dk/newsinenglish/ECE1208233/bier-wins-oscar-for-haevnen/",
+     "published": "2011-02-28"
+    }
+   ]
+  },
+  {
+   "id": "2011-032",
+   "date": "2011-03-02",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Jazz trombonist Erling Kroner dies",
+   "description": "Jazz trombonist, composer and bandleader Erling Kroner dies aged 67.",
+   "people": [
+    "Erling Kroner"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-033",
+   "date": "2011-03-08",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Government reshuffle removes Birthe Rønn Hornbech",
+   "description": "After a report on the stateless case, Lars Løkke Rasmussen reshuffles his cabinet: Søren Pind becomes integration minister and Peter Christensen tax minister.",
+   "people": [
+    "Lars Løkke Rasmussen",
+    "Birthe Rønn Hornbech",
+    "Søren Pind",
+    "Peter Christensen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    },
+    {
+     "url": "http://statsministeriet.dk/_p_13369.html",
+     "published": "2011-03-08"
+    }
+   ]
+  },
+  {
+   "id": "2011-034",
+   "date": "2011-03-11",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Earthquake, tsunami and nuclear accident in Japan",
+   "description": "One of the strongest earthquakes ever recorded strikes north-east Japan, unleashing a tsunami and the Fukushima nuclear accident.",
+   "people": [],
+   "places": [
+    "Japan",
+    "Sendai",
+    "Fukushima"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-035",
+   "date": "2011-03-16",
+   "end_date": null,
+   "type": "sport",
+   "title": "FC København knocked out of Champions League",
+   "description": "FC København exits the Champions League round of 16, losing 0-2 on aggregate to Chelsea.",
+   "people": [],
+   "places": [
+    "Copenhagen",
+    "London"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-036",
+   "date": "2011-03-18",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Folketing unanimously backs Danish F-16s for Libya",
+   "description": "Parliament unanimously approves Danish participation in enforcing UN resolution 1973; six F-16s and a Hercules deploy.",
+   "people": [],
+   "places": [
+    "Libya",
+    "Sigonella"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "http://politiken.dk/newsinenglish/ECE1227910/denmark-to-send-squadron-on-libya-op/",
+     "published": "2011-03-18"
+    },
+    {
+     "url": "http://borsen.dk/nyheder/weekend_og_nat/natteside/artikel/ritzau/3/CHR-291317.html",
+     "published": "2011-03-19"
+    }
+   ]
+  },
+  {
+   "id": "2011-037",
+   "date": "2011-03-23",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Danish F-16s carry out first strikes in Libya",
+   "description": "Danish fighter jets drop their first bombs in Libya as part of the coalition operation.",
+   "people": [],
+   "places": [
+    "Libya"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "http://www.flightglobal.com/articles/2011/03/23/354714/danish-f-16s-drop-their-first-bombs-on-libya.html",
+     "published": "2011-03-23"
+    }
+   ]
+  },
+  {
+   "id": "2011-038",
+   "date": "2011-03-23",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Elizabeth Taylor dies",
+   "description": "Film star Elizabeth Taylor dies aged 79.",
+   "people": [
+    "Elizabeth Taylor"
+   ],
+   "places": [
+    "Los Angeles"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-039",
+   "date": "2011-03-28",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Royal Greenland Fund creates university scholarship",
+   "description": "Meeting in Nuuk, the Royal Greenland Fund establishes an annual scholarship for students at Ilisimatusarfik and awards cultural grants.",
+   "people": [],
+   "places": [
+    "Nuuk",
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/uddelinger-fra-det-kongelige-groenlandsfond-2011",
+     "published": "2011-03-29"
+    }
+   ]
+  },
+  {
+   "id": "2011-040",
+   "date": "2011-04-04",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Three royal foundations merged",
+   "description": "Three royal foundations are merged into the Crown Prince Frederik and Crown Princess Mary Foundation.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/sammenlaegning-af-kongelige-fonde",
+     "published": "2011-04-04"
+    }
+   ]
+  },
+  {
+   "id": "2011-041",
+   "date": "2011-04-06",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Children's author Thøger Birkeland dies",
+   "description": "Children's author Thøger Birkeland dies aged 88.",
+   "people": [
+    "Thøger Birkeland"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-042",
+   "date": "2011-04-11",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Prince Joachim at Young Scientists final",
+   "description": "Prince Joachim, as patron, presents prizes at the Unge Forskere competition final at the University of Copenhagen.",
+   "people": [
+    "Prince Joachim"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/prins-joachim-deltager-ved-finalen-i-unge-forskere",
+     "published": "2011-04-11"
+    }
+   ]
+  },
+  {
+   "id": "2011-043",
+   "date": "2011-04-14",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Royal twins christened in Holmens Kirke",
+   "description": "The twins are baptised Vincent Frederik Minik Alexander and Josephine Sophia Ivalo Mathilda, both with Greenlandic names.",
+   "people": [
+    "Prince Vincent",
+    "Princess Josephine",
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Holmens Kirke",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/barnedaab-i-holmens-kirke-den-14-april-2011",
+     "published": "2011-04-08"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=465208085",
+     "published": "2011-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2011-044",
+   "date": "2011-04-16",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen's 71st birthday at Marselisborg",
+   "description": "The Queen celebrates her birthday at Marselisborg Palace in Aarhus, so there is no birthday parade at Amalienborg.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Aarhus",
+    "Marselisborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hendes-majestaet-dronningens-foedselsdag-den-16-april-2011",
+     "published": "2011-04-11"
+    }
+   ]
+  },
+  {
+   "id": "2011-045",
+   "date": "2011-04-18",
+   "end_date": null,
+   "type": "culture",
+   "title": "Noma named world's best restaurant again",
+   "description": "René Redzepi's Noma tops the World's 50 Best Restaurants list for the second year running.",
+   "people": [
+    "René Redzepi"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/news/datablog/2011/apr/19/restaurants-restaurants",
+     "published": "2011-04-19"
+    }
+   ]
+  },
+  {
+   "id": "2011-046",
+   "date": "2011-04-21",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Author Tine Bryld dies",
+   "description": "Author and radio advice-column host Tine Bryld dies aged 71.",
+   "people": [
+    "Tine Bryld"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-047",
+   "date": "2011-04-26",
+   "end_date": null,
+   "type": "culture",
+   "title": "Bo Lidegaard becomes Politiken editor",
+   "description": "Historian Bo Lidegaard becomes editor-in-chief of Politiken after Tøger Seidenfaden's death.",
+   "people": [
+    "Bo Lidegaard"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-048",
+   "date": "2011-04-27",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Christian to start at public school",
+   "description": "The Crown Prince couple announce that Prince Christian will start in August at Tranegårdskolen, a public school in Gentofte.",
+   "people": [
+    "Prince Christian"
+   ],
+   "places": [
+    "Gentofte"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/skolevalg",
+     "published": "2011-04-27"
+    }
+   ]
+  },
+  {
+   "id": "2011-049",
+   "date": "2011-04-29",
+   "end_date": null,
+   "type": "other",
+   "title": "Prince William marries Kate Middleton",
+   "description": "The British royal wedding in London draws large Danish television audiences.",
+   "people": [
+    "Prince William",
+    "Catherine Middleton"
+   ],
+   "places": [
+    "London"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-050",
+   "date": "2011-05-02",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Osama bin Laden killed",
+   "description": "US special forces kill Osama bin Laden in Abbottabad, Pakistan.",
+   "people": [
+    "Osama bin Laden"
+   ],
+   "places": [
+    "Abbottabad",
+    "Pakistan"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-051",
+   "date": "2011-05-02",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Report: Danish jets hit compound where Gaddafi son died",
+   "description": "Reports say Danish F-16s carried out the strike that killed Muammar Gaddafi's son Saif al-Arab.",
+   "people": [
+    "Saif al-Arab Gaddafi"
+   ],
+   "places": [
+    "Tripoli",
+    "Libya"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "http://www.cphpost.dk/news/international/89-international/51544-danish-jets-kill-gaddafis-son-report.html",
+     "published": "2011-05-02"
+    }
+   ]
+  },
+  {
+   "id": "2011-052",
+   "date": "2011-05-03",
+   "end_date": "2011-05-08",
+   "type": "realm_greenland",
+   "title": "Queen and Crown Prince visit Sirius Patrol in East Greenland",
+   "description": "The Queen and Crown Prince visit the military station Mestersvig in North-East Greenland, travelling by dog sledge, to mark the Sirius Patrol's 60th anniversary.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Mestersvig",
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/dronningen-og-kronprinsen-i-groenland",
+     "published": "2011-05-13"
+    }
+   ]
+  },
+  {
+   "id": "2011-053",
+   "date": "2011-05-03",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Princess Benedikte visits SOS Children's Villages in Rwanda",
+   "description": "Princess Benedikte visits a new Danish-funded SOS children's village and schools in Rwanda as patron.",
+   "people": [
+    "Princess Benedikte"
+   ],
+   "places": [
+    "Rwanda"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/prinsesse-benedikte-besoger-rwanda",
+     "published": "2011-05-03"
+    }
+   ]
+  },
+  {
+   "id": "2011-054",
+   "date": "2011-05-05",
+   "end_date": null,
+   "type": "health",
+   "title": "Crown Princess opens sun-safety campaign",
+   "description": "Crown Princess Mary closes an international skin-cancer conference and opens the annual sun campaign while on maternity leave.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/taler/solkampagnen-2011",
+     "published": "2011-05-05"
+    }
+   ]
+  },
+  {
+   "id": "2011-055",
+   "date": "2011-05-11",
+   "end_date": "2011-05-12",
+   "type": "royal_duty",
+   "title": "State visit from South Korea",
+   "description": "President Lee Myung-bak and his wife make a state visit focused on green growth and trade; a wreath is laid at the Jutlandia monument.",
+   "people": [
+    "Lee Myung-bak",
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Copenhagen",
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/indgaende-statsbesog-fra-sydkorea-maj-2011",
+     "published": "2011-05-04"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/statsbesog-fra-sydkorea",
+     "published": "2011-05-11"
+    }
+   ]
+  },
+  {
+   "id": "2011-056",
+   "date": "2011-05-13",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Retirement reform agreed: efterløn cut back",
+   "description": "The government, Danish People's Party and Social Liberals agree to shorten the early-retirement scheme and raise retirement ages earlier.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "http://fm.dk/Nyheder/Pressemeddelelser/2011/05/20110513%20Aftale%20om%20senere%20tilbagetraekning.aspx",
+     "published": "2011-05-13"
+    }
+   ]
+  },
+  {
+   "id": "2011-057",
+   "date": "2011-05-19",
+   "end_date": null,
+   "type": "culture",
+   "title": "Lars von Trier expelled from Cannes over Hitler remarks",
+   "description": "After Melancholia's premiere, Lars von Trier is declared persona non grata at Cannes for remarks about Hitler and Jews at a press conference.",
+   "people": [
+    "Lars von Trier"
+   ],
+   "places": [
+    "Cannes"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-058",
+   "date": "2011-05-21",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Grímsvötn eruption in Iceland",
+   "description": "The Icelandic volcano Grímsvötn erupts, causing a local flight ban and fears of renewed ash disruption.",
+   "people": [],
+   "places": [
+    "Iceland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-059",
+   "date": "2011-05-22",
+   "end_date": null,
+   "type": "culture",
+   "title": "Danish successes at Cannes",
+   "description": "Nicolas Winding Refn wins best director for Drive and Kirsten Dunst best actress in von Trier's Melancholia.",
+   "people": [
+    "Nicolas Winding Refn",
+    "Kirsten Dunst"
+   ],
+   "places": [
+    "Cannes"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "http://www.information.dk/268883",
+     "published": "2011-05-22"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=465208085",
+     "published": "2011-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2011-060",
+   "date": "2011-05-23",
+   "end_date": "2011-05-27",
+   "type": "royal_duty",
+   "title": "Royal summer cruise to Grenaa, Brønderslev, Hadsund, Anholt and Horsens",
+   "description": "The Queen and Prince Consort sail on the royal yacht Dannebrog to town visits in Jutland and Anholt.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Grenaa",
+    "Brønderslev",
+    "Hadsund",
+    "Anholt",
+    "Horsens"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/sommertogt-med-kongeskibet-dannebrog-2011",
+     "published": "2011-02-14"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-sommertogt-til-grenaa-bronderslev-hadsund-anholt-og-horsens",
+     "published": "2011-05-19"
+    }
+   ]
+  },
+  {
+   "id": "2011-061",
+   "date": "2011-05-23",
+   "end_date": "2011-05-25",
+   "type": "royal_duty",
+   "title": "Crown Prince visits Mozambique with Red Cross",
+   "description": "The Crown Prince sees Red Cross disaster-preparedness work against floods and cyclones in Mozambique.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Mozambique"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/kronprinsen-besoger-mozambique",
+     "published": "2011-05-23"
+    }
+   ]
+  },
+  {
+   "id": "2011-062",
+   "date": "2011-05-28",
+   "end_date": null,
+   "type": "culture",
+   "title": "Your Rainbow Panorama inaugurated on ARoS",
+   "description": "Olafur Eliasson's circular rainbow walkway on top of ARoS in Aarhus opens.",
+   "people": [
+    "Olafur Eliasson"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=465208085",
+     "published": "2011-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2011-063",
+   "date": "2011-05-31",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Hotel Jørgensen bomber gets 12 years",
+   "description": "Lors Doukaev is sentenced to 12 years for the failed 2010 letter-bomb plot against Jyllands-Posten.",
+   "people": [
+    "Lors Doukaev"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    },
+    {
+     "url": "http://jp.dk/uknews/article2448968.ece",
+     "published": "2011-05-31"
+    }
+   ]
+  },
+  {
+   "id": "2011-064",
+   "date": "2011-05-31",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Prince Consort hands out his foundation's prizes and Europa Nostra award",
+   "description": "Aboard Dannebrog the Prince Consort honours actor Birgitte Hjort Sørensen, director Tobias Lindholm, professor Rasmus Bro and architect Johannes Exner.",
+   "people": [
+    "Prince Henrik",
+    "Johannes Exner",
+    "Tobias Lindholm"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/prisuddelinger-fra-hkh-prinsgemalens-fond",
+     "published": "2011-05-31"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-prinsgemalen-uddeler-den-danske-europa-nostra-pris-2011",
+     "published": "2011-05-31"
+    }
+   ]
+  },
+  {
+   "id": "2011-065",
+   "date": "2011-06-03",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "Copenhagen Suborbitals launches amateur rocket",
+   "description": "The volunteer group Copenhagen Suborbitals launches its HEAT-1X Tycho Brahe rocket from the Baltic off Bornholm.",
+   "people": [],
+   "places": [
+    "Bornholm",
+    "Baltic Sea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    },
+    {
+     "url": "http://www.b.dk/nationalt/raketbyggere-jubler-over-succes-1",
+     "published": "2011-06-03"
+    }
+   ]
+  },
+  {
+   "id": "2011-066",
+   "date": "2011-06-05",
+   "end_date": "2011-06-09",
+   "type": "royal_duty",
+   "title": "Crown Prince leads business visit to Ukraine",
+   "description": "The Crown Prince, with the climate and energy minister, makes an official visit to Ukraine to boost trade.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Kyiv",
+    "Ukraine"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hkh-kronprinsen-besoger-ukraine-den-5-9-juni",
+     "published": "2011-05-17"
+    }
+   ]
+  },
+  {
+   "id": "2011-067",
+   "date": "2011-06-06",
+   "end_date": "2011-06-21",
+   "type": "terror_crime",
+   "title": "Verdict and sentences in Brønderslev abuse case",
+   "description": "Hjørring court convicts the parents in the Brønderslev case of sexually abusing their daughters and neglecting nine of ten children; sentences follow on 21 June.",
+   "people": [],
+   "places": [
+    "Brønderslev",
+    "Hjørring"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-068",
+   "date": "2011-06-06",
+   "end_date": "2011-06-11",
+   "type": "royal_duty",
+   "title": "Queen and Prince Consort visit Washington and New York",
+   "description": "The royal couple meet Michelle Obama, attend Royal Danish Ballet's Kennedy Center premiere, visit the UN, and the Queen is honoured as \"Person of the Year\".",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik",
+    "Michelle Obama"
+   ],
+   "places": [
+    "Washington",
+    "New York"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/regentparret-besoeger-usa",
+     "published": "2011-05-03"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/regentparret-pa-officielt-besog-i-usa",
+     "published": "2011-06-05"
+    }
+   ]
+  },
+  {
+   "id": "2011-069",
+   "date": "2011-06-07",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess marks 60 years of Refugee Convention",
+   "description": "Crown Princess Mary speaks at the UNHCR anniversary of the 1951 Refugee Convention.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/taler/60-aar-for-flygtningekonvention",
+     "published": "2011-06-07"
+    }
+   ]
+  },
+  {
+   "id": "2011-070",
+   "date": "2011-06-11",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Tennis player Kurt Nielsen dies",
+   "description": "Kurt Nielsen, twice Wimbledon singles finalist in the 1950s, dies aged 80.",
+   "people": [
+    "Kurt Nielsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-071",
+   "date": "2011-06-11",
+   "end_date": "2011-06-25",
+   "type": "sport",
+   "title": "Denmark hosts U-21 European Championship",
+   "description": "The UEFA U-21 Championship is played in Aalborg, Aarhus, Herning and Viborg.",
+   "people": [],
+   "places": [
+    "Aalborg",
+    "Aarhus",
+    "Herning",
+    "Viborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-072",
+   "date": "2011-06-13",
+   "end_date": "2011-06-16",
+   "type": "royal_duty",
+   "title": "Crown Prince visits tsunami-hit Japan",
+   "description": "The Crown Prince visits Japan, including devastated Higashi-Matsushima, to show sympathy and hand over Danish donations for children.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Japan",
+    "Higashi-Matsushima"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hans-kongelige-hojhed-kronprinsen-besoger-japan-den-13-16-juni-2011",
+     "published": "2011-05-27"
+    }
+   ]
+  },
+  {
+   "id": "2011-073",
+   "date": "2011-06-18",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Princess Nathalie's church wedding",
+   "description": "Princess Benedikte's daughter Nathalie marries Alexander Johannsmann in church at Bad Berleburg.",
+   "people": [
+    "Princess Nathalie",
+    "Princess Benedikte"
+   ],
+   "places": [
+    "Bad Berleburg",
+    "Germany"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hh-prinsesse-nathalie-og-hr-alexander-johannsmanns-kirkelige-bryllup",
+     "published": "2011-06-06"
+    }
+   ]
+  },
+  {
+   "id": "2011-074",
+   "date": "2011-06-22",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Denmark recognises Libyan rebel council",
+   "description": "Denmark recognises the National Transitional Council as Libya's legitimate representative.",
+   "people": [],
+   "places": [
+    "Libya"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "http://cphpost.dk/news/international/51843-denmark-formally-recognises-rebel-libyan-government.html",
+     "published": "2011-06-22"
+    }
+   ]
+  },
+  {
+   "id": "2011-075",
+   "date": "2011-06-27",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Former Folketing Speaker Erling Olsen dies",
+   "description": "Social Democrat and former minister and Folketing speaker Erling Olsen dies aged 84.",
+   "people": [
+    "Erling Olsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-076",
+   "date": "2011-07-01",
+   "end_date": "2011-07-03",
+   "type": "culture",
+   "title": "Roskilde Festival",
+   "description": "The annual Roskilde Festival takes place.",
+   "people": [],
+   "places": [
+    "Roskilde"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-077",
+   "date": "2011-07-02",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Cloudburst floods Copenhagen",
+   "description": "The heaviest rainfall ever measured in Copenhagen floods basements, hospitals, roads and railways; damage runs into billions of kroner and traffic is disrupted for days.",
+   "people": [],
+   "places": [
+    "Copenhagen",
+    "Zealand"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.berlingske.dk/samfund/skybrud-hagl-og-over-5000-lyn-rammer-koebenhavn",
+     "published": "2011-07-02"
+    },
+    {
+     "url": "https://www.dr.dk/nyheder/indland/kastellet-er-blevet-slemt-beskadiget-af-oversvoemmelser",
+     "published": "2011-07-03"
+    },
+    {
+     "url": "https://www.bt.dk/danmark/skybruddet-er-det-vaerste-nogensinde",
+     "published": "2011-07-04"
+    },
+    {
+     "url": "http://www.dmi.dk/dmi/index/nyheder/nyheder-2011/forventet_skybrud_men_uventet_styrke.htm",
+     "published": "2011-07-08"
+    }
+   ]
+  },
+  {
+   "id": "2011-078",
+   "date": "2011-07-09",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "South Sudan becomes independent",
+   "description": "South Sudan secedes from Sudan and becomes an independent state.",
+   "people": [],
+   "places": [
+    "South Sudan"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-079",
+   "date": "2011-07-09",
+   "end_date": "2011-07-25",
+   "type": "realm_greenland",
+   "title": "Queen and Prince Consort tour Greenland",
+   "description": "The royal couple visit the NEEM ice-core camp, Thule Air Base and Siorapaluk, then sail Dannebrog from Upernavik down the west coast to Nanortalik.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Greenland",
+    "Thule",
+    "Siorapaluk",
+    "Upernavik",
+    "Nanortalik"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/regentparret-besoeger-groenland",
+     "published": "2011-05-31"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-regentparrets-besog-i-gronland-i-juli-2011",
+     "published": "2011-07-08"
+    }
+   ]
+  },
+  {
+   "id": "2011-080",
+   "date": "2011-07-10",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "News of the World closes",
+   "description": "The British tabloid News of the World closes after the phone-hacking scandal.",
+   "people": [],
+   "places": [
+    "London"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-081",
+   "date": "2011-07-21",
+   "end_date": null,
+   "type": "health",
+   "title": "Man dies of leptospirosis after cloudburst",
+   "description": "A 62-year-old dies of rat-borne Weil's disease contracted from floodwater after the cloudburst.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/indland/62-aarig-er-doed-af-farlig-rottesygdom",
+     "published": "2011-07-21"
+    }
+   ]
+  },
+  {
+   "id": "2011-082",
+   "date": "2011-07-22",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Terror attacks in Oslo and on Utøya",
+   "description": "A right-wing extremist bombs Oslo's government quarter and shoots youths on Utøya; 77 die, including a Dane. Denmark mourns with Norway.",
+   "people": [
+    "Anders Behring Breivik"
+   ],
+   "places": [
+    "Oslo",
+    "Utøya",
+    "Norway"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-083",
+   "date": "2011-07-23",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Amy Winehouse dies",
+   "description": "British singer Amy Winehouse dies aged 27.",
+   "people": [
+    "Amy Winehouse"
+   ],
+   "places": [
+    "London"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-084",
+   "date": "2011-08-06",
+   "end_date": "2011-08-10",
+   "type": "other",
+   "title": "Riots in London and English cities",
+   "description": "Rioting and looting spread from London to other English cities.",
+   "people": [],
+   "places": [
+    "London"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=444524352",
+     "published": "2011-08-12"
+    }
+   ]
+  },
+  {
+   "id": "2011-085",
+   "date": "2011-08-13",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Singer Ellen Winther Lembourn dies",
+   "description": "Opera singer and actress Ellen Winther Lembourn, Eurovision 1962 entrant, dies aged 78.",
+   "people": [
+    "Ellen Winther Lembourn"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-086",
+   "date": "2011-08-21",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Libyan rebels enter Tripoli",
+   "description": "Rebel forces enter Tripoli as Gaddafi's rule collapses.",
+   "people": [
+    "Muammar Gaddafi"
+   ],
+   "places": [
+    "Tripoli",
+    "Libya"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=446757801",
+     "published": "2011-08-26"
+    }
+   ]
+  },
+  {
+   "id": "2011-087",
+   "date": "2011-08-22",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Actor Jesper Klein dies",
+   "description": "Beloved comic actor and entertainer Jesper Klein dies aged 66.",
+   "people": [
+    "Jesper Klein"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=465208085",
+     "published": "2011-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2011-088",
+   "date": "2011-08-22",
+   "end_date": "2011-08-25",
+   "type": "royal_duty",
+   "title": "Crown Prince couple's summer cruise to North Jutland",
+   "description": "The Crown Prince couple visit Skagen, Hanstholm and Hirtshals aboard Dannebrog.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Skagen",
+    "Hanstholm",
+    "Hirtshals"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/kronprinsparrets-sommertogt-til-nordjylland-august-2011-2",
+     "published": "2011-08-19"
+    }
+   ]
+  },
+  {
+   "id": "2011-089",
+   "date": "2011-08-24",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Joachim and Princess Marie expecting a baby",
+   "description": "The court announces that Princess Marie is pregnant, with the birth expected at the end of January 2012.",
+   "people": [
+    "Prince Joachim",
+    "Princess Marie"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/prins-joachim-og-prinsesse-marie-venter-barn",
+     "published": "2011-08-24"
+    }
+   ]
+  },
+  {
+   "id": "2011-090",
+   "date": "2011-08-26",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Election called for 15 September",
+   "description": "Lars Løkke Rasmussen calls a general election for 15 September.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    },
+    {
+     "url": "http://www.dr.dk/Nyheder/Temaer/2011/Valg/2011/08/27/204056.htm",
+     "published": "2011-08-27"
+    }
+   ]
+  },
+  {
+   "id": "2011-091",
+   "date": "2011-08-26",
+   "end_date": "2011-08-28",
+   "type": "royal_duty",
+   "title": "Crown Princess visits famine-hit Horn of Africa",
+   "description": "Crown Princess Mary and development minister Søren Pind visit drought areas and the Dadaab refugee camp to draw attention to the East African famine.",
+   "people": [
+    "Crown Princess Mary",
+    "Søren Pind"
+   ],
+   "places": [
+    "Kenya",
+    "Dadaab",
+    "Horn of Africa"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/kronprinsessen-besoger-afrikas-horn",
+     "published": "2011-08-25"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/kronprinsessen-besoger-afrikas-horn-26-28-august",
+     "published": "2011-08-27"
+    }
+   ]
+  },
+  {
+   "id": "2011-092",
+   "date": "2011-09-06",
+   "end_date": "2011-09-09",
+   "type": "royal_duty",
+   "title": "State visit to Russia",
+   "description": "The Queen and Prince Consort, with the Crown Prince, make a state visit to Moscow and St Petersburg focused on trade, energy and culture.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik",
+    "Crown Prince Frederik",
+    "Dmitry Medvedev"
+   ],
+   "places": [
+    "Moscow",
+    "St Petersburg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/statsbesoeg-i-den-russiske-foederation",
+     "published": "2011-05-23"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/statsbesog-i-rusland-september-2011",
+     "published": "2011-09-02"
+    }
+   ]
+  },
+  {
+   "id": "2011-093",
+   "date": "2011-09-11",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "10th anniversary of 9/11",
+   "description": "New York and Washington mark ten years since the 11 September 2001 attacks.",
+   "people": [],
+   "places": [
+    "New York",
+    "Washington"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-094",
+   "date": "2011-09-11",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Racing driver Christian Bakkerud dies",
+   "description": "Danish racing driver Christian Bakkerud dies after a road accident in the UK, aged 27.",
+   "people": [
+    "Christian Bakkerud"
+   ],
+   "places": [
+    "United Kingdom"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-095",
+   "date": "2011-09-15",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Red bloc wins general election",
+   "description": "The centre-left bloc wins a narrow majority; Venstre stays largest party but the Social Liberals and Red-Green Alliance surge, paving the way for the first female prime minister.",
+   "people": [
+    "Helle Thorning-Schmidt",
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Denmark",
+    "Greenland",
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    },
+    {
+     "url": "http://www.dst.dk/valg/Valg1204271/valgopg/valgopg.htm",
+     "published": "2011-09-16"
+    }
+   ]
+  },
+  {
+   "id": "2011-096",
+   "date": "2011-09-16",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen holds round of consultations after election",
+   "description": "Lars Løkke Rasmussen tenders his government's resignation; after hearing the parties the Queen asks Helle Thorning-Schmidt to lead government talks.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik",
+    "Lars Løkke Rasmussen",
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningen-modtager-statsministeren",
+     "published": "2011-09-16"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningen-og-hkh-kronprinsen-modtager-politiske-partier",
+     "published": "2011-09-16"
+    }
+   ]
+  },
+  {
+   "id": "2011-097",
+   "date": "2011-09-19",
+   "end_date": "2011-09-25",
+   "type": "sport",
+   "title": "Road cycling World Championships in Rudersdal",
+   "description": "The UCI Road World Championships are held in Copenhagen and Rudersdal.",
+   "people": [],
+   "places": [
+    "Rudersdal",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-098",
+   "date": "2011-09-20",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Prince Consort presents export prize",
+   "description": "The Prince Consort presents King Frederik IX's award for export achievements to five companies at Fredensborg.",
+   "people": [
+    "Prince Henrik"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-pringemalen-overraekker-kong-frederik-den-niendes-haederspris",
+     "published": "2011-09-13"
+    }
+   ]
+  },
+  {
+   "id": "2011-099",
+   "date": "2011-09-21",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess launches anti-bullying programme in Esbjerg",
+   "description": "Crown Princess Mary launches the Fri for Mobberi anti-bullying programme in Esbjerg municipality.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Esbjerg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/taler/hkh-kronprinsessens-tale-ved-fri-for-mobberi-lancering-i-esbjerg-kommune",
+     "published": "2011-09-21"
+    }
+   ]
+  },
+  {
+   "id": "2011-100",
+   "date": "2011-09-27",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Actor Erik Wedersøe dies",
+   "description": "Actor and author Erik Wedersøe, known from Matador, dies aged 73.",
+   "people": [
+    "Erik Wedersøe"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-101",
+   "date": "2011-09-28",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "KB-Hallen destroyed by fire",
+   "description": "The listed 73-year-old KB-Hallen arena in Frederiksberg burns down.",
+   "people": [],
+   "places": [
+    "Copenhagen",
+    "Frederiksberg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    },
+    {
+     "url": "http://politiken.dk/newsinenglish/ECE1406342/fire-at-kb-hallen/",
+     "published": "2011-09-28"
+    }
+   ]
+  },
+  {
+   "id": "2011-102",
+   "date": "2011-10-01",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Prince Couple's Prizes go to culture",
+   "description": "In Musikhuset Aarhus the Crown Prince couple award their culture prize to architect Bjarke Ingels and prizes to Josefine Klougart and The William Blakes.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Bjarke Ingels"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/kronprinsparrets-priser-2011",
+     "published": "2011-10-01"
+    }
+   ]
+  },
+  {
+   "id": "2011-103",
+   "date": "2011-10-01",
+   "end_date": null,
+   "type": "health",
+   "title": "World's first fat tax takes effect",
+   "description": "Denmark introduces a tax on foods with more than 2.3% saturated fat.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/world-europe-15137948",
+     "published": "2011-10-01"
+    }
+   ]
+  },
+  {
+   "id": "2011-104",
+   "date": "2011-10-03",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Helle Thorning-Schmidt becomes first female prime minister",
+   "description": "A Social Democrat, Social Liberal and SF government is presented at Amalienborg; SF enters government for the first time.",
+   "people": [
+    "Helle Thorning-Schmidt",
+    "Margrethe II",
+    "Margrethe Vestager",
+    "Villy Søvndal"
+   ],
+   "places": [
+    "Amalienborg",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/ny-regeringsdannelse",
+     "published": "2011-10-02"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    },
+    {
+     "url": "http://www.dr.dk/Nyheder/Temaer/2011/Valg/2011/10/03/100238.htm",
+     "published": "2011-10-03"
+    }
+   ]
+  },
+  {
+   "id": "2011-105",
+   "date": "2011-10-05",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Steve Jobs dies",
+   "description": "Apple co-founder Steve Jobs dies aged 56.",
+   "people": [
+    "Steve Jobs"
+   ],
+   "places": [
+    "California"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-106",
+   "date": "2011-10-10",
+   "end_date": "2011-10-12",
+   "type": "politics_international",
+   "title": "Global Green Growth Forum in Copenhagen",
+   "description": "The Crown Prince opens the first Global Green Growth Forum, gathering governments and companies; delegates later meet at his palace.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/taler/speech-by-hrh-the-crown-prince-at-global-green-growth-forum-in-copenhagen",
+     "published": "2011-10-11"
+    }
+   ]
+  },
+  {
+   "id": "2011-107",
+   "date": "2011-10-11",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark qualifies for Euro 2012",
+   "description": "Denmark beat Portugal 2-1 in Copenhagen to win their group and qualify for the European Championship.",
+   "people": [
+    "Nicklas Bendtner",
+    "Morten Olsen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=465208085",
+     "published": "2011-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2011-108",
+   "date": "2011-10-20",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Gaddafi killed in Libya",
+   "description": "Muammar Gaddafi is killed in Sirte as the Libyan war, in which Danish F-16s took part, nears its end.",
+   "people": [
+    "Muammar Gaddafi"
+   ],
+   "places": [
+    "Sirte",
+    "Libya"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-109",
+   "date": "2011-10-20",
+   "end_date": "2011-10-25",
+   "type": "royal_duty",
+   "title": "Crown Prince couple lead business drive in Boston and New York",
+   "description": "The Crown Prince couple head the \"Creative and Healthy for Life\" export push on health technology, design and fashion in the United States.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Boston",
+    "New York"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsparret-besoeger-usa-i-perioden-20-25-oktober",
+     "published": "2011-08-17"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-dkh-kronprinsen-og-kronprinsessens-besog-i-usa-oktober-2011",
+     "published": "2011-10-17"
+    }
+   ]
+  },
+  {
+   "id": "2011-110",
+   "date": "2011-10-22",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Handball federation chairman Jan Boye dies",
+   "description": "Politician and Danish Handball Federation chairman Jan Boye dies aged 49.",
+   "people": [
+    "Jan Boye"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-111",
+   "date": "2011-10-24",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Fashion designer Margit Brandt dies",
+   "description": "Fashion designer Margit Brandt dies aged 66.",
+   "people": [
+    "Margit Brandt"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-112",
+   "date": "2011-10-26",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Prince Consort at Saudi condolence ceremony",
+   "description": "The Prince Consort attends a condolence ceremony in Riyadh after the death of Saudi Crown Prince Sultan.",
+   "people": [
+    "Prince Henrik",
+    "Nick Hækkerup"
+   ],
+   "places": [
+    "Riyadh"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/prinsgemalen-deltager-i-kondolence-ceremoni",
+     "published": "2011-10-25"
+    }
+   ]
+  },
+  {
+   "id": "2011-113",
+   "date": "2011-11",
+   "end_date": null,
+   "type": "economy",
+   "title": "New government agrees 2012 budget with Red-Green Alliance",
+   "description": "The Thorning-Schmidt government agrees its first finance act, including a \"kickstart\" of public investment, with the Red-Green Alliance.",
+   "people": [
+    "Helle Thorning-Schmidt",
+    "Bjarne Corydon"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "http://www.fm.dk/Nyheder/Pressemeddelelser/2011/11/~/media/Files/Nyheder/Pressemeddelelser/2011/11/presseresumer_finanslov%202012.ashx",
+     "published": "2011-11"
+    }
+   ]
+  },
+  {
+   "id": "2011-114",
+   "date": "2011-11-02",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Prince couple and the Cambridges at UNICEF",
+   "description": "The Crown Prince couple and the Duke and Duchess of Cambridge visit UNICEF's Copenhagen supply centre and pack aid for East Africa.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Prince William",
+    "Catherine, Duchess of Cambridge"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsparret-besoeger-sammen-med-hertugen-og-hertuginden-af-cambridge-unicef",
+     "published": "2011-10-26"
+    }
+   ]
+  },
+  {
+   "id": "2011-115",
+   "date": "2011-11-03",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Crown Princess visits Home Guard unit in Kosovo",
+   "description": "Crown Princess Mary, a Home Guard lieutenant, visits the Danish Home Guard platoon at Novo Selo in Kosovo.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Kosovo"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsessen-har-besoegt-hjemmevaernets-bevogtningsdeling-i-kosovo",
+     "published": "2011-11-04"
+    }
+   ]
+  },
+  {
+   "id": "2011-116",
+   "date": "2011-11-03",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Former minister Ivar Nørgaard dies",
+   "description": "Social Democrat and former economy and environment minister Ivar Nørgaard dies aged 89.",
+   "people": [
+    "Ivar Nørgaard"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-117",
+   "date": "2011-11-09",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess opens UNFPA \"7 billion\" exhibition",
+   "description": "Crown Princess Mary opens a UNFPA exhibition at Copenhagen City Hall on world population passing 7 billion.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/taler/tale-ved-aabning-af-udstillingen-velkommen-til-verdensborger-7-millard-med-unfpa-paa-koebenhavns",
+     "published": "2011-11-09"
+    }
+   ]
+  },
+  {
+   "id": "2011-118",
+   "date": "2011-11-11",
+   "end_date": null,
+   "type": "economy",
+   "title": "Brande–Riis motorway opens",
+   "description": "A motorway stretch between Brande and Riis opens, completing a high-grade road between Herning and Horsens.",
+   "people": [],
+   "places": [
+    "Brande",
+    "Herning",
+    "Horsens"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-119",
+   "date": "2011-11-12",
+   "end_date": "2011-11-16",
+   "type": "economy",
+   "title": "Berlusconi resigns as euro debt crisis deepens",
+   "description": "Silvio Berlusconi resigns as Italy's prime minister amid the euro debt crisis; Mario Monti succeeds him.",
+   "people": [
+    "Silvio Berlusconi",
+    "Mario Monti"
+   ],
+   "places": [
+    "Italy"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-120",
+   "date": "2011-11-12",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Arab League suspends Syria",
+   "description": "The Arab League agrees to suspend Syria unless its violent crackdown on the uprising ends.",
+   "people": [],
+   "places": [
+    "Syria"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-121",
+   "date": "2011-11-14",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Programme announced for Queen's 40-year jubilee",
+   "description": "The court announces an official programme for 13-15 January 2012 marking 40 years since the Queen's accession.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/pressemeddelelse-hm-dronningens-40-ars-regeringsjubilaum",
+     "published": "2011-11-14"
+    }
+   ]
+  },
+  {
+   "id": "2011-122",
+   "date": "2011-11-14",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Mary Foundation takes on loneliness",
+   "description": "Crown Princess Mary launches the Mary Foundation's new focus area on loneliness at a conference in the Black Diamond.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/taler/lancering-af-mary-fondens-nye-indsatsomraade-ensomhed",
+     "published": "2011-11-14"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/kronprinsessen-deltager-i-mary-fondens-ensomhedskonference",
+     "published": "2011-11-14"
+    }
+   ]
+  },
+  {
+   "id": "2011-123",
+   "date": "2011-11-14",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Princess Marie visits Specialisterne",
+   "description": "As patron of the national autism association, Princess Marie visits Specialisterne, where most staff are on the autism spectrum.",
+   "people": [
+    "Princess Marie"
+   ],
+   "places": [
+    "Ballerup"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/prinsesse-marie-besoger-specialisterne",
+     "published": "2011-11-14"
+    }
+   ]
+  },
+  {
+   "id": "2011-124",
+   "date": "2011-11-19",
+   "end_date": "2011-11-26",
+   "type": "royal_duty",
+   "title": "Crown Prince couple's official visit to Australia",
+   "description": "The Crown Prince couple lead the \"State of Green\" export drive in Sydney, Canberra and Melbourne and meet Prime Minister Julia Gillard.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Julia Gillard"
+   ],
+   "places": [
+    "Sydney",
+    "Canberra",
+    "Melbourne"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsparret-paa-officielt-besoeg-i-australien-den-19-26-november-2011",
+     "published": "2011-09-19"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-kronprinsparrets-officielle-besog-i-australien-november-2011",
+     "published": "2011-11-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-125",
+   "date": "2011-11-27",
+   "end_date": "2011-12-01",
+   "type": "royal_duty",
+   "title": "Crown Prince visits Vietnam",
+   "description": "The Crown Prince visits Hanoi and Ho Chi Minh City marking 40 years of Danish-Vietnamese diplomatic relations.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Hanoi",
+    "Ho Chi Minh City"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hans-kongelige-hoejhed-kronprinsen-aflaegger-officielt-besoeg-i-vietnam",
+     "published": "2011-09-23"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-hkh-kronprinsens-officielle-besog-i-vietnam-november-2011",
+     "published": "2011-11-25"
+    }
+   ]
+  },
+  {
+   "id": "2011-126",
+   "date": "2011-12-01",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Swimmer Ragnhild Hveger dies",
+   "description": "Former world-record swimmer Ragnhild Hveger dies aged 91.",
+   "people": [
+    "Ragnhild Hveger"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-127",
+   "date": "2011-12-03",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Commission to examine Kinnock tax case",
+   "description": "Tax Minister Thor Möger Pedersen sets up a commission of inquiry into the tax ministry's handling of the PM's husband Stephen Kinnock's tax affairs.",
+   "people": [
+    "Thor Möger Pedersen",
+    "Stephen Kinnock",
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-128",
+   "date": "2011-12-03",
+   "end_date": null,
+   "type": "culture",
+   "title": "Melancholia and Susanne Bier win European Film Awards",
+   "description": "Melancholia wins best European film and Susanne Bier best director; Mads Mikkelsen is also honoured.",
+   "people": [
+    "Lars von Trier",
+    "Susanne Bier",
+    "Mads Mikkelsen"
+   ],
+   "places": [
+    "Berlin"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "http://www.europeanfilmacademy.org/2011/12/03/the-24th-european-film-awards-winners/",
+     "published": "2011-12-03"
+    }
+   ]
+  },
+  {
+   "id": "2011-129",
+   "date": "2011-12-08",
+   "end_date": null,
+   "type": "economy",
+   "title": "National Bank cuts lending rate to record low",
+   "description": "Danmarks Nationalbank lowers its lending rate to 0.8%, the lowest in its history.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-130",
+   "date": "2011-12-14",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Arrangements for New Year speech and courts announced",
+   "description": "The court sets out press arrangements for the Queen's 31 December speech and New Year courts on 1, 3 and 4 January.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/privat-til-redaktionerne-nytarstaffel-og-kur-2012",
+     "published": "2011-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2011-131",
+   "date": "2011-12-17",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Kim Jong-il dies",
+   "description": "North Korean leader Kim Jong-il dies.",
+   "people": [
+    "Kim Jong-il"
+   ],
+   "places": [
+    "North Korea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-132",
+   "date": "2011-12-18",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Václav Havel dies",
+   "description": "Former Czech president and dissident playwright Václav Havel dies aged 75.",
+   "people": [
+    "Václav Havel"
+   ],
+   "places": [
+    "Czech Republic"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2011-133",
+   "date": "2011-12-18",
+   "end_date": null,
+   "type": "economy",
+   "title": "First stage of Frederikssund motorway opens",
+   "description": "The first stage of the Frederikssund motorway is inaugurated.",
+   "people": [],
+   "places": [
+    "Frederikssund"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=5611367",
+     "published": "2011-12-20"
+    }
+   ]
+  }
+ ],
+ "late_events": [
+  {
+   "id": "2011-L01",
+   "date": "2011-12-21",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Court publishes jubilee feature ahead of 40 years on the throne",
+   "description": "The court publishes a digitised photo selection and background on the Queen's 40th regnal jubilee on 14 January 2012.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hm-dronningens-40-ars-regeringsjubilaum",
+     "published": "2011-12-21"
+    }
+   ]
+  },
+  {
+   "id": "2011-L02",
+   "date": "2011-12-23",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen to hold jubilee press conference",
+   "description": "The court invites the press to a press conference with the Queen on 10 January ahead of her 40-year jubilee.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/pressemeddelelse-pressemode-i-forbindelse-med-jubilaum",
+     "published": "2011-12-23"
+    }
+   ]
+  },
+  {
+   "id": "2011-L03",
+   "date": "2011-12-26",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Christmas storm Dagmar hits the Nordic region",
+   "description": "A severe storm (Dagmar/Patrick) sweeps Norway, Sweden and Finland on Boxing Day, cutting power to many thousands.",
+   "people": [],
+   "places": [
+    "Norway",
+    "Sweden",
+    "Finland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "http://sverigesradio.se/sida/artikel.aspx?programid=2054&artikel=4876714",
+     "published": "2011-12-26"
+    },
+    {
+     "url": "http://www.nrk.no/nyheter/distrikt/nrk_sogn_og_fjordane/1.7930298",
+     "published": "2011-12-26"
+    }
+   ]
+  }
+ ],
+ "lookahead": [
+  {
+   "date": "2012-01-01",
+   "title": "Denmark takes over the EU Council presidency (Jan-Jun 2012)",
+   "why_relevant": "Major national task amid the euro crisis; set out in the new government's platform.",
+   "source_url": "http://www.stm.dk/publikationer/Et_Danmark_der_staar_sammen_11/Regeringsgrundlag_okt_2011.pdf",
+   "source_published": "2011-10-03"
+  },
+  {
+   "date": "2012-01-01",
+   "title": "New Year banquet and courts (1, 3 and 4 January)",
+   "why_relevant": "Annual royal New Year ceremonies, the first with the new government.",
+   "source_url": "https://www.kongehuset.dk/nyheder/nytaarskure-2012",
+   "source_published": "2011-11-10"
+  },
+  {
+   "date": "2012-01-14",
+   "title": "Queen Margrethe's 40-year regnal jubilee (programme 13-15 January)",
+   "why_relevant": "40 years since the accession on 14 January 1972; official celebrations planned.",
+   "source_url": "https://www.kongehuset.dk/menu/presse/meddelelser/pressemeddelelse-hm-dronningens-40-ars-regeringsjubilaum",
+   "source_published": "2011-11-14"
+  },
+  {
+   "date": "2012-01",
+   "title": "Prince Joachim and Princess Marie expect their second child",
+   "why_relevant": "Royal birth expected at Rigshospitalet at the end of January 2012.",
+   "source_url": "https://www.kongehuset.dk/nyheder/prins-joachim-og-prinsesse-marie-venter-barn",
+   "source_published": "2011-08-24"
+  },
+  {
+   "date": "2012-02-05",
+   "title": "Crown Princess Mary turns 40",
+   "why_relevant": "Round birthday; simple arithmetic from her birth on 5 February 1972.",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2012-04-16",
+   "title": "Queen Margrethe turns 72",
+   "why_relevant": "Annual royal birthday (not round); arithmetic from birth on 16 April 1940.",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2012-06",
+   "title": "Denmark plays at UEFA Euro 2012 in Poland and Ukraine",
+   "why_relevant": "National team qualified by beating Portugal on 11 October 2011.",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=465208085",
+   "source_published": "2011-12-11"
+  },
+  {
+   "date": "2012-01",
+   "title": "Retirement reform and fat tax in force; efterløn changes begin phasing in",
+   "why_relevant": "May 2011 retirement agreement starts to bite in coming years; ongoing domestic debate.",
+   "source_url": "http://fm.dk/Nyheder/Pressemeddelelser/2011/05/20110513%20Aftale%20om%20senere%20tilbagetraekning.aspx",
+   "source_published": "2011-05-13"
+  }
+ ],
+ "government": {
+  "prime_minister": "Helle Thorning-Schmidt",
+  "parties": [
+   "Socialdemokraterne",
+   "Det Radikale Venstre",
+   "Socialistisk Folkeparti"
+  ],
+  "election_date": "2011-09-15",
+  "changes_at_pm_office_or_court": [
+   "2011-03-08: reshuffle of Lars Løkke Rasmussen's V-K government (Birthe Rønn Hornbech out; Søren Pind integration, Peter Christensen tax)",
+   "2011-09-16: Løkke Rasmussen tenders resignation after election; Queen asks Thorning-Schmidt to lead talks",
+   "2011-10-03: Helle Thorning-Schmidt (S) takes office as first female PM, S-RV-SF government"
+  ],
+  "source_urls": [
+   "https://da.wikipedia.org/w/index.php?oldid=5611367",
+   "https://www.kongehuset.dk/nyheder/hm-dronningen-modtager-statsministeren",
+   "https://www.kongehuset.dk/nyheder/ny-regeringsdannelse",
+   "http://statsministeriet.dk/_p_13369.html"
+  ]
+ },
+ "tone": {
+  "crisis_level": 1,
+  "dominant_kinds": [
+   "political_division",
+   "economic_strain",
+   "war",
+   "mourning",
+   "national_celebration",
+   "uncertainty"
+  ],
+  "valence": 0,
+  "rationale": "A year of political change (first female PM after the election), debt-crisis worries and a bank collapse, Danish jets in Libya, shock at the Norway massacre and the Copenhagen cloudburst, balanced by royal joy over the twins and film and sporting success."
+ },
+ "open_questions": [
+  "Danish soldier deaths in Afghanistan during 2011 could not be dated or sourced because web search was unavailable; Afghanistan is under-represented.",
+  "Exact date of the 2012 finance act agreement (November 2011) not confirmed; recorded at month precision.",
+  "Danish impact of the 26 December storm not confirmed from a Danish source.",
+  "Known big 2011 stories left out for lack of a fetchable dated source: the May 2011 border-customs-control deal and its July start, and the September release of the Danish family held by Somali pirates.",
+  "No Faroese event sourced (Lagting election 29 October 2011)."
+ ]
+}

@@ -1,0 +1,3839 @@
+{
+ "year": 2014,
+ "cutoff": "2014-12-20",
+ "collected_at": "2026-12-07",
+ "wikipedia_asof": {
+  "da_revision_id": 7889277,
+  "da_revision_timestamp": "2014-12-20T17:47:49Z",
+  "en_page": "2014 in Denmark",
+  "en_revision_id": 636729867,
+  "en_revision_timestamp": "2014-12-05T08:15:30Z"
+ },
+ "events": [
+  {
+   "id": "2014-001",
+   "date": "2014-01-01",
+   "end_date": "2014-01-07",
+   "type": "royal_duty",
+   "title": "New Year banquet opens royal year",
+   "description": "The Queen and Prince Consort hold the traditional New Year banquet at Amalienborg, followed by New Year courts on 6-7 January with the gold coach drive to Christiansborg.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Amalienborg",
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/gasteliste-ved-nytarstaffel-1-januar-2014",
+     "published": "2014-01-01"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/guldkareten-2",
+     "published": "2014-01-07"
+    }
+   ]
+  },
+  {
+   "id": "2014-002",
+   "date": "2014-01-02",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Countess Anne Dorte of Rosenborg dies",
+   "description": "Countess Anne Dorte of Rosenborg, married into the extended royal family, dies aged 66; her funeral on 9 January is attended by the royal family.",
+   "people": [
+    "Anne Dorte of Rosenborg"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/grevinde-anne-dorte-af-rosenborgs-bisattelse",
+     "published": "2014-01-09"
+    }
+   ]
+  },
+  {
+   "id": "2014-003",
+   "date": "2014-01-03",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Danish frigate sails to remove Syria's chemical weapons",
+   "description": "The Danish frigate Esbern Snare leads a Danish-Norwegian naval operation to ship Syrian chemical weapons out of Latakia for destruction under the UN-OPCW plan.",
+   "people": [],
+   "places": [
+    "Syria",
+    "Latakia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/international/ECE6377002/esbern-snare-sejler-mod-syrien/",
+     "published": "2014-01-03"
+    }
+   ]
+  },
+  {
+   "id": "2014-004",
+   "date": "2014-01-12",
+   "end_date": "2014-01-26",
+   "type": "sport",
+   "title": "Denmark hosts men's European Handball Championship",
+   "description": "Denmark hosts the men's handball EURO in Herning, Aalborg, Aarhus, Odense and Copenhagen; huge TV audiences follow the national team through the tournament.",
+   "people": [],
+   "places": [
+    "Herning",
+    "Aalborg",
+    "Aarhus",
+    "Odense",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=636729867",
+     "published": "2014-12-05"
+    },
+    {
+     "url": "https://jyllands-posten.dk/sport/ECE6398753/hvem-foretraekker-dog-herning-frem-for-paris/",
+     "published": "2014-01-12"
+    }
+   ]
+  },
+  {
+   "id": "2014-005",
+   "date": "2014-01-13",
+   "end_date": "2014-01-15",
+   "type": "royal_duty",
+   "title": "Crown Princess visits Myanmar and Malaysia",
+   "description": "Crown Princess Mary travels to Myanmar and Malaysia, focusing on maternal health and women's rights, including the Women Deliver agenda.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Myanmar",
+    "Malaysia"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-besog-i-myanmar",
+     "published": "2014-01-09"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/besog-i-malaysia",
+     "published": "2014-01-14"
+    }
+   ]
+  },
+  {
+   "id": "2014-006",
+   "date": "2014-01-15",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Danish tourist gang-raped in Delhi",
+   "description": "A Danish woman who lost her way near her hotel in central Delhi is gang-raped; Indian police arrest suspects, and the case draws heavy coverage in Denmark.",
+   "people": [],
+   "places": [
+    "Delhi",
+    "India"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/world/2014/jan/15/danish-tourist-gang-raped-delhi-india",
+     "published": "2014-01-15"
+    }
+   ]
+  },
+  {
+   "id": "2014-007",
+   "date": "2014-01-20",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Prince opens Danish-Masdar partnership in Abu Dhabi",
+   "description": "Crown Prince Frederik visits Abu Dhabi for Sustainability Week and opens a Danish-Masdar green energy partnership event.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Abu Dhabi"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/besog-i-abu-dhabi",
+     "published": "2014-01-20"
+    }
+   ]
+  },
+  {
+   "id": "2014-008",
+   "date": "2014-01-23",
+   "end_date": null,
+   "type": "economy",
+   "title": "Goldman Sachs deal for DONG Energy stake sparks storm",
+   "description": "The government's plan to sell a 19 per cent DONG Energy stake to Goldman Sachs, including tax-haven structures and veto rights, triggers a public petition and fierce criticism.",
+   "people": [
+    "Bjarne Corydon"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/erhverv/ECE6427979/dong-goldman-sachs-gav-det-bedste-tilbud/",
+     "published": "2014-01-23"
+    },
+    {
+     "url": "https://jyllands-posten.dk/erhverv/ECE6442103/svaert-for-staten-at-tjene-paa-salg-til-goldman-sachs/",
+     "published": "2014-01-29"
+    }
+   ]
+  },
+  {
+   "id": "2014-009",
+   "date": "2014-01-26",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark loses EURO handball final to France",
+   "description": "Denmark's men reach the home European Championship final in Herning but lose heavily to France, settling for silver; the royal family attends.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Herning"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/em-finalen-2014",
+     "published": "2014-01-26"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2014-010",
+   "date": "2014-01-28",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Ukraine crisis deepens as government falls",
+   "description": "Months of Maidan protests in Kyiv escalate; Ukraine's prime minister resigns and the EU weighs its response to Russian pressure.",
+   "people": [
+    "Viktor Yanukovych"
+   ],
+   "places": [
+    "Kyiv",
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/international/ECE6438453/magten-smuldrer-kaos-truer-i-ukraine/",
+     "published": "2014-01-28"
+    }
+   ]
+  },
+  {
+   "id": "2014-011",
+   "date": "2014-01-30",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "SF quits government over DONG sale",
+   "description": "The Socialist People's Party leaves the coalition after a party revolt over the DONG-Goldman Sachs sale; leader Annette Vilhelmsen resigns and several SF ministers depart.",
+   "people": [
+    "Annette Vilhelmsen",
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=636729867",
+     "published": "2014-12-05"
+    },
+    {
+     "url": "https://jyllands-posten.dk/indland/ECE6446242/nu-vrisser-vennerne-ogsaa-ad-vilhelmsen/",
+     "published": "2014-01-30"
+    }
+   ]
+  },
+  {
+   "id": "2014-012",
+   "date": "2014-02-03",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Thorning-Schmidt II government presented",
+   "description": "A new two-party Social Democrat-Social Liberal minority government is presented to the Queen at Amalienborg after SF's exit, with a reshuffled cabinet.",
+   "people": [
+    "Helle Thorning-Schmidt",
+    "Margrethe Vestager",
+    "Margrethe II"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/regeringen-prasenteres-pa-amalienborg",
+     "published": "2014-02-03"
+    },
+    {
+     "url": "https://jyllands-posten.dk/indland/ECE6455344/thornings-og-vestagers-nye-hold-skal-kaempe-for-srregeringens-liv/",
+     "published": "2014-02-03"
+    }
+   ]
+  },
+  {
+   "id": "2014-013",
+   "date": "2014-02-03",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "'School for 200 years' jubilee opens",
+   "description": "The Queen opens the bicentenary of the 1814 school acts that founded Danish compulsory schooling; events run through the year.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/officiel-abning-af-jubilaet-skole-i-200-ar",
+     "published": "2014-02-03"
+    }
+   ]
+  },
+  {
+   "id": "2014-014",
+   "date": "2014-02-07",
+   "end_date": "2014-02-23",
+   "type": "sport",
+   "title": "Winter Olympics in Sochi",
+   "description": "The Sochi Winter Games open amid terror fears and criticism of Russia's anti-gay law; the Crown Prince, an IOC member, visits Danish athletes.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Sochi",
+    "Russia"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/vinter-ol-2014",
+     "published": "2014-02-02"
+    },
+    {
+     "url": "https://jyllands-posten.dk/debat/ECE6457425/sotji-i-terrortruslens-skygge/",
+     "published": "2014-02-04"
+    }
+   ]
+  },
+  {
+   "id": "2014-015",
+   "date": "2014-02-09",
+   "end_date": null,
+   "type": "other",
+   "title": "Copenhagen Zoo kills giraffe Marius",
+   "description": "Copenhagen Zoo puts down a healthy young giraffe, Marius, and dissects it publicly; the case causes an international outcry and floods the zoo and Folketing with protests.",
+   "people": [
+    "Bengt Holst"
+   ],
+   "places": [
+    "Copenhagen Zoo"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/indland/ECE6481317/en-doed-giraf-skal-vise-vejen-tilbage-til-naturen/",
+     "published": "2014-02-11"
+    },
+    {
+     "url": "https://jyllands-posten.dk/indland/ECE6490530/marius-som-naturvejleder/",
+     "published": "2014-02-16"
+    }
+   ]
+  },
+  {
+   "id": "2014-016",
+   "date": "2014-02-09",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Director Gabriel Axel dies",
+   "description": "Gabriel Axel, Oscar-winning director of Babette's Feast, dies aged 95.",
+   "people": [
+    "Gabriel Axel"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/kultur/film/ECE6475788/gabriel-axel-er-doed/",
+     "published": "2014-02-13"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2014-017",
+   "date": "2014-02-10",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Prince Consort visits Indonesia",
+   "description": "Prince Henrik travels to Indonesia on an official visit focused on Danish business and culture.",
+   "people": [
+    "Prince Henrik"
+   ],
+   "places": [
+    "Indonesia"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/rejse-til-indonesien",
+     "published": "2014-01-30"
+    }
+   ]
+  },
+  {
+   "id": "2014-018",
+   "date": "2014-02-13",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "EURO 92 coach Richard Møller Nielsen dies",
+   "description": "Richard Møller Nielsen, who coached Denmark to the 1992 European Championship title, dies aged 76.",
+   "people": [
+    "Richard Møller Nielsen"
+   ],
+   "places": [
+    "Odense"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/sport/ECE6486764/farvel-til-hjertevarme-richard-moeller-nielsen/",
+     "published": "2014-02-14"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2014-019",
+   "date": "2014-02-16",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Løkke under pressure over GGGI spending",
+   "description": "New revelations about Lars Løkke Rasmussen's travel and expenses as chairman of the Global Green Growth Institute revive questions about the Venstre leader.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/politik/ECE6491182/nye-oplysninger-saar-tvivl-om-loekkes-forklaring-i-gggisagen/",
+     "published": "2014-02-16"
+    }
+   ]
+  },
+  {
+   "id": "2014-020",
+   "date": "2014-02-18",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Pia Olsen Dyhr takes over SF",
+   "description": "After the government exit, Pia Olsen Dyhr becomes SF leader and sets out to rebuild the party.",
+   "people": [
+    "Pia Olsen Dyhr"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/indland/ECE6498438/pia-olsen-dyhrs-roedgroenne-alliance-tager-magten-i-sf/",
+     "published": "2014-02-18"
+    }
+   ]
+  },
+  {
+   "id": "2014-021",
+   "date": "2014-02-22",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Yanukovych flees Kyiv",
+   "description": "After deadly clashes on the Maidan, protesters take control of Kyiv and President Yanukovych flees; Ukraine's parliament removes him.",
+   "people": [
+    "Viktor Yanukovych"
+   ],
+   "places": [
+    "Kyiv"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.usatoday.com/story/news/world/2014/02/22/ukraine-protests-kiev-president/5723135/",
+     "published": "2014-02-22"
+    },
+    {
+     "url": "https://jyllands-posten.dk/international/europa/ECE6507820/er-jernmanden-janukovitj-blevet-bloed/",
+     "published": "2014-02-21"
+    }
+   ]
+  },
+  {
+   "id": "2014-022",
+   "date": "2014-03-02",
+   "end_date": null,
+   "type": "culture",
+   "title": "Danish short film Helium wins Oscar",
+   "description": "Anders Walter's Helium wins the Academy Award for best live action short film.",
+   "people": [
+    "Anders Walter"
+   ],
+   "places": [
+    "Los Angeles"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=636729867",
+     "published": "2014-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2014-023",
+   "date": "2014-03-08",
+   "end_date": null,
+   "type": "culture",
+   "title": "Basim wins Dansk Melodi Grand Prix",
+   "description": "Basim wins the Danish selection with 'Cliche Love Song' and will represent host nation Denmark at Eurovision.",
+   "people": [
+    "Basim"
+   ],
+   "places": [
+    "Aalborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/kultur/musik/ECE6546552/basim-er-vinderen-af-dansk-melodi-grand-prix-2014/",
+     "published": "2014-03-09"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=636729867",
+     "published": "2014-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2014-024",
+   "date": "2014-03-08",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Malaysia Airlines MH370 disappears",
+   "description": "A Malaysia Airlines Boeing 777 with 239 people vanishes en route from Kuala Lumpur to Beijing, setting off a weeks-long international search.",
+   "people": [],
+   "places": [
+    "Indian Ocean",
+    "Malaysia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/international/ECE6548582/en-lille-boks-kan-afsloere-malaysia-airlinesflyets-skaebne/",
+     "published": "2014-03-10"
+    }
+   ]
+  },
+  {
+   "id": "2014-025",
+   "date": "2014-03-15",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Jesper Langballe dies",
+   "description": "Priest and former Danish People's Party MP Jesper Langballe dies aged 74.",
+   "people": [
+    "Jesper Langballe"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=636729867",
+     "published": "2014-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2014-026",
+   "date": "2014-03-16",
+   "end_date": null,
+   "type": "sport",
+   "title": "Kevin Magnussen on podium in F1 debut",
+   "description": "Kevin Magnussen finishes on the podium in his first Formula 1 race, the Australian Grand Prix for McLaren, a historic Danish result.",
+   "people": [
+    "Kevin Magnussen"
+   ],
+   "places": [
+    "Melbourne"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/sport/ECE6565610/jplaesere-klapper-magnussen-paa-skulderen/",
+     "published": "2014-03-16"
+    }
+   ]
+  },
+  {
+   "id": "2014-027",
+   "date": "2014-03-17",
+   "end_date": "2014-03-19",
+   "type": "royal_duty",
+   "title": "Turkish state visit",
+   "description": "Turkey's President Abdullah Gül pays a state visit to Denmark with a gala banquet at Amalienborg and business events.",
+   "people": [
+    "Abdullah Gül",
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/statsbesog-fra-tyrkiet",
+     "published": "2014-01-17"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-statsbesoeg-fra-tyrkiet",
+     "published": "2014-03-11"
+    }
+   ]
+  },
+  {
+   "id": "2014-028",
+   "date": "2014-03-18",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Russia annexes Crimea",
+   "description": "After a disputed referendum, Russia moves to annex Crimea; the EU and US impose sanctions and NATO allies, including Denmark, condemn the move.",
+   "people": [
+    "Vladimir Putin"
+   ],
+   "places": [
+    "Crimea",
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/international/europa/ECE6565682/obama-til-putin-der-vanker-sanktioner-efter-krimvalg/",
+     "published": "2014-03-17"
+    },
+    {
+     "url": "https://www.washingtonpost.com/world/russias-putin-prepares-to-annex-crimea/2014/03/18/933183b2-654e-45ce-920e-4d18c0ffec73_story.html",
+     "published": "2014-03-18"
+    }
+   ]
+  },
+  {
+   "id": "2014-029",
+   "date": "2014-03-27",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen becomes patron of Aarhus 2017",
+   "description": "The Queen becomes patron of Aarhus as European Capital of Culture 2017.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningen-protektor-for-kulturhovedstad-2017",
+     "published": "2014-03-27"
+    }
+   ]
+  },
+  {
+   "id": "2014-030",
+   "date": "2014-04-01",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess in Estonia for anti-bullying work",
+   "description": "Crown Princess Mary visits Estonia, where the Mary Foundation's 'Free of Bullying' programme has been adopted.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Estonia"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-besog-i-estland",
+     "published": "2014-03-31"
+    }
+   ]
+  },
+  {
+   "id": "2014-031",
+   "date": "2014-04-16",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen's 74th birthday",
+   "description": "Crowds gather at Amalienborg as Queen Margrethe marks her 74th birthday on the balcony.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/hm-dronningens-fodselsdag-2",
+     "published": "2014-04-16"
+    }
+   ]
+  },
+  {
+   "id": "2014-032",
+   "date": "2014-04-16",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Sewol ferry disaster in South Korea",
+   "description": "The ferry Sewol capsizes off South Korea; around 300 people, mostly schoolchildren, die.",
+   "people": [],
+   "places": [
+    "South Korea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/international/ECE6665401/sydkoreas-kaentrede-faerge-var-overfyldt/",
+     "published": "2014-04-24"
+    }
+   ]
+  },
+  {
+   "id": "2014-033",
+   "date": "2014-04-18",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "150 years since the Battle of Dybbøl",
+   "description": "The Queen and government mark the 150th anniversary of the 1864 defeat at Dybbøl with a ceremony and royal speech at the battlefield.",
+   "people": [
+    "Margrethe II",
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Dybbøl",
+    "Sønderborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/150-aret-for-slaget-pa-dybbol-banke",
+     "published": "2014-04-16"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hm-dronningens-tale-ved-150-aret-for-slaget-pa-dybbol-banke",
+     "published": "2014-04-18"
+    }
+   ]
+  },
+  {
+   "id": "2014-034",
+   "date": "2014-04-24",
+   "end_date": "2014-04-28",
+   "type": "royal_duty",
+   "title": "State visit to China",
+   "description": "The Queen and Prince Consort pay a state visit to China, meeting President Xi Jinping, with business delegations, a Sino-Danish university ceremony and stops in Beijing and Shanghai.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik",
+    "Xi Jinping"
+   ],
+   "places": [
+    "Beijing",
+    "China"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/statsbesog-i-kina",
+     "published": "2014-03-21"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/statsbesog-i-kina-2",
+     "published": "2014-04-15"
+    }
+   ]
+  },
+  {
+   "id": "2014-035",
+   "date": "2014-04-29",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Princess Benedikte turns 70",
+   "description": "The Queen's sister Princess Benedikte celebrates her 70th birthday.",
+   "people": [
+    "Princess Benedikte"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hkh-prinsesse-benediktes-70-ars-fodselsdag",
+     "published": "2014-04-23"
+    }
+   ]
+  },
+  {
+   "id": "2014-036",
+   "date": "2014-04-29",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Referendum on EU patent court set",
+   "description": "Danes will vote on joining the Unified Patent Court on the same day as the European Parliament election, as no five-sixths majority exists.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/politik/ECE6678097/ingen-vej-tilbage-danskerne-skal-stemme-om-patentdomstol/",
+     "published": "2014-04-29"
+    }
+   ]
+  },
+  {
+   "id": "2014-037",
+   "date": "2014-05-09",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "150 years since the naval Battle of Heligoland",
+   "description": "The Crown Princesses of Denmark and Norway take part in marking the 1864 naval battle off Heligoland.",
+   "people": [
+    "Crown Princess Mary",
+    "Crown Princess Mette-Marit"
+   ],
+   "places": [
+    "Heligoland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/150-aarsdagen-for-slaget-ved-helgoland",
+     "published": "2014-05-08"
+    }
+   ]
+  },
+  {
+   "id": "2014-038",
+   "date": "2014-05-10",
+   "end_date": "2014-05-10",
+   "type": "culture",
+   "title": "Copenhagen hosts Eurovision Song Contest",
+   "description": "Copenhagen stages Eurovision in the B&W halls on Refshaleøen; Austria's Conchita Wurst wins and Denmark's Basim finishes ninth. About 195 million viewers watch.",
+   "people": [
+    "Conchita Wurst",
+    "Basim",
+    "Lise Rønne",
+    "Pilou Asbæk",
+    "Nikolaj Koppel"
+   ],
+   "places": [
+    "Copenhagen",
+    "Refshaleøen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=636729867",
+     "published": "2014-12-05"
+    },
+    {
+     "url": "https://jyllands-posten.dk/kultur/musik/ECE6660413/eurovision-byder-paa-masser-af-gratis-oplevelser-i-koebenhavn/",
+     "published": "2014-04-23"
+    }
+   ]
+  },
+  {
+   "id": "2014-039",
+   "date": "2014-05-12",
+   "end_date": "2014-05-14",
+   "type": "royal_duty",
+   "title": "Crown Prince couple lead trade mission to Poland",
+   "description": "The Crown Prince couple visit Warsaw and Szczecin at the head of a Danish business delegation.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Warsaw",
+    "Szczecin"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/kronprinsparret-aflagger-officielt-besog-i-polen",
+     "published": "2014-03-21"
+    }
+   ]
+  },
+  {
+   "id": "2014-040",
+   "date": "2014-05-14",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Crown Prince couple's tenth wedding anniversary",
+   "description": "Crown Prince Frederik and Crown Princess Mary mark ten years of marriage with new official photographs.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/billeder-i-forbindelse-med-10-ars-bryllupsdag",
+     "published": "2014-05-14"
+    }
+   ]
+  },
+  {
+   "id": "2014-041",
+   "date": "2014-05-14",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Løkke clothing scandal erupts",
+   "description": "Revelations that Venstre paid about 150,000 kroner for Lars Løkke Rasmussen's clothes, plus first-class family travel, spark internal revolt in Venstre during the EU campaign.",
+   "people": [
+    "Lars Løkke Rasmussen",
+    "Kristian Jensen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/politik/ECE6724005/venstrefolk-oensker-redegoerelse-fra-loekke-i-toejsag/",
+     "published": "2014-05-14"
+    },
+    {
+     "url": "https://jyllands-posten.dk/politik/ECE6746508/toejsag-udloeser-intern-vrede-mod-kronprins-kristian-jensen/",
+     "published": "2014-05-22"
+    }
+   ]
+  },
+  {
+   "id": "2014-042",
+   "date": "2014-05-17",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal family at Norway's constitution bicentenary",
+   "description": "The Danish royal family joins celebrations in Oslo of 200 years of the Norwegian constitution of 1814.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Oslo"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/den-kongelige-families-deltagelse-i-markeringen-af-200-aret-for-den-norske-grundlov",
+     "published": "2014-05-09"
+    }
+   ]
+  },
+  {
+   "id": "2014-043",
+   "date": "2014-05-25",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Danish People's Party wins EU election",
+   "description": "The Danish People's Party tops the European Parliament election with about 27 per cent, a historic first; Venstre slumps amid the Løkke scandal.",
+   "people": [
+    "Morten Messerschmidt"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140526/danish-peoples-party-big-winners-in-european-elections",
+     "published": "2014-05-26"
+    }
+   ]
+  },
+  {
+   "id": "2014-044",
+   "date": "2014-05-25",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Yes to EU patent court",
+   "description": "In a referendum held with the EU election, Danes approve joining the Unified Patent Court by a clear margin.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/indland/ECE6755887/en-sloev-valgkamp-endte-med-et-klart-ja-til-patentdomstolen/",
+     "published": "2014-05-25"
+    }
+   ]
+  },
+  {
+   "id": "2014-045",
+   "date": "2014-05-27",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Henrik publishes poetry and exhibition opens",
+   "description": "Ahead of his 80th birthday, Prince Henrik presents a new poetry collection and an exhibition on his life opens.",
+   "people": [
+    "Prince Henrik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/privat-til-redaktionerne-hkh-prinsgemalen-prasenterer-sin-nye-digtsamling-dans-mes-nu",
+     "published": "2014-05-26"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/abning-af-sarudstillingen-prins-henrik-af-danmark-hkh-prinsgemalen-1934-2014",
+     "published": "2014-05-26"
+    }
+   ]
+  },
+  {
+   "id": "2014-046",
+   "date": "2014-05-30",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Film director Henning Carlsen dies",
+   "description": "Henning Carlsen, director of 'Sult' (Hunger), dies aged 86.",
+   "people": [
+    "Henning Carlsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=636729867",
+     "published": "2014-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2014-047",
+   "date": "2014-06-01",
+   "end_date": "2014-06-02",
+   "type": "royal_family",
+   "title": "Gala performance for Prince Henrik's 80th",
+   "description": "A gala performance at DR Koncerthuset and reception at Christiansborg celebrate the Prince Consort's approaching 80th birthday.",
+   "people": [
+    "Prince Henrik",
+    "Margrethe II"
+   ],
+   "places": [
+    "DR Koncerthuset",
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/festforestilling-i-anledning-af-hkh-prinsgemalens-80-ars-fodselsdag",
+     "published": "2014-05-30"
+    }
+   ]
+  },
+  {
+   "id": "2014-048",
+   "date": "2014-06-03",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Løkke survives Venstre crisis meeting",
+   "description": "At an extraordinary Venstre board meeting, Lars Løkke Rasmussen unexpectedly stays on as leader, with Kristian Jensen backing him, despite press reports he would resign.",
+   "people": [
+    "Lars Løkke Rasmussen",
+    "Kristian Jensen"
+   ],
+   "places": [
+    "Odense"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2014-049",
+   "date": "2014-06-06",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "70 years since D-Day marked",
+   "description": "The Queen speaks at a Danish ceremony marking the 70th anniversary of the Allied landings in Normandy.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningens-tale-ved-den-danske-markering-af-70-aaret-for-de-allieredes-invasion-i-normandiet-ved",
+     "published": "2014-06-06"
+    }
+   ]
+  },
+  {
+   "id": "2014-050",
+   "date": "2014-06-10",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Islamic State seizes Mosul",
+   "description": "Jihadist fighters of ISIS capture Iraq's second city Mosul as the Iraqi army flees, beginning a rapid advance across northern Iraq.",
+   "people": [],
+   "places": [
+    "Mosul",
+    "Iraq"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.washingtonpost.com/world/insurgents-seize-iraqi-city-of-mosul-as-troops-flee/2014/06/10/21061e87-8fcd-4ed3-bc94-0e309af0a674_story.html",
+     "published": "2014-06-10"
+    }
+   ]
+  },
+  {
+   "id": "2014-051",
+   "date": "2014-06-11",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Henrik turns 80",
+   "description": "The Prince Consort celebrates his 80th birthday, marked with a TV documentary, a stamp and private celebrations at Château de Cayx.",
+   "people": [
+    "Prince Henrik"
+   ],
+   "places": [
+    "Château de Cayx"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hans-kongelige-hoejhed-prinsgemalens-foedselsdag-den-11-juni-2014",
+     "published": "2014-03-31"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/hkh-prinsgemalen-gennem-tiden",
+     "published": "2014-06-11"
+    }
+   ]
+  },
+  {
+   "id": "2014-052",
+   "date": "2014-06-11",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "Faroe-EU herring dispute settled",
+   "description": "The EU and the Faroe Islands end the herring dispute, lifting EU sanctions on Faroese fish exports.",
+   "people": [],
+   "places": [
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140611/herring-war-ends-with-truce-between-faroes-and-eu",
+     "published": "2014-06-11"
+    }
+   ]
+  },
+  {
+   "id": "2014-053",
+   "date": "2014-06-12",
+   "end_date": "2014-07-13",
+   "type": "sport",
+   "title": "FIFA World Cup in Brazil",
+   "description": "The World Cup is played in Brazil without Denmark; Germany wins after hosts Brazil lose 7-1 in the semi-final.",
+   "people": [],
+   "places": [
+    "Brazil"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2014-054",
+   "date": "2014-06-18",
+   "end_date": "2014-06-20",
+   "type": "royal_duty",
+   "title": "Summer cruise to Aalborg, Odense and Marstal",
+   "description": "The royal couple's summer cruise on Dannebrog visits Aalborg, Odense and Ærø's Marstal.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Aalborg",
+    "Odense",
+    "Marstal"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/sommertogt-den-18-20-juni-2014",
+     "published": "2014-06-13"
+    }
+   ]
+  },
+  {
+   "id": "2014-055",
+   "date": "2014-06-19",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Løkke leaves GGGI chairmanship",
+   "description": "Lars Løkke Rasmussen steps down as chairman of the Global Green Growth Institute to focus on Danish politics after months of spending revelations.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140619/lkke-to-step-down-from",
+     "published": "2014-06-19"
+    }
+   ]
+  },
+  {
+   "id": "2014-056",
+   "date": "2014-06-23",
+   "end_date": null,
+   "type": "culture",
+   "title": "Stevns Klint and Wadden Sea become World Heritage",
+   "description": "UNESCO inscribes Stevns Klint and the Danish Wadden Sea as natural World Heritage, Denmark proper's first natural sites.",
+   "people": [],
+   "places": [
+    "Stevns Klint",
+    "Wadden Sea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140619/two-danish-nature-sites-recognised-by-unesco",
+     "published": "2014-06-19"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/vadehavet-optages-paa-unescos-liste-over-verdensarv",
+     "published": "2014-08-02"
+    }
+   ]
+  },
+  {
+   "id": "2014-057",
+   "date": "2014-06-28",
+   "end_date": null,
+   "type": "war_security",
+   "title": "At least 15 Danes killed fighting in Syria",
+   "description": "Intelligence services say at least 15 Danes have died in Syria's war, amid growing concern about foreign fighters.",
+   "people": [],
+   "places": [
+    "Syria",
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140628/at-least-15-danes-have-died-in-syria",
+     "published": "2014-06-28"
+    }
+   ]
+  },
+  {
+   "id": "2014-058",
+   "date": "2014-06-29",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Islamic State declares caliphate",
+   "description": "ISIS renames itself the Islamic State and declares a caliphate across parts of Iraq and Syria.",
+   "people": [
+    "Abu Bakr al-Baghdadi"
+   ],
+   "places": [
+    "Iraq",
+    "Syria"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://jyllands-posten.dk/international/ECE7248154/Til-kamp-for-kalifatet-med-den-nye-iPhone-6/",
+     "published": "2014-11-30"
+    }
+   ]
+  },
+  {
+   "id": "2014-059",
+   "date": "2014-07-01",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Schackenborg handed to foundation; Joachim moves",
+   "description": "Prince Joachim transfers Schackenborg Castle to a new foundation; he and Princess Marie will move to the Copenhagen area.",
+   "people": [
+    "Prince Joachim",
+    "Princess Marie"
+   ],
+   "places": [
+    "Møgeltønder",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/schackenborg-slot-overdrages-til-nystiftet-fond",
+     "published": "2014-07-01"
+    },
+    {
+     "url": "https://www.thelocal.dk/20140701/prince-joachim-and-princess-marie-move-to-copenhagen",
+     "published": "2014-07-01"
+    }
+   ]
+  },
+  {
+   "id": "2014-060",
+   "date": "2014-07-04",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Lord Chamberlain Ove Ullerup to step down",
+   "description": "Lord Chamberlain Ove Ullerup announces he will leave the court on 1 September after 11 years to return to the foreign service.",
+   "people": [
+    "Ove Ullerup",
+    "Margrethe II"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hofmarskallen-fratrader",
+     "published": "2014-07-04"
+    }
+   ]
+  },
+  {
+   "id": "2014-061",
+   "date": "2014-07-05",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Søsser Krag dies",
+   "description": "Journalist Søsser Krag, daughter of former PM Jens Otto Krag and actress Helle Virkner, dies aged 51.",
+   "people": [
+    "Søsser Krag"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=636729867",
+     "published": "2014-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2014-062",
+   "date": "2014-07-08",
+   "end_date": "2014-08-26",
+   "type": "war_security",
+   "title": "Gaza war begins",
+   "description": "Israel launches a major offensive in Gaza; the seven-week war kills over 2,000 Palestinians and prompts demonstrations and Danish aid pledges.",
+   "people": [],
+   "places": [
+    "Gaza",
+    "Israel"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "http://www.apnewsarchive.com/2014/Israeli-army-launches-offensive-operation-on-Gaza-Strip-to-quell-rocket-attacks/id-83befce5948e44b68d9604c39806ce33",
+     "published": "2014-07-08"
+    },
+    {
+     "url": "https://www.thelocal.dk/20140717/copenhageners-show-their-support-for-gaza",
+     "published": "2014-07-17"
+    }
+   ]
+  },
+  {
+   "id": "2014-063",
+   "date": "2014-07-10",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Woman shot dead on Copenhagen square",
+   "description": "A woman is shot dead in public by her ex-husband on a Copenhagen square; she had reported death threats to police.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140710/woman-shot-dead-on-copenhagen-square",
+     "published": "2014-07-10"
+    },
+    {
+     "url": "https://www.thelocal.dk/20140711/shooting-victim-reported-death-threats-to-police",
+     "published": "2014-07-11"
+    }
+   ]
+  },
+  {
+   "id": "2014-064",
+   "date": "2014-07-17",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "MH17 shot down over Ukraine",
+   "description": "Malaysia Airlines flight MH17 is shot down over eastern Ukraine, killing 298; the Danish PM calls for an independent inquiry.",
+   "people": [
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Donetsk",
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140718/pm-calls-for-thorough-and-independent-inquiry-into-mh17",
+     "published": "2014-07-18"
+    }
+   ]
+  },
+  {
+   "id": "2014-065",
+   "date": "2014-07-18",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Royal family moves to Gråsten",
+   "description": "The royal family takes up summer residence at Gråsten Palace with the traditional reception and ring-riders' parade.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Gråsten"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/officiel-modtagelse-og-residensforlaeggelse-til-graasten-slot",
+     "published": "2014-07-18"
+    }
+   ]
+  },
+  {
+   "id": "2014-066",
+   "date": "2014-07-31",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "One of the hottest Julys on record",
+   "description": "DMI reports July 2014 as one of the warmest Julys in 140 years, with record sea temperatures.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140731/one-of-the-hottest-julys-in-140-years",
+     "published": "2014-07-31"
+    },
+    {
+     "url": "https://www.thelocal.dk/20140730/danish-water-temperatures-reach-record-highs",
+     "published": "2014-07-30"
+    }
+   ]
+  },
+  {
+   "id": "2014-067",
+   "date": "2014-08-01",
+   "end_date": "2014-08-08",
+   "type": "realm_greenland",
+   "title": "Crown Prince family's official visit to Greenland",
+   "description": "The Crown Prince couple and their four children tour South and West Greenland, including Norse ruins, Qaqortoq, Paamiut and Nuuk, where the Crown Prince speaks at the Naalakkersuisut dinner.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Narsaq",
+    "Qaqortoq",
+    "Paamiut",
+    "Nuuk"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/kronprinsparret-besoger-gronland",
+     "published": "2014-07-29"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-officielt-besog-i-gronland",
+     "published": "2014-07-30"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=636729867",
+     "published": "2014-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2014-068",
+   "date": "2014-08-01",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Last Danish troops leave Helmand",
+   "description": "The last Danish soldiers leave Camp Bastion, ending Denmark's combat presence in Helmand after seven years.",
+   "people": [],
+   "places": [
+    "Helmand",
+    "Afghanistan"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140801/last-danish-troops-leave-camp-bastion",
+     "published": "2014-08-01"
+    }
+   ]
+  },
+  {
+   "id": "2014-069",
+   "date": "2014-08-04",
+   "end_date": null,
+   "type": "culture",
+   "title": "Eurovision costs triple the budget",
+   "description": "Copenhagen's Eurovision is revealed to have cost about three times the planned amount, sparking a political scandal and resignations at the organising company.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140804/eurovision-cost-three-times-more-than-planned",
+     "published": "2014-08-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20140818/first-head-rolls-in-eurovision-spending-scandal",
+     "published": "2014-08-18"
+    }
+   ]
+  },
+  {
+   "id": "2014-070",
+   "date": "2014-08-07",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Barfoed quits; Pape Poulsen leads Conservatives",
+   "description": "Lars Barfoed resigns as Conservative leader; Viborg mayor Søren Pape Poulsen takes over without national experience.",
+   "people": [
+    "Lars Barfoed",
+    "Søren Pape Poulsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140807/conservative-party-barfoed-leader-steps-down",
+     "published": "2014-08-07"
+    }
+   ]
+  },
+  {
+   "id": "2014-071",
+   "date": "2014-08-07",
+   "end_date": null,
+   "type": "economy",
+   "title": "Russian food import ban hits Danish exporters",
+   "description": "Russia bans food imports from the EU in retaliation for sanctions, threatening Danish pork and dairy exports worth billions.",
+   "people": [],
+   "places": [
+    "Russia",
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140807/russia-import-ban-could-cost-denmark-billions",
+     "published": "2014-08-07"
+    },
+    {
+     "url": "https://www.thelocal.dk/20140813/arla-cuts-79-jobs-due-to-russian-import-ban",
+     "published": "2014-08-13"
+    }
+   ]
+  },
+  {
+   "id": "2014-072",
+   "date": "2014-08-08",
+   "end_date": null,
+   "type": "health",
+   "title": "WHO declares Ebola emergency",
+   "description": "The WHO declares the West African Ebola epidemic a public health emergency of international concern.",
+   "people": [],
+   "places": [
+    "West Africa"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "http://www.foxnews.com/health/2014/08/08/ebola-outbreak-declared-public-health-emergency-by-world-health-organization/",
+     "published": "2014-08-08"
+    },
+    {
+     "url": "https://www.thelocal.dk/20140801/ebola-risk-in-denmark-very-very-small-ssi",
+     "published": "2014-08-01"
+    }
+   ]
+  },
+  {
+   "id": "2014-073",
+   "date": "2014-08-11",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "School reform takes effect",
+   "description": "The folkeskole reform takes effect with longer school days and new subjects as pupils return from summer holidays.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140811/denmarks-public-schoolchildren-enter-a-new-era",
+     "published": "2014-08-11"
+    }
+   ]
+  },
+  {
+   "id": "2014-074",
+   "date": "2014-08-12",
+   "end_date": null,
+   "type": "health",
+   "title": "Deadly listeria outbreak from rolled sausage",
+   "description": "A listeria outbreak traced to a cold-cut producer near Copenhagen kills at least 12; authorities are criticised for slow handling.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140812/listeria-outbreak-kills-12-in-denmark",
+     "published": "2014-08-12"
+    },
+    {
+     "url": "https://www.thelocal.dk/20140817/serious-mistakes-in-handling-of-listeria-outbreak",
+     "published": "2014-08-17"
+    }
+   ]
+  },
+  {
+   "id": "2014-075",
+   "date": "2014-08-18",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Denmark to host Women Deliver 2016",
+   "description": "Crown Princess Mary announces that Copenhagen will host the Women Deliver conference in 2016.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/danmark-bliver-vaert-for-women-deliver-2016",
+     "published": "2014-08-18"
+    }
+   ]
+  },
+  {
+   "id": "2014-076",
+   "date": "2014-08-21",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Denmark sends weapons transport to Iraq",
+   "description": "Denmark offers a C-130 transport plane to fly weapons to Kurdish forces fighting the Islamic State; the US accepts.",
+   "people": [],
+   "places": [
+    "Iraq"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140821/denmark-to-send-weapons-to-iraq",
+     "published": "2014-08-21"
+    },
+    {
+     "url": "https://www.thelocal.dk/20140821/americans-accept-danish-offer-to-help-in-iraq",
+     "published": "2014-08-21"
+    }
+   ]
+  },
+  {
+   "id": "2014-077",
+   "date": "2014-08-25",
+   "end_date": null,
+   "type": "health",
+   "title": "MRSA spread from pig farms",
+   "description": "Reports say thousands of Danes may be infected with livestock MRSA, putting pressure on the pig industry and authorities.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140825/up-to-12000-infected-with-mrsa",
+     "published": "2014-08-25"
+    }
+   ]
+  },
+  {
+   "id": "2014-078",
+   "date": "2014-08-25",
+   "end_date": "2014-08-31",
+   "type": "sport",
+   "title": "Badminton World Championships in Copenhagen",
+   "description": "Copenhagen hosts the badminton world championships; Jan Ø. Jørgensen is injured and Viktor Axelsen falls in the semi-final to Lee Chong Wei.",
+   "people": [
+    "Viktor Axelsen",
+    "Jan Ø. Jørgensen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140830/lee-moves-past-dane-to-reach-third-world-final",
+     "published": "2014-08-30"
+    },
+    {
+     "url": "https://www.thelocal.dk/20140829/jrgensens-world-title-dreams-dashed-by-injury",
+     "published": "2014-08-29"
+    }
+   ]
+  },
+  {
+   "id": "2014-079",
+   "date": "2014-08-28",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Nikolai turns 15",
+   "description": "Prince Joachim's eldest son, Prince Nikolai, turns 15.",
+   "people": [
+    "Prince Nikolai"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/hh-prins-nikolai-15-ar",
+     "published": "2014-08-28"
+    }
+   ]
+  },
+  {
+   "id": "2014-080",
+   "date": "2014-08-30",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Thorning-Schmidt passed over for EU Council president",
+   "description": "Helle Thorning-Schmidt, tipped for the European Council presidency, loses out to Poland's Donald Tusk.",
+   "people": [
+    "Helle Thorning-Schmidt",
+    "Donald Tusk"
+   ],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140830/thorning-denmark-tusk-council-president",
+     "published": "2014-08-30"
+    }
+   ]
+  },
+  {
+   "id": "2014-081",
+   "date": "2014-08-31",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Cloudburst floods Copenhagen",
+   "description": "More than 100 mm of rain falls on Copenhagen and North Zealand within hours, flooding stations and disrupting trains.",
+   "people": [],
+   "places": [
+    "Copenhagen",
+    "North Zealand"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140831/copenhagen-under-water-after-downpour",
+     "published": "2014-08-31"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2014-082",
+   "date": "2014-08-31",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Vestager nominated EU commissioner",
+   "description": "Economy Minister Margrethe Vestager is nominated as Denmark's EU commissioner, triggering a cabinet reshuffle.",
+   "people": [
+    "Margrethe Vestager"
+   ],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140831/vestager-named-as-denmarks-eu-commissioner",
+     "published": "2014-08-31"
+    }
+   ]
+  },
+  {
+   "id": "2014-083",
+   "date": "2014-08-31",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "Protests against Faroese pilot whale hunt",
+   "description": "Danish naval and Faroese police detain Sea Shepherd activists trying to stop the grind, as celebrities join the campaign.",
+   "people": [],
+   "places": [
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140831/14-detained-trying-to-prevent-faroe-island-dolphin-hunt",
+     "published": "2014-08-31"
+    }
+   ]
+  },
+  {
+   "id": "2014-084",
+   "date": "2014-09-01",
+   "end_date": "2014-09-05",
+   "type": "royal_duty",
+   "title": "Late-summer cruise to West Jutland",
+   "description": "The royal couple's Dannebrog cruise visits Thyborøn, Ringkøbing, Livø, Nykøbing Mors and Vesthimmerland.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Thyborøn",
+    "Ringkøbing",
+    "Nykøbing Mors"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/sommertogt-den-1-5-september",
+     "published": "2014-09-01"
+    }
+   ]
+  },
+  {
+   "id": "2014-085",
+   "date": "2014-09-02",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Reshuffle after Vestager's departure",
+   "description": "Morten Østergaard becomes economy minister and Benny Engelbrecht Denmark's eighth tax minister in four years.",
+   "people": [
+    "Morten Østergaard",
+    "Benny Engelbrecht"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140902/social-democrat-is-eighth-tax-minister-in-four-years",
+     "published": "2014-09-02"
+    }
+   ]
+  },
+  {
+   "id": "2014-086",
+   "date": "2014-09-04",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Denmark to send troops to Baltics",
+   "description": "At the NATO summit, Denmark pledges forces to NATO's rapid reaction plans in the Baltic region.",
+   "people": [],
+   "places": [
+    "Baltic states",
+    "Wales"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140904/denmark-to-send-troops-to-baltics-in-light-of-russia-breakdown",
+     "published": "2014-09-04"
+    }
+   ]
+  },
+  {
+   "id": "2014-087",
+   "date": "2014-09-05",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "New Viking ring fortress found",
+   "description": "Archaeologists confirm Borrering near Køge as a Viking ring fortress of the Trelleborg type, the first such find in sixty years.",
+   "people": [],
+   "places": [
+    "Køge"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140905/new-viking-fortress-discovered-in-denmark",
+     "published": "2014-09-05"
+    }
+   ]
+  },
+  {
+   "id": "2014-088",
+   "date": "2014-09-05",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Flag day for Danes deployed abroad",
+   "description": "The royal family takes part in the national flag day honouring soldiers and personnel deployed abroad.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/kranselagning-i-forbindelse-med-hojtideligholdelse-af-flagdag-for-danmarks-udsendte",
+     "published": "2014-09-05"
+    }
+   ]
+  },
+  {
+   "id": "2014-089",
+   "date": "2014-09-09",
+   "end_date": "2014-09-10",
+   "type": "royal_duty",
+   "title": "Queen opens Viking exhibition in Berlin",
+   "description": "The Queen visits Berlin to open the 'Die Wikinger' exhibition with President Gauck.",
+   "people": [
+    "Margrethe II",
+    "Joachim Gauck"
+   ],
+   "places": [
+    "Berlin"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-officielt-besog-i-berlin",
+     "published": "2014-09-08"
+    }
+   ]
+  },
+  {
+   "id": "2014-090",
+   "date": "2014-09-10",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Vestager gets EU competition portfolio",
+   "description": "Margrethe Vestager is named EU commissioner for competition in the Juncker Commission.",
+   "people": [
+    "Margrethe Vestager",
+    "Jean-Claude Juncker"
+   ],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140910/vestager-named-competition-commissioner",
+     "published": "2014-09-10"
+    }
+   ]
+  },
+  {
+   "id": "2014-091",
+   "date": "2014-09-17",
+   "end_date": "2014-09-19",
+   "type": "royal_duty",
+   "title": "Crown Prince couple's visit to Canada",
+   "description": "The Crown Prince couple lead a business-focused official visit to Ottawa and Toronto.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Ottawa",
+    "Toronto"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-officielt-besog-i-canada",
+     "published": "2014-09-16"
+    }
+   ]
+  },
+  {
+   "id": "2014-092",
+   "date": "2014-09-18",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Scotland votes No to independence",
+   "description": "Scots reject independence in a referendum by about 55 to 45 per cent.",
+   "people": [],
+   "places": [
+    "Scotland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/article/2014/09/17/us-scotland-independence-idUSKBN0HB0O920140917",
+     "published": "2014-09-17"
+    }
+   ]
+  },
+  {
+   "id": "2014-093",
+   "date": "2014-09-18",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Refugee influx highest in 20 years; asylum tightened",
+   "description": "With record Syrian arrivals, the government tightens asylum rules, giving some Syrians temporary protection with delayed family reunification.",
+   "people": [
+    "Karen Hækkerup"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140918/highest-refugee-influx-in-20-years",
+     "published": "2014-09-18"
+    },
+    {
+     "url": "https://www.thelocal.dk/20140919/denmark-tightens-asylum-laws-citing-syrian-influx",
+     "published": "2014-09-19"
+    }
+   ]
+  },
+  {
+   "id": "2014-094",
+   "date": "2014-09-20",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Erik Ninn-Hansen dies",
+   "description": "Former justice minister Erik Ninn-Hansen, convicted in the Tamil case, dies aged 92.",
+   "people": [
+    "Erik Ninn-Hansen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=636729867",
+     "published": "2014-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2014-095",
+   "date": "2014-09-24",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Danish Army turns 400",
+   "description": "A gala concert marks the Danish Army's 400th anniversary in the royal family's presence.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/festkoncert-i-anledning-af-harens-400-ars-jubilaum",
+     "published": "2014-09-24"
+    }
+   ]
+  },
+  {
+   "id": "2014-096",
+   "date": "2014-09-26",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Government decides to send F-16s against IS",
+   "description": "The government proposes sending seven F-16 fighters and support staff to join US-led air strikes against the Islamic State in Iraq.",
+   "people": [
+    "Helle Thorning-Schmidt",
+    "Nicolai Wammen"
+   ],
+   "places": [
+    "Iraq"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140926/denmark-to-send-f-16-fighters-to-battle-isis-in-iraq",
+     "published": "2014-09-26"
+    },
+    {
+     "url": "https://jyllands-posten.dk/politik/ECE7056514/regeringen-vil-sende-danske-f16fly-i-kamp-mod-islamisk-stat/",
+     "published": "2014-09-29"
+    }
+   ]
+  },
+  {
+   "id": "2014-097",
+   "date": "2014-09-27",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Bridge collapses over Helsingør motorway",
+   "description": "A bridge under construction collapses onto the Helsingør motorway during casting; no one is hurt but the road closes for days.",
+   "people": [],
+   "places": [
+    "Helsingørmotorvejen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140929/bridge-collapse-creates-commuting-headaches",
+     "published": "2014-09-29"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2014-098",
+   "date": "2014-09-30",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Greenland premier Hammond steps aside over expenses",
+   "description": "Premier Aleqa Hammond takes leave amid a scandal over private expenses paid with public money.",
+   "people": [
+    "Aleqa Hammond"
+   ],
+   "places": [
+    "Nuuk"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20140930/greenland-pm-asks-for-leave-amid-expense-probe",
+     "published": "2014-09-30"
+    }
+   ]
+  },
+  {
+   "id": "2014-099",
+   "date": "2014-10-01",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Greenland coalition collapses; snap election called",
+   "description": "Greenland's government falls apart after Hammond's expenses scandal and an early election is called for 28 November.",
+   "people": [
+    "Aleqa Hammond",
+    "Kim Kielsen"
+   ],
+   "places": [
+    "Nuuk"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141001/greenland-government-in-tatters-over-expenses-scandal",
+     "published": "2014-10-01"
+    }
+   ]
+  },
+  {
+   "id": "2014-100",
+   "date": "2014-10-01",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Fogh Rasmussen ends NATO term",
+   "description": "Anders Fogh Rasmussen hands over as NATO secretary general to Jens Stoltenberg and sets up a consultancy.",
+   "people": [
+    "Anders Fogh Rasmussen",
+    "Jens Stoltenberg"
+   ],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141001/ex-nato-head-rasmussen-sets-up-consultancy",
+     "published": "2014-10-01"
+    }
+   ]
+  },
+  {
+   "id": "2014-101",
+   "date": "2014-10-02",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Folketing approves F-16 mission in Iraq",
+   "description": "A broad majority in the Folketing approves sending Danish F-16s to Iraq; the jets leave for Kuwait the same day.",
+   "people": [
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Folketinget",
+    "Kuwait"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141002/denmarks-military-jets-isis-iraq-approved",
+     "published": "2014-10-02"
+    },
+    {
+     "url": "https://jyllands-posten.dk/politik/ECE7072150/Forsvarsministeren-F-16-fly-tager-til-Kuwait-inden-middag/",
+     "published": "2014-10-02"
+    }
+   ]
+  },
+  {
+   "id": "2014-102",
+   "date": "2014-10-03",
+   "end_date": null,
+   "type": "health",
+   "title": "First Ebola scare in Denmark",
+   "description": "Denmark sees its first suspected Ebola case, later ruled out, amid growing fear of the epidemic.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141003/denmark-has-its-first-ebola-scare",
+     "published": "2014-10-03"
+    }
+   ]
+  },
+  {
+   "id": "2014-103",
+   "date": "2014-10-07",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Folketing opens; EU justice opt-out vote promised",
+   "description": "At the opening of the Folketing, the PM announces a referendum on turning the EU justice opt-out into an opt-in after the next election, plus tighter family reunification for refugees.",
+   "people": [
+    "Helle Thorning-Schmidt",
+    "Margrethe II"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141007/danes-to-vote-on-eu-justice-opt-out",
+     "published": "2014-10-07"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/folketingets-abning-2014",
+     "published": "2014-10-07"
+    }
+   ]
+  },
+  {
+   "id": "2014-104",
+   "date": "2014-10-10",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Justice minister Hækkerup quits politics",
+   "description": "Karen Hækkerup leaves to head the farm lobby; Mette Frederiksen becomes justice minister in another reshuffle.",
+   "people": [
+    "Karen Hækkerup",
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141010/justice-ministers-exit-causes-another-cabinet-shake-up",
+     "published": "2014-10-10"
+    }
+   ]
+  },
+  {
+   "id": "2014-105",
+   "date": "2014-10-10",
+   "end_date": null,
+   "type": "culture",
+   "title": "Moesgaard Museum's new building opens",
+   "description": "The Queen inaugurates Moesgaard Museum's new exhibition building near Aarhus.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/indvielse-af-ny-udstillingsbygning-paa-moesgaard-museum",
+     "published": "2014-10-10"
+    }
+   ]
+  },
+  {
+   "id": "2014-106",
+   "date": "2014-10-12",
+   "end_date": null,
+   "type": "culture",
+   "title": "DR's '1864' divides Denmark",
+   "description": "DR's costly war drama '1864' by Ole Bornedal premieres to huge audiences and heated debate over its view of history and nationalism.",
+   "people": [
+    "Ole Bornedal"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141012/tv-drama-1864-fights-to-win-over-the-danes",
+     "published": "2014-10-12"
+    },
+    {
+     "url": "https://www.thelocal.dk/20141014/historical-drama-1864-explains-modern-day-danes",
+     "published": "2014-10-14"
+    }
+   ]
+  },
+  {
+   "id": "2014-107",
+   "date": "2014-10-13",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Actor Jess Ingerslev dies",
+   "description": "Comedian and actor Jess Ingerslev dies aged 67.",
+   "people": [
+    "Jess Ingerslev"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=636729867",
+     "published": "2014-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2014-108",
+   "date": "2014-10-14",
+   "end_date": null,
+   "type": "sport",
+   "title": "Late Ronaldo goal sinks Denmark",
+   "description": "Denmark loses 1-0 at home to Portugal in Euro 2016 qualifying to a last-second Cristiano Ronaldo header.",
+   "people": [
+    "Cristiano Ronaldo"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141015/last-second-ronaldo-header-sinks-denmark",
+     "published": "2014-10-15"
+    }
+   ]
+  },
+  {
+   "id": "2014-109",
+   "date": "2014-10-16",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Danish F-16s fly first missions and drop bombs on IS",
+   "description": "Danish F-16s carry out their first missions over Iraq and soon drop their first bombs on Islamic State targets.",
+   "people": [],
+   "places": [
+    "Iraq"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141016/danish-f-16s-carry-out-first-mission-against-isis",
+     "published": "2014-10-16"
+    },
+    {
+     "url": "https://www.thelocal.dk/20141020/denmark-drops-its-first-bombs-on-isis-targets",
+     "published": "2014-10-20"
+    }
+   ]
+  },
+  {
+   "id": "2014-110",
+   "date": "2014-10-21",
+   "end_date": "2014-10-24",
+   "type": "royal_duty",
+   "title": "State visit to Croatia",
+   "description": "The Queen and Prince Consort pay a state visit to Croatia, Denmark's newest EU partner, with business and cultural programmes in Zagreb.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik",
+    "Ivo Josipović"
+   ],
+   "places": [
+    "Zagreb"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/statsbesog-i-kroatien",
+     "published": "2014-06-04"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-statsbesoeg-i-kroatien",
+     "published": "2014-10-15"
+    }
+   ]
+  },
+  {
+   "id": "2014-111",
+   "date": "2014-10-21",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Stevns Klint World Heritage marked",
+   "description": "The Crown Prince marks Stevns Klint's inscription on UNESCO's World Heritage list.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Stevns Klint"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/markering-af-stevns-klints-optagelse-paa-unescos-liste-over-verdens-naturarv",
+     "published": "2014-10-21"
+    }
+   ]
+  },
+  {
+   "id": "2014-112",
+   "date": "2014-10-31",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Russia simulated attack on Bornholm",
+   "description": "Danish defence intelligence says Russian aircraft simulated an attack on Bornholm during Folkemødet in June.",
+   "people": [],
+   "places": [
+    "Bornholm"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141031/russia-simulated-a-military-attack-on-denmark",
+     "published": "2014-10-31"
+    }
+   ]
+  },
+  {
+   "id": "2014-113",
+   "date": "2014-11-02",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess in South Africa",
+   "description": "Crown Princess Mary visits South Africa with the trade and development minister, focusing on women's health and rights.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "South Africa"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-besog-i-sydafrika",
+     "published": "2014-11-01"
+    }
+   ]
+  },
+  {
+   "id": "2014-114",
+   "date": "2014-11-06",
+   "end_date": null,
+   "type": "economy",
+   "title": "OW Bunker collapses in fraud scandal",
+   "description": "Ship-fuel company OW Bunker, floated on the stock exchange in March, goes bankrupt after fraud and risk losses, hitting many small investors.",
+   "people": [],
+   "places": [
+    "Aalborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141106/fraud-could-bankrupt-huge-danish-fuel-firm-shortly-after-ipo",
+     "published": "2014-11-06"
+    },
+    {
+     "url": "https://www.thelocal.dk/20141108/danish-ship-fuel-firm-bankrupted-by-fraud",
+     "published": "2014-11-08"
+    }
+   ]
+  },
+  {
+   "id": "2014-115",
+   "date": "2014-11-11",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess hosts conference on FGM",
+   "description": "Crown Princess Mary opens an international conference against female genital mutilation at Christiansborg.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/international-konference-om-pigeomskaering",
+     "published": "2014-11-11"
+    }
+   ]
+  },
+  {
+   "id": "2014-116",
+   "date": "2014-11-11",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Bishop Jan Lindhardt dies",
+   "description": "Former Bishop of Roskilde Jan Lindhardt dies aged 76.",
+   "people": [
+    "Jan Lindhardt"
+   ],
+   "places": [
+    "Roskilde"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=636729867",
+     "published": "2014-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2014-117",
+   "date": "2014-11-13",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "2015 budget agreed with left wing",
+   "description": "The government agrees the 2015 finance act with SF and the Red-Green Alliance.",
+   "people": [
+    "Bjarne Corydon"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141113/denmarks-2015-budget-secured-see-the-highlights",
+     "published": "2014-11-13"
+    }
+   ]
+  },
+  {
+   "id": "2014-118",
+   "date": "2014-11-13",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess receives Bambi Charity Award",
+   "description": "Crown Princess Mary receives the German Bambi Charity Award for her work.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Berlin"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsessen-modtog-the-bambi-charity-award",
+     "published": "2014-11-14"
+    }
+   ]
+  },
+  {
+   "id": "2014-119",
+   "date": "2014-11-17",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Guard Hussar Regiment turns 400",
+   "description": "The Queen marks the Guard Hussar Regiment's 400th anniversary.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Slagelse"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/markering-af-gardehusarregimentets-400-aars-jubilaeum",
+     "published": "2014-11-13"
+    }
+   ]
+  },
+  {
+   "id": "2014-120",
+   "date": "2014-11-20",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "25 years of the UN Children's Convention",
+   "description": "The Crown Princess takes part in marking the 25th anniversary of the UN Convention on the Rights of the Child.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/25-aaret-for-boernekonventionen",
+     "published": "2014-11-20"
+    }
+   ]
+  },
+  {
+   "id": "2014-121",
+   "date": "2014-11-22",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Dane shot in Riyadh by IS supporters",
+   "description": "A Danish man is shot and wounded in Saudi Arabia's capital; IS supporters later claim the attack.",
+   "people": [],
+   "places": [
+    "Riyadh"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141122/dane-shot-and-wounded-in-saudi-capital-police",
+     "published": "2014-11-22"
+    },
+    {
+     "url": "https://www.thelocal.dk/20141202/isis-supporters-we-shot-dane-in-saudi-arabia",
+     "published": "2014-12-02"
+    }
+   ]
+  },
+  {
+   "id": "2014-122",
+   "date": "2014-11-24",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Michael Ehrenreich named Lord Chamberlain",
+   "description": "The Queen appoints journalist and editor Michael Ehrenreich as Lord Chamberlain from 15 February 2015.",
+   "people": [
+    "Michael Ehrenreich",
+    "Margrethe II"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/ny-hofmarskal",
+     "published": "2014-11-24"
+    }
+   ]
+  },
+  {
+   "id": "2014-123",
+   "date": "2014-11-25",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Denmark tells Russia it won't be intimidated",
+   "description": "After Russian warnings over Danish participation in NATO missile defence, the foreign minister says Denmark will not be intimidated.",
+   "people": [
+    "Martin Lidegaard"
+   ],
+   "places": [
+    "Russia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141125/denmark-to-russia-we-wont-be-intimidated",
+     "published": "2014-11-25"
+    }
+   ]
+  },
+  {
+   "id": "2014-124",
+   "date": "2014-11-28",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Greenland election: Siumut narrowly first",
+   "description": "Siumut under Kim Kielsen narrowly remains largest in Greenland's snap election, tying with Inuit Ataqatigiit on seats.",
+   "people": [
+    "Kim Kielsen",
+    "Sara Olsvig"
+   ],
+   "places": [
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141129/greenlands-social-democrats-win-tight-election",
+     "published": "2014-11-29"
+    },
+    {
+     "url": "https://www.reuters.com/article/2014/11/29/us-greenland-election-idUSKCN0JD04B20141129",
+     "published": "2014-11-29"
+    }
+   ]
+  },
+  {
+   "id": "2014-125",
+   "date": "2014-11-28",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "DF reaches record poll support",
+   "description": "The Danish People's Party reaches historically high support in opinion polls ahead of the general election due in 2015.",
+   "people": [
+    "Kristian Thulesen Dahl"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141128/danish-peoples-party-support-reaches-historic-high",
+     "published": "2014-11-28"
+    }
+   ]
+  },
+  {
+   "id": "2014-126",
+   "date": "2014-11-28",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Dutch state visit announced for March 2015",
+   "description": "The royal house announces that King Willem-Alexander and Queen Máxima will pay a state visit to Denmark on 17-19 March 2015.",
+   "people": [
+    "Willem-Alexander",
+    "Máxima"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/statsbesog-fra-nederlandene",
+     "published": "2014-11-28"
+    }
+   ]
+  },
+  {
+   "id": "2014-127",
+   "date": "2014-11-29",
+   "end_date": "2014-12-10",
+   "type": "royal_duty",
+   "title": "Prince Henrik on WWF trip to Madagascar",
+   "description": "As WWF president, Prince Henrik visits forest conservation projects in Madagascar.",
+   "people": [
+    "Prince Henrik"
+   ],
+   "places": [
+    "Madagascar"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/rejse-til-madagaskar",
+     "published": "2014-11-28"
+    }
+   ]
+  },
+  {
+   "id": "2014-128",
+   "date": "2014-12-04",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Kielsen forms Greenland coalition",
+   "description": "Siumut's Kim Kielsen forms a coalition with the Democrats and Atassut and becomes premier.",
+   "people": [
+    "Kim Kielsen"
+   ],
+   "places": [
+    "Nuuk"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141204/greenlands-ruling-party-forms-coalition-after-close-vote",
+     "published": "2014-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2014-129",
+   "date": "2014-12-05",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Deadly pile-up near Horsens",
+   "description": "A multi-vehicle crash on the E45 near Horsens kills several people and injures others in fog.",
+   "people": [],
+   "places": [
+    "Horsens"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141205/five-dead-accident-horsens-denmark",
+     "published": "2014-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2014-130",
+   "date": "2014-12-11",
+   "end_date": null,
+   "type": "economy",
+   "title": "Growth forecast cut",
+   "description": "The government lowers its growth forecast as export demand weakens, partly due to Russia.",
+   "people": [
+    "Morten Østergaard"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141211/denmark-cuts-growth-forecast-as-export-demand-falls",
+     "published": "2014-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2014-131",
+   "date": "2014-12-12",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "PET raises terror threat assessment",
+   "description": "The security service PET says the terror threat against Denmark has increased, citing Syria fighters and IS propaganda.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141212/terror-threat-against-denmark-has-increased-pet",
+     "published": "2014-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2014-132",
+   "date": "2014-12-12",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Storm Alexander hits Denmark",
+   "description": "Storm Alexander brings strong winds, warnings and cancellations across Denmark.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141212/warnings-and-cancelations-as-alexander-nears-denmark",
+     "published": "2014-12-12"
+    },
+    {
+     "url": "https://www.thelocal.dk/20141209/denmark-braces-for-powerful-wind-storms",
+     "published": "2014-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2014-133",
+   "date": "2014-12-12",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Near-miss between Russian jet and airliner",
+   "description": "A Russian military plane flying without transponder nearly collides with a passenger jet leaving Copenhagen.",
+   "people": [],
+   "places": [
+    "Copenhagen",
+    "Sweden"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141213/copenhagen-flight-nearly-collides-with-russian-military-jet",
+     "published": "2014-12-13"
+    },
+    {
+     "url": "https://www.thelocal.dk/20141215/denmark-wants-answers-on-russian-near-miss",
+     "published": "2014-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2014-134",
+   "date": "2014-12-15",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Denmark claims the North Pole",
+   "description": "Denmark and Greenland submit a claim to the UN for 895,000 km2 of Arctic seabed including the North Pole.",
+   "people": [
+    "Martin Lidegaard"
+   ],
+   "places": [
+    "North Pole",
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141215/denmark-makes-provocative-arctic-claim",
+     "published": "2014-12-15"
+    },
+    {
+     "url": "http://www.upi.com/Top_News/World-News/2014/12/15/Denmark-files-first-official-claim-on-North-Pole/7551418671808/",
+     "published": "2014-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2014-135",
+   "date": "2014-12-16",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Taliban massacre at Peshawar school",
+   "description": "Taliban gunmen kill about 140 people, mostly children, at an army school in Peshawar.",
+   "people": [],
+   "places": [
+    "Peshawar",
+    "Pakistan"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/article/2014/12/16/us-pakistan-school-idUSKBN0JU0JO20141216",
+     "published": "2014-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2014-136",
+   "date": "2014-12-16",
+   "end_date": null,
+   "type": "economy",
+   "title": "Russian rouble collapses",
+   "description": "Russia's central bank raises rates to 17 per cent as the rouble plunges with oil prices and sanctions.",
+   "people": [],
+   "places": [
+    "Russia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/article/2014/12/16/us-russia-rouble-exchange-idUSKBN0JU0KO20141216",
+     "published": "2014-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2014-137",
+   "date": "2014-12-17",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "2014 Denmark's warmest year on record",
+   "description": "DMI says 2014 will be the warmest year since records began, linked to climate change.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141217/climate-change-gives-denmark-its-hottest-year-on-record",
+     "published": "2014-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2014-138",
+   "date": "2014-12-18",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Dual citizenship approved",
+   "description": "The Folketing passes a law allowing dual citizenship from 2015.",
+   "people": [],
+   "places": [
+    "Folketinget"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141218/denmark-passes-dual-citizenship-bill",
+     "published": "2014-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2014-139",
+   "date": "2014-12-18",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Resistance fighter Knud Pedersen dies",
+   "description": "Knud Pedersen, founder of the wartime Churchill Club resistance group and later artist, dies aged 89.",
+   "people": [
+    "Knud Pedersen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=7889277",
+     "published": "2014-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2014-140",
+   "date": "2014-12-19",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Royal family to spend Christmas at Fredensborg",
+   "description": "The royal house announces the royal family will celebrate Christmas at Fredensborg Palace.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/jul-pa-fredensborg-slot",
+     "published": "2014-12-19"
+    }
+   ]
+  }
+ ],
+ "late_events": [
+  {
+   "id": "2014-L01",
+   "date": "2014-12-21",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Man shot dead by police",
+   "description": "A man is shot and killed by Danish police after a car chase.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141221/man-shot-and-killed-by-danish-police",
+     "published": "2014-12-21"
+    }
+   ]
+  },
+  {
+   "id": "2014-L02",
+   "date": "2014-12-22",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Traffic deaths near record low",
+   "description": "Figures show Danish road deaths in 2014 approaching a record low.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141222/danish-traffic-deaths-approach-record-low-level",
+     "published": "2014-12-22"
+    }
+   ]
+  },
+  {
+   "id": "2014-L03",
+   "date": "2014-12-24",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Royal Christmas at Fredensborg",
+   "description": "The royal family celebrates Christmas at Fredensborg Palace; official Christmas photos are released.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/jul-pa-fredensborg-slot",
+     "published": "2014-12-19"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/pressefoto-julen-2014",
+     "published": "2014-12-25"
+    }
+   ]
+  },
+  {
+   "id": "2014-L04",
+   "date": "2014-12-29",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Year-end snow",
+   "description": "Heavy snow at the end of the year disrupts traffic across Denmark.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20141229/denmark-digs-out-from-year-end-snow",
+     "published": "2014-12-29"
+    }
+   ]
+  }
+ ],
+ "lookahead": [
+  {
+   "date": "2015-01-01",
+   "title": "New Year banquet and courts, 1-7 January 2015",
+   "why_relevant": "Royal New Year programme with gold coach drive on 7 January",
+   "source_url": "https://www.kongehuset.dk/menu/nyheder/nytarskure-2015",
+   "source_published": "2014-10-15"
+  },
+  {
+   "date": "2015-01",
+   "title": "Men's handball World Championship in Qatar",
+   "why_relevant": "Denmark's men compete; ticket prices already published",
+   "source_url": "https://jyllands-posten.dk/sport/ECE7304867/Her-er-billetpriserne-til-herre-VM-i-Qatar-2015/",
+   "source_published": "2014-12-19"
+  },
+  {
+   "date": "2015-02-15",
+   "title": "Michael Ehrenreich takes office as Lord Chamberlain",
+   "why_relevant": "Change at the royal court",
+   "source_url": "https://www.kongehuset.dk/nyheder/ny-hofmarskal",
+   "source_published": "2014-11-24"
+  },
+  {
+   "date": "2015-03-17",
+   "title": "Dutch state visit to Denmark (17-19 March)",
+   "why_relevant": "Planned incoming state visit",
+   "source_url": "https://www.kongehuset.dk/menu/nyheder/statsbesog-fra-nederlandene",
+   "source_published": "2014-11-28"
+  },
+  {
+   "date": "2015-04-09",
+   "title": "75 years since the German occupation of 9 April 1940",
+   "why_relevant": "Round anniversary by arithmetic (1940+75)",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2015-04-16",
+   "title": "Queen Margrethe's 75th birthday",
+   "why_relevant": "Round royal birthday by arithmetic (born 1940)",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2015-05-05",
+   "title": "70 years since the liberation of Denmark",
+   "why_relevant": "Round anniversary by arithmetic (1945+70)",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2015-06-05",
+   "title": "Centenary of the 1915 constitution and women's suffrage",
+   "why_relevant": "Round anniversary by arithmetic (1915+100)",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2015-09-15",
+   "title": "General election due by mid-September 2015",
+   "why_relevant": "Four-year term from the 15 September 2011 election (arithmetic); DF at record poll highs",
+   "source_url": "https://www.thelocal.dk/20141128/danish-peoples-party-support-reaches-historic-high",
+   "source_published": "2014-11-28"
+  },
+  {
+   "date": "2015",
+   "title": "Referendum on EU justice opt-out after the election",
+   "why_relevant": "Announced at the Folketing opening",
+   "source_url": "https://www.thelocal.dk/20141007/danes-to-vote-on-eu-justice-opt-out",
+   "source_published": "2014-10-07"
+  },
+  {
+   "date": "2015-09",
+   "title": "Mogens Lykketoft to preside over UN General Assembly",
+   "why_relevant": "Danish MP set to head the 70th UN General Assembly",
+   "source_url": "https://www.thelocal.dk/20141127/danish-mp-will-head-un-general-assembly-in-2015",
+   "source_published": "2014-11-27"
+  },
+  {
+   "date": "2015-10-15",
+   "title": "Prince Christian turns 10",
+   "why_relevant": "Royal milestone by arithmetic (born 2005)",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2016-05",
+   "title": "Women Deliver conference in Copenhagen",
+   "why_relevant": "Crown Princess-backed global conference",
+   "source_url": "https://www.kongehuset.dk/nyheder/danmark-bliver-vaert-for-women-deliver-2016",
+   "source_published": "2014-08-18"
+  }
+ ],
+ "government": {
+  "prime_minister": "Helle Thorning-Schmidt",
+  "parties": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "election_date": null,
+  "changes_at_pm_office_or_court": [
+   "2014-01-30 SF leaves the government over the DONG sale",
+   "2014-02-03 Thorning-Schmidt II (S-RV) government presented",
+   "2014-09-02 reshuffle after Vestager becomes EU commissioner (Østergaard economy, Engelbrecht tax)",
+   "2014-10-10 Karen Hækkerup resigns; Mette Frederiksen justice minister",
+   "2014-07-04 Lord Chamberlain Ove Ullerup to leave 1 Sept",
+   "2014-11-24 Michael Ehrenreich named Lord Chamberlain from 15 Feb 2015"
+  ],
+  "source_urls": [
+   "https://da.wikipedia.org/w/index.php?oldid=7889277",
+   "https://www.kongehuset.dk/menu/foto--video/regeringen-prasenteres-pa-amalienborg",
+   "https://www.thelocal.dk/20141010/justice-ministers-exit-causes-another-cabinet-shake-up",
+   "https://www.kongehuset.dk/nyheder/ny-hofmarskal"
+  ]
+ },
+ "tone": {
+  "crisis_level": 1,
+  "dominant_kinds": [
+   "security_threat",
+   "war",
+   "political_division",
+   "uncertainty",
+   "national_celebration"
+  ],
+  "valence": 0,
+  "rationale": "Russia's annexation of Crimea, airspace incidents and IS brought F-16s to Iraq and higher terror alerts; domestic politics saw SF's exit, Løkke scandals and DF's EU win. Offsetting: Eurovision, Prince Henrik's 80th, Dybbøl and school jubilees, record-warm year; economy weak but stable."
+ },
+ "open_questions": [
+  "Exact Danish placing at the women's handball EURO (ended 21 Dec) not confirmed from pre-cutoff sources.",
+  "Listeria and MRSA death tolls changed over time; figures given are as reported in August and November.",
+  "Some Jyllands-Posten source dates are sitemap last-modified dates, which may be later than first publication."
+ ]
+}

@@ -1,0 +1,595 @@
+selection,accepted_forms,english,type_a,type_b,topics_a,topics_b,themes_a,themes_b,entity_a,entity_b
+Dronning Mary,dronning mary,Queen Mary,name,name,royal_transition_jubilee,royal_births_weddings_children,,,royal_person,royal_person
+Folk(et),folk | folket,people / the people,function,function,,,,togetherness,,
+Verden,verden,world,function,function,,,,,,
+Europa,europa,Europe,name,name,eu_europe,eu_europe,,,place,place
+Glæde,glæde,joy,value,value,,,gratitude,gratitude,,
+Kronprinsen,kronprinsen,the Crown Prince,personal,personal,royal_transition_jubilee,royal_transition_jubilee,royal_continuity,royal_continuity,,
+Børn,børn,children,function,function,children_school,children_school,youth,youth,,
+Isabella,isabella,Isabella (princess),name,name,royal_births_weddings_children,royal_births_weddings_children,,,royal_person,royal_person
+Ukraine,ukraine,Ukraine,name,name,ukraine_war,ukraine_war,security,security,country,country
+Unge,unge,young people,function,function,youth_wellbeing,youth_wellbeing,youth,youth,,
+Dronning Margrethe,dronning margrethe,Queen Margrethe,name,name,royal_transition_jubilee,royal_transition_jubilee,royal_continuity,royal_continuity,royal_person,royal_person
+Håb,håb,hope,value,value,,,hope,hope,,
+Særlig,særlig,special,function,function,,,,,,
+Generationer,generationer,generations,function,function,,history_anniversary,youth,youth,,
+Forskellige,forskellige,different / various,function,function,,,,trust,,
+Sommer,sommer,summer,function,function,,,,,,
+Fødselsdag(e),fødselsdag | fødselsdage,birthday(s),personal,personal,,royal_births_weddings_children,,,,
+Hverdag,hverdag,everyday life,function,function,,,,,,
+Muligheder,muligheder,opportunities,value,function,,,hope,hope,,
+Norge,norge,Norway,name,name,nordic_neighbours,nordic_neighbours,,,country,country
+Respekt,respekt,respect,value,value,,,trust,trust,,
+USA,usa,USA,name,name,usa_great_powers,usa_great_powers,,,country,country
+Josephine,josephine,Josephine (princess),name,name,royal_births_weddings_children,royal_births_weddings_children,,,royal_person,royal_person
+Nordatlanten,nordatlanten,the North Atlantic,name,name,greenland|faroe_islands,greenland|faroe_islands,realm_unity,realm_unity,place,place
+Afstand,afstand,distance,function,function,,,,,,
+Ensomhed,ensomhed,loneliness,value,value,loneliness,loneliness,care,care,,
+Jul,jul,Christmas,ritual,ritual,church_faith_christmas,church_faith_christmas,,,,
+Kultur,kultur,culture,function,function,culture_arts_language,culture_arts_language,heritage_identity,heritage_identity,,
+Skærm,skærm,screen,event,event,technology_social_media_ai|youth_wellbeing,technology_social_media_ai|youth_wellbeing,,,,
+Håndbold,håndbold,handball,event,event,sport,sport,,,,
+Sygeplejersker,sygeplejersker,nurses,event,event,welfare_elderly_health|pandemic,welfare_elderly_health|pandemic,,care,,
+Penge,penge,money,function,function,economy_jobs,economy_jobs,,,,
+Beskæftigelse / Besættelse,beskæftigelse | besættelse,employment / occupation (WWII),event,event,economy_jobs|history_anniversary,economy_jobs|history_anniversary,,,,
+Kreativitet,kreativitet,creativity,value,value,culture_arts_language,culture_arts_language,,,,
+Folk på søen,folk på søen,people at sea,ritual,ritual,seafarers_fishing_farming,seafarers_fishing_farming,,,,
+Fake News,fake news,fake news,event,event,technology_social_media_ai|public_debate_tone,technology_social_media_ai|public_debate_tone,,trust,,
+Udkants Danmark,udkants danmark,rural/peripheral Denmark,event,event,economy_jobs,economy_jobs,,togetherness,,
+Deepfake,deepfake,deepfake,event,event,technology_social_media_ai,technology_social_media_ai,,,,
+Mors dreng,mors dreng,mother's boy,personal,personal,,royal_transition_jubilee,,,,
+Six Seven,six seven,'six seven' (youth meme),other,other,,youth_wellbeing,,,,
+Skibidi,skibidi,skibidi (youth meme),other,other,,technology_social_media_ai,,,,
+Sonderthon,sonderthon,Sonderthon,other,other,,,,,,
+Krig/-en,krig | krigen,war,event,event,ukraine_war|other_war_conflict,ukraine_war|other_war_conflict,security,security,,
+Forsvaret,forsvaret,the Danish Defence,name,ritual,defence_nato_conscription,defence_nato_conscription,security,security,organisation,
+Glæde/-r,glæde | glæder,joy(s),value,value,,,gratitude,gratitude,,
+Udsendte,udsendte,deployed personnel,ritual,ritual,deployed_personnel,deployed_personnel,,security,,
+Australien,australien,Australia,name,name,,,,,country,country
+Beredskabet,beredskabet,the emergency services / preparedness,ritual,ritual,police_emergency_services,police_emergency_services,,security,,
+Fred/-en,fred | freden,peace,value,value,,,security,security,,
+Politi/-et,politi | politiet,police,ritual,ritual,police_emergency_services,police_emergency_services,,security,,
+Stolt/-e,stolt | stolte,proud,value,value,,,,heritage_identity,,
+Taknemmelig/-hed,taknemmelig | taknemmelighed,grateful / gratitude,value,value,,,gratitude,gratitude,,
+2026,2026,2026,forward,ritual,new_year_ritual,new_year_ritual,,,,
+Nytårsaften,nytårsaften,New Year's Eve,ritual,ritual,new_year_ritual,new_year_ritual,,,,
+Royal Run,royal run,Royal Run,name,name,royal_initiatives|sport,royal_initiatives|sport,,,other,other
+Soldater,soldater,soldiers,ritual,ritual,deployed_personnel|defence_nato_conscription,deployed_personnel|defence_nato_conscription,security,security,,
+Nytårshilsen,nytårshilsen,New Year greeting,ritual,ritual,new_year_ritual,new_year_ritual,,,,
+2027,2027,2027,forward,ritual,new_year_ritual,new_year_ritual,,,,
+Arbejde/-t,arbejde | arbejdet,work,function,function,economy_jobs,economy_jobs,,responsibility,,
+Christian,christian,Christian (crown prince),name,name,royal_transition_jubilee,royal_births_weddings_children|royal_transition_jubilee,royal_continuity,royal_continuity,royal_person,royal_person
+Frihed/-en,frihed | friheden,freedom,value,value,,,freedom_democracy,freedom_democracy,,
+Håb/-et,håb | håbet,hope,value,value,,,hope,hope,,
+Nærmeste,nærmeste,nearest and dearest,function,value,,,care,care,,
+Sikkerhed,sikkerhed,security,value,value,defence_nato_conscription,defence_nato_conscription,security,security,,
+Sydslesvig,sydslesvig,South Schleswig,name,ritual,south_schleswig_danes_abroad,south_schleswig_danes_abroad,,,place,
+Særlig/-t,særlig | særligt,special / especially,function,function,,,,,,
+Uro/-en,uro | uroen,unrest,event,event,,,security,security|change,,
+Zelenskyj,zelenskyj,Zelensky,name,name,ukraine_war,ukraine_war,,security,politician,politician
+Forpligtet,forpligtet,obliged / committed,value,value,,,responsibility,responsibility,,
+Fællesskab/-et,fællesskab | fællesskabet,community,value,value,,,togetherness,togetherness,,
+Kongeriget Danmark,kongeriget danmark,the Kingdom of Denmark,name,name,,greenland|faroe_islands,realm_unity,realm_unity,country,place
+Mindretal,mindretal,minority / minorities,event,ritual,south_schleswig_danes_abroad|equality_minorities,south_schleswig_danes_abroad|equality_minorities,,,,
+Ansvar,ansvar,responsibility,value,value,,,responsibility,responsibility,,
+Klima/-et,klima | klimaet,climate,event,event,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+NATO,nato,NATO,name,name,defence_nato_conscription,defence_nato_conscription,security,security,organisation,organisation
+Rigsfællesskab/-et,rigsfællesskab | rigsfællesskabet,the Unity of the Realm,ritual,ritual,greenland|faroe_islands,greenland|faroe_islands,realm_unity,realm_unity,,
+Sommer/-en,sommer | sommeren,summer,function,function,,,,,,
+Traditioner,traditioner,traditions,value,value,,,heritage_identity,heritage_identity,,
+Arktis,arktis,the Arctic,name,name,greenland,greenland,,nature_climate,place,place
+Forbundne,forbundne,connected,value,value,,,togetherness,togetherness,,
+Kunstig intelligens,kunstig intelligens,artificial intelligence,event,event,technology_social_media_ai,technology_social_media_ai,change,,,
+Kærlighed,kærlighed,love,value,value,,,care,care,,
+Mellemøsten,mellemøsten,the Middle East,name,name,other_war_conflict,other_war_conflict,,security,place,place
+Mor,mor,mother,personal,personal,,,,,,
+Prins Joachim,prins joachim,Prince Joachim,name,name,royal_births_weddings_children,royal_births_weddings_children,,,royal_person,royal_person
+Prinsesse Marie,prinsesse marie,Princess Marie,name,name,royal_births_weddings_children,royal_births_weddings_children,,,royal_person,royal_person
+Tillid/-en,tillid | tilliden,trust,value,value,,,trust,trust,,
+Ungdommen,ungdommen,youth (the young),function,function,youth_wellbeing,youth_wellbeing,youth,youth,,
+Allierede,allierede,allies,event,event,defence_nato_conscription,defence_nato_conscription,security,security,,
+Baltikum/De baltiske lande,baltikum | de baltiske lande,the Baltics,name,name,eu_europe|defence_nato_conscription,eu_europe|defence_nato_conscription,security,security,place,place
+Befolkning/-en,befolkning | befolkningen,population,function,function,,,,,,
+Dagligdag/-en,dagligdag | dagligdagen,daily life,function,function,,,,,,
+Demokrati/-et,demokrati | demokratiet,democracy,value,value,democracy_elections_politics,democracy_elections_politics,freedom_democracy,freedom_democracy,,
+Forventning/-er,forventning | forventninger,expectation(s),function,function,,,,,,
+Frankrig,frankrig,France,name,name,eu_europe,eu_europe,,,country,country
+Frivillig/-e,frivillig | frivillige,volunteer(s),value,value,volunteering_civil_society,volunteering_civil_society,responsibility|togetherness,responsibility|togetherness,,
+Hybridkrig,hybridkrig,hybrid war,event,event,defence_nato_conscription,defence_nato_conscription,security,security,,
+Jord/-en,jord | jorden,earth / soil,function,function,,,nature_climate,nature_climate,,
+Naturen/-s,naturen | naturens,nature,function,function,nature_weather_disaster,nature_weather_disaster,nature_climate,nature_climate,,
+Norden,norden,the Nordic region,name,name,nordic_neighbours,nordic_neighbours,,,place,place
+Omsorg,omsorg,care,value,value,,,care,care,,
+Opgaver,opgaver,tasks,function,function,,,responsibility,responsibility,,
+Student/-er,student | studenter,student / graduate(s),event,event,children_school,children_school,youth,youth,,
+Dannebrog,dannebrog,Dannebrog (Danish flag),name,name,,,heritage_identity,heritage_identity,other,other
+Drone/-r,drone | droner,drone(s),event,event,defence_nato_conscription,defence_nato_conscription,security,security,,
+EU,eu,EU,name,name,eu_europe,eu_europe,,,organisation,organisation
+Far,far,father,personal,personal,,,,,,
+Forsvarssystem,forsvarssystem,defence system,event,event,defence_nato_conscription,defence_nato_conscription,security,security,,
+Gensyn/-et,gensyn | gensynet,reunion,function,function,,,,,,
+Gæstfrihed,gæstfrihed,hospitality,value,value,,,trust,trust,,
+Harald,harald,Harald (King of Norway),name,name,nordic_neighbours,nordic_neighbours,,,royal_person,royal_person
+Israel,israel,Israel,name,name,other_war_conflict,other_war_conflict,,security,country,country
+Konflikt/-en,konflikt | konflikten,conflict,event,event,other_war_conflict,other_war_conflict,security,security,,
+Løjtnantsuddannelse,løjtnantsuddannelse,officer (lieutenant) training,personal,personal,defence_nato_conscription,defence_nato_conscription|royal_births_weddings_children,,,,
+Medmennesker,medmennesker,fellow human beings,value,value,,,care,care,,
+Nytårsønsker,nytårsønsker,New Year wishes,ritual,ritual,new_year_ritual,new_year_ritual,,,,
+Opmærksomhed/-en,opmærksomhed | opmærksomheden,attention,value,value,,,care,care,,
+Samarbejde,samarbejde,cooperation,value,value,,,togetherness,togetherness,,
+Samhørighed/-en,samhørighed | samhørigheden,cohesion / belonging,value,value,,,togetherness,togetherness|realm_unity,,
+Skole/-r,skole | skoler,school(s),function,function,children_school,children_school,youth,youth,,
+Sociale Medier,sociale medier,social media,event,event,technology_social_media_ai,technology_social_media_ai|youth_wellbeing,,,,
+Stolthed,stolthed,pride,value,value,,,,heritage_identity,,
+Trusler/Truslen,trusler | truslen,threats,event,event,,,security,security,,
+Vincent,vincent,Vincent (prince),name,name,royal_births_weddings_children,royal_births_weddings_children,,,royal_person,royal_person
+Værnepligt,værnepligt,conscription,event,event,defence_nato_conscription,defence_nato_conscription,security,security,,
+Ældre,ældre,the elderly,function,function,welfare_elderly_health,welfare_elderly_health,care,care,,
+Estland,estland,Estonia,name,name,eu_europe|defence_nato_conscription,eu_europe,security,,country,country
+Letland,letland,Latvia,name,name,eu_europe|defence_nato_conscription,eu_europe,security,,country,country
+Litauen,litauen,Lithuania,name,name,eu_europe|defence_nato_conscription,eu_europe,security,,country,country
+AI,ai,AI,event,event,technology_social_media_ai,technology_social_media_ai,change,,,
+Alvor/-en,alvor | alvoren,seriousness,function,value,,,,,,
+Atleter,atleter,athletes,event,event,sport,sport,,,,
+Civil/-e,civil | civile,civilian(s),event,function,other_war_conflict|ukraine_war,,security,,,
+Cyberangreb,cyberangreb,cyber attack,event,event,technology_social_media_ai|defence_nato_conscription,technology_social_media_ai|defence_nato_conscription,security,security,,
+Danske værdier,danske værdier,Danish values,value,value,,,heritage_identity,heritage_identity,,
+Ensom/-hed,ensom | ensomhed,lonely / loneliness,value,value,loneliness,loneliness,care,care,,
+Fredsaftale,fredsaftale,peace agreement,event,event,ukraine_war|other_war_conflict,ukraine_war|other_war_conflict,security,security,,
+Global/-e,global | globale,global,function,function,,,,,,
+Grænse/-n,grænse | grænsen,border,event,function,refugees_migration,,,,,
+Historie/-r,historie | historier,history / stories,value,function,history_anniversary,history_anniversary,heritage_identity,heritage_identity,,
+Hjemmeberedskab,hjemmeberedskab,home preparedness,event,event,defence_nato_conscription,defence_nato_conscription,security,security,,
+Hjerte/-t,hjerte | hjertet,heart,function,value,,,care,care,,
+Jul/-en,jul | julen,Christmas,ritual,ritual,church_faith_christmas,church_faith_christmas,,,,
+Klimaforandringer/-ne,klimaforandringer | klimaforandringerne,climate change,event,event,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+Konfirmation,konfirmation,confirmation,personal,personal,royal_births_weddings_children|church_faith_christmas,royal_births_weddings_children|church_faith_christmas,,,,
+Kongeskibet,kongeskibet,the royal yacht,personal,personal,royal_travel_state_visits,royal_travel_state_visits,,,,
+Kultur/-en,kultur | kulturen,culture,function,function,culture_arts_language,culture_arts_language,heritage_identity,heritage_identity,,
+Livgarde/-n,livgarde | livgarden,the Royal Life Guards,name,name,defence_nato_conscription,defence_nato_conscription,,security,organisation,organisation
+Medfølelse,medfølelse,compassion,value,value,,,care,care,,
+Medmenneskelighed/-en,medmenneskelighed | medmenneskeligheden,humanity / kindness,value,value,,,care,care,,
+Minder,minder,memories,function,function,,,,,,
+Nabo/-er,nabo | naboer,neighbour(s),function,function,,,togetherness,togetherness,,
+Odense,odense,Odense,name,name,,culture_arts_language,,,place,place
+Pårørende,pårørende,next of kin / relatives,function,function,welfare_elderly_health,welfare_elderly_health,care,care,,
+Siriuspatruljen,siriuspatruljen,the Sirius Patrol,name,name,greenland|defence_nato_conscription,greenland|defence_nato_conscription,,realm_unity,organisation,organisation
+Skærm/-en,skærm | skærmen,screen,event,event,technology_social_media_ai|youth_wellbeing,technology_social_media_ai|youth_wellbeing,,,,
+Statsministeren,statsministeren,the Prime Minister,name,name,democracy_elections_politics,democracy_elections_politics,,,politician,politician
+Støtte,støtte,support,value,value,,,care,care|togetherness,,
+Sundhedspersonale/-t,sundhedspersonale | sundhedspersonalet,health personnel,event,event,welfare_elderly_health|pandemic,welfare_elderly_health|pandemic,,care,,
+Sygdom,sygdom,illness,function,function,welfare_elderly_health,welfare_elderly_health,,,,
+Teknologi/-en,teknologi | teknologien,technology,event,event,technology_social_media_ai,technology_social_media_ai,change,change,,
+Terror/-en,terror | terroren,terror,event,event,terrorism,terrorism,security,security,,
+Trivsel,trivsel,well-being,value,value,youth_wellbeing,youth_wellbeing,care,care,,
+Tryghed/-en,tryghed | trygheden,safety / feeling safe,value,value,,,security,security,,
+Udsatte,udsatte,the vulnerable,value,function,disability_vulnerable_groups,disability_vulnerable_groups,care,care,,
+Urolig/-e,urolig | urolige,uneasy / restless,value,function,,,security,change|security,,
+Antisemetisme/-n,antisemetisme | antisemetismen,antisemitism,event,event,equality_minorities,equality_minorities|other_war_conflict,trust,trust,,
+Cybersikkerhed,cybersikkerhed,cyber security,event,event,technology_social_media_ai|defence_nato_conscription,technology_social_media_ai,security,security,,
+Flygtninge,flygtninge,refugees,event,event,refugees_migration,refugees_migration,newcomers,newcomers,,
+Foreningsliv/-et,foreningsliv | foreningslivet,club and association life,value,value,volunteering_civil_society,volunteering_civil_society,togetherness,togetherness,,
+Forskelligheder,forskelligheder,differences,value,value,,,trust,trust,,
+Geopolitisk/-e,geopolitisk | geopolitiske,geopolitical,event,event,usa_great_powers,usa_great_powers,security,security,,
+Jøder/jødisk,jøder | jødisk,Jews / Jewish,event,event,equality_minorities,equality_minorities,trust,trust,,
+Kong Harald,kong harald,King Harald,name,name,nordic_neighbours,nordic_neighbours,,,royal_person,royal_person
+Kongehuset,kongehuset,the Royal House,personal,personal,,royal_transition_jubilee,royal_continuity,royal_continuity,,
+Kriminel/-le,kriminel | kriminelle,criminal(s),event,event,police_emergency_services,police_emergency_services,,,,
+Krise/-n,krise | krisen,crisis,event,event,,,change,change,,
+Mangfoldighed,mangfoldighed,diversity,value,value,equality_minorities,equality_minorities,trust,trust,,
+Miljø/-et,miljø | miljøet,environment,event,event,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+Mistrives,mistrives,to be unwell / not thrive,value,event,youth_wellbeing,youth_wellbeing,care,care,,
+Mistrivsel,mistrivsel,poor well-being,value,event,youth_wellbeing,youth_wellbeing,care,care,,
+Nærvær,nærvær,presence,value,value,,,care,care,,
+Online,online,online,event,event,technology_social_media_ai,technology_social_media_ai,,,,
+Optimisme/-n,optimisme | optimismen,optimism,value,value,,,hope,hope,,
+Rigshospitalet/Riget,rigshospitalet | riget,Rigshospitalet (national hospital),name,name,welfare_elderly_health,welfare_elderly_health,,,organisation,organisation
+Sverige,sverige,Sweden,name,name,nordic_neighbours,nordic_neighbours,,,country,country
+Teenager/-e,teenager | teenagere,teenager(s),function,function,youth_wellbeing,youth_wellbeing,youth,youth,,
+Tilbageblik,tilbageblik,look back / retrospective,ritual,ritual,new_year_ritual,new_year_ritual,,,,
+Uddannelse,uddannelse,education,function,function,children_school,children_school,youth,youth,,
+Udlændinge,udlændinge,foreigners,event,event,refugees_migration|integration,refugees_migration|integration,newcomers,newcomers,,
+Udvikle/-t,udvikle | udviklet,develop(ed),function,function,,,change,change,,
+Økonomi/-en,økonomi | økonomien,economy,event,event,economy_jobs,economy_jobs,,,,
+Amalienborg,amalienborg,Amalienborg (royal palace),name,name,,,,royal_continuity,place,place
+Atter,atter,again (literary),function,function,,,,,,
+Energi,energi,energy,event,event,climate_green_transition|economy_jobs,economy_jobs|climate_green_transition,,,,
+Fejle,fejle,to fail / be ill,function,function,,,,,,
+Frivillighed,frivillighed,volunteering,value,value,volunteering_civil_society,volunteering_civil_society,responsibility|togetherness,togetherness,,
+Grenaa,grenaa,Grenaa,name,name,,,,,place,place
+Helbred/-et,helbred | helbredet,health,function,function,welfare_elderly_health,welfare_elderly_health,,,,
+Hensyn/-et,hensyn | hensynet,consideration,value,value,,,care|trust,care|trust,,
+Holbæk,holbæk,Holbæk,name,name,,,,,place,place
+Idræt,idræt,sport / athletics,event,function,sport,sport,,,,
+Innovation,innovation,innovation,event,function,business_innovation,business_innovation,,,,
+Juleaften,juleaften,Christmas Eve,ritual,ritual,church_faith_christmas,church_faith_christmas,,,,
+Katastrofe/-r,katastrofe | katastrofer,disaster(s),event,event,nature_weather_disaster,nature_weather_disaster,,,,
+Klode/-n,klode | kloden,the globe / planet,function,function,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+Konsekvenser,konsekvenser,consequences,function,function,,,,,,
+Krisetid/-er,krisetid | krisetider,time(s) of crisis,event,event,,,change,change,,
+København,københavn,Copenhagen,name,name,,,,,place,place
+Miste/-t,miste | mistet,lose / lost,function,function,,,,care,,
+Nytårsfest/-en,nytårsfest | nytårsfesten,New Year party,ritual,ritual,new_year_ritual,new_year_ritual,,,,
+PISA-undersøgelse/-n,pisa-undersøgelse | pisa-undersøgelsen,PISA survey,event,event,children_school,children_school,youth,youth,,
+Positiv/-e,positiv | positive,positive,function,function,,,hope,hope,,
+Rådhusklokkerne,rådhusklokkerne,the City Hall bells,ritual,ritual,new_year_ritual,new_year_ritual,,,,
+Skive,skive,Skive,name,name,,,,,place,place
+Stormagt/-er,stormagt | stormagter,great power(s),event,event,usa_great_powers,usa_great_powers,security,security,,
+Stunder,stunder,moments,function,function,,,,,,
+Succes,succes,success,function,function,,,,,,
+Time/-r,time | timer,hour(s),function,function,,,,,,
+Valdemar,valdemar,Valdemar,name,name,history_anniversary,history_anniversary,heritage_identity,,royal_person,royal_person
+Velvilje,velvilje,goodwill,value,value,,,trust,trust,,
+Vinder,vinder,winner,function,function,,,,,,
+Washington,washington,Washington,name,name,usa_great_powers,usa_great_powers,,,place,place
+Afsavn,afsavn,deprivation / going without,event,value,pandemic,,,care,,
+Beskytte/-r,beskytte | beskytter,protect(s),function,value,,,security,security,,
+Bæredygtighed,bæredygtighed,sustainability,value,value,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+ChatGPT,chatgpt,ChatGPT,name,name,technology_social_media_ai,technology_social_media_ai,,,brand,brand
+Digitalisering,digitalisering,digitalisation,event,event,technology_social_media_ai,technology_social_media_ai,change,change,,
+Ekstremisme,ekstremisme,extremism,event,event,terrorism|public_debate_tone,terrorism,security,security,,
+Festlighed/-er,festlighed | festligheder,festivity / festivities,function,forward,,royal_transition_jubilee,,,,
+Folkefest,folkefest,popular festival / celebration,event,forward,,,,togetherness,,
+Folkeskole/-n,folkeskole | folkeskolen,public school,function,function,children_school,children_school,youth,youth,,
+Folketinget,folketinget,the Danish Parliament,name,name,democracy_elections_politics,democracy_elections_politics,freedom_democracy,freedom_democracy,organisation,organisation
+Freya/Freyja,freya | freyja,Freya / Freyja,name,name,,,,,other,other
+Gaza,gaza,Gaza,name,name,other_war_conflict,other_war_conflict,,security,place,place
+Grøn/-ne omstilling,grøn omstilling | grønne omstilling,green transition,event,event,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+Guld,guld,gold,event,event,sport,sport,,,,
+H.C.Andersens hus,h c andersens hus,H.C. Andersen House museum,name,name,culture_arts_language,culture_arts_language|history_anniversary,,heritage_identity,place,place
+Hackerangreb,hackerangreb,hacker attack,event,event,technology_social_media_ai,technology_social_media_ai,security,security,,
+Herrelandsholdet,herrelandsholdet,men's national team,name,event,sport,sport,,,organisation,
+Hygge/-r,hygge | hygger,hygge / cosiness,value,value,,,heritage_identity,togetherness|heritage_identity,,
+Identitet,identitet,identity,value,value,,,heritage_identity,heritage_identity,,
+Inflation/-en,inflation | inflationen,inflation,event,event,economy_jobs,economy_jobs,,,,
+Institution/-er,institution | institutioner,institution(s),function,function,,,,,,
+Klimaansvar,klimaansvar,climate responsibility,value,value,climate_green_transition,climate_green_transition,nature_climate|responsibility,responsibility|nature_climate,,
+Klimakrise/-n,klimakrise | klimakrisen,climate crisis,event,event,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+Landbrug/-et,landbrug | landbruget,agriculture,event,function,seafarers_fishing_farming,seafarers_fishing_farming,,,,
+Læger,læger,doctors,event,function,welfare_elderly_health,welfare_elderly_health,,,,
+Mobning,mobning,bullying,event,event,youth_wellbeing|children_school,youth_wellbeing|children_school,care,care,,
+Nytårsforsæt,nytårsforsæt,New Year's resolution,ritual,ritual,new_year_ritual,new_year_ritual,,,,
+Paris,paris,Paris,name,name,sport,sport,,,place,place
+Preppe,preppe,to prep (emergency stockpiling),event,event,defence_nato_conscription,defence_nato_conscription,security,security,,
+Rekord,rekord,record,function,function,,,,,,
+Samfundssind,samfundssind,public spirit / civic sense,value,value,pandemic,,responsibility|togetherness,responsibility|togetherness,,
+Skandinavien,skandinavien,Scandinavia,name,name,nordic_neighbours,nordic_neighbours,,,place,place
+Skolelærer/-e,skolelærer | skolelærere,school teacher(s),function,function,children_school,children_school,youth,youth,,
+Slagelse,slagelse,Slagelse,name,name,,,,,place,place
+Sorg,sorg,grief,value,value,,,care,care,,
+Sportsudøvere,sportsudøvere,athletes,event,event,sport,sport,,,,
+Sygeplejersker/-ne,sygeplejersker | sygeplejerskerne,nurses,event,event,welfare_elderly_health|pandemic,welfare_elderly_health|pandemic,,care,,
+Sønderjylland,sønderjylland,Southern Jutland,name,name,south_schleswig_danes_abroad|history_anniversary,history_anniversary|south_schleswig_danes_abroad,,heritage_identity,place,place
+Tolerance,tolerance,tolerance,value,value,,,trust,trust,,
+Vejr/-et,vejr | vejret,weather,function,function,nature_weather_disaster,nature_weather_disaster,,,,
+Verdenssamfundet,verdenssamfundet,the international community,function,function,,,,,,
+Værdig,værdig,dignified,value,value,,,,,,
+Aarhus,aarhus,Aarhus,name,name,,,,,place,place
+Afkald,afkald,renunciation / giving up,value,function,royal_transition_jubilee,royal_transition_jubilee,responsibility,,,
+Bevægende,bevægende,moving / touching,function,function,,,,,,
+Bornholm,bornholm,Bornholm,name,name,,,,,place,place
+Den amerikanske præsident,den amerikanske præsident,the American president,name,name,usa_great_powers,usa_great_powers,,,politician,politician
+Dialog,dialog,dialogue,value,value,public_debate_tone,,trust,trust,,
+Elbil/-er,elbil | elbiler,electric car(s),event,event,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+Erhvervslivet,erhvervslivet,the business community,event,function,economy_jobs|business_innovation,business_innovation|economy_jobs,,,,
+Fattigdom,fattigdom,poverty,event,event,development_aid_poverty_abroad,development_aid_poverty_abroad,care,care,,
+Ferie/-r,ferie | ferier,holiday(s),function,function,,,,,,
+Folketingsvalg/-et,folketingsvalg | folketingsvalget,general election,event,event,democracy_elections_politics,democracy_elections_politics,freedom_democracy,freedom_democracy,,
+Fredserklæring/-en,fredserklæring | fredserklæringen,peace declaration,event,other,other_war_conflict,,security,security,,
+Global/-e opvarmning,global opvarmning | globale opvarmning,global warming,event,event,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+Hospital/-er,hospital | hospitaler,hospital(s),function,function,welfare_elderly_health,welfare_elderly_health,,,,
+Integration,integration,integration,event,event,integration,integration,newcomers,newcomers,,
+Julehjælp,julehjælp,Christmas charity aid,event,function,volunteering_civil_society|church_faith_christmas,church_faith_christmas,care,care,,
+Kvindelandsholdet,kvindelandsholdet,women's national team,name,event,sport,sport,,,organisation,
+Kyiv,kyiv,Kyiv,name,name,ukraine_war,ukraine_war,security,security,place,place
+Landshold/-et,landshold | landsholdet,national team,event,event,sport,sport,,,,
+Lighed/-er,lighed | ligheder,equality / similarities,value,value,equality_minorities,equality_minorities,freedom_democracy,trust,,
+Menneskerettigheder,menneskerettigheder,human rights,value,value,,equality_minorities,freedom_democracy,freedom_democracy,,
+Myndig,myndig,of age (legal majority),personal,personal,royal_transition_jubilee,royal_births_weddings_children,royal_continuity,royal_continuity,,
+Mærkedag,mærkedag,day of note / anniversary,forward,forward,history_anniversary,history_anniversary,,,,
+Norges kongehus,norges kongehus,the Norwegian Royal House,name,name,nordic_neighbours,nordic_neighbours,,,organisation,organisation
+Palæstina,palæstina,Palestine,name,name,other_war_conflict,other_war_conflict,,security,place,place
+Penge/-ne,penge | pengene,money,function,function,economy_jobs,economy_jobs,,,,
+Populær/-e,populær | populære,popular,function,function,,,,,,
+Selvbestemmelse,selvbestemmelse,self-determination,value,value,greenland,greenland,freedom_democracy,freedom_democracy,,
+Skelsættende,skelsættende,epoch-making / landmark,function,function,,,change,change,,
+Sømænd,sømænd,sailors,ritual,ritual,seafarers_fishing_farming,seafarers_fishing_farming,,,,
+Tyskland,tyskland,Germany,name,name,eu_europe|south_schleswig_danes_abroad,eu_europe,,,country,country
+Uanset hvad,uanset hvad,no matter what,function,function,,,,,,
+Økonomiske,økonomiske,economic,function,function,economy_jobs,economy_jobs,,,,
+Alderdom/-men,alderdom | alderdommen,old age,function,function,welfare_elderly_health,welfare_elderly_health,,,,
+Donald Trump,donald trump,Donald Trump,name,name,usa_great_powers,usa_great_powers,,,politician,politician
+Erhverv,erhverv,occupation / trade,function,function,economy_jobs,business_innovation|economy_jobs,,,,
+Eventyr/-et,eventyr | eventyret,fairy tale / adventure,function,function,culture_arts_language,culture_arts_language,,,,
+Flag/-et,flag | flaget,flag,value,function,,,heritage_identity,heritage_identity,,
+Fodbold,fodbold,football,event,event,sport,sport,,,,
+Fyrværkeri,fyrværkeri,fireworks,ritual,ritual,new_year_ritual,new_year_ritual,,,,
+Globalisering,globalisering,globalisation,event,event,economy_jobs,economy_jobs,change,change,,
+Helt sikker,helt sikker,quite sure,function,function,,,,,,
+Influencer/-e,influencer | influencere,influencer(s),event,event,technology_social_media_ai,technology_social_media_ai,,,,
+Juletræ/-et,juletræ | juletræet,Christmas tree,ritual,ritual,church_faith_christmas,church_faith_christmas,,,,
+Krone,krone,crown,personal,other,royal_transition_jubilee,,royal_continuity,royal_continuity,,
+Ligestilling/-en,ligestilling | ligestillingen,gender equality,value,value,equality_minorities,equality_minorities,freedom_democracy,freedom_democracy,,
+Likes,likes,likes (social media),event,event,technology_social_media_ai,technology_social_media_ai,,,,
+Mette Frederiksen,mette frederiksen,Mette Frederiksen,name,name,democracy_elections_politics,democracy_elections_politics,,,politician,politician
+Negativ/-e,negativ | negative,negative,function,function,,,,,,
+Plejehjem/-mene,plejehjem | plejehjemmene,nursing home(s),event,function,welfare_elderly_health,welfare_elderly_health,care,care,,
+Prisstigning/-er,prisstigning | prisstigninger,price rise(s),event,event,economy_jobs,economy_jobs,,,,
+Told,told,tariffs / customs duty,event,event,economy_jobs|usa_great_powers,usa_great_powers|economy_jobs,,,,
+Tronen,tronen,the throne,personal,personal,royal_transition_jubilee,royal_transition_jubilee,royal_continuity,royal_continuity,,
+Verdensmesterskaber/-ne,verdensmesterskaber | verdensmesterskaberne,world championships,event,event,sport,sport,,,,
+Voksnes rækker,voksnes rækker,the ranks of adults,function,personal,,royal_births_weddings_children,youth,,,
+Vækst/-en,vækst | væksten,growth,event,event,economy_jobs,economy_jobs,,,,
+Begavet,begavet,gifted,function,function,,,,,,
+Beskyttelsesrum,beskyttelsesrum,bomb shelter,event,event,defence_nato_conscription,defence_nato_conscription,security,security,,
+Cykling,cykling,cycling,event,event,sport,sport,,,,
+Erhvervsdrivende,erhvervsdrivende,business owners,event,function,economy_jobs|business_innovation,business_innovation,,,,
+Folketingsvalg,folketingsvalg,general election,event,event,democracy_elections_politics,democracy_elections_politics,freedom_democracy,freedom_democracy,,
+Hjemløs/-e,hjemløs | hjemløse,homeless,event,function,disability_vulnerable_groups,disability_vulnerable_groups,care,care,,
+Instagram,instagram,Instagram,name,name,technology_social_media_ai,technology_social_media_ai,,,brand,brand
+Kram,kram,hug,function,value,pandemic,,care,care,,
+Landmænd/-ene,landmænd | landmændene,farmers,event,function,seafarers_fishing_farming,seafarers_fishing_farming,,,,
+Luksus,luksus,luxury,function,function,,,gratitude,,,
+Mærkeår,mærkeår,anniversary year,forward,forward,history_anniversary,history_anniversary,,,,
+Nettet,nettet,the internet,event,event,technology_social_media_ai,technology_social_media_ai,,,,
+Nordsøen,nordsøen,the North Sea,name,name,seafarers_fishing_farming|climate_green_transition,seafarers_fishing_farming,,,place,place
+Nytårskur,nytårskur,New Year levee (royal reception),ritual,ritual,new_year_ritual,new_year_ritual|royal_transition_jubilee,,,,
+Scrolle/-r,scrolle | scroller,scroll(s),event,event,technology_social_media_ai|youth_wellbeing,technology_social_media_ai,,,,
+Smartphone/-s,smartphone | smartphones,smartphone(s),event,event,technology_social_media_ai|youth_wellbeing,technology_social_media_ai,,,,
+Søfolk,søfolk,seafarers,ritual,ritual,seafarers_fishing_farming,seafarers_fishing_farming,,,,
+TikTok,tiktok,TikTok,name,name,technology_social_media_ai,technology_social_media_ai,,,brand,brand
+Søens Folk,søens folk,people of the sea,ritual,ritual,seafarers_fishing_farming,seafarers_fishing_farming,,,,
+DNA,dna,DNA,function,function,,science_research,heritage_identity,,,
+Datacentre,datacentre,data centres,event,event,technology_social_media_ai|business_innovation,technology_social_media_ai|business_innovation,,,,
+Er du helt væk,er du helt væk,are you completely gone (catchphrase),other,other,,,,,,
+Folketingets talerstol,folketingets talerstol,the Folketing rostrum,name,name,democracy_elections_politics,democracy_elections_politics,,freedom_democracy,place,place
+Herning,herning,Herning,name,name,,,,,place,place
+Island,island,Iceland,name,name,nordic_neighbours,nordic_neighbours,,,country,country
+Krænke/-t,krænke | krænket,offend / offended,event,event,public_debate_tone,public_debate_tone,trust,trust,,
+Krænkelseskultur,krænkelseskultur,culture of offence,event,event,public_debate_tone,public_debate_tone,trust,trust,,
+Novo Nordisk,novo nordisk,Novo Nordisk,name,name,business_innovation,business_innovation,,,organisation,brand
+Onkel,onkel,uncle,personal,personal,,,,,,
+Pokémon kort,pokémon kort,Pokémon cards,name,other,,,,youth,brand,
+Swipe/-r,swipe | swiper,swipe(s),event,event,technology_social_media_ai,technology_social_media_ai,,,,
+Topmøde/-t,topmøde | topmødet,summit,event,event,,,,,,
+Ulve/-n,ulve | ulven,wolf / wolves,event,event,nature_weather_disaster,nature_weather_disaster,nature_climate,nature_climate,,
+Verdensmålene,verdensmålene,the UN Sustainable Development Goals,event,name,climate_green_transition|development_aid_poverty_abroad,climate_green_transition|development_aid_poverty_abroad,nature_climate,,,other
+Det plejede mor at gøre,det plejede mor at gøre,that's what Mother used to do,personal,personal,,royal_transition_jubilee,,,,
+Familier som vores,familier som vores,families like ours,personal,personal,,,,,,
+Fodboldlandsholdet,fodboldlandsholdet,the national football team,name,event,sport,sport,,,organisation,
+Folkemøde/-t,folkemøde | folkemødet,the People's Meeting (Bornholm),name,name,democracy_elections_politics,democracy_elections_politics,,freedom_democracy,other,other
+Jernmarker,jernmarker,'iron marks',other,other,,,,,,
+Julekalender,julekalender,TV Christmas calendar,other,function,culture_arts_language|church_faith_christmas,church_faith_christmas|culture_arts_language,,,,
+MeToo,metoo,MeToo,name,event,equality_minorities,equality_minorities,,freedom_democracy,other,
+Skyggeflåde/-r,skyggeflåde | skyggeflåder,shadow fleet(s),event,event,defence_nato_conscription,ukraine_war|defence_nato_conscription,security,security,,
+Store Bededag,store bededag,Great Prayer Day (abolished holiday),event,event,democracy_elections_politics|church_faith_christmas,church_faith_christmas|democracy_elections_politics,heritage_identity,heritage_identity,,
+Toldkrig,toldkrig,tariff war,event,event,economy_jobs|usa_great_powers,usa_great_powers|economy_jobs,,,,
+Udkantsdanmark,udkantsdanmark,rural/peripheral Denmark,event,event,economy_jobs,economy_jobs,,togetherness,,
+VM i fodbold,vm i fodbold,football World Cup,event,event,sport,sport,,,,
+Vi er danskerne,vi er danskerne,'we are the Danes' (football song),other,other,sport,,heritage_identity,heritage_identity,,
+Youtuber/-e,youtuber | youtubere,YouTuber(s),event,event,technology_social_media_ai,technology_social_media_ai,,,,
+Økologi/-sk,økologi | økologisk,organic farming / ecology,event,event,climate_green_transition|seafarers_fishing_farming,climate_green_transition,nature_climate,nature_climate,,
+Det er typisk dansk,det er typisk dansk,'that's typically Danish',other,other,,,heritage_identity,heritage_identity,,
+Jonas Vingegaard,jonas vingegaard,Jonas Vingegaard,name,name,sport,sport,,,other_person,other_person
+Problemulv,problemulv,problem wolf,event,event,nature_weather_disaster,nature_weather_disaster,nature_climate,nature_climate,,
+GTA 6,gta 6,GTA 6 (video game),name,name,technology_social_media_ai,technology_social_media_ai,,,brand,brand
+Ged/Goat,ged | goat,GOAT (greatest of all time) / goat,other,other,,,,,,
+Rizz,rizz,rizz (slang: charm),other,other,,,,,,
+Woke,woke,woke,other,other,public_debate_tone,public_debate_tone,,,,
+AI-slop,ai-slop,AI slop,other,other,technology_social_media_ai,technology_social_media_ai,,,,
+Aura-farming,aura-farming,aura farming (slang),other,other,,,,,,
+Cooked,cooked,cooked (slang),other,other,,,,,,
+Crash out,crash out,crash out (slang),other,other,,,,,,
+Hydration break,hydration break,hydration break,other,other,sport,sport,,,,
+Lock/-ed in,lock in | locked in,locked in (slang),other,other,,,,,,
+Maxxing,maxxing,maxxing (slang),other,other,,,,,,
+Mogging,mogging,mogging (slang),other,other,,,,,,
+Unc,unc,unc (slang: uncle),other,other,,,,,,
+Alle elsker god stil,alle elsker god stil,everyone loves good style,other,other,,,,,,
+Alle elsker Rasmus,alle elsker rasmus,everyone loves Rasmus,other,other,,,,,,
+Miraklet i Portugal,miraklet i portugal,the miracle in Portugal,other,other,sport,sport,,,,
+Rasmus Wallbridge,rasmus wallbridge,Rasmus Wallbridge,name,name,,,,,other_person,other_person
+Sønderthon,sønderthon,Sønderthon,other,other,,,,,,
+Brian Riemer,brian riemer,Brian Riemer,name,name,sport,sport,,,other_person,other_person
+Dolly Parton,dolly parton,Dolly Parton,name,name,culture_arts_language,culture_arts_language,,,other_person,other_person
+Hr. Stig,hr stig,Mr. Stig,name,name,,,,,other_person,other_person
+Jørn Hjorting,jørn hjorting,Jørn Hjorting,name,name,,culture_arts_language,,,other_person,other_person
+Lars Løkke Rasmussen,lars løkke rasmussen,Lars Løkke Rasmussen,name,name,democracy_elections_politics,democracy_elections_politics,,,politician,politician
+Larven fra helvede,larven fra helvede,the caterpillar from hell,other,other,,,,,,
+Særligt / Særligt,særligt,special / especially,function,function,,,,,,
+Østersøen,østersøen,the Baltic Sea,name,name,,defence_nato_conscription,,security,place,place
+Gamere,gamere,gamers,event,event,technology_social_media_ai,technology_social_media_ai,,,,
+Natur / Naturen,natur | naturen,nature,function,function,nature_weather_disaster,nature_weather_disaster,nature_climate,nature_climate,,
+Livgarden,livgarden,the Royal Life Guards,name,name,defence_nato_conscription,defence_nato_conscription,,security,organisation,organisation
+Foreningslivet,foreningslivet,club and association life,value,value,volunteering_civil_society,volunteering_civil_society,togetherness,togetherness,,
+Grøn omstilling,grøn omstilling,green transition,event,event,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+Influencere,influencere,influencers,event,event,technology_social_media_ai,technology_social_media_ai,,,,
+AGF,agf,AGF (football club),name,name,sport,sport,,,organisation,organisation
+Facebook,facebook,Facebook,name,name,technology_social_media_ai,technology_social_media_ai,,,brand,brand
+Skyggeflade / Skyggeflader,skyggeflade | skyggeflader,shadow fleet(s),event,event,defence_nato_conscription,ukraine_war|defence_nato_conscription,security,security,,
+Tour de France,tour de france,Tour de France,name,name,sport,sport,,,other,other
+GTA VI / GTA 6,gta vi | gta 6,GTA VI (video game),name,name,technology_social_media_ai,technology_social_media_ai,,,brand,brand
+Brøndby,brøndby,Brøndby (club or town),name,name,sport,sport,,,organisation,organisation
+Christian Eriksen,christian eriksen,Christian Eriksen,name,name,sport,sport,,,other_person,other_person
+FC København,fc københavn,FC Copenhagen,name,name,sport,sport,,,organisation,organisation
+FC Midtjylland,fc midtjylland,FC Midtjylland,name,name,sport,sport,,,organisation,organisation
+Holger Rune,holger rune,Holger Rune,name,name,sport,sport,,,other_person,other_person
+Merkur,merkur,Merkur,name,other,,,,,other,
+Viktor Axelsen,viktor axelsen,Viktor Axelsen,name,name,sport,sport,,,other_person,other_person
+Færøerne,færøerne,the Faroe Islands,name,ritual,faroe_islands,faroe_islands,realm_unity,realm_unity,place,
+Grønland,grønland,Greenland,name,ritual,greenland,greenland,realm_unity,realm_unity,place,
+Krig,krig,war,event,event,ukraine_war|other_war_conflict,ukraine_war|other_war_conflict,security,security,,
+Beredskab,beredskab,preparedness / emergency services,event,ritual,police_emergency_services|defence_nato_conscription,police_emergency_services,security,security,,
+Fred,fred,peace,value,value,,,security,security,,
+Frihed,frihed,freedom,value,value,,,freedom_democracy,freedom_democracy,,
+Militær,militær,military,event,event,defence_nato_conscription,defence_nato_conscription,security,security,,
+Soldat/Soldater,soldat | soldater,soldier(s),ritual,ritual,deployed_personnel|defence_nato_conscription,deployed_personnel|defence_nato_conscription,security,security,,
+Prinsesse Isabella,prinsesse isabella,Princess Isabella,name,name,royal_births_weddings_children,royal_births_weddings_children,,,royal_person,royal_person
+Taknemmeglihed,taknemmeglihed,gratitude,value,value,,,gratitude,gratitude,,
+Arbejde,arbejde,work,function,function,economy_jobs,economy_jobs,,responsibility,,
+Kronprins Christian,kronprins christian,Crown Prince Christian,name,name,royal_transition_jubilee,royal_transition_jubilee|royal_births_weddings_children,royal_continuity,royal_continuity,royal_person,royal_person
+Moderne,moderne,modern,function,function,,,change,change,,
+Fællesskab,fællesskab,community,value,value,,,togetherness,togetherness,,
+Klima,klima,climate,event,event,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+Kunstig inteligens,kunstig inteligens,artificial intelligence,event,event,technology_social_media_ai,technology_social_media_ai,change,,,
+Pligt,pligt,duty,value,value,,royal_transition_jubilee,responsibility,responsibility,,
+Rigsfællesskabet,rigsfællesskabet,the Unity of the Realm,ritual,ritual,greenland|faroe_islands,greenland|faroe_islands,realm_unity,realm_unity,,
+Zelenskjy,zelenskjy,Zelensky,name,name,ukraine_war,ukraine_war,,security,politician,politician
+Modstandskraft,modstandskraft,resilience,value,value,,,hope,hope|security,,
+Tillid,tillid,trust,value,value,,,trust,trust,,
+Ungdom,ungdom,youth,function,function,youth_wellbeing,youth_wellbeing,youth,youth,,
+Fordragelighed,fordragelighed,getting along / tolerance,value,value,public_debate_tone,,trust,trust,,
+Iran,iran,Iran,name,name,other_war_conflict,other_war_conflict,,security,country,country
+Demokrati,demokrati,democracy,value,value,democracy_elections_politics,democracy_elections_politics,freedom_democracy,freedom_democracy,,
+Bror,bror,brother,personal,personal,,,,,,
+Børnebørn,børnebørn,grandchildren,personal,personal,royal_births_weddings_children,royal_births_weddings_children,,,,
+Droner,droner,drones,event,event,defence_nato_conscription,defence_nato_conscription,security,security,,
+Frivillige,frivillige,volunteers,value,value,volunteering_civil_society,volunteering_civil_society,responsibility|togetherness,responsibility|togetherness,,
+Sammenhold,sammenhold,solidarity / standing together,value,value,,,togetherness,togetherness,,
+Usikkerhed,usikkerhed,uncertainty,value,value,,,change|security,change,,
+Gardehusar,gardehusar,hussar of the Guard,name,name,defence_nato_conscription,defence_nato_conscription,,security,organisation,organisation
+Gardehusarregimentet,gardehusarregimentet,the Guard Hussar Regiment,name,name,defence_nato_conscription,defence_nato_conscription,,security,organisation,organisation
+Klimaforandringer,klimaforandringer,climate change,event,event,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+Kongehus/Kongehuset,kongehus | kongehuset,the Royal House,personal,personal,,royal_transition_jubilee,royal_continuity,royal_continuity,,
+Terror,terror,terror,event,event,terrorism,terrorism,security,security,,
+Utryghed,utryghed,insecurity / feeling unsafe,value,value,,,security,security,,
+COP30,cop30,COP30,name,name,climate_green_transition,climate_green_transition,,nature_climate,other,other
+COP32,cop32,COP32,name,name,climate_green_transition,climate_green_transition,,nature_climate,other,other
+H.C. Andersen,h c andersen,Hans Christian Andersen,name,name,culture_arts_language|history_anniversary,culture_arts_language|history_anniversary,,heritage_identity,other_person,other_person
+Inflation,inflation,inflation,event,event,economy_jobs,economy_jobs,,,,
+Kina,kina,China,name,name,usa_great_powers,usa_great_powers,,,country,country
+Kloden,kloden,the globe / planet,function,function,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+Kong Frederik,kong frederik,King Frederik,name,name,royal_transition_jubilee,royal_transition_jubilee,royal_continuity,royal_continuity,royal_person,royal_person
+Pension,pension,pension,event,function,welfare_elderly_health|economy_jobs,welfare_elderly_health|economy_jobs,,,,
+Tjeneste,tjeneste,service,value,value,,,responsibility,responsibility,,
+Folkesundhed,folkesundhed,public health,event,event,welfare_elderly_health,welfare_elderly_health,,,,
+Geopolitisk,geopolitisk,geopolitical,event,event,usa_great_powers,usa_great_powers,security,security,,
+Hormuzstrædet,hormuzstrædet,Strait of Hormuz,name,name,other_war_conflict,other_war_conflict,,security,place,place
+Katastrofe,katastrofe,disaster,event,event,nature_weather_disaster,nature_weather_disaster,,,,
+Krænket,krænket,offended,event,event,public_debate_tone,public_debate_tone,trust,trust,,
+Polarisering,polarisering,polarisation,event,event,public_debate_tone,public_debate_tone,trust,trust,,
+Foreningsliv,foreningsliv,club and association life,value,value,volunteering_civil_society,volunteering_civil_society,togetherness,togetherness,,
+Boligmangel,boligmangel,housing shortage,event,event,economy_jobs,economy_jobs,,,,
+Digital dannelse,digital dannelse,digital literacy,event,value,technology_social_media_ai|youth_wellbeing,technology_social_media_ai,,youth,,
+Festligheder,festligheder,festivities,function,forward,,royal_transition_jubilee,,,,
+Gen Z,gen z,Gen Z,function,other,youth_wellbeing,youth_wellbeing,youth,youth,,
+Hjemmeværnet,hjemmeværnet,the Home Guard,name,name,defence_nato_conscription|volunteering_civil_society,defence_nato_conscription,security,security,organisation,organisation
+Klimatopmøde,klimatopmøde,climate summit,event,event,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+Krypto,krypto,crypto,event,event,technology_social_media_ai|economy_jobs,technology_social_media_ai|economy_jobs,,,,
+Ordre,ordre,order(s),function,function,,,,,,
+Prepping,prepping,prepping,event,event,defence_nato_conscription,defence_nato_conscription,security,security,,
+Ulighed,ulighed,inequality,event,event,equality_minorities|economy_jobs,equality_minorities,freedom_democracy,trust,,
+Anthropic,anthropic,Anthropic,name,name,technology_social_media_ai,technology_social_media_ai,,,organisation,brand
+Automatisering,automatisering,automation,event,event,technology_social_media_ai,technology_social_media_ai,change,change,,
+Danskhed,danskhed,Danishness,value,value,,,heritage_identity,heritage_identity,,
+Dømmekraft,dømmekraft,judgement,value,value,,,responsibility,responsibility,,
+Asyl,asyl,asylum,event,event,refugees_migration,refugees_migration,newcomers,newcomers,,
+Bevægelse,bevægelse,movement / exercise,function,function,sport,sport,,,,
+Diagnoser,diagnoser,diagnoses,event,event,youth_wellbeing|welfare_elderly_health,youth_wellbeing,,,,
+Efterskole,efterskole,boarding school (efterskole),function,function,children_school,children_school,youth,youth,,
+Ekstremvejr,ekstremvejr,extreme weather,event,event,nature_weather_disaster|climate_green_transition,nature_weather_disaster,nature_climate,nature_climate,,
+Elbiler,elbiler,electric cars,event,event,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+Ferie,ferie,holiday,function,function,,,,,,
+Flyve fra reden,flyve fra reden,leave the nest,personal,personal,royal_births_weddings_children,royal_births_weddings_children,youth,,,
+Fordybelse,fordybelse,deep focus / immersion,value,value,,,,,,
+Hjemmefronten,hjemmefronten,the home front,event,event,defence_nato_conscription,defence_nato_conscription,security,security,,
+I trøjen,i trøjen,in the shirt (playing for the team),other,other,sport,sport,,,,
+Klimakrise,klimakrise,climate crisis,event,event,climate_green_transition,climate_green_transition,nature_climate,nature_climate,,
+Kommunalvalg,kommunalvalg,local elections,event,event,democracy_elections_politics,democracy_elections_politics,freedom_democracy,freedom_democracy,,
+Landbruget,landbruget,agriculture,event,function,seafarers_fishing_farming,seafarers_fishing_farming,,,,
+Mobiltelefon,mobiltelefon,mobile phone,event,event,technology_social_media_ai|youth_wellbeing,technology_social_media_ai,,,,
+Sømand,sømand,sailor,ritual,ritual,seafarers_fishing_farming,seafarers_fishing_farming,,,,
+Trump,trump,Trump,name,name,usa_great_powers,usa_great_powers,,,politician,politician
+Våben,våben,weapons,event,event,defence_nato_conscription,defence_nato_conscription,security,security,,
+Beskyttelsesbriller,beskyttelsesbriller,safety goggles (fireworks),other,other,new_year_ritual,new_year_ritual,,,,
+Billige boliger,billige boliger,affordable housing,event,event,economy_jobs,economy_jobs,,,,
+Det Hvide Hus,det hvide hus,the White House,name,name,usa_great_powers,usa_great_powers,,,place,place
+Handelskrig,handelskrig,trade war,event,event,economy_jobs|usa_great_powers,usa_great_powers|economy_jobs,,,,
+Landsholdet,landsholdet,the national team,event,event,sport,sport,,,,
+Misinformation,misinformation,misinformation,event,event,technology_social_media_ai|public_debate_tone,technology_social_media_ai|public_debate_tone,trust,trust,,
+Renter,renter,interest rates,event,event,economy_jobs,economy_jobs,,,,
+VM,vm,World Cup / World Championship,event,event,sport,sport,,,,
+X,x,X (platform),name,name,technology_social_media_ai,technology_social_media_ai,,,brand,brand
+Beklage,beklage,to regret / apologise,function,function,,,,,,
+Bitcoin,bitcoin,Bitcoin,name,name,technology_social_media_ai|economy_jobs,technology_social_media_ai|economy_jobs,,,other,brand
+Grev Felix,grev felix,Count Felix,name,name,royal_births_weddings_children,royal_births_weddings_children,,,royal_person,royal_person
+Influencer,influencer,influencer,event,event,technology_social_media_ai,technology_social_media_ai,,,,
+Kong Charles,kong charles,King Charles,name,name,royal_travel_state_visits,royal_travel_state_visits,,,royal_person,royal_person
+Overvågning,overvågning,surveillance,event,event,technology_social_media_ai,technology_social_media_ai,freedom_democracy,freedom_democracy,,
+Badabing,badabing,badabing,other,other,,,,,,
+Bred regering,bred regering,broad government,event,event,democracy_elections_politics,democracy_elections_politics,,freedom_democracy,,
+Christiania,christiania,Christiania,name,name,,,,,place,place
+Doomscrolling,doomscrolling,doomscrolling,event,event,technology_social_media_ai|youth_wellbeing,technology_social_media_ai|youth_wellbeing,,,,
+Femern forbindelsen,femern forbindelsen,the Fehmarn Belt link,name,name,business_innovation|eu_europe,business_innovation,,,other,other
+Folkemødet,folkemødet,the People's Meeting (Bornholm),name,name,democracy_elections_politics,democracy_elections_politics,,freedom_democracy,other,other
+Frømand,frømand,frogman (navy diver),personal,personal,defence_nato_conscription,defence_nato_conscription,,security,,
+G20,g20,G20,name,name,usa_great_powers,usa_great_powers,,,organisation,organisation
+Gen AI,gen ai,generative AI,event,event,technology_social_media_ai,technology_social_media_ai,change,,,
+Grev Henrik,grev henrik,Count Henrik,name,name,royal_births_weddings_children,royal_births_weddings_children,,,royal_person,royal_person
+Grev Nikolai,grev nikolai,Count Nikolai,name,name,royal_births_weddings_children,royal_births_weddings_children,,,royal_person,royal_person
+Grundloven,grundloven,the Constitution,name,name,democracy_elections_politics,democracy_elections_politics,freedom_democracy,freedom_democracy,other,other
+Grænsekontrol,grænsekontrol,border control,event,event,refugees_migration,refugees_migration,,newcomers,,
+Iværksætter,iværksætter,entrepreneur,event,function,business_innovation,business_innovation,,,,
+Jensen Huang,jensen huang,Jensen Huang,name,name,technology_social_media_ai|business_innovation,technology_social_media_ai|business_innovation,,,other_person,other_person
+Karantæne,karantæne,quarantine,event,event,pandemic,pandemic,,,,
+Kærshovedgård,kærshovedgård,Kærshovedgård (departure centre),name,name,refugees_migration,refugees_migration,,newcomers,place,place
+Mobilskuffe,mobilskuffe,phone drawer (school),event,event,technology_social_media_ai|children_school,technology_social_media_ai|children_school,,youth,,
+Putin,putin,Putin,name,name,ukraine_war,ukraine_war,,security,politician,politician
+Smukfest,smukfest,Smukfest (music festival),name,name,culture_arts_language,culture_arts_language,,,other,other
+Snapchat,snapchat,Snapchat,name,name,technology_social_media_ai,technology_social_media_ai,,,brand,brand
+Sommerhus,sommerhus,summer house,function,function,,,,,,
+SpaceX,spacex,SpaceX,name,name,science_research|business_innovation,technology_social_media_ai|science_research,,,organisation,brand
+Østerbro,østerbro,Østerbro,name,name,,,,,place,place
+Biohacking,biohacking,biohacking,other,other,science_research,science_research,,,,
+Amazonas,amazonas,the Amazon,name,name,climate_green_transition,climate_green_transition,nature_climate,nature_climate,place,place
+Apanage,apanage,royal allowance (apanage),personal,personal,,,royal_continuity,royal_continuity,,
+Benjamin Netanyahu,benjamin netanyahu,Benjamin Netanyahu,name,name,other_war_conflict,other_war_conflict,,security,politician,politician
+Cannabis,cannabis,cannabis,other,other,,,,,,
+Champagne,champagne,champagne,other,other,new_year_ritual,new_year_ritual,,,,
+Cigaret,cigaret,cigarette,other,other,welfare_elderly_health,,,,,
+Co2 afgift,co2 afgift,CO2 tax,event,event,climate_green_transition|seafarers_fishing_farming,climate_green_transition,nature_climate,nature_climate,,
+Den store bagedyst,den store bagedyst,The Great Danish Bake Off,name,name,culture_arts_language,culture_arts_language,,,other,other
+Eliten,eliten,the elite,event,other,public_debate_tone,public_debate_tone,,,,
+Elon Musk,elon musk,Elon Musk,name,name,technology_social_media_ai|business_innovation,technology_social_media_ai|usa_great_powers,,,other_person,other_person
+Faktaresistens,faktaresistens,fact resistance,event,other,public_debate_tone,public_debate_tone,,trust,,
+Fredagsøl,fredagsøl,Friday beer,other,other,,,,,,
+Haaland,haaland,Haaland,name,name,sport,sport,,,other_person,other_person
+Mike Doustar,mike doustar,Mike Doustar,name,name,,,,,other_person,other_person
+Pyha,pyha,phew,other,other,,,,,,
+Remigration,remigration,remigration,event,event,refugees_migration|public_debate_tone,refugees_migration,newcomers,newcomers,,
+Sofaen,sofaen,the sofa,other,other,,,,,,
+Komtesse Athena,komtesse athena,Countess Athena,name,name,royal_births_weddings_children,royal_births_weddings_children,,,royal_person,royal_person
+Barbara Bertelsen,barbara bertelsen,Barbara Bertelsen,name,name,democracy_elections_politics,democracy_elections_politics,,,other_person,other_person
+Benjamin Hav,benjamin hav,Benjamin Hav,name,name,culture_arts_language,culture_arts_language,,,other_person,other_person
+FCK,fck,FCK (FC Copenhagen),name,name,sport,sport,,,organisation,organisation
+Halloween,halloween,Halloween,other,other,,,,,,
+Harry Kane,harry kane,Harry Kane,name,name,sport,sport,,,other_person,other_person
+Kaffemik,kaffemik,kaffemik (Greenlandic coffee gathering),other,other,greenland,greenland,,realm_unity,,
+Kondisko,kondisko,running shoes,other,other,sport,sport,,,,
+Ozempic,ozempic,Ozempic,name,name,welfare_elderly_health|business_innovation,welfare_elderly_health|business_innovation,,,brand,brand
+Pete Hegseth,pete hegseth,Pete Hegseth,name,name,usa_great_powers,usa_great_powers,,security,politician,politician
+Radio Nova,radio nova,Radio Nova,name,name,culture_arts_language,culture_arts_language,,,organisation,brand
+Ramasjang,ramasjang,Ramasjang (children's TV),name,name,culture_arts_language|children_school,culture_arts_language,,youth,organisation,brand
+Rasmus Søndergaard,rasmus søndergaard,Rasmus Søndergaard,name,name,,,,,other_person,other_person
+Roblox,roblox,Roblox,name,name,technology_social_media_ai,technology_social_media_ai,,,brand,brand
+Snøre løbeskoene,snøre løbeskoene,lace up the running shoes,other,other,sport,sport,,,,
+Temu,temu,Temu,name,name,business_innovation,business_innovation,,,brand,brand
+Tesla,tesla,Tesla,name,name,climate_green_transition|business_innovation,business_innovation,,,brand,brand
+Topskat,topskat,top tax,event,event,economy_jobs|democracy_elections_politics,economy_jobs|democracy_elections_politics,,,,
+Ulla Pors,ulla pors,Ulla Pors,name,name,,,,,other_person,other_person
+Vabler,vabler,blisters,other,other,sport,,,,,
+Brøndby IF,brøndby if,Brøndby IF,name,name,sport,sport,,,organisation,organisation
+Champions League,champions league,Champions League,name,name,sport,sport,,,other,other
+Cringe,cringe,cringe,other,other,,,,,,
+Cristiano Ronaldo,cristiano ronaldo,Cristiano Ronaldo,name,name,sport,sport,,,other_person,other_person
+GTA VI,gta vi,GTA VI (video game),name,name,technology_social_media_ai,technology_social_media_ai,,,brand,brand
+Infantino,infantino,Infantino,name,name,sport,sport,,,other_person,other_person
+Kom så de hviie / kå så de hviie,kom så de hviie | kå så de hviie,'come on the whites' (fan chant),other,other,sport,sport,,,,
+Lamine Yamal,lamine yamal,Lamine Yamal,name,name,sport,sport,,,other_person,other_person
+OnlyFans,onlyfans,OnlyFans,name,name,technology_social_media_ai,technology_social_media_ai,,,brand,brand
+Peace Out,peace out,peace out,other,other,,,,,,
+Slette-Mette,slette-mette,'Delete-Mette' (nickname for the PM),other,other,democracy_elections_politics,democracy_elections_politics,,,,
+Fuck,fuck,fuck,other,other,,,,,,
+Inger Støjberg,inger støjberg,Inger Støjberg,name,name,democracy_elections_politics,democracy_elections_politics,,,politician,politician
+The King Has Left the Building,the king has left the building,The King Has Left the Building,other,other,,royal_transition_jubilee,,royal_continuity,,
+Unibet,unibet,Unibet,name,name,,,,,brand,brand
