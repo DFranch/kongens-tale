@@ -1,0 +1,47 @@
+A look at v2 on the locked years 2020-2025, next to v1. Stand-in vocabulary.
+Skill is the improvement of the later version over v1; the interval is a bootstrap over the six years.
+
+all                  n  3564 said  422  log loss v1 0.24087 v2 0.23514  skill +0.024 [+0.003, +0.039]  Brier skill +0.006  slope v1 0.817 v2 0.867
+base rate under 20%  n  3090 said  170  log loss v1 0.18081 v2 0.17505  skill +0.032 [+0.003, +0.050]  Brier skill +0.003  slope v1 0.753 v2 0.763
+never said before    n  2058 said   36  log loss v1 0.08787 v2 0.07999  skill +0.090 [+0.040, +0.125]  Brier skill +0.013  slope v1 0.859 v2 1.158
+
+By year, all selections (log-loss skill over v1) and never-said words (said, expected by v1, by v2):
+  2020  -0.005   never said: 3 said, 2.8 expected by v1, 2.7 by v2
+  2021  -0.017   never said: 4 said, 2.8 expected by v1, 2.8 by v2
+  2022  +0.034   never said: 7 said, 2.8 expected by v1, 2.8 by v2
+  2023  +0.030   never said: 7 said, 2.8 expected by v1, 2.9 by v2
+  2024  +0.027   never said: 6 said, 2.9 expected by v1, 3.0 by v2
+  2025  +0.053   never said: 9 said, 2.5 expected by v1, 2.6 by v2
+
+Betting rule at the realistic stand-in prices of the locked run (unchanged rule):
+  v1: 20 bets, 12 won, return per unit staked +0.877
+      2020 Børn                         odds   1.54  p 0.856  said
+      2020 Kronprinsen                  odds   1.79  p 0.759  not said
+      2020 Rigsfællesskab/-et           odds   3.75  p 0.393  not said
+      2020 Rigsfællesskabet             odds   3.75  p 0.393  not said
+      2021 Kronprinsen                  odds   2.02  p 0.675  said
+      2022 Fødselsdag(e)                odds   1.80  p 0.765  said
+      2022 Kronprinsen                  odds   1.76  p 0.750  not said
+      2023 Christian                    odds   2.30  p 0.577  said
+      2023 Fødselsdag(e)                odds   1.77  p 0.776  not said
+      2023 Kronprinsen                  odds   1.97  p 0.701  said
+      2024 Kronprinsen                  odds   1.73  p 0.753  said
+      2025 Børn                         odds   1.48  p 0.872  said
+      2025 Folk(et)                     odds   1.33  p 0.972  said
+      2025 Frihed                       odds   1.66  p 0.817  said
+      2025 Frihed/-en                   odds   1.66  p 0.817  said
+      2025 Fællesskab/-et               odds   1.72  p 0.760  said
+      2025 Kultur                       odds   1.92  p 0.860  not said
+      2025 Kultur/-en                   odds   1.92  p 0.849  not said
+      2025 Letland                      odds  18.33  p 0.078  said
+      2025 Natur / Naturen              odds   2.03  p 0.799  not said
+  v2: 9 bets, 3 won, return per unit staked -0.426
+      2020 Børn                         odds   1.54  p 0.825  said
+      2020 Rigsfællesskab/-et           odds   3.75  p 0.411  not said
+      2020 Rigsfællesskabet             odds   3.75  p 0.411  not said
+      2023 Christian                    odds   2.30  p 0.577  said
+      2024 Konflikt/-en                 odds  18.67  p 0.074  not said
+      2025 Folk(et)                     odds   1.33  p 0.952  said
+      2025 Kultur                       odds   1.92  p 0.823  not said
+      2025 Kultur/-en                   odds   1.92  p 0.808  not said
+      2025 Natur / Naturen              odds   2.03  p 0.748  not said

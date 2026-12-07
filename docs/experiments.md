@@ -116,4 +116,37 @@ What to keep in mind:
 - If v2's log loss on selections with a base rate under 20% is worse than v1's there, the forecast files stay as they are and the edge table is read with v1 first. If it is better, v2 is read first. Either way both are shown.
 - The numbers are not evidence of the same kind as the locked run: the taggers know these speeches too, and the years have been seen.
 
-LOOK_RESULT
+Made once, on 7 December 2026, after the lines above were committed. Full output: `data/forecasts/locked/look_v2.txt`.
+
+| 2020–2025, stand-in vocabulary | v1 log loss | v2 log loss | Skill of v2 over v1 (95% interval) | Slope v1 → v2 |
+|---|---|---|---|---|
+| All selections (3,564; 422 said) | 0.2409 | 0.2351 | +2.4% (0.3 to 3.9) | 0.82 → 0.87 |
+| Base rate under 20% (3,090; 170 said) | 0.1808 | 0.1751 | +3.2% (0.3 to 5.0) | 0.75 → 0.76 |
+| Never said before (2,058; 36 said) | 0.0879 | 0.0800 | +9.0% (4.0 to 12.5) | 0.86 → 1.16 |
+
+By year, v2 over v1: 2020 −0.5%, 2021 −1.7%, 2022 +3.4%, 2023 +3.0%, 2024 +2.7%, 2025 +5.3%.
+
+| The fixed betting rule at the locked run's realistic stand-in prices | Bets | Won | Return per unit staked |
+|---|---|---|---|
+| v1 | 20 | 12 | +88% (one long shot, Letland at 18.3, is the whole profit; the other 19 return +1%) |
+| v2 | 9 | 3 | −43% |
+
+- **v2 predicts better on these years too**, by about as much as on the development years, and in the two speeches of Frederik X most of all. By the line written beforehand, v2 is read first.
+- **It did not bet better.** v2 is less sure of the favourites, so the rule placed 9 bets instead of 20, and it did not place the one long shot that made v1's result. Three wins in nine bets and one long shot in twenty are both too few to tell the versions apart; what the two results share is that the rule finds few bets and their outcome is mostly luck. The verdict of the locked run stands: no dependable profit has been shown.
+- **Neither version fixes the level of never-said words.** 36 were said; v1 expected 16.6 and v2 expected 16.8. v2 ranks them better, it does not expect more of them.
+
+### The 2026 forecast of v2
+
+`data/forecasts/2026-v2/`. v2 expects 67.5 of the 594 selections to be said (v1: 63.9), and 2.2 of the 319 never-said ones (v1: 1.9). The largest moves: up for Mærkedag (0.12 → 0.20), Mærkeår (0.08 → 0.14), Krig (0.33 → 0.41), Sygdom (0.34 → 0.41), Skelsættende (0.10 → 0.16), Uro/-en (0.08 → 0.14); down for Politi/-et (0.81 → 0.73), NATO (0.49 → 0.42), Far (0.60 → 0.53), Sommer/-en (0.74 → 0.68).
+
+## The edge table
+
+`scripts/edge_table.py` → `data/forecasts/2026/edge/edge_<date>.csv`: for every selection with a collected price, the best price across bookmakers next to each version, and whether the fixed rule would bet. **It is not a bet list.** Prices and lists change until the speech, bet365's 2026 list was not yet collected, and the last refresh is planned for about 27 December.
+
+At the prices collected on 7 December 2026 (594 priced selections, the same word in two spellings counted once): the rule passes for 23 selections with v1 and 26 with v2; 20 are the same. With the language-model panel mixed in, which is untested, 9 pass under both versions. The panel is much lower than both models on most of the 20, so they are not agreed bets; the table shows all three views side by side.
+
+## Still open
+
+- The level of never-said words on a fresh list (above). The 2026 speech will show how large the gap is on a list in its own year.
+- Whether the word properties hold up without hindsight: the 2026 speech is the first clean test, and the post-mortem compares v1 and v2 on it.
+- The panel's track record starts with the 2026 speech.

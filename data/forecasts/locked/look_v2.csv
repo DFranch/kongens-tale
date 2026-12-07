@@ -1,0 +1,4 @@
+experiment,test_years,segment,observations,said,log_loss_base,log_loss_candidate,log_loss_skill,log_loss_skill_low,log_loss_skill_high,brier_base,brier_candidate,brier_skill,brier_skill_low,brier_skill_high,slope_base,slope_candidate
+look-v2,2020-2025,all,3564,422,0.24087,0.23514,0.0238,0.0033,0.0389,0.07059,0.07015,0.0063,-0.0019,0.0139,0.817,0.867
+look-v2,2020-2025,base rate under 20%,3090,170,0.18081,0.17505,0.0319,0.0031,0.0504,0.04719,0.04707,0.0026,-0.0078,0.0097,0.753,0.763
+look-v2,2020-2025,never said before,2058,36,0.08787,0.07999,0.0896,0.0402,0.1250,0.01714,0.01693,0.0127,0.0045,0.0195,0.859,1.158
