@@ -1,0 +1,595 @@
+selection,accepted_forms,never_said,said_last_year,said_in_last_10,in_government_text,in_news_signals,in_kings_other_speeches,in_event_terms,p_B3,p_E1T,p_E4
+Verden,verden,0,1,10,1,1,1,0,0.9318,0.9580,0.9915
+Grønland,grønland,0,1,10,1,1,0,0,0.9522,0.9763,0.9641
+Glæde/-r,glæde | glæder,0,1,10,0,0,1,0,0.9318,0.8851,0.9530
+Folk(et),folk | folket,0,1,9,1,0,1,0,0.7331,0.8057,0.9492
+Børn,børn,0,1,9,1,1,1,0,0.5991,0.8174,0.9451
+Færøerne,færøerne,0,1,10,1,0,0,0,0.9522,0.9413,0.9210
+Arbejde/-t,arbejde | arbejdet,0,1,7,1,0,1,0,0.7331,0.7759,0.9156
+Unge,unge,0,1,9,1,1,1,0,0.7331,0.8671,0.9076
+Glæde,glæde,0,1,10,0,0,1,0,0.7851,0.7564,0.8994
+Stolt/-e,stolt | stolte,0,1,9,1,0,1,0,0.6313,0.7189,0.8965
+Arbejde,arbejde,0,1,7,1,0,1,0,0.6913,0.7041,0.8799
+Politi/-et,politi | politiet,0,1,8,1,0,0,0,0.7195,0.8260,0.8121
+2026,2026,0,0,6,0,1,1,0,0.7367,0.8207,0.7740
+Historie/-r,historie | historier,0,1,4,1,1,1,0,0.5299,0.6054,0.7627
+Sommer/-en,sommer | sommeren,0,0,7,1,0,1,0,0.5794,0.6694,0.7402
+Udsendte,udsendte,0,1,8,0,1,0,0,0.4324,0.6919,0.7319
+Europa,europa,0,1,4,1,0,1,0,0.4324,0.6208,0.7229
+Fællesskab/-et,fællesskab | fællesskabet,0,1,5,1,0,1,0,0.5299,0.5718,0.7179
+Nytårshilsen,nytårshilsen,0,1,8,0,0,0,0,0.7725,0.7816,0.7178
+Håb/-et,håb | håbet,0,0,8,1,0,1,0,0.5794,0.6673,0.7116
+Særlig/-t,særlig | særligt,0,0,8,1,0,1,0,0.7968,0.7250,0.7100
+Sikkerhed,sikkerhed,0,1,6,1,0,1,0,0.4324,0.4923,0.6474
+Forsvaret,forsvaret,0,1,8,1,0,0,0,0.5479,0.6996,0.6397
+Beredskabet,beredskabet,0,1,7,0,0,0,0,0.4530,0.6061,0.6385
+Kronprinsen,kronprinsen,0,1,8,0,1,0,0,0.4530,0.7137,0.6385
+2027,2027,0,0,4,0,1,0,0,0.7215,0.7720,0.6374
+Nytårsaften,nytårsaften,0,0,6,0,0,0,0,0.6907,0.7213,0.6330
+Særlig,særlig,0,0,8,0,0,1,0,0.6907,0.6125,0.6266
+Nytårsønsker,nytårsønsker,0,0,7,0,0,0,0,0.5635,0.7074,0.6028
+Far,far,0,1,5,1,1,1,0,0.2135,0.5373,0.6019
+Dronning Mary,dronning mary,0,1,2,0,0,1,0,0.0886,0.1811,0.5991
+Jord/-en,jord | jorden,0,1,7,1,1,1,0,0.3192,0.4696,0.5963
+Opgaver,opgaver,0,1,4,1,0,1,0,0.5299,0.6127,0.5735
+Håb,håb,0,0,8,1,0,1,0,0.5629,0.5889,0.5702
+Fred/-en,fred | freden,0,1,4,1,1,1,0,0.4926,0.5305,0.5446
+Krig/-en,krig | krigen,0,1,5,1,0,1,0,0.4926,0.5736,0.5442
+Samarbejde,samarbejde,0,0,1,1,0,1,0,0.2017,0.2783,0.5363
+Sommer,sommer,0,0,7,1,0,0,0,0.5794,0.6718,0.5288
+Minder,minder,0,0,3,0,0,1,0,0.1650,0.2169,0.5085
+Generationer,generationer,0,1,5,1,0,0,0,0.6468,0.6138,0.5042
+Nærmeste,nærmeste,0,1,4,1,0,0,0,0.5479,0.5746,0.4964
+Tillid/-en,tillid | tilliden,0,1,5,1,0,1,0,0.3893,0.5300,0.4937
+Fællesskab,fællesskab,0,0,3,1,0,1,0,0.2556,0.3440,0.4920
+NATO,nato,0,1,2,1,1,1,0,0.1540,0.2825,0.4915
+Taknemmelig/-hed,taknemmelig | taknemmelighed,0,1,6,1,0,0,0,0.4530,0.5699,0.4863
+Frihed/-en,frihed | friheden,0,1,5,0,0,1,0,0.4731,0.3991,0.4681
+Frihed,frihed,0,1,5,0,0,1,0,0.4731,0.3991,0.4681
+Grænse/-n,grænse | grænsen,0,0,3,0,1,0,0,0.5468,0.5718,0.4676
+Jul/-en,jul | julen,0,0,5,1,1,0,0,0.4785,0.6305,0.4563
+København,københavn,0,0,1,1,1,1,0,0.1464,0.3748,0.4540
+Forskellige,forskellige,0,1,7,1,0,0,0,0.5299,0.5606,0.4505
+Soldater,soldater,0,0,5,1,0,0,0,0.2734,0.5599,0.4344
+Soldat/Soldater,soldat | soldater,0,0,5,1,0,0,0,0.2734,0.5599,0.4344
+Fred,fred,0,1,4,1,1,0,0,0.4731,0.5186,0.4306
+Prins Joachim,prins joachim,0,0,8,0,1,0,0,0.4258,0.5792,0.4234
+Fødselsdag(e),fødselsdag | fødselsdage,0,0,5,0,1,0,0,0.2556,0.5842,0.4210
+Tillid,tillid,0,1,3,1,0,1,0,0.3434,0.4687,0.4162
+Befolkning/-en,befolkning | befolkningen,0,0,3,0,0,1,0,0.2152,0.1935,0.4074
+Natur / Naturen,natur | naturen,0,0,5,1,0,1,0,0.2758,0.4330,0.4029
+Ansvar,ansvar,0,1,4,1,0,0,0,0.4926,0.5544,0.4024
+Sydslesvig,sydslesvig,0,0,8,0,0,0,0,0.3338,0.4757,0.3963
+Christian,christian,0,0,5,0,1,1,0,0.1731,0.3609,0.3897
+Dagligdag/-en,dagligdag | dagligdagen,0,0,7,0,0,1,0,0.5296,0.4429,0.3807
+Tjeneste,tjeneste,0,0,2,0,1,0,0,0.4121,0.5061,0.3788
+Muligheder,muligheder,0,1,5,1,0,0,0,0.5654,0.5176,0.3760
+Respekt,respekt,0,1,5,1,0,0,0,0.4926,0.5151,0.3736
+Hjerte/-t,hjerte | hjertet,0,0,3,0,0,1,0,0.2910,0.3746,0.3734
+Hverdag,hverdag,0,1,5,1,0,0,0,0.4926,0.4643,0.3661
+Jul,jul,0,0,4,1,1,0,0,0.2910,0.5348,0.3661
+Støtte,støtte,0,0,2,1,0,1,0,0.2559,0.4150,0.3513
+Dannebrog,dannebrog,0,1,2,0,1,1,0,0.1844,0.2679,0.3434
+Sygdom,sygdom,0,0,2,1,0,0,0,0.3085,0.4906,0.3407
+Omsorg,omsorg,0,0,4,1,0,1,0,0.2758,0.3938,0.3367
+Naturen/-s,naturen | naturens,0,0,6,1,1,0,0,0.3148,0.4380,0.3353
+Krig,krig,0,1,4,1,0,0,0,0.4112,0.4738,0.3252
+Tryghed/-en,tryghed | trygheden,0,0,1,1,0,1,0,0.2954,0.3159,0.3242
+Forventning/-er,forventning | forventninger,0,0,5,1,0,0,0,0.4078,0.4649,0.3204
+Frivillig/-e,frivillig | frivillige,0,0,4,0,0,1,0,0.1515,0.2276,0.3200
+Prinsesse Marie,prinsesse marie,0,0,8,0,1,0,0,0.2559,0.4534,0.3164
+Usikkerhed,usikkerhed,0,1,2,1,0,1,0,0.3434,0.3331,0.3106
+Frivillige,frivillige,0,0,4,0,0,1,0,0.1295,0.2069,0.2949
+Udvikle/-t,udvikle | udviklet,0,0,2,1,0,1,0,0.2017,0.3163,0.2869
+Beredskab,beredskab,0,0,2,1,0,1,0,0.1086,0.2903,0.2858
+Særligt / Særligt,særligt,0,0,4,1,0,0,0,0.4435,0.3638,0.2789
+Ældre,ældre,0,0,6,1,0,0,0,0.3434,0.4529,0.2789
+Gæstfrihed,gæstfrihed,0,1,5,0,0,0,0,0.3667,0.4196,0.2721
+Økonomiske,økonomiske,0,0,3,1,0,0,0,0.2734,0.3981,0.2719
+Pårørende,pårørende,0,0,2,1,0,0,0,0.2017,0.3691,0.2712
+Atter,atter,0,0,1,0,0,1,0,0.2556,0.2824,0.2656
+Miste/-t,miste | mistet,0,0,2,1,0,1,0,0.2378,0.2966,0.2607
+Mindretal,mindretal,0,0,6,0,0,0,0,0.2357,0.3446,0.2592
+Børnebørn,børnebørn,0,0,4,0,0,0,0,0.1650,0.2985,0.2581
+Mor,mor,0,0,3,1,0,1,0,0.1295,0.2298,0.2540
+Stolthed,stolthed,0,1,3,0,0,0,0,0.3434,0.2851,0.2539
+Ukraine,ukraine,0,0,3,1,1,1,0,0.0838,0.2573,0.2488
+Moderne,moderne,0,0,3,1,0,1,0,0.2198,0.2976,0.2438
+Kultur,kultur,0,0,4,0,1,1,0,0.3148,0.3146,0.2394
+Gensyn/-et,gensyn | gensynet,0,0,3,0,0,0,0,0.2734,0.3607,0.2293
+Dronning Margrethe,dronning margrethe,0,0,1,0,1,1,0,0.0355,0.1740,0.2245
+Kultur/-en,kultur | kulturen,0,0,4,0,1,1,0,0.3148,0.2974,0.2220
+Arktis,arktis,0,1,2,1,1,0,0,0.0886,0.2727,0.2087
+Opmærksomhed/-en,opmærksomhed | opmærksomheden,0,0,4,0,0,0,0,0.3527,0.3494,0.2087
+Traditioner,traditioner,0,0,3,0,0,0,0,0.2198,0.2246,0.1939
+Rigshospitalet/Riget,riget | rigshospitalet,0,0,2,0,1,0,0,0.1069,0.2264,0.1922
+Time/-r,time | timer,0,0,3,0,0,0,0,0.2378,0.2640,0.1811
+Krise/-n,krise | krisen,0,0,2,0,0,0,0,0.3606,0.2621,0.1784
+Alvor/-en,alvor | alvoren,0,0,2,0,0,0,0,0.3897,0.2445,0.1683
+Allierede,allierede,0,1,1,1,0,0,0,0.1540,0.2601,0.1526
+Økonomi/-en,økonomi | økonomien,0,0,2,1,1,0,0,0.0893,0.2043,0.1510
+Ungdom,ungdom,0,0,1,0,1,1,0,0.0697,0.0973,0.1508
+EU,eu,0,0,0,1,0,1,0,0.0697,0.1044,0.1487
+Royal Run,royal run,0,0,3,0,1,0,0,0.0838,0.2441,0.1443
+Kærlighed,kærlighed,0,0,2,1,0,0,0,0.1069,0.2051,0.1437
+Folketinget,folketinget,0,0,1,1,1,0,0,0.0355,0.1976,0.1416
+Mellemøsten,mellemøsten,0,0,3,1,0,0,0,0.1515,0.2065,0.1395
+Medmenneskelighed/-en,medmenneskelighed | medmenneskeligheden,0,0,1,0,0,1,0,0.0601,0.0891,0.1340
+Rådhusklokkerne,rådhusklokkerne,0,0,1,0,0,0,0,0.0893,0.2032,0.1327
+Medmennesker,medmennesker,0,0,3,0,0,1,0,0.1944,0.1674,0.1283
+Forpligtet,forpligtet,0,1,2,0,0,1,0,0.1221,0.1212,0.1248
+Institution/-er,institution | institutioner,0,0,3,0,0,0,0,0.1276,0.2421,0.1205
+Energi,energi,0,0,3,1,0,1,0,0.1295,0.1397,0.1180
+Mærkedag,mærkedag,0,0,2,0,0,0,0,0.0697,0.1674,0.1172
+Teknologi/-en,teknologi | teknologien,0,0,2,1,0,1,0,0.1295,0.1377,0.1145
+Nordatlanten,nordatlanten,0,0,3,1,0,0,0,0.0838,0.1632,0.1145
+Stunder,stunder,0,0,1,0,0,0,0,0.1276,0.2168,0.1093
+Aarhus,aarhus,0,0,1,0,1,1,0,0.0292,0.0892,0.1088
+Konsekvenser,konsekvenser,0,0,0,1,0,0,0,0.1464,0.1559,0.1080
+Sverige,sverige,0,0,2,0,1,1,0,0.1069,0.1256,0.1072
+Isabella,isabella,0,1,1,0,1,0,0,0.0886,0.1776,0.1070
+Afstand,afstand,0,1,2,0,0,0,0,0.3192,0.2056,0.1066
+Samhørighed/-en,samhørighed | samhørigheden,0,1,2,0,0,0,0,0.1221,0.1756,0.1065
+Klima/-et,klima | klimaet,0,0,4,1,0,0,0,0.1731,0.1686,0.1044
+Sorg,sorg,0,0,0,0,0,0,0,0.2378,0.1602,0.1020
+Global/-e,global | globale,0,0,0,1,1,0,0,0.0697,0.1787,0.0986
+Tyskland,tyskland,0,0,2,0,0,0,0,0.0697,0.1509,0.0965
+Skelsættende,skelsættende,0,0,1,0,0,0,0,0.1464,0.1968,0.0962
+Paris,paris,0,0,3,0,0,0,0,0.0893,0.1645,0.0956
+Uddannelse,uddannelse,0,0,2,1,0,0,0,0.1295,0.1840,0.0951
+Juletræ/-et,juletræ | juletræet,0,0,2,0,0,0,0,0.0601,0.1440,0.0943
+Plejehjem/-mene,plejehjem | plejehjemmene,0,0,3,0,1,0,0,0.0697,0.1843,0.0941
+Nabo/-er,nabo | naboer,0,0,1,1,0,0,0,0.0893,0.1512,0.0936
+Letland,letland,0,1,1,1,1,0,0,0.0529,0.1402,0.0933
+Prinsesse Isabella,prinsesse isabella,0,1,1,0,1,0,0,0.0529,0.1347,0.0913
+Optimisme/-n,optimisme | optimismen,0,0,1,1,0,0,0,0.1276,0.1503,0.0894
+Værnepligt,værnepligt,0,1,1,0,1,0,0,0.0529,0.1063,0.0889
+Washington,washington,0,0,1,0,1,0,0,0.0601,0.1255,0.0879
+Frankrig,frankrig,0,0,1,0,1,0,0,0.0497,0.1323,0.0860
+Eventyr/-et,eventyr | eventyret,0,0,0,0,0,1,0,0.0697,0.0759,0.0851
+Flag/-et,flag | flaget,0,0,1,0,0,1,0,0.1276,0.1105,0.0803
+Herning,herning,0,1,1,1,1,0,0,0.0529,0.1012,0.0798
+Forbundne,forbundne,0,0,3,0,0,0,0,0.1069,0.1406,0.0794
+X,x,0,0,3,0,0,0,0,0.1069,0.1392,0.0793
+Demokrati/-et,demokrati | demokratiet,0,0,0,1,0,1,0,0.0497,0.1025,0.0787
+Klode/-n,klode | kloden,0,0,3,0,0,0,0,0.1515,0.1374,0.0781
+Flyve fra reden,flyve fra reden,0,1,1,0,0,0,0,0.0529,0.1159,0.0779
+Uro/-en,uro | uroen,0,1,2,1,0,0,0,0.1221,0.1913,0.0778
+Pligt,pligt,0,1,2,0,0,0,0,0.1844,0.1250,0.0774
+Baltikum/De baltiske lande,baltikum | de baltiske lande,0,0,2,0,0,0,0,0.0497,0.1301,0.0771
+Mærkeår,mærkeår,0,0,0,0,0,0,0,0.0697,0.1172,0.0766
+Josephine,josephine,0,1,1,0,1,0,0,0.0529,0.1281,0.0764
+Civil/-e,civil | civile,0,0,2,0,0,1,0,0.0838,0.0771,0.0763
+Fordragelighed,fordragelighed,0,0,1,0,0,0,0,0.0893,0.1490,0.0759
+Beskytte/-r,beskytte | beskytter,0,0,1,0,0,0,0,0.0497,0.1180,0.0751
+Nytårsforsæt,nytårsforsæt,0,0,1,0,0,0,0,0.0893,0.1184,0.0749
+Frivillighed,frivillighed,0,0,1,0,0,1,0,0.0601,0.0701,0.0729
+Beskæftigelse / Besættelse,beskæftigelse | besættelse,0,1,1,1,0,0,0,0.1540,0.1168,0.0721
+Urolig/-e,urolig | urolige,0,0,2,1,0,0,0,0.0601,0.1151,0.0710
+Hospital/-er,hospital | hospitaler,0,0,1,1,1,0,0,0.0292,0.1217,0.0704
+Hensyn/-et,hensyn | hensynet,0,0,1,1,0,0,0,0.0697,0.1074,0.0696
+Ensom/-hed,ensom | ensomhed,0,0,3,0,0,0,0,0.1086,0.1363,0.0695
+Klimaforandringer/-ne,klimaforandringer | klimaforandringerne,0,0,3,1,0,0,0,0.1069,0.1231,0.0692
+Medfølelse,medfølelse,0,0,1,0,0,0,0,0.1731,0.1186,0.0687
+Klima,klima,0,0,2,0,0,0,0,0.1069,0.0909,0.0686
+USA,usa,0,0,0,1,1,0,0,0.0697,0.1584,0.0681
+Identitet,identitet,0,0,2,0,0,1,0,0.1069,0.0971,0.0680
+Vejr/-et,vejr | vejret,0,0,3,0,0,0,0,0.1295,0.1424,0.0675
+Kongeriget Danmark,kongeriget danmark,0,1,2,0,0,0,0,0.0886,0.1123,0.0658
+Norden,norden,0,0,1,1,1,0,0,0.0355,0.0799,0.0652
+Skole/-r,skole | skoler,0,0,1,1,0,0,0,0.0697,0.1063,0.0634
+Danske værdier,danske værdier,0,0,2,0,0,0,0,0.0497,0.1151,0.0634
+Penge/-ne,penge | pengene,0,0,0,1,0,0,0,0.0497,0.1101,0.0631
+Penge,penge,0,0,0,1,0,0,0,0.0497,0.1098,0.0631
+Vækst/-en,vækst | væksten,0,0,2,1,0,0,0,0.0697,0.1126,0.0619
+Søfolk,søfolk,0,0,0,0,0,0,0,0.0893,0.1111,0.0609
+Rigsfællesskab/-et,rigsfællesskab | rigsfællesskabet,0,0,1,0,0,0,0,0.1069,0.1164,0.0605
+Rigsfællesskabet,rigsfællesskabet,0,0,1,0,0,0,0,0.1069,0.1164,0.0605
+Fodbold,fodbold,0,0,1,0,1,1,0,0.0497,0.0540,0.0602
+Erhverv,erhverv,0,0,1,1,0,0,0,0.0292,0.1034,0.0594
+Valdemar,valdemar,0,1,1,0,0,0,0,0.0529,0.1015,0.0584
+Ensomhed,ensomhed,0,0,2,0,0,0,0,0.0893,0.1143,0.0583
+Tour de France,tour de france,0,0,2,0,1,0,0,0.0497,0.0942,0.0570
+Trusler/Truslen,truslen | trusler,0,1,1,1,0,0,0,0.0886,0.1022,0.0565
+Kongeskibet,kongeskibet,0,0,1,0,1,0,0,0.0292,0.0865,0.0561
+Sammenhold,sammenhold,0,0,1,0,0,1,0,0.0697,0.0766,0.0561
+Sygeplejersker,sygeplejersker,0,0,0,1,0,0,0,0.0497,0.0872,0.0561
+Landbrug/-et,landbrug | landbruget,0,0,2,1,0,0,0,0.0497,0.0887,0.0547
+Demokrati,demokrati,0,0,0,1,0,0,0,0.0497,0.1025,0.0532
+Sygeplejersker/-ne,sygeplejersker | sygeplejerskerne,0,0,0,1,0,0,0,0.0497,0.0846,0.0532
+Tolerance,tolerance,0,0,1,0,0,0,0,0.0893,0.0917,0.0529
+Utryghed,utryghed,0,1,1,0,0,0,0,0.1221,0.0991,0.0523
+Erhvervslivet,erhvervslivet,0,0,2,0,0,0,0,0.0497,0.0815,0.0520
+Terror/-en,terror | terroren,0,0,1,0,0,0,0,0.1515,0.0900,0.0518
+Miljø/-et,miljø | miljøet,0,0,1,1,0,0,0,0.0893,0.0940,0.0511
+Juleaften,juleaften,0,0,0,0,0,0,0,0.0497,0.0770,0.0509
+Læger,læger,0,0,0,1,0,0,0,0.0497,0.0854,0.0495
+Drone/-r,drone | droner,0,1,1,1,0,0,0,0.0529,0.0611,0.0488
+Droner,droner,0,1,1,1,0,0,0,0.0529,0.0611,0.0488
+Velvilje,velvilje,0,0,1,0,0,0,0,0.0292,0.0816,0.0483
+Terror,terror,0,0,1,0,0,0,0,0.1295,0.0808,0.0471
+H.C. Andersen,h c andersen,0,0,0,0,0,0,0,0.0697,0.0784,0.0470
+Teenager/-e,teenager | teenagere,0,0,1,1,0,0,0,0.0355,0.0597,0.0469
+Helbred/-et,helbred | helbredet,0,0,0,0,0,0,0,0.0497,0.0615,0.0463
+Landbruget,landbruget,0,0,2,0,0,0,0,0.0497,0.0650,0.0463
+Australien,australien,0,0,0,0,1,0,0,0.0292,0.0775,0.0450
+Tronen,tronen,0,0,1,0,0,0,0,0.0355,0.0821,0.0441
+Udsatte,udsatte,0,0,1,0,0,0,0,0.0697,0.0784,0.0441
+Facebook,facebook,0,0,1,0,0,0,0,0.0497,0.0714,0.0438
+Verdenssamfundet,verdenssamfundet,0,0,0,0,0,0,0,0.0697,0.0752,0.0436
+Krisetid/-er,krisetid | krisetider,0,0,0,0,0,0,0,0.1086,0.0750,0.0434
+Litauen,litauen,1,0,0,0,1,1,0,0.0078,0.0119,0.0427
+Afsavn,afsavn,0,0,1,0,0,0,0,0.0292,0.0722,0.0423
+Jøder/jødisk,jøder | jødisk,0,0,1,0,0,0,0,0.0838,0.0779,0.0418
+Flygtninge,flygtninge,0,0,1,0,0,0,0,0.1295,0.0834,0.0416
+Hjemmeværnet,hjemmeværnet,0,0,0,0,0,1,0,0.0292,0.0449,0.0415
+Uanset hvad,uanset hvad,0,0,1,1,0,0,0,0.0497,0.0856,0.0412
+Hygge/-r,hygge | hygger,0,0,0,0,0,0,0,0.0697,0.0696,0.0408
+Tilbageblik,tilbageblik,0,0,0,0,0,0,0,0.0292,0.0643,0.0406
+Skærm,skærm,0,0,0,0,0,0,0,0.0497,0.0530,0.0400
+Vinder,vinder,0,0,1,0,1,0,0,0.0292,0.0494,0.0388
+Skærm/-en,skærm | skærmen,0,0,0,0,0,0,0,0.0497,0.0513,0.0379
+Landmænd/-ene,landmænd | landmændene,0,0,0,1,0,0,0,0.0292,0.0610,0.0378
+Grundloven,grundloven,0,0,0,0,0,0,0,0.0497,0.0598,0.0370
+Nytårsfest/-en,nytårsfest | nytårsfesten,0,0,0,0,0,0,0,0.0292,0.0566,0.0365
+Sønderjylland,sønderjylland,0,0,1,0,0,0,0,0.0497,0.0650,0.0345
+Succes,succes,0,0,0,0,0,1,0,0.0292,0.0536,0.0340
+Sundhedspersonale/-t,sundhedspersonale | sundhedspersonalet,0,0,1,0,0,0,0,0.0355,0.0597,0.0340
+Kloden,kloden,0,0,0,0,0,0,0,0.0497,0.0549,0.0338
+Israel,israel,0,0,1,0,1,0,0,0.0355,0.0566,0.0331
+Hjemløs/-e,hjemløs | hjemløse,0,0,0,1,0,0,0,0.0292,0.0504,0.0328
+Nærvær,nærvær,0,0,0,0,0,0,0,0.0497,0.0582,0.0323
+Militær,militær,0,0,0,1,0,0,0,0.0292,0.0511,0.0304
+Polarisering,polarisering,0,0,1,0,0,0,0,0.0601,0.0495,0.0303
+Fattigdom,fattigdom,0,0,1,0,0,0,0,0.0497,0.0530,0.0302
+Pension,pension,0,0,0,1,0,0,0,0.0292,0.0497,0.0300
+Bornholm,bornholm,0,0,1,0,0,0,0,0.0292,0.0476,0.0299
+Forskelligheder,forskelligheder,0,0,0,0,0,0,0,0.0292,0.0524,0.0286
+Ungdommen,ungdommen,0,0,1,0,0,0,0,0.0355,0.0459,0.0284
+Sociale Medier,sociale medier,0,0,1,1,0,0,0,0.0292,0.0766,0.0284
+Folkefest,folkefest,0,0,1,0,0,0,0,0.0292,0.0532,0.0284
+Ferie,ferie,0,0,0,0,0,0,0,0.0292,0.0521,0.0283
+Klimatopmøde,klimatopmøde,0,0,1,0,0,0,0,0.0601,0.0492,0.0282
+Ferie/-r,ferie | ferier,0,0,0,0,0,0,0,0.0292,0.0524,0.0281
+Danskhed,danskhed,1,0,0,0,0,0,0,0.0078,0.0244,0.0272
+Mangfoldighed,mangfoldighed,0,0,0,0,0,0,0,0.0292,0.0460,0.0267
+Herrelandsholdet,herrelandsholdet,0,0,1,0,0,0,0,0.0292,0.0427,0.0263
+Kunstig intelligens,kunstig intelligens,0,0,1,1,0,0,0,0.0355,0.0655,0.0262
+Norge,norge,0,0,0,0,0,0,0,0.0292,0.0502,0.0257
+Island,island,0,0,0,0,0,0,0,0.0292,0.0502,0.0257
+Estland,estland,1,0,0,0,1,1,0,0.0078,0.0116,0.0254
+Klimaforandringer,klimaforandringer,0,0,0,0,0,0,0,0.0292,0.0340,0.0250
+Bæredygtighed,bæredygtighed,0,0,1,0,0,0,0,0.0292,0.0495,0.0244
+Negativ/-e,negativ | negative,1,0,0,1,0,0,0,0.0078,0.0352,0.0242
+Katastrofe/-r,katastrofe | katastrofer,0,0,0,0,0,0,0,0.0497,0.0528,0.0241
+Zelenskyj,zelenskyj,0,0,1,0,0,0,0,0.0355,0.0469,0.0241
+Skolelærer/-e,skolelærer | skolelærere,0,0,0,0,0,0,0,0.0292,0.0429,0.0239
+Dømmekraft,dømmekraft,0,0,0,0,0,0,0,0.0292,0.0501,0.0236
+Bevægende,bevægende,0,0,0,0,0,0,0,0.0292,0.0522,0.0233
+Folkeskole/-n,folkeskole | folkeskolen,1,0,0,1,0,0,0,0.0078,0.0398,0.0231
+Sportsudøvere,sportsudøvere,0,0,1,0,0,0,0,0.0292,0.0393,0.0229
+Positiv/-e,positiv | positive,0,0,0,0,0,0,0,0.0292,0.0497,0.0227
+Ulve/-n,ulve | ulven,0,0,0,0,0,0,0,0.0292,0.0407,0.0225
+Nettet,nettet,0,0,1,0,0,0,0,0.0292,0.0386,0.0224
+Online,online,0,0,1,0,0,0,0,0.0292,0.0382,0.0220
+Økologi/-sk,økologi | økologisk,0,0,1,0,0,0,0,0.0292,0.0385,0.0219
+Rekord,rekord,1,0,0,1,0,0,0,0.0078,0.0323,0.0216
+Katastrofe,katastrofe,0,0,0,0,0,0,0,0.0292,0.0393,0.0214
+Idræt,idræt,0,0,1,0,0,0,0,0.0292,0.0446,0.0212
+Kreativitet,kreativitet,0,0,1,0,0,0,0,0.0355,0.0436,0.0210
+Fordybelse,fordybelse,1,0,0,0,0,1,0,0.0078,0.0246,0.0207
+Bevægelse,bevægelse,0,0,0,0,0,0,0,0.0292,0.0454,0.0206
+Inflation/-en,inflation | inflationen,0,0,1,0,0,0,0,0.0292,0.0368,0.0205
+Foreningsliv/-et,foreningsliv | foreningslivet,1,0,0,1,0,0,0,0.0078,0.0308,0.0204
+Foreningsliv,foreningsliv,1,0,0,1,0,0,0,0.0078,0.0308,0.0204
+Trivsel,trivsel,1,0,0,1,0,0,0,0.0078,0.0321,0.0193
+Foreningslivet,foreningslivet,1,0,0,0,0,0,0,0.0078,0.0244,0.0192
+Menneskerettigheder,menneskerettigheder,1,0,0,0,0,0,0,0.0078,0.0246,0.0190
+Landshold/-et,landshold | landsholdet,0,0,0,0,0,0,0,0.0292,0.0400,0.0187
+Nytårskur,nytårskur,1,0,0,0,1,0,0,0.0078,0.0307,0.0187
+Modstandskraft,modstandskraft,1,0,0,0,0,1,0,0.0078,0.0244,0.0176
+Fejle,fejle,1,0,0,0,0,0,0,0.0078,0.0244,0.0164
+Konfirmation,konfirmation,1,0,0,0,1,0,0,0.0078,0.0260,0.0163
+Festlighed/-er,festlighed | festligheder,1,0,0,0,0,0,0,0.0078,0.0217,0.0153
+Dialog,dialog,1,0,0,0,1,0,0,0.0078,0.0299,0.0141
+Populær/-e,populær | populære,1,0,0,0,0,0,0,0.0078,0.0244,0.0141
+Helt sikker,helt sikker,1,0,0,0,0,0,0,0.0078,0.0244,0.0141
+Luksus,luksus,1,0,0,0,0,0,0,0.0078,0.0244,0.0141
+DNA,dna,1,0,0,0,0,0,0,0.0078,0.0244,0.0141
+Ordre,ordre,1,0,0,0,0,0,0,0.0078,0.0244,0.0141
+Beklage,beklage,1,0,0,0,0,0,0,0.0078,0.0244,0.0141
+Alderdom/-men,alderdom | alderdommen,1,0,0,0,0,0,0,0.0078,0.0246,0.0140
+Sommerhus,sommerhus,1,0,0,0,0,0,0,0.0078,0.0246,0.0140
+Afkald,afkald,1,0,0,0,0,0,0,0.0078,0.0244,0.0140
+Efterskole,efterskole,1,0,0,0,0,0,0,0.0078,0.0239,0.0139
+Klimaansvar,klimaansvar,1,0,0,0,0,0,0,0.0078,0.0244,0.0139
+Samfundssind,samfundssind,1,0,0,0,0,0,0,0.0078,0.0244,0.0139
+Taknemmeglihed,taknemmeglihed,1,0,0,0,0,0,0,0.0078,0.0244,0.0139
+Værdig,værdig,1,0,0,0,0,0,0,0.0078,0.0247,0.0137
+Myndig,myndig,1,0,0,0,0,0,0,0.0078,0.0155,0.0135
+Festligheder,festligheder,1,0,0,0,0,0,0,0.0078,0.0217,0.0133
+Mistrivsel,mistrivsel,1,0,0,1,0,0,0,0.0078,0.0176,0.0130
+Mistrives,mistrives,1,0,0,1,0,0,0,0.0078,0.0177,0.0129
+Kongehuset,kongehuset,1,0,0,0,1,0,0,0.0078,0.0209,0.0129
+Selvbestemmelse,selvbestemmelse,1,0,0,0,0,0,0,0.0078,0.0227,0.0125
+Onkel,onkel,1,0,0,1,0,0,0,0.0078,0.0205,0.0123
+Begavet,begavet,1,0,0,0,0,0,0,0.0078,0.0244,0.0118
+Østersøen,østersøen,1,0,0,0,0,1,0,0.0078,0.0072,0.0117
+Kram,kram,1,0,0,0,0,0,0,0.0078,0.0246,0.0116
+Lighed/-er,lighed | ligheder,1,0,0,0,0,0,0,0.0078,0.0244,0.0116
+Voksnes rækker,voksnes rækker,1,0,0,0,0,0,0,0.0078,0.0195,0.0115
+Ligestilling/-en,ligestilling | ligestillingen,1,0,0,0,0,0,0,0.0078,0.0236,0.0110
+Iværksætter,iværksætter,1,0,0,0,0,0,0,0.0078,0.0134,0.0109
+Folk på søen,folk på søen,1,0,0,0,0,0,0,0.0078,0.0177,0.0108
+Sømænd,sømænd,1,0,0,0,0,0,0,0.0078,0.0177,0.0108
+Søens Folk,søens folk,1,0,0,0,0,0,0,0.0078,0.0177,0.0108
+Sømand,sømand,1,0,0,0,0,0,0,0.0078,0.0177,0.0108
+Konflikt/-en,konflikt | konflikten,1,0,0,1,0,0,0,0.0078,0.0151,0.0108
+Kongehus/Kongehuset,kongehus | kongehuset,1,0,0,0,1,0,0,0.0078,0.0211,0.0107
+Fyrværkeri,fyrværkeri,1,0,0,0,0,0,0,0.0078,0.0173,0.0107
+Kriminel/-le,kriminel | kriminelle,1,0,0,1,0,0,0,0.0078,0.0159,0.0103
+Mors dreng,mors dreng,1,0,0,0,0,0,0,0.0078,0.0155,0.0094
+Løjtnantsuddannelse,løjtnantsuddannelse,1,0,0,0,0,0,0,0.0078,0.0155,0.0094
+Det plejede mor at gøre,det plejede mor at gøre,1,0,0,0,0,0,0,0.0078,0.0155,0.0094
+Familier som vores,familier som vores,1,0,0,0,0,0,0,0.0078,0.0155,0.0094
+Frømand,frømand,1,0,0,0,0,0,0,0.0078,0.0155,0.0094
+Apanage,apanage,1,0,0,0,0,0,0,0.0078,0.0155,0.0094
+Holbæk,holbæk,1,0,0,1,1,0,0,0.0078,0.0133,0.0093
+Innovation,innovation,1,0,0,0,0,1,0,0.0078,0.0120,0.0092
+Skive,skive,1,0,0,1,1,0,0,0.0078,0.0127,0.0086
+Statsministeren,statsministeren,1,0,0,0,1,0,0,0.0078,0.0101,0.0083
+Ulighed,ulighed,1,0,0,1,0,0,0,0.0078,0.0128,0.0081
+Udlændinge,udlændinge,1,0,0,1,0,0,0,0.0078,0.0129,0.0080
+Guld,guld,1,0,0,0,1,0,0,0.0078,0.0090,0.0079
+Julehjælp,julehjælp,1,0,0,0,0,0,0,0.0078,0.0134,0.0078
+Erhvervsdrivende,erhvervsdrivende,1,0,0,0,0,0,0,0.0078,0.0134,0.0078
+Digital dannelse,digital dannelse,1,0,0,0,0,0,0,0.0078,0.0134,0.0078
+Kærshovedgård,kærshovedgård,1,0,0,1,0,0,0,0.0078,0.0105,0.0076
+Bror,bror,1,0,0,0,0,0,0,0.0078,0.0150,0.0075
+Mobning,mobning,1,0,0,1,0,0,0,0.0078,0.0096,0.0068
+Hybridkrig,hybridkrig,1,0,0,1,0,0,0,0.0078,0.0097,0.0067
+Cybersikkerhed,cybersikkerhed,1,0,0,0,0,1,0,0.0078,0.0073,0.0066
+Jonas Vingegaard,jonas vingegaard,1,0,0,0,1,0,0,0.0078,0.0106,0.0065
+Cyberangreb,cyberangreb,1,0,0,1,0,0,0,0.0078,0.0093,0.0064
+Livgarde/-n,livgarde | livgarden,1,0,0,0,1,0,0,0.0078,0.0104,0.0064
+Kina,kina,1,0,0,1,0,0,0,0.0078,0.0090,0.0063
+Vincent,vincent,1,0,0,0,1,0,0,0.0078,0.0119,0.0061
+Asyl,asyl,1,0,0,0,0,0,0,0.0078,0.0073,0.0060
+Mobiltelefon,mobiltelefon,1,0,0,0,0,0,0,0.0078,0.0070,0.0058
+Renter,renter,1,0,0,0,0,0,0,0.0078,0.0070,0.0058
+Misinformation,misinformation,1,0,0,1,0,0,0,0.0078,0.0097,0.0056
+Grenaa,grenaa,1,0,0,0,1,0,0,0.0078,0.0095,0.0056
+Student/-er,student | studenter,1,0,0,0,1,0,0,0.0078,0.0091,0.0055
+Donald Trump,donald trump,1,0,0,0,1,0,0,0.0078,0.0090,0.0054
+Amalienborg,amalienborg,1,0,0,0,1,0,0,0.0078,0.0102,0.0053
+Harald,harald,1,0,0,0,1,0,0,0.0078,0.0106,0.0053
+Kong Harald,kong harald,1,0,0,0,1,0,0,0.0078,0.0106,0.0053
+VM i fodbold,vm i fodbold,1,0,0,0,1,0,0,0.0078,0.0087,0.0053
+Mette Frederiksen,mette frederiksen,1,0,0,0,1,0,0,0.0078,0.0085,0.0052
+Cykling,cykling,1,0,0,0,1,0,0,0.0078,0.0086,0.0052
+Våben,våben,1,0,0,0,0,0,0,0.0078,0.0073,0.0052
+AGF,agf,1,0,0,0,1,0,0,0.0078,0.0082,0.0052
+Trump,trump,1,0,0,0,1,0,0,0.0078,0.0087,0.0051
+Folketingsvalg/-et,folketingsvalg | folketingsvalget,1,0,0,0,1,0,0,0.0078,0.0088,0.0051
+AI,ai,1,0,0,0,1,0,0,0.0078,0.0099,0.0050
+Odense,odense,1,0,0,0,1,0,0,0.0078,0.0095,0.0048
+Grøn/-ne omstilling,grøn omstilling | grønne omstilling,1,0,0,1,0,1,0,0.0078,0.0081,0.0047
+Kronprins Christian,kronprins christian,1,0,0,0,1,0,0,0.0078,0.0090,0.0045
+Krænke/-t,krænke | krænket,1,0,0,0,0,0,0,0.0078,0.0073,0.0045
+Krænket,krænket,1,0,0,0,0,0,0,0.0078,0.0073,0.0045
+Siriuspatruljen,siriuspatruljen,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+ChatGPT,chatgpt,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Freya/Freyja,freya | freyja,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Den amerikanske præsident,den amerikanske præsident,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Kyiv,kyiv,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Norges kongehus,norges kongehus,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Palæstina,palæstina,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Instagram,instagram,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+TikTok,tiktok,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Folketingets talerstol,folketingets talerstol,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+GTA 6,gta 6,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Rasmus Wallbridge,rasmus wallbridge,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Brian Riemer,brian riemer,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Dolly Parton,dolly parton,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Hr. Stig,hr stig,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Jørn Hjorting,jørn hjorting,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Lars Løkke Rasmussen,lars løkke rasmussen,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Livgarden,livgarden,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+GTA VI / GTA 6,gta 6 | gta vi,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Brøndby,brøndby,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Christian Eriksen,christian eriksen,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+FC København,fc københavn,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+FC Midtjylland,fc midtjylland,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Holger Rune,holger rune,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Zelenskjy,zelenskjy,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Gardehusarregimentet,gardehusarregimentet,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+COP32,cop32,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Hormuzstrædet,hormuzstrædet,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Anthropic,anthropic,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Det Hvide Hus,det hvide hus,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Bitcoin,bitcoin,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Grev Felix,grev felix,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Femern forbindelsen,femern forbindelsen,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Folkemødet,folkemødet,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+G20,g20,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Grev Henrik,grev henrik,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Grev Nikolai,grev nikolai,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Jensen Huang,jensen huang,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Smukfest,smukfest,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Snapchat,snapchat,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+SpaceX,spacex,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Østerbro,østerbro,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Amazonas,amazonas,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Benjamin Netanyahu,benjamin netanyahu,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Den store bagedyst,den store bagedyst,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Elon Musk,elon musk,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Haaland,haaland,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Mike Doustar,mike doustar,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Komtesse Athena,komtesse athena,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Barbara Bertelsen,barbara bertelsen,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Benjamin Hav,benjamin hav,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+FCK,fck,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Harry Kane,harry kane,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Ozempic,ozempic,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Pete Hegseth,pete hegseth,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Radio Nova,radio nova,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Ramasjang,ramasjang,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Rasmus Søndergaard,rasmus søndergaard,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Roblox,roblox,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Temu,temu,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Tesla,tesla,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Ulla Pors,ulla pors,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Brøndby IF,brøndby if,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Champions League,champions league,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Cristiano Ronaldo,cristiano ronaldo,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+GTA VI,gta vi,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Infantino,infantino,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Lamine Yamal,lamine yamal,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+OnlyFans,onlyfans,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Inger Støjberg,inger støjberg,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Unibet,unibet,1,0,0,0,0,0,0,0.0078,0.0072,0.0044
+Verdensmålene,verdensmålene,1,0,0,0,0,0,0,0.0078,0.0073,0.0044
+MeToo,metoo,1,0,0,0,0,0,0,0.0078,0.0073,0.0044
+Fake News,fake news,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Udkants Danmark,udkants danmark,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Deepfake,deepfake,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Forsvarssystem,forsvarssystem,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Hjemmeberedskab,hjemmeberedskab,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Antisemetisme/-n,antisemetisme | antisemetismen,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+PISA-undersøgelse/-n,pisa-undersøgelse | pisa-undersøgelsen,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Stormagt/-er,stormagt | stormagter,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Ekstremisme,ekstremisme,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Hackerangreb,hackerangreb,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Preppe,preppe,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Global/-e opvarmning,global opvarmning | globale opvarmning,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Integration,integration,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Influencer/-e,influencer | influencere,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Likes,likes,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Prisstigning/-er,prisstigning | prisstigninger,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Told,told,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Verdensmesterskaber/-ne,verdensmesterskaber | verdensmesterskaberne,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Beskyttelsesrum,beskyttelsesrum,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Scrolle/-r,scrolle | scroller,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Smartphone/-s,smartphone | smartphones,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Datacentre,datacentre,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Krænkelseskultur,krænkelseskultur,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Swipe/-r,swipe | swiper,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Skyggeflåde/-r,skyggeflåde | skyggeflåder,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Store Bededag,store bededag,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Toldkrig,toldkrig,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Udkantsdanmark,udkantsdanmark,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Youtuber/-e,youtuber | youtubere,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Problemulv,problemulv,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Gamere,gamere,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Influencere,influencere,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Skyggeflade / Skyggeflader,skyggeflade | skyggeflader,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Kunstig inteligens,kunstig inteligens,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Folkesundhed,folkesundhed,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Geopolitisk,geopolitisk,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Boligmangel,boligmangel,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Krypto,krypto,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Prepping,prepping,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Automatisering,automatisering,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Ekstremvejr,ekstremvejr,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Kommunalvalg,kommunalvalg,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Billige boliger,billige boliger,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Handelskrig,handelskrig,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Influencer,influencer,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Overvågning,overvågning,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Bred regering,bred regering,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Doomscrolling,doomscrolling,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Gen AI,gen ai,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Grænsekontrol,grænsekontrol,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Karantæne,karantæne,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Mobilskuffe,mobilskuffe,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Co2 afgift,co2 afgift,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Remigration,remigration,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Topskat,topskat,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Christiania,christiania,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Digitalisering,digitalisering,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Globalisering,globalisering,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+Folketingsvalg,folketingsvalg,1,0,0,0,0,0,0,0.0078,0.0073,0.0043
+H.C.Andersens hus,h c andersens hus,1,0,0,0,0,0,0,0.0078,0.0071,0.0043
+Slagelse,slagelse,1,0,0,0,0,0,0,0.0078,0.0071,0.0043
+Folkemøde/-t,folkemøde | folkemødet,1,0,0,0,0,0,0,0.0078,0.0071,0.0043
+Viktor Axelsen,viktor axelsen,1,0,0,0,0,0,0,0.0078,0.0071,0.0043
+Gardehusar,gardehusar,1,0,0,0,0,0,0,0.0078,0.0071,0.0043
+COP30,cop30,1,0,0,0,0,0,0,0.0078,0.0071,0.0043
+Fodboldlandsholdet,fodboldlandsholdet,1,0,0,0,0,0,0,0.0078,0.0071,0.0043
+Diagnoser,diagnoser,1,0,0,0,0,0,0,0.0078,0.0071,0.0043
+Geopolitisk/-e,geopolitisk | geopolitiske,1,0,0,0,0,0,0,0.0078,0.0074,0.0043
+Klimakrise,klimakrise,1,0,0,0,0,0,0,0.0078,0.0074,0.0043
+Novo Nordisk,novo nordisk,1,0,0,0,0,0,0,0.0078,0.0069,0.0043
+Kong Charles,kong charles,1,0,0,0,0,0,0,0.0078,0.0069,0.0043
+Kvindelandsholdet,kvindelandsholdet,1,0,0,0,0,0,0,0.0078,0.0069,0.0043
+Topmøde/-t,topmøde | topmødet,1,0,0,0,0,0,0,0.0078,0.0068,0.0042
+VM,vm,1,0,0,0,1,0,0,0.0078,0.0084,0.0042
+Håndbold,håndbold,1,0,0,0,1,0,0,0.0078,0.0077,0.0042
+Fredsaftale,fredsaftale,1,0,0,0,0,0,0,0.0078,0.0070,0.0041
+Iran,iran,1,0,0,0,0,0,0,0.0078,0.0070,0.0041
+Elbil/-er,elbil | elbiler,1,0,0,0,0,0,0,0.0078,0.0071,0.0041
+Elbiler,elbiler,1,0,0,0,0,0,0,0.0078,0.0071,0.0041
+Gaza,gaza,1,0,0,0,0,0,0,0.0078,0.0070,0.0041
+Inflation,inflation,1,0,0,0,0,0,0,0.0078,0.0067,0.0041
+Putin,putin,1,0,0,0,0,0,0,0.0078,0.0068,0.0039
+Krone,krone,1,0,0,1,0,0,0,0.0078,0.0038,0.0038
+Klimakrise/-n,klimakrise | klimakrisen,1,0,0,0,0,0,0,0.0078,0.0066,0.0037
+Skandinavien,skandinavien,1,0,0,0,0,0,0,0.0078,0.0072,0.0037
+Hjemmefronten,hjemmefronten,1,0,0,0,0,0,0,0.0078,0.0073,0.0036
+Nordsøen,nordsøen,1,0,0,0,0,0,0,0.0078,0.0073,0.0036
+Atleter,atleter,1,0,0,0,0,0,0,0.0078,0.0071,0.0036
+Landsholdet,landsholdet,1,0,0,0,0,0,0,0.0078,0.0071,0.0036
+Kong Frederik,kong frederik,1,0,0,0,0,0,0,0.0078,0.0066,0.0034
+Grøn omstilling,grøn omstilling,1,0,0,0,0,0,0,0.0078,0.0069,0.0032
+Gen Z,gen z,1,0,0,0,0,0,0,0.0078,0.0036,0.0021
+Julekalender,julekalender,1,0,0,0,0,0,0,0.0078,0.0033,0.0021
+Eliten,eliten,1,0,0,0,0,0,0,0.0078,0.0019,0.0012
+Pokémon kort,pokémon kort,1,0,0,0,0,0,0,0.0078,0.0019,0.0012
+Merkur,merkur,1,0,0,0,0,0,0,0.0078,0.0019,0.0012
+Fredserklæring/-en,fredserklæring | fredserklæringen,1,0,0,0,0,0,0,0.0078,0.0019,0.0012
+Faktaresistens,faktaresistens,1,0,0,0,0,0,0,0.0078,0.0019,0.0012
+Six Seven,six seven,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Skibidi,skibidi,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Sonderthon,sonderthon,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Er du helt væk,er du helt væk,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Jernmarker,jernmarker,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Vi er danskerne,vi er danskerne,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Det er typisk dansk,det er typisk dansk,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Ged/Goat,ged | goat,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Rizz,rizz,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Woke,woke,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+AI-slop,ai-slop,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Aura-farming,aura-farming,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Cooked,cooked,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Crash out,crash out,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Hydration break,hydration break,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Lock/-ed in,lock in | locked in,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Maxxing,maxxing,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Mogging,mogging,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Unc,unc,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Alle elsker god stil,alle elsker god stil,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Alle elsker Rasmus,alle elsker rasmus,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Miraklet i Portugal,miraklet i portugal,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Sønderthon,sønderthon,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Larven fra helvede,larven fra helvede,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+I trøjen,i trøjen,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Beskyttelsesbriller,beskyttelsesbriller,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Badabing,badabing,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Biohacking,biohacking,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Cannabis,cannabis,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Champagne,champagne,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Cigaret,cigaret,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Fredagsøl,fredagsøl,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Pyha,pyha,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Halloween,halloween,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Kaffemik,kaffemik,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Kondisko,kondisko,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Snøre løbeskoene,snøre løbeskoene,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Vabler,vabler,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Cringe,cringe,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Kom så de hviie / kå så de hviie,kom så de hviie | kå så de hviie,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Peace Out,peace out,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Slette-Mette,slette-mette,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Fuck,fuck,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+The King Has Left the Building,the king has left the building,1,0,0,0,0,0,0,0.0078,0.0005,0.0003
+Sofaen,sofaen,1,0,0,0,0,0,0,0.0078,0.0005,0.0003

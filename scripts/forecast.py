@@ -58,19 +58,17 @@ def main() -> int:
     known = {frozenset(bt.accepted_forms(s)) for s in listed}
     selections = listed + [w for w in extra if frozenset(bt.accepted_forms(w)) not in known]
 
-    with (ROOT / "data/processed/selections_2026.csv").open(encoding="utf-8") as fh:
-        rate10 = {row["selection"]: row["rate_last10"] for row in csv.DictReader(fh)}
     rows = bt.forecast(year, selections, MODELS)
     by_forms = {frozenset(bt.accepted_forms(r.selection)): r for r in rows}
     with (out / "word_probabilities.csv").open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
-        w.writerow(["selection", "accepted_forms", "never_said", "said_last_year", "rate_last10",
+        w.writerow(["selection", "accepted_forms", "never_said", "said_last_year", "said_in_last_10",
                     "in_government_text", "in_news_signals", "in_kings_other_speeches", "in_event_terms",
                     *[f"p_{m}" for m in MODELS]])
         for r in sorted(rows[:len(listed)], key=lambda r: -r.preds[FINAL]):
             f = r.feats
             w.writerow([r.selection, " | ".join(" ".join(form) for form in sorted(bt.accepted_forms(r.selection))),
-                        int(f["never_said"]), int(f["last1"]), rate10.get(r.selection, ""),
+                        int(f["never_said"]), int(f["last1"]), int(f["said_last10"]),
                         int(f["opening_said"] or f["pm_said"]), int(f["wiki_said"] or f["royal_said"]),
                         int(f["own_said"]), int(f["term_hit"] > 0),
                         *[f"{r.preds[m]:.4f}" for m in MODELS]])

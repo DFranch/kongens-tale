@@ -1,0 +1,19 @@
+bookmaker,selection,expected_count,counts_last5,p_model,p_model_shrunk
+Danske Spil,"DANMARK/-S nævnes over 5,5 gange",7.49,14 11 12 6 5,0.646,0.575
+Danske Spil,"DANMARK/-S nævnes under 5,5 gange",7.49,14 11 12 6 5,0.354,0.425
+Danske Spil,"DANMARK/-S nævnes over 6,5 gange",7.49,14 11 12 6 5,0.541,0.521
+Danske Spil,"DANMARK/-S nævnes under 6,5 gange",7.49,14 11 12 6 5,0.459,0.479
+Danske Spil,"GRØNLAND/-S nævnes over 3,5 gange",2.58,2 2 1 1 3,0.272,0.379
+Danske Spil,"GRØNLAND/-S nævnes under 3,5 gange",2.58,2 2 1 1 3,0.728,0.621
+Danske Spil,"GRØNLAND/-S nævnes over 4,5 gange",2.58,2 2 1 1 3,0.151,0.297
+Danske Spil,"GRØNLAND/-S nævnes under 4,5 gange",2.58,2 2 1 1 3,0.849,0.703
+Danske Spil,"FÆRØERNE nævnes over 1,5 gange",1.94,2 2 1 1 2,0.540,0.520
+Danske Spil,"FÆRØERNE nævnes under 1,5 gange",1.94,2 2 1 1 2,0.460,0.480
+Danske Spil,"FÆRØERNE nævnes over 2,5 gange",1.94,2 2 1 1 2,0.307,0.399
+Danske Spil,"FÆRØERNE nævnes under 2,5 gange",1.94,2 2 1 1 2,0.693,0.601
+Danske Spil,"TAK/-KE nævnes over 4,5 gange",5.09,6 4 10 5 5,0.519,0.510
+Danske Spil,"TAK/-KE nævnes under 4,5 gange",5.09,6 4 10 5 5,0.481,0.490
+Danske Spil,"FAMILIE/-R nævnes over 2,5 gange",2.65,1 3 4 3 1,0.464,0.482
+Danske Spil,"FAMILIE/-R nævnes under 2,5 gange",2.65,1 3 4 3 1,0.536,0.518
+Danske Spil,"NYTÅRSHILSEN nævnes over 0,5 gange",0.92,2 1 2 0 1,0.576,0.538
+Danske Spil,"NYTÅRSHILSEN nævnes under 0,5 gange",0.92,2 1 2 0 1,0.424,0.462
