@@ -84,6 +84,23 @@ Speeches from the Prime Minister's Office, which writes the first draft of the m
 
 The Prime Minister's New Year's speech is given the day **after** the monarch's, so it is never an input for the same year (`follows_royal_speech_year` says which royal speech it follows). The 2026 opening speech appears twice (two wordings); count it once.
 
+## `data/raw/dossiers/<year>/` (Phase 1)
+
+What was publicly known about the year before the speech. For past years the cutoff is 20 December and nothing dated later may appear; for the current year the cutoff is the collection date. Check with `python scripts/validate_dossiers.py`.
+
+| Field in `dossier.json` | Meaning |
+|---|---|
+| `year`, `cutoff`, `collected_at` | The year covered, the last date an event or source may carry, and when it was collected |
+| `wikipedia_asof` | Revision ids of the Wikipedia pages as they stood at the cutoff |
+| `events[]` | `id`, `date`, `end_date`, `type`, `title`, `description`, `people`, `places`, `royal_involved`, `danish_relevance`, `salience` (1–5, judged from coverage at the time), `valence`, `sources[]` (link and publication date) |
+| `late_events[]` | Same structure, for 21–30 December |
+| `lookahead[]` | Events and anniversaries in the following year that were already known |
+| `government` | Prime Minister, parties, election date, changes at the Prime Minister's Office or the court |
+| `tone` | `crisis_level` 0–4, `dominant_kinds`, `valence` −2 to +2, short rationale |
+| `open_questions[]` | What could not be established |
+
+`notes.md` lists thin areas and where hindsight may still have crept in.
+
 ## `data/raw/mood/` (Phase 1)
 
 Measurements of national mood that are public before the speech.
