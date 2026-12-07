@@ -214,3 +214,9 @@ One row per speech, field and value: how much of the speech carries each label.
 
 For `field` = `headline_theme`, `share_paragraphs` is the share of annotators (0.5 or 1.0) who named the theme, and `share_tokens` is empty. A paragraph can carry up to two themes and three topics, so those shares can add to more than 1.
 
+### `word_tags/A.json`, `word_tags/B.json`, `word_tags.csv`
+
+Two independent taggings of the 594 distinct 2026 selections by meaning: `type` (ritual, value, event, name, personal, forward, function, other), up to two codebook `themes` and `topics`, `entity` kind for names, and an English gloss. The CSV puts the two passes side by side. The taggers saw no speech text and no odds.
+
+Agreement between the passes: type 0.91 (kappa 0.89); topics mean overlap 0.91; themes 0.87. Most type differences are between `function` and `event` or `value`.
+

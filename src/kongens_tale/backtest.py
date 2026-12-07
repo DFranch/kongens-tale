@@ -112,6 +112,28 @@ def logit(p: float) -> float:
     return math.log(p / (1 - p))
 
 
+def index_tokens(tokens: list[str]) -> dict[str, list[int]]:
+    index: dict[str, list[int]] = {}
+    for i, t in enumerate(tokens):
+        index.setdefault(t, []).append(i)
+    return index
+
+
+def fast_count(forms: list[tuple[str, ...]], tokens: list[str], index: dict[str, list[int]]) -> int:
+    """Same answer as settlement.count_occurrences, using a word index (forms longest first)."""
+    starts = sorted({i for form in forms for i in index.get(form[0], ())})
+    count, free_from = 0, 0
+    for i in starts:
+        if i < free_from:
+            continue
+        for form in forms:
+            if tuple(tokens[i:i + len(form)]) == form:
+                count += 1
+                free_from = i + len(form)
+                break
+    return count
+
+
 class History:
     """Per-selection counts in every speech, so features are cheap to compute."""
 
@@ -120,18 +142,20 @@ class History:
         self.count = {}    # (selection, year) -> occurrences
         self.ritual = {}   # (selection, year) -> occurrences inside ritual slots
         self.up = {}       # (selection, (kind, year)) -> occurrences in a government text
+        para_index = {y: [index_tokens(p) for p in corpus.paragraphs[y]] for y in corpus.years}
+        up_index = {key: index_tokens(tokens) for key, tokens in corpus.upstream.items()}
         for sel in selections:
+            forms = sorted(accepted_forms(sel), key=len, reverse=True)
             for y in corpus.years:
                 total = ritual = 0
-                for tokens, slots in zip(corpus.paragraphs[y], corpus.slots[y]):
-                    c = count_occurrences(sel, tokens)
+                for tokens, index, slots in zip(corpus.paragraphs[y], para_index[y], corpus.slots[y]):
+                    c = fast_count(forms, tokens, index)
                     total += c
                     if c and slots and slots <= RITUAL_SLOTS:
                         ritual += c
-                # a phrase can straddle nothing: paragraphs are separate blocks of text
                 self.count[sel, y], self.ritual[sel, y] = total, ritual
             for key, tokens in corpus.upstream.items():
-                self.up[sel, key] = count_occurrences(sel, tokens)
+                self.up[sel, key] = fast_count(forms, tokens, up_index[key])
 
     def said(self, sel: str, year: int) -> int:
         return int(self.count[sel, year] > 0)

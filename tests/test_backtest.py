@@ -20,6 +20,14 @@ class BacktestTests(unittest.TestCase):
         p = bt.predict_logistic(model, x)
         self.assertAlmostEqual(float(p.mean()), float(y.mean()), delta=0.01)
 
+    def test_fast_count_matches_the_settlement_matcher(self):
+        from kongens_tale.settlement import accepted_forms, count_occurrences, tokenize
+        tokens = tokenize("Krig og krigen. Grøn omstilling, grøn grøn omstilling. Folk og folket og folk.")
+        index = bt.index_tokens(tokens)
+        for sel in ("Krig/-en", "Grøn omstilling", "Folk(et)", "Grøn", "Mangler"):
+            forms = sorted(accepted_forms(sel), key=len, reverse=True)
+            self.assertEqual(bt.fast_count(forms, tokens, index), count_occurrences(sel, tokens), sel)
+
     def test_scores_on_known_rows(self):
         rows = [bt.Row(2000, "a", 1, {}, {"m": 0.8, "b": 0.5}), bt.Row(2000, "b", 0, {}, {"m": 0.2, "b": 0.5})]
         self.assertAlmostEqual(bt.brier(rows, "m"), 0.04)
