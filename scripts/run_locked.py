@@ -8,7 +8,7 @@ Prints the report and writes to data/forecasts/<locked|dry-run>/:
   report.txt        the printed report
   run.json          what produced them: commit, input fingerprint, versions, output checksums
 
-The locked run is refused when there are uncommitted changes or when a local text differs from its
+The locked run is refused when there are uncommitted changes or when a speech text differs from its
 recorded checksum. Once data/forecasts/locked/run.json exists, --locked no longer overwrites anything:
 it recomputes into a temporary folder and reports whether predictions.csv comes out identical.
 """

@@ -7,7 +7,7 @@ What "reproducible" means here, part by part, and how to check it.
 | Part | Can it be recomputed to the same result? | How it is checked |
 |---|---|---|
 | Tables, backtest, dry run, locked run, forecast | Yes, byte for byte, from the inputs | `scripts/reproduce.py` recomputes everything and compares with the committed files |
-| Texts that are fetched, not stored (308 speeches) | Yes, as long as the publishers leave the pages unchanged | SHA-256 of every text in its manifest; `scripts/verify_inputs.py` |
+| The 308 speech texts | Stored in the repository; can also be rebuilt from the source pages as long as the publishers leave them unchanged | SHA-256 of every text in its manifest; `scripts/verify_inputs.py`; the fetch scripts' compare mode |
 | Inputs made by language-model agents (year records, speech labels, word tags, event tags, panel answers) | No. A second run gives different output | The output is stored and treated as fixed data; the briefs are in `docs/agent-briefs/` |
 | Inputs collected at a point in time (bookmaker prices, royal house news index, Wikipedia as it stood on a date) | No (prices) or yes by revision id (Wikipedia) | Stored with the date observed and the source link |
 
@@ -18,18 +18,17 @@ git clone https://github.com/DFranch/kongens-tale && cd kongens-tale
 python3.13 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.lock
 
-# texts that are not stored in the repository (about 15 minutes, 308 pages)
-python data/raw/speeches/fetch_speeches.py
-python data/raw/government-voice/fetch_government_voice.py
-python data/raw/kings-voice/fetch_kings_voice.py
-
-# recompute everything and compare with what is committed (about 5 minutes)
+# recompute everything and compare with what is committed (a few minutes)
 PYTHONPATH=src python scripts/reproduce.py
+
+# optional: download the speeches again from their sources and compare with the stored texts
+python data/raw/speeches/fetch_speeches.py --check
+python data/raw/government-voice/fetch_government_voice.py --check
 ```
 
 `reproduce.py` ends with "Reproduced: all steps passed and all result files are identical", or lists what failed or differs. Its steps:
 
-1. local texts match their recorded checksums;
+1. the speech texts match their recorded checksums;
 2. unit tests and the dossier validator pass;
 3. the word-count, selection and label tables are rebuilt;
 4. the development backtest (1990–2019), the dry run (2014–2019) and the 2026 forecast are recomputed;
@@ -67,11 +66,11 @@ A re-run that produces identical files leaves the record untouched, so the recor
 
 "Run once" in the protocol is about decisions: nothing may be tuned after seeing these years. Recomputing the same code on the same inputs afterwards is welcome and should give the same file.
 
-## The fetched texts
+## The speech texts
 
-The New Year's speeches, government speeches and the King's other speeches are not stored here because their reuse terms are unclear. Each has its source link and SHA-256 in `data/raw/<source>/manifest.json`, and a fetch script that rebuilds it.
+The New Year's speeches, government speeches and the King's other speeches (308 texts) are stored in `data/raw/<source>/text/`. Each has its source link and the SHA-256 it had when fetched in `data/raw/<source>/manifest.json`, and a fetch script that rebuilds it from the source page.
 
-Weak point: if a publisher edits or removes a page, the checksum shows the change but the original text cannot be rebuilt from the web. A private snapshot of the `text/` folders is the remedy; whether and where to keep one is the project owner's decision.
+They were first kept out of the repository because the publishers' reuse terms are unclear (`data/raw/speeches/reuse_terms.md`). On 7 December 2026 the project owner decided to commit them: without them, a publisher editing or removing a page would make the results impossible to recompute. On the same day all 78 New Year's speeches were downloaded again from their sources and came out identical to the stored texts.
 
 ## Inputs made by agents
 

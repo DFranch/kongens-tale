@@ -2,8 +2,8 @@
 
 Usage: PYTHONPATH=src python scripts/verify_inputs.py
 
-- every text that is fetched rather than stored (speeches, government speeches, the King's other
-  speeches) is compared with the SHA-256 in its manifest;
+- every speech text (New Year's speeches, government speeches, the King's other speeches) is
+  compared with the SHA-256 recorded in its manifest when it was fetched;
 - the fingerprint of all inputs is printed, to compare with the one in a run record.
 Exit code 1 if a text is missing or differs.
 """
@@ -21,7 +21,7 @@ def main() -> int:
         for name in texts[kind]:
             print(f"  {kind}: {name}")
     if texts["missing"]:
-        print("Rebuild missing texts with the fetch scripts in data/raw/*/ (see docs/reproducibility.md).")
+        print("Restore missing texts from the repository, or rebuild them with the fetch scripts in data/raw/*/.")
     print(f"input fingerprint: {provenance.fingerprint()}")
     state = provenance.git_state()
     print(f"commit: {state['commit']}{' (with uncommitted changes)' if state['uncommitted_changes'] else ''}")

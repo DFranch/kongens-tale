@@ -14,7 +14,7 @@ Stakes, bankroll and account details are never stored in this repo.
 - `data/markets/`: bookmaker rules and odds. `data/raw/`: collected sources. `data/processed/`: tables built from them.
 - `results/`: scores of the development backtest. `data/forecasts/`: predictions (dry run, locked run, 2026).
 - `docs/data-dictionary.md` describes every file; `docs/decisions.md` records decisions; `docs/agent-briefs/` holds the brief given to every agent.
-- Speech texts are not stored here. Rebuild them with the fetch scripts in `data/raw/*/`.
+- The speech texts (New Year's speeches, government speeches, the King's other speeches) are in `data/raw/*/text/`, each with its source link and checksum in the folder's `manifest.json`. The texts belong to their speakers and publishers; they are kept here so that the results can be recomputed. Press articles are never stored, only links.
 
 ## Checks
 

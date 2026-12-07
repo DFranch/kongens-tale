@@ -1,7 +1,7 @@
 """What a result was computed from: input checksums, code version and environment.
 
-Texts that are not stored in the repository (speeches, government speeches, the King's other
-speeches) carry a SHA-256 in their manifest. `check_texts` compares the local files with those;
+Every speech text (New Year's speeches, government speeches, the King's other speeches) carries
+the SHA-256 it had when it was fetched, in its manifest. `check_texts` compares the files with those;
 `fingerprint` reduces every input the models read to one hash, so two runs can be compared.
 """
 from __future__ import annotations

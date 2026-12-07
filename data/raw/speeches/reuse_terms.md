@@ -1,6 +1,6 @@
 # Reuse terms: what the source sites say
 
-Collected 2026-12-07. These are quotes, not a legal opinion. The project owner decides whether full texts can go in a public repo.
+Collected 2026-12-07. These are quotes, not a legal opinion. The project owner decides whether full texts can go in a public repo. Decision of 7 December 2026: the texts are committed, so that results can be recomputed even if a source page changes (see `docs/decisions.md`).
 
 ## dansketaler.dk (Danske Taler)
 

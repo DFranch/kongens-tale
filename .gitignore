@@ -7,6 +7,5 @@ __pycache__/
 private/
 *.private.*
 
-# speech texts are rebuilt with the fetch scripts, not committed (reuse terms unclear)
-data/raw/*/text/
+# downloaded pages kept while fetching; the extracted speech texts in data/raw/*/text/ are committed
 data/raw/*/cache/

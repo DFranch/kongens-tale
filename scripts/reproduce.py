@@ -7,7 +7,7 @@ development backtest, the dry run, the forecast and (once it has been made) the 
 Afterwards every result file is compared byte for byte with the committed version.
 Exit code 0 only if every step passed and every result file is identical.
 
-Needs the fetched texts (see docs/reproducibility.md) and the package versions in requirements.lock.
+Needs the package versions in requirements.lock (see docs/reproducibility.md).
 Takes a few minutes.
 """
 from __future__ import annotations
