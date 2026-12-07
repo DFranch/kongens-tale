@@ -25,6 +25,17 @@ Rules for these files:
 - `null` means "not established". A gap is never filled with a guess.
 - No stakes, bankroll or account details, and no long copied text.
 
+### `history/market_history.json`, `history/summary.md`
+
+Fragments of the word lists and prices bookmakers offered for the 2015–2022 speeches, recovered from press releases and news articles (227 rows, 183 with a price). No year has a full list; `year_notes` says how much of each list was recovered. Whether a word was said is deliberately not recorded here; outcomes come only from the settlement matcher.
+
+| Field | Meaning |
+|---|---|
+| `odds[].speech_year`, `bookmaker`, `market`, `selection`, `odds` | As printed by the source; `odds` is null where the source gave no price |
+| `odds[].observed_date`, `source_url`, `source_published`, `published_before_speech` | When and where the price was seen |
+| `year_notes[]` | Per year and bookmaker: reported list size, rows recovered, completeness |
+| `open_questions[]` | What could not be reached, and where the full lists probably are |
+
 ## `data/raw/production-process/` (Phase 1)
 
 How the speech is drafted, edited and approved.
