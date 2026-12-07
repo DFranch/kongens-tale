@@ -1,0 +1,2150 @@
+[
+ {
+  "id": "2011-001",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Bamse",
+   "sanger",
+   "død",
+   "Flemming",
+   "Jørgensen"
+  ]
+ },
+ {
+  "id": "2011-002",
+  "topics": [
+   "economy_jobs",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "responsibility",
+   "change"
+  ],
+  "danish_terms": [
+   "efterløn",
+   "nytårstale",
+   "statsminister",
+   "Løkke",
+   "tilbagetrækning"
+  ]
+ },
+ {
+  "id": "2011-003",
+  "topics": [
+   "new_year_ritual"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "nytårskur",
+   "guldkaret",
+   "Amalienborg",
+   "Christiansborg",
+   "dronningen"
+  ]
+ },
+ {
+  "id": "2011-004",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "forfatter",
+   "dramatiker",
+   "Teenagerlove",
+   "Bruun",
+   "død"
+  ]
+ },
+ {
+  "id": "2011-005",
+  "topics": [
+   "other"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "tog",
+   "afsporing",
+   "Østerport",
+   "regionaltog",
+   "DSB"
+  ]
+ },
+ {
+  "id": "2011-006",
+  "topics": [
+   "terrorism"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "terror",
+   "Jyllands-Posten",
+   "anholdte",
+   "terrorplan",
+   "København"
+  ]
+ },
+ {
+  "id": "2011-007",
+  "topics": [
+   "deployed_personnel",
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "Cavlingprisen",
+   "soldater",
+   "sårede",
+   "Jyllands-Posten",
+   "journalister"
+  ]
+ },
+ {
+  "id": "2011-008",
+  "topics": [
+   "royal_births_weddings_children"
+  ],
+  "themes_evoked": [
+   "royal_continuity",
+   "gratitude"
+  ],
+  "danish_terms": [
+   "tvillinger",
+   "kronprinsesse",
+   "Mary",
+   "Rigshospitalet",
+   "fødsel"
+  ]
+ },
+ {
+  "id": "2011-009",
+  "topics": [
+   "integration",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "newcomers"
+  ],
+  "danish_terms": [
+   "statsløse",
+   "statsborgerskab",
+   "integrationsminister",
+   "Hornbech",
+   "sag"
+  ]
+ },
+ {
+  "id": "2011-010",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Espersen",
+   "Konservative",
+   "formand",
+   "udenrigsminister",
+   "afgang"
+  ]
+ },
+ {
+  "id": "2011-011",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Barfoed",
+   "Konservative",
+   "formand",
+   "justitsminister",
+   "valgt"
+  ]
+ },
+ {
+  "id": "2011-012",
+  "topics": [
+   "other_war_conflict",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "change"
+  ],
+  "danish_terms": [
+   "Tunesien",
+   "Ben",
+   "præsident",
+   "oprør",
+   "flugt"
+  ]
+ },
+ {
+  "id": "2011-013",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Hævnen",
+   "Bier",
+   "Golden",
+   "film",
+   "pris"
+  ]
+ },
+ {
+  "id": "2011-014",
+  "topics": [
+   "terrorism"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "security"
+  ],
+  "danish_terms": [
+   "Westergaard",
+   "øksemand",
+   "retssag",
+   "Aarhus",
+   "somalier"
+  ]
+ },
+ {
+  "id": "2011-015",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Kjær",
+   "Konservative",
+   "ordfører",
+   "gruppeformand",
+   "krise"
+  ]
+ },
+ {
+  "id": "2011-016",
+  "topics": [
+   "other_war_conflict",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "change"
+  ],
+  "danish_terms": [
+   "Egypten",
+   "Mubarak",
+   "demonstrationer",
+   "Kairo",
+   "oprør"
+  ]
+ },
+ {
+  "id": "2011-017",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Kofoed",
+   "kok",
+   "Bocuse",
+   "guld",
+   "Lyon"
+  ]
+ },
+ {
+  "id": "2011-018",
+  "topics": [
+   "culture_arts_language",
+   "public_debate_tone"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Seidenfaden",
+   "Politiken",
+   "chefredaktør",
+   "død",
+   "debattør"
+  ]
+ },
+ {
+  "id": "2011-019",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [
+   "togetherness"
+  ],
+  "danish_terms": [
+   "håndbold",
+   "VM",
+   "sølv",
+   "Frankrig",
+   "Malmø"
+  ]
+ },
+ {
+  "id": "2011-020",
+  "topics": [
+   "royal_initiatives",
+   "science_research"
+  ],
+  "themes_evoked": [
+   "trust"
+  ],
+  "danish_terms": [
+   "kronprinsen",
+   "Aarhus",
+   "universitet",
+   "internationalt",
+   "center"
+  ]
+ },
+ {
+  "id": "2011-021",
+  "topics": [
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "dronningen",
+   "Bahrain",
+   "besøg",
+   "arkæologi",
+   "prinsgemalen"
+  ]
+ },
+ {
+  "id": "2011-022",
+  "topics": [
+   "terrorism"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "security"
+  ],
+  "danish_terms": [
+   "Westergaard",
+   "dom",
+   "fængsel",
+   "drabsforsøg",
+   "terror"
+  ]
+ },
+ {
+  "id": "2011-023",
+  "topics": [
+   "economy_jobs"
+  ],
+  "themes_evoked": [
+   "trust",
+   "change"
+  ],
+  "danish_terms": [
+   "Amagerbanken",
+   "bankkrak",
+   "Finansiel",
+   "kreditorer",
+   "bank"
+  ]
+ },
+ {
+  "id": "2011-024",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "DR",
+   "generaldirektør",
+   "Rønn",
+   "Plummer",
+   "udnævnt"
+  ]
+ },
+ {
+  "id": "2011-025",
+  "topics": [
+   "other_war_conflict",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "change"
+  ],
+  "danish_terms": [
+   "Mubarak",
+   "Egypten",
+   "afgang",
+   "præsident",
+   "demonstranter"
+  ]
+ },
+ {
+  "id": "2011-026",
+  "topics": [
+   "nature_weather_disaster",
+   "children_school"
+  ],
+  "themes_evoked": [
+   "care",
+   "togetherness"
+  ],
+  "danish_terms": [
+   "dragebåd",
+   "Præstø",
+   "efterskole",
+   "elever",
+   "lærer",
+   "ulykke"
+  ]
+ },
+ {
+  "id": "2011-027",
+  "topics": [
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "security"
+  ],
+  "danish_terms": [
+   "Libyen",
+   "Gaddafi",
+   "oprør",
+   "opstand",
+   "Benghazi"
+  ]
+ },
+ {
+  "id": "2011-028",
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "jordskælv",
+   "Christchurch",
+   "New",
+   "Zealand",
+   "døde"
+  ]
+ },
+ {
+  "id": "2011-029",
+  "topics": [
+   "other_war_conflict",
+   "seafarers_fishing_farming"
+  ],
+  "themes_evoked": [
+   "security",
+   "care"
+  ],
+  "danish_terms": [
+   "pirater",
+   "gidsler",
+   "Somalia",
+   "familie",
+   "sejlbåd"
+  ]
+ },
+ {
+  "id": "2011-030",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Grand",
+   "Prix",
+   "Eurovision",
+   "Friend",
+   "London"
+  ]
+ },
+ {
+  "id": "2011-031",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "gratitude"
+  ],
+  "danish_terms": [
+   "Hævnen",
+   "Oscar",
+   "Bier",
+   "film",
+   "Hollywood"
+  ]
+ },
+ {
+  "id": "2011-032",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Kroner",
+   "jazz",
+   "trombonist",
+   "død",
+   "orkesterleder"
+  ]
+ },
+ {
+  "id": "2011-033",
+  "topics": [
+   "democracy_elections_politics",
+   "integration"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "regeringsrokade",
+   "Hornbech",
+   "Pind",
+   "statsløse",
+   "minister"
+  ]
+ },
+ {
+  "id": "2011-034",
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "themes_evoked": [
+   "care",
+   "togetherness"
+  ],
+  "danish_terms": [
+   "Japan",
+   "jordskælv",
+   "tsunami",
+   "Fukushima",
+   "atomulykke"
+  ]
+ },
+ {
+  "id": "2011-035",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "FCK",
+   "Champions",
+   "Chelsea",
+   "fodbold",
+   "København"
+  ]
+ },
+ {
+  "id": "2011-036",
+  "topics": [
+   "deployed_personnel",
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "security",
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Folketinget",
+   "F-16",
+   "Libyen",
+   "FN",
+   "resolution"
+  ]
+ },
+ {
+  "id": "2011-037",
+  "topics": [
+   "deployed_personnel",
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "F-16",
+   "Libyen",
+   "bomber",
+   "kampfly",
+   "angreb"
+  ]
+ },
+ {
+  "id": "2011-038",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Taylor",
+   "filmstjerne",
+   "død",
+   "Hollywood",
+   "skuespiller"
+  ]
+ },
+ {
+  "id": "2011-039",
+  "topics": [
+   "greenland",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "realm_unity",
+   "youth"
+  ],
+  "danish_terms": [
+   "Grønland",
+   "fond",
+   "Nuuk",
+   "Ilisimatusarfik",
+   "legat"
+  ]
+ },
+ {
+  "id": "2011-040",
+  "topics": [
+   "royal_initiatives"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "fond",
+   "kronprinsparret",
+   "Frederik",
+   "Mary",
+   "sammenlægning"
+  ]
+ },
+ {
+  "id": "2011-041",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Birkeland",
+   "børnebogsforfatter",
+   "død",
+   "forfatter",
+   "børnebøger"
+  ]
+ },
+ {
+  "id": "2011-042",
+  "topics": [
+   "science_research",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "youth"
+  ],
+  "danish_terms": [
+   "Joachim",
+   "Unge",
+   "Forskere",
+   "konkurrence",
+   "protektor"
+  ]
+ },
+ {
+  "id": "2011-043",
+  "topics": [
+   "royal_births_weddings_children",
+   "church_faith_christmas"
+  ],
+  "themes_evoked": [
+   "royal_continuity",
+   "realm_unity"
+  ],
+  "danish_terms": [
+   "dåb",
+   "tvillinger",
+   "Vincent",
+   "Josephine",
+   "Holmens",
+   "Kirke"
+  ]
+ },
+ {
+  "id": "2011-044",
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "fødselsdag",
+   "dronningen",
+   "Marselisborg",
+   "Aarhus",
+   "fødselsdagsfejring"
+  ]
+ },
+ {
+  "id": "2011-045",
+  "topics": [
+   "culture_arts_language",
+   "business_innovation"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Noma",
+   "Redzepi",
+   "restaurant",
+   "verdens",
+   "bedste"
+  ]
+ },
+ {
+  "id": "2011-046",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Bryld",
+   "forfatter",
+   "brevkasse",
+   "radio",
+   "død"
+  ]
+ },
+ {
+  "id": "2011-047",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Lidegaard",
+   "Politiken",
+   "chefredaktør",
+   "historiker",
+   "udnævnt"
+  ]
+ },
+ {
+  "id": "2011-048",
+  "topics": [
+   "royal_births_weddings_children",
+   "children_school"
+  ],
+  "themes_evoked": [
+   "youth"
+  ],
+  "danish_terms": [
+   "Christian",
+   "folkeskole",
+   "Tranegårdskolen",
+   "Gentofte",
+   "prins"
+  ]
+ },
+ {
+  "id": "2011-049",
+  "topics": [
+   "other"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "bryllup",
+   "William",
+   "Kate",
+   "London",
+   "kongeligt"
+  ]
+ },
+ {
+  "id": "2011-050",
+  "topics": [
+   "terrorism",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "bin",
+   "Laden",
+   "dræbt",
+   "Pakistan",
+   "Abbottabad"
+  ]
+ },
+ {
+  "id": "2011-051",
+  "topics": [
+   "deployed_personnel",
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "F-16",
+   "Gaddafi",
+   "søn",
+   "Tripoli",
+   "angreb"
+  ]
+ },
+ {
+  "id": "2011-052",
+  "topics": [
+   "greenland",
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [
+   "realm_unity"
+  ],
+  "danish_terms": [
+   "Siriuspatruljen",
+   "Grønland",
+   "Mestersvig",
+   "slæde",
+   "jubilæum"
+  ]
+ },
+ {
+  "id": "2011-053",
+  "topics": [
+   "development_aid_poverty_abroad",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "care",
+   "youth"
+  ],
+  "danish_terms": [
+   "Benedikte",
+   "Rwanda",
+   "SOS",
+   "børnebyer",
+   "protektor"
+  ]
+ },
+ {
+  "id": "2011-054",
+  "topics": [
+   "welfare_elderly_health",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsesse",
+   "Mary",
+   "solkampagne",
+   "hudkræft",
+   "kampagne"
+  ]
+ },
+ {
+  "id": "2011-055",
+  "topics": [
+   "royal_travel_state_visits",
+   "climate_green_transition"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "statsbesøg",
+   "Sydkorea",
+   "præsident",
+   "Jutlandia",
+   "vækst"
+  ]
+ },
+ {
+  "id": "2011-056",
+  "topics": [
+   "economy_jobs",
+   "welfare_elderly_health"
+  ],
+  "themes_evoked": [
+   "responsibility",
+   "change"
+  ],
+  "danish_terms": [
+   "efterløn",
+   "tilbagetrækningsreform",
+   "pensionsalder",
+   "Dansk",
+   "Folkeparti",
+   "Radikale"
+  ]
+ },
+ {
+  "id": "2011-057",
+  "topics": [
+   "culture_arts_language",
+   "public_debate_tone"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Trier",
+   "Cannes",
+   "Hitler",
+   "Melancholia",
+   "persona"
+  ]
+ },
+ {
+  "id": "2011-058",
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "vulkan",
+   "Island",
+   "Grímsvötn",
+   "aske",
+   "udbrud"
+  ]
+ },
+ {
+  "id": "2011-059",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Cannes",
+   "Refn",
+   "Drive",
+   "Dunst",
+   "Melancholia"
+  ]
+ },
+ {
+  "id": "2011-060",
+  "topics": [
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [
+   "togetherness"
+  ],
+  "danish_terms": [
+   "Dannebrog",
+   "sommertogt",
+   "Grenaa",
+   "Horsens",
+   "Anholt"
+  ]
+ },
+ {
+  "id": "2011-061",
+  "topics": [
+   "development_aid_poverty_abroad",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "kronprinsen",
+   "Mozambique",
+   "Røde",
+   "Kors",
+   "oversvømmelser"
+  ]
+ },
+ {
+  "id": "2011-062",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "ARoS",
+   "Eliasson",
+   "regnbue",
+   "Aarhus",
+   "kunst"
+  ]
+ },
+ {
+  "id": "2011-063",
+  "topics": [
+   "terrorism"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Doukaev",
+   "brevbombe",
+   "Jørgensen",
+   "Jyllands-Posten",
+   "dom"
+  ]
+ },
+ {
+  "id": "2011-064",
+  "topics": [
+   "royal_initiatives",
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "prinsgemalen",
+   "fond",
+   "pris",
+   "Dannebrog",
+   "Exner"
+  ]
+ },
+ {
+  "id": "2011-065",
+  "topics": [
+   "science_research",
+   "volunteering_civil_society"
+  ],
+  "themes_evoked": [
+   "hope"
+  ],
+  "danish_terms": [
+   "raket",
+   "Copenhagen",
+   "Suborbitals",
+   "Bornholm",
+   "opsendelse"
+  ]
+ },
+ {
+  "id": "2011-066",
+  "topics": [
+   "royal_travel_state_visits",
+   "business_innovation"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsen",
+   "Ukraine",
+   "Kiev",
+   "erhvervsfremstød",
+   "handel"
+  ]
+ },
+ {
+  "id": "2011-067",
+  "topics": [
+   "children_school",
+   "disability_vulnerable_groups"
+  ],
+  "themes_evoked": [
+   "care",
+   "responsibility"
+  ],
+  "danish_terms": [
+   "Brønderslev",
+   "overgreb",
+   "omsorgssvigt",
+   "børn",
+   "dom",
+   "Hjørring"
+  ]
+ },
+ {
+  "id": "2011-068",
+  "topics": [
+   "royal_travel_state_visits",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "dronningen",
+   "Washington",
+   "New",
+   "York",
+   "Obama",
+   "FN"
+  ]
+ },
+ {
+  "id": "2011-069",
+  "topics": [
+   "refugees_migration",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "newcomers",
+   "care"
+  ],
+  "danish_terms": [
+   "flygtningekonventionen",
+   "kronprinsesse",
+   "Mary",
+   "UNHCR",
+   "flygtninge"
+  ]
+ },
+ {
+  "id": "2011-070",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Kurt",
+   "Nielsen",
+   "tennis",
+   "Wimbledon",
+   "død"
+  ]
+ },
+ {
+  "id": "2011-071",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "U21",
+   "EM",
+   "fodbold",
+   "Aalborg",
+   "Herning"
+  ]
+ },
+ {
+  "id": "2011-072",
+  "topics": [
+   "royal_travel_state_visits",
+   "nature_weather_disaster"
+  ],
+  "themes_evoked": [
+   "care",
+   "togetherness"
+  ],
+  "danish_terms": [
+   "kronprinsen",
+   "Japan",
+   "tsunami",
+   "donation",
+   "børn"
+  ]
+ },
+ {
+  "id": "2011-073",
+  "topics": [
+   "royal_births_weddings_children"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Nathalie",
+   "bryllup",
+   "Benedikte",
+   "Berleburg",
+   "prinsesse"
+  ]
+ },
+ {
+  "id": "2011-074",
+  "topics": [
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Libyen",
+   "oprørere",
+   "anerkendelse",
+   "overgangsråd",
+   "Danmark"
+  ]
+ },
+ {
+  "id": "2011-075",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Erling",
+   "Olsen",
+   "formand",
+   "Folketinget",
+   "død"
+  ]
+ },
+ {
+  "id": "2011-076",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "youth"
+  ],
+  "danish_terms": [
+   "Roskilde",
+   "Festival",
+   "musik",
+   "koncert",
+   "festival"
+  ]
+ },
+ {
+  "id": "2011-077",
+  "topics": [
+   "nature_weather_disaster",
+   "climate_green_transition"
+  ],
+  "themes_evoked": [
+   "nature_climate",
+   "togetherness"
+  ],
+  "danish_terms": [
+   "skybrud",
+   "København",
+   "oversvømmelse",
+   "kældre",
+   "regn"
+  ]
+ },
+ {
+  "id": "2011-078",
+  "topics": [
+   "other_war_conflict",
+   "development_aid_poverty_abroad"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Sydsudan",
+   "Sudan",
+   "selvstændighed",
+   "stat",
+   "Afrika"
+  ]
+ },
+ {
+  "id": "2011-079",
+  "topics": [
+   "greenland",
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [
+   "realm_unity"
+  ],
+  "danish_terms": [
+   "Grønland",
+   "Dannebrog",
+   "Thule",
+   "Upernavik",
+   "Nanortalik"
+  ]
+ },
+ {
+  "id": "2011-080",
+  "topics": [
+   "public_debate_tone"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "News",
+   "World",
+   "aflytning",
+   "skandale",
+   "Murdoch"
+  ]
+ },
+ {
+  "id": "2011-081",
+  "topics": [
+   "welfare_elderly_health",
+   "nature_weather_disaster"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Weils",
+   "sygdom",
+   "skybrud",
+   "rotter",
+   "død"
+  ]
+ },
+ {
+  "id": "2011-082",
+  "topics": [
+   "terrorism",
+   "nordic_neighbours"
+  ],
+  "themes_evoked": [
+   "security",
+   "togetherness"
+  ],
+  "danish_terms": [
+   "Utøya",
+   "Oslo",
+   "Breivik",
+   "Norge",
+   "terror",
+   "sorg"
+  ]
+ },
+ {
+  "id": "2011-083",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Winehouse",
+   "sangerinde",
+   "død",
+   "London",
+   "Amy"
+  ]
+ },
+ {
+  "id": "2011-084",
+  "topics": [
+   "other"
+  ],
+  "themes_evoked": [
+   "security",
+   "trust"
+  ],
+  "danish_terms": [
+   "optøjer",
+   "London",
+   "England",
+   "plyndringer",
+   "uro"
+  ]
+ },
+ {
+  "id": "2011-085",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Winther",
+   "Lembourn",
+   "operasangerinde",
+   "skuespiller",
+   "død"
+  ]
+ },
+ {
+  "id": "2011-086",
+  "topics": [
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "security"
+  ],
+  "danish_terms": [
+   "Tripoli",
+   "oprørere",
+   "Gaddafi",
+   "Libyen",
+   "fald"
+  ]
+ },
+ {
+  "id": "2011-087",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Klein",
+   "skuespiller",
+   "komiker",
+   "Jesper",
+   "død"
+  ]
+ },
+ {
+  "id": "2011-088",
+  "topics": [
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsparret",
+   "Dannebrog",
+   "Skagen",
+   "Hanstholm",
+   "Hirtshals"
+  ]
+ },
+ {
+  "id": "2011-089",
+  "topics": [
+   "royal_births_weddings_children"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "Marie",
+   "Joachim",
+   "gravid",
+   "barn",
+   "prinsesse"
+  ]
+ },
+ {
+  "id": "2011-090",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "folketingsvalg",
+   "Løkke",
+   "valg",
+   "udskriver",
+   "statsminister"
+  ]
+ },
+ {
+  "id": "2011-091",
+  "topics": [
+   "development_aid_poverty_abroad",
+   "refugees_migration"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "sult",
+   "Afrikas",
+   "Horn",
+   "Dadaab",
+   "Mary",
+   "Pind"
+  ]
+ },
+ {
+  "id": "2011-092",
+  "topics": [
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "statsbesøg",
+   "Rusland",
+   "Moskva",
+   "Medvedev",
+   "Petersborg"
+  ]
+ },
+ {
+  "id": "2011-093",
+  "topics": [
+   "terrorism",
+   "history_anniversary"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "terrorangreb",
+   "september",
+   "New",
+   "York",
+   "årsdag",
+   "Washington"
+  ]
+ },
+ {
+  "id": "2011-094",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Bakkerud",
+   "racerkører",
+   "ulykke",
+   "død",
+   "England"
+  ]
+ },
+ {
+  "id": "2011-095",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "change"
+  ],
+  "danish_terms": [
+   "folketingsvalg",
+   "rød",
+   "blok",
+   "Thorning-Schmidt",
+   "Venstre",
+   "Enhedslisten"
+  ]
+ },
+ {
+  "id": "2011-096",
+  "topics": [
+   "democracy_elections_politics",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "dronningerunde",
+   "dronningen",
+   "Thorning-Schmidt",
+   "Løkke",
+   "regeringsdannelse"
+  ]
+ },
+ {
+  "id": "2011-097",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "VM",
+   "landevejscykling",
+   "Rudersdal",
+   "København",
+   "cykling"
+  ]
+ },
+ {
+  "id": "2011-098",
+  "topics": [
+   "business_innovation",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "eksportpris",
+   "prinsgemalen",
+   "Fredensborg",
+   "virksomheder",
+   "eksport"
+  ]
+ },
+ {
+  "id": "2011-099",
+  "topics": [
+   "children_school",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "youth",
+   "care"
+  ],
+  "danish_terms": [
+   "mobning",
+   "Mary",
+   "Esbjerg",
+   "Fri",
+   "børn"
+  ]
+ },
+ {
+  "id": "2011-100",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Wedersøe",
+   "skuespiller",
+   "Matador",
+   "forfatter",
+   "død"
+  ]
+ },
+ {
+  "id": "2011-101",
+  "topics": [
+   "police_emergency_services"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "KB-Hallen",
+   "brand",
+   "Frederiksberg",
+   "fredet",
+   "brandvæsen"
+  ]
+ },
+ {
+  "id": "2011-102",
+  "topics": [
+   "culture_arts_language",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsparrets",
+   "kulturpris",
+   "Ingels",
+   "Klougart",
+   "Musikhuset"
+  ]
+ },
+ {
+  "id": "2011-103",
+  "topics": [
+   "welfare_elderly_health"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "fedtafgift",
+   "mættet",
+   "fedt",
+   "afgift",
+   "sundhed"
+  ]
+ },
+ {
+  "id": "2011-104",
+  "topics": [
+   "democracy_elections_politics",
+   "equality_minorities"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "change"
+  ],
+  "danish_terms": [
+   "Thorning-Schmidt",
+   "statsminister",
+   "regering",
+   "SF",
+   "Radikale",
+   "Amalienborg"
+  ]
+ },
+ {
+  "id": "2011-105",
+  "topics": [
+   "technology_social_media_ai",
+   "business_innovation"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Jobs",
+   "Apple",
+   "død",
+   "iPhone",
+   "Steve"
+  ]
+ },
+ {
+  "id": "2011-106",
+  "topics": [
+   "climate_green_transition",
+   "business_innovation"
+  ],
+  "themes_evoked": [
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "grøn",
+   "vækst",
+   "kronprinsen",
+   "forum",
+   "København"
+  ]
+ },
+ {
+  "id": "2011-107",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [
+   "togetherness"
+  ],
+  "danish_terms": [
+   "EM",
+   "Portugal",
+   "landsholdet",
+   "Bendtner",
+   "Parken"
+  ]
+ },
+ {
+  "id": "2011-108",
+  "topics": [
+   "other_war_conflict",
+   "deployed_personnel"
+  ],
+  "themes_evoked": [
+   "security",
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Gaddafi",
+   "dræbt",
+   "Sirte",
+   "Libyen",
+   "F-16"
+  ]
+ },
+ {
+  "id": "2011-109",
+  "topics": [
+   "royal_travel_state_visits",
+   "business_innovation"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsparret",
+   "Boston",
+   "New",
+   "York",
+   "eksportfremstød",
+   "design"
+  ]
+ },
+ {
+  "id": "2011-110",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Boye",
+   "håndbold",
+   "DHF",
+   "formand",
+   "død"
+  ]
+ },
+ {
+  "id": "2011-111",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Brandt",
+   "modeskaber",
+   "designer",
+   "mode",
+   "død"
+  ]
+ },
+ {
+  "id": "2011-112",
+  "topics": [
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "prinsgemalen",
+   "Riyadh",
+   "kondolence",
+   "Saudi-Arabien",
+   "Sultan"
+  ]
+ },
+ {
+  "id": "2011-113",
+  "topics": [
+   "economy_jobs",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "finanslov",
+   "kickstart",
+   "Enhedslisten",
+   "Corydon",
+   "regeringen"
+  ]
+ },
+ {
+  "id": "2011-114",
+  "topics": [
+   "development_aid_poverty_abroad",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "UNICEF",
+   "kronprinsparret",
+   "William",
+   "Kate",
+   "Østafrika",
+   "nødhjælp"
+  ]
+ },
+ {
+  "id": "2011-115",
+  "topics": [
+   "deployed_personnel",
+   "defence_nato_conscription"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Mary",
+   "Hjemmeværnet",
+   "Kosovo",
+   "løjtnant",
+   "deling"
+  ]
+ },
+ {
+  "id": "2011-116",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Nørgaard",
+   "minister",
+   "socialdemokrat",
+   "død",
+   "Ivar"
+  ]
+ },
+ {
+  "id": "2011-117",
+  "topics": [
+   "development_aid_poverty_abroad",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "UNFPA",
+   "befolkning",
+   "milliarder",
+   "udstilling",
+   "Mary"
+  ]
+ },
+ {
+  "id": "2011-118",
+  "topics": [
+   "economy_jobs"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "motorvej",
+   "Brande",
+   "Riis",
+   "Herning",
+   "Horsens"
+  ]
+ },
+ {
+  "id": "2011-119",
+  "topics": [
+   "eu_europe",
+   "economy_jobs"
+  ],
+  "themes_evoked": [
+   "change"
+  ],
+  "danish_terms": [
+   "Berlusconi",
+   "gældskrise",
+   "euro",
+   "Italien",
+   "Monti"
+  ]
+ },
+ {
+  "id": "2011-120",
+  "topics": [
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Syrien",
+   "Liga",
+   "suspendering",
+   "Assad",
+   "opstand"
+  ]
+ },
+ {
+  "id": "2011-121",
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "themes_evoked": [
+   "royal_continuity",
+   "gratitude"
+  ],
+  "danish_terms": [
+   "regeringsjubilæum",
+   "dronningen",
+   "jubilæum",
+   "tronbestigelse",
+   "program"
+  ]
+ },
+ {
+  "id": "2011-122",
+  "topics": [
+   "loneliness",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "care",
+   "togetherness"
+  ],
+  "danish_terms": [
+   "ensomhed",
+   "Mary",
+   "Fonden",
+   "Diamant",
+   "konference"
+  ]
+ },
+ {
+  "id": "2011-123",
+  "topics": [
+   "disability_vulnerable_groups",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "Marie",
+   "autisme",
+   "Specialisterne",
+   "Landsforeningen",
+   "Ballerup"
+  ]
+ },
+ {
+  "id": "2011-124",
+  "topics": [
+   "royal_travel_state_visits",
+   "climate_green_transition"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsparret",
+   "Australien",
+   "Sydney",
+   "Gillard",
+   "eksportfremstød"
+  ]
+ },
+ {
+  "id": "2011-125",
+  "topics": [
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsen",
+   "Vietnam",
+   "Hanoi",
+   "diplomatiske",
+   "forbindelser"
+  ]
+ },
+ {
+  "id": "2011-126",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Hveger",
+   "svømmer",
+   "verdensrekord",
+   "død",
+   "Ragnhild"
+  ]
+ },
+ {
+  "id": "2011-127",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "trust"
+  ],
+  "danish_terms": [
+   "skattesag",
+   "Kinnock",
+   "kommission",
+   "Skatteministeriet",
+   "Möger"
+  ]
+ },
+ {
+  "id": "2011-128",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Melancholia",
+   "Bier",
+   "filmpris",
+   "Mikkelsen",
+   "Trier"
+  ]
+ },
+ {
+  "id": "2011-129",
+  "topics": [
+   "economy_jobs"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Nationalbanken",
+   "rente",
+   "udlånsrente",
+   "rekordlav",
+   "rentenedsættelse"
+  ]
+ },
+ {
+  "id": "2011-130",
+  "topics": [
+   "new_year_ritual"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "nytårstale",
+   "nytårskur",
+   "dronningen",
+   "presse",
+   "Amalienborg"
+  ]
+ },
+ {
+  "id": "2011-131",
+  "topics": [
+   "other"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Kim",
+   "Jong-il",
+   "Nordkorea",
+   "død",
+   "diktator"
+  ]
+ },
+ {
+  "id": "2011-132",
+  "topics": [
+   "democracy_elections_politics",
+   "history_anniversary"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Havel",
+   "Tjekkiet",
+   "præsident",
+   "dissident",
+   "død"
+  ]
+ },
+ {
+  "id": "2011-133",
+  "topics": [
+   "economy_jobs"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Frederikssundmotorvejen",
+   "motorvej",
+   "Frederikssund",
+   "indvielse",
+   "etape"
+  ]
+ },
+ {
+  "id": "2011-L01",
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "regeringsjubilæum",
+   "dronningen",
+   "tronbestigelse",
+   "fotos",
+   "kongehuset"
+  ]
+ },
+ {
+  "id": "2011-L02",
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "pressemøde",
+   "dronningen",
+   "jubilæum",
+   "Amalienborg",
+   "regeringsjubilæum"
+  ]
+ },
+ {
+  "id": "2011-L03",
+  "topics": [
+   "nature_weather_disaster",
+   "nordic_neighbours"
+  ],
+  "themes_evoked": [
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "storm",
+   "Dagmar",
+   "Norge",
+   "Sverige",
+   "strøm"
+  ]
+ }
+]
