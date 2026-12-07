@@ -71,13 +71,16 @@ def environment() -> dict:
     return {"python": platform.python_version(), "numpy": numpy.__version__, "platform": platform.platform()}
 
 
-def run_record(command: str, outputs: list[Path]) -> dict:
-    """Everything needed to say what produced a set of output files."""
+def run_record(command: str, outputs: list[Path], git: dict | None = None) -> dict:
+    """Everything needed to say what produced a set of output files.
+
+    Pass `git` = git_state() taken before the outputs were written; taken afterwards, the new
+    output files themselves count as uncommitted changes."""
     texts = check_texts()
     return {
         "command": command,
         "run_at_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "git": git_state(),
+        "git": git or git_state(),
         "inputs": {"fingerprint": fingerprint(), "texts_checked": texts["checked"],
                    "texts_missing": texts["missing"], "texts_changed": texts["changed"]},
         "environment": environment(),
@@ -85,10 +88,10 @@ def run_record(command: str, outputs: list[Path]) -> dict:
     }
 
 
-def write_run_record(path: Path, command: str, outputs: list[Path]) -> dict:
+def write_run_record(path: Path, command: str, outputs: list[Path], git: dict | None = None) -> dict:
     """Write the record next to the outputs. If a record already exists for byte-identical outputs it is
     kept, so the record names the first run that produced exactly these files and a re-run changes nothing."""
-    record = run_record(command, outputs)
+    record = run_record(command, outputs, git)
     if path.exists():
         earlier = json.loads(path.read_text(encoding="utf-8"))
         if earlier.get("outputs") == record["outputs"]:

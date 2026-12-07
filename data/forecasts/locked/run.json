@@ -1,0 +1,24 @@
+{
+  "command": "scripts/run_locked.py --locked",
+  "run_at_utc": "2026-12-07T21:33:05Z",
+  "git": {
+    "commit": "ee9fa10459fa1c21f9308e105dd73e6b4b64eb6c",
+    "uncommitted_changes": false
+  },
+  "inputs": {
+    "fingerprint": "0ea3611fd2aac5228d1bd6669d84ef19697f64004a8f808aaf223c5e1464a26b",
+    "texts_checked": 308,
+    "texts_missing": [],
+    "texts_changed": []
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39"
+  },
+  "outputs": {
+    "data/forecasts/locked/predictions.csv": "f431425fb5945853ce000ee9e7646df332b4dbe48bb3721fb2120af80b9ce9d6",
+    "data/forecasts/locked/report.txt": "6fe7551fb429b53c77ebd405da4eaf9f9ebec8f72f09f20239d455d2cfeb777f"
+  },
+  "note": "Corrected by hand on 2026-12-07: uncommitted_changes was recorded as true because the output files of this run were already on disk when the record was written. The script had checked for a clean tree before starting, so the run was made from exactly the commit named here. The script now records the state at the start."
+}

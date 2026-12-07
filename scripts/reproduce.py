@@ -34,7 +34,8 @@ RESULTS = ["data/processed/word_counts_by_year.csv", "data/processed/selections_
            "results/backtest_development.csv",
            "data/forecasts/dry-run/predictions.csv", "data/forecasts/dry-run/report.txt",
            "data/forecasts/2026/word_probabilities.csv", "data/forecasts/2026/count_markets.csv",
-           "data/forecasts/2026/combinations.csv"]
+           "data/forecasts/2026/combinations.csv",
+           "data/forecasts/locked/predictions.csv", "data/forecasts/locked/report.txt"]
 
 
 def main() -> int:

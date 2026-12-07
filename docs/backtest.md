@@ -253,3 +253,7 @@ What this shows:
 - **The ladder is frozen here.** Final model: E4 = history + government texts + news signals + kind of word + word families + the King's own speeches. The event records are still used, as reading material for the language-model panel (E5) and as one of the "direct signals" in the betting rule, not as model features.
 - What the frozen ladder says about the original idea: the year's mood, as far as these measurements go, reaches the speech through specific words that are already in the air (in government texts, royal news, the year's Wikipedia page), not through a measurable shift in themes. Which unexpected words appear is only weakly predictable: the final model lifts log loss on never-said words by about 7%, from a hit rate under 1%.
 
+## The locked run (7 December 2026)
+
+Made once, after the reproducibility work was merged. Results and what they mean: [locked-run.md](locked-run.md). In short: the final model beats the baseline by 3.6% in log loss overall and 4.7% on rarely said words, in five of six years; the betting rule about breaks even at realistic prices while betting on everything loses 56–67%.
+
