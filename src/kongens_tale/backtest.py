@@ -27,7 +27,10 @@ FEATURES = ("logit_rate_all", "logit_rate_10", "logit_rate_recency", "last1", "l
             "gap", "log_mean_count", "ritual_share", "never_said")
 BASELINE_FEATURES = ("logit_rate_all", "last1", "last3")
 UPSTREAM_FEATURES = ("opening_said", "opening_log_count", "opening_prev_rate", "pm_said", "pm_prev_rate")
+NEWS_FEATURES = ("wiki_said", "wiki_log_count", "has_wiki", "royal_said", "royal_log_count", "royal_prev_rate", "has_royal")
 GOV = ROOT / "data/raw/government-voice"
+WIKI = ROOT / "data/raw/wikipedia_asof"
+ROYAL = ROOT / "data/raw/royal_news"
 
 
 # ---------------------------------------------------------------- data
@@ -77,6 +80,17 @@ def load_upstream(last_year: int) -> dict[tuple[str, int], list[str]]:
         path = GOV / (item.get("text_file") or "")
         if kind and year <= last_year and item.get("text_file") and path.exists():
             out[kind, year] = tokenize(path.read_text(encoding="utf-8"))
+    for year in range(FIRST_YEAR, last_year + 1):
+        # Danish Wikipedia's page for the year as it stood on 20 December of that year
+        page = WIKI / str(year) / "da.wikitext"
+        if page.exists():
+            out["wiki", year] = tokenize(page.read_text(encoding="utf-8"))
+        # titles of everything the royal house published that year up to 20 December
+        news = ROYAL / f"{year}.json"
+        if news.exists():
+            titles = [n["title"] for n in json.loads(news.read_text(encoding="utf-8"))
+                      if n.get("date") and n["date"] <= f"{year}-12-20"]
+            out["royal", year] = tokenize(" . ".join(titles))
     return out
 
 
@@ -144,9 +158,15 @@ class History:
 
         opening, opening_prev = upstream("opening")
         pm, pm_prev = upstream("pm")
+        wiki, _ = upstream("wiki")
+        royal, royal_prev = upstream("royal")
         return {
             "opening_said": float(opening > 0), "opening_log_count": math.log1p(opening),
             "opening_prev_rate": opening_prev, "pm_said": float(pm > 0), "pm_prev_rate": pm_prev,
+            "wiki_said": float(wiki > 0), "wiki_log_count": math.log1p(wiki),
+            "has_wiki": float(("wiki", year) in self.corpus.upstream),
+            "royal_said": float(royal > 0), "royal_log_count": math.log1p(royal), "royal_prev_rate": royal_prev,
+            "has_royal": float(("royal", year) in self.corpus.upstream),
             "logit_rate_all": logit(rate(said)),
             "logit_rate_10": logit(rate(said[-10:])),
             "logit_rate_recency": logit(rate(said, decay)),
@@ -226,7 +246,8 @@ def walk_forward(test_years: list[int], selections: list[str] | None = None,
         if not test:
             continue
         y = np.array([r.label for r in train], dtype=float)
-        for name, cols in (("B3", BASELINE_FEATURES), ("E1", FEATURES), ("E1U", FEATURES + UPSTREAM_FEATURES)):
+        for name, cols in (("B3", BASELINE_FEATURES), ("E1", FEATURES), ("E1U", FEATURES + UPSTREAM_FEATURES),
+                           ("E1N", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES)):
             model = fit_logistic(np.array([[r.feats[c] for c in cols] for r in train]), y, l2)
             p = predict_logistic(model, np.array([[r.feats[c] for c in cols] for r in test]))
             for r, v in zip(test, p):

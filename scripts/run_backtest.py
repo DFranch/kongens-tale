@@ -9,7 +9,7 @@ import sys
 
 from kongens_tale import backtest as bt
 
-MODELS = ("B0", "B1", "B3", "E1", "E1U")
+MODELS = ("B0", "B1", "B3", "E1", "E1U", "E1N")
 
 
 def report(title: str, rows: list[bt.Row]) -> None:
@@ -21,7 +21,7 @@ def report(title: str, rows: list[bt.Row]) -> None:
         if m != "B3":
             lo, hi = bt.bootstrap_skill(rows, m, "B3")
             line += f" {bt.skill(rows, m, 'B3'):12.3f}   [{lo:6.3f}, {hi:6.3f}]"
-        if m == "E1U":
+        if m in ("E1U", "E1N"):
             lo, hi = bt.bootstrap_skill(rows, m, "E1")
             line += f"   vs E1 {bt.skill(rows, m, 'E1'):.3f} [{lo:.3f}, {hi:.3f}]"
         print(line)
@@ -34,6 +34,11 @@ def main() -> int:
     report("All selections", rows)
     report("Low base rate (B0 under 20%)", [r for r in rows if r.preds["B0"] < 0.2])
     report("Never said before", [r for r in rows if r.feats["never_said"]])
+    recent = [r for r in rows if r.year >= 2008]
+    if recent:
+        report("Test years from 2008 (dated news signals available)", recent)
+        report("Test years from 2008, low base rate", [r for r in recent if r.preds["B0"] < 0.2])
+        report("Test years from 2008, never said before", [r for r in recent if r.feats["never_said"]])
     return 0
 
 
