@@ -1,0 +1,695 @@
+{
+ "year": 2014,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 29,
+ "headline_themes": [
+  "trust",
+  "responsibility",
+  "newcomers"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "trust"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "a traditional Danish Christmas song quoted ('Hvad du ønsker, skal du få'); song not identified with certainty",
+     "when": "traditional",
+     "explicitness": "described",
+     "words_used": [
+      "den gamle julesang"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "trust"
+   ],
+   "topics": [
+    "children_school"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "children_school",
+    "economy_jobs",
+    "business_innovation"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "youth"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "moral_appeal",
+   "themes": [
+    "youth",
+    "hope"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "the years of economic crisis after 2008",
+     "when": "2008-2013",
+     "explicitness": "described",
+     "words_used": [
+      "år med økonomisk krise"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "care"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Bullying/harassment and bystanders; no matching topic."
+  },
+  {
+   "i": 12,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "ukraine_war",
+    "other_war_conflict"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Russia's annexation of Crimea and the war in eastern Ukraine",
+     "when": "2014-02 onwards",
+     "explicitness": "implied",
+     "words_used": [
+      "lande, som slet ikke ligger så fjernt fra os"
+     ]
+    },
+    {
+     "what": "conflicts in the Middle East incl. the rise of ISIL in Syria and Iraq",
+     "when": "2014",
+     "explicitness": "implied",
+     "words_used": [
+      "uro og usikkerhed har grebet om sig flere steder i verden"
+     ]
+    },
+    {
+     "what": "the 1930s and the run-up to the Second World War",
+     "when": "1930s",
+     "explicitness": "implied",
+     "words_used": [
+      "tider, som vi nødigt vil genopleve"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "world_situation",
+   "themes": [
+    "newcomers"
+   ],
+   "topics": [
+    "refugees_migration"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "large refugee flows towards Europe and Denmark",
+     "when": "2014",
+     "explicitness": "described",
+     "words_used": [
+      "den voldsomme flygtningestrøm"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "care"
+   ],
+   "topics": [
+    "refugees_migration",
+    "other_war_conflict"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Syrian civil war",
+     "when": "ongoing since 2011",
+     "explicitness": "named",
+     "words_used": [
+      "borgerkrig i Syrien"
+     ]
+    },
+    {
+     "what": "thousands of refugees arriving in Denmark",
+     "when": "2014",
+     "explicitness": "described",
+     "words_used": [
+      "tusindvis af flygtninge kommet til Danmark"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "togetherness"
+   ],
+   "topics": [
+    "integration",
+    "volunteering_civil_society",
+    "refugees_migration"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish municipalities receiving refugees",
+     "when": "2014",
+     "explicitness": "named",
+     "words_used": [
+      "Kommunerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "moral_appeal",
+   "themes": [
+    "newcomers",
+    "responsibility"
+   ],
+   "topics": [
+    "integration"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "thanks",
+   "themes": [
+    "gratitude",
+    "newcomers"
+   ],
+   "topics": [
+    "volunteering_civil_society",
+    "refugees_migration"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "gratitude"
+   ],
+   "topics": [
+    "greenland",
+    "democracy_elections_politics",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Greenland political crisis: Premier Aleqa Hammond's resignation over an expenses affair and early election",
+     "when": "2014-09 to 2014-11-28",
+     "explicitness": "implied",
+     "words_used": [
+      "politisk søgang"
+     ]
+    },
+    {
+     "what": "Greenland's economic problems (e.g. failed mining projects)",
+     "when": "2014",
+     "explicitness": "implied",
+     "words_used": [
+      "økonomiske udfordringer"
+     ]
+    },
+    {
+     "what": "Crown Prince family's visit to Greenland",
+     "when": "summer 2014",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsfamiliens besøg i Grønland i sommer"
+     ]
+    },
+    {
+     "what": "Prince Consort Henrik",
+     "when": "2014",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsgemalen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "faroe_islands",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "faroe_islands",
+    "economy_jobs",
+    "seafarers_fishing_farming"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "possibly international conditions for Faroese fisheries and exports (fish trade disputes, Russia sanctions context)",
+     "when": "2014",
+     "explicitness": "implied",
+     "words_used": [
+      "de udfordringer, som det internationale samfund betinger"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "greenland",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "planned royal visits to the Faroe Islands and Greenland",
+     "when": "summer 2015",
+     "explicitness": "named",
+     "words_used": [
+      "Til sommer vil vi sammen besøge både Færøerne og Grønland"
+     ]
+    }
+   ],
+   "note": "Covers both Faroe Islands and Greenland; labelled greenland."
+  },
+  {
+   "i": 21,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "150th anniversary of the storming of Dybbøl and the defeat of 1864",
+     "when": "1864-04-18, commemorated 2014-04-18",
+     "explicitness": "named",
+     "words_used": [
+      "Stormen på Dybbøl i 1864"
+     ]
+    },
+    {
+     "what": "centenary of the outbreak of the First World War",
+     "when": "1914, marked 2014",
+     "explicitness": "named",
+     "words_used": [
+      "100-året for udbruddet af Første Verdenskrig"
+     ]
+    },
+    {
+     "what": "1920 plebiscites returning North Schleswig to Denmark",
+     "when": "1920",
+     "explicitness": "described",
+     "words_used": [
+      "sønderjyderne i 1920 kunne stemme sig tilbage"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "history_anniversary"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "King Christian X's words at the new border at Kruså during the Reunification",
+     "when": "1920-07",
+     "explicitness": "named",
+     "words_used": [
+      "Christian X",
+      "Kruså",
+      "Genforeningen i 1920"
+     ]
+    },
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing since 1920",
+     "explicitness": "named",
+     "words_used": [
+      "Sydslesvigerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 23,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "other_war_conflict",
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish soldiers training local forces in Afghanistan and Iraq",
+     "when": "2014",
+     "explicitness": "named",
+     "words_used": [
+      "Afghanistan og Irak"
+     ]
+    },
+    {
+     "what": "Danish naval transport of Syrian chemical weapons",
+     "when": "2014",
+     "explicitness": "described",
+     "words_used": [
+      "transporteret farlige kemiske stoffer væk fra Syrien"
+     ]
+    },
+    {
+     "what": "anti-piracy patrols off the Horn of Africa",
+     "when": "2008-2014",
+     "explicitness": "named",
+     "words_used": [
+      "Afrikas Horn"
+     ]
+    },
+    {
+     "what": "Danish F-16s in the air campaign against ISIL over Iraq",
+     "when": "from 2014-10",
+     "explicitness": "named",
+     "words_used": [
+      "Flyvevåbnet",
+      "luftrummet over Irak"
+     ]
+    },
+    {
+     "what": "Danish doctors and nurses in the fight against the West African Ebola epidemic",
+     "when": "2014",
+     "explicitness": "named",
+     "words_used": [
+      "ebola-epidemi"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 24,
+   "slot": "domestic_theme",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "welfare_elderly_health",
+    "disability_vulnerable_groups"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [],
+   "note": "Greeting to the sick and grieving; no slot for such greetings."
+  },
+  {
+   "i": 25,
+   "slot": "danes_abroad",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 26,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_transition_jubilee",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Consort Henrik's 80th birthday",
+     "when": "2014-06-11",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsgemalen",
+      "hans 80 års fødselsdag"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 27,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 28,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

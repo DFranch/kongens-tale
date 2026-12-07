@@ -1,0 +1,501 @@
+{
+ "year": 1977,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 21,
+ "headline_themes": [
+  "heritage_identity",
+  "togetherness",
+  "responsibility"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "domestic_theme",
+   "themes": [
+    "security",
+    "responsibility"
+   ],
+   "topics": [
+    "economy_jobs",
+    "terrorism"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "International economic crisis",
+     "when": "ongoing since 1973",
+     "explicitness": "described",
+     "words_used": [
+      "den internationale økonomiske krise"
+     ]
+    },
+    {
+     "what": "Left-wing terrorism in West Germany ('German Autumn': Schleyer kidnapping, Landshut hijacking)",
+     "when": "1977-09 to 1977-10",
+     "explicitness": "described",
+     "words_used": [
+      "den blinde terror har også vist sig meget nær ved vore grænser"
+     ]
+    },
+    {
+     "what": "Rising violence in Denmark",
+     "when": "1970s",
+     "explicitness": "implied",
+     "words_used": [
+      "vold er ikke længere et sjældent fænomen i vort eget land"
+     ]
+    },
+    {
+     "what": "Possibly fragmented Danish politics and difficult compromises after the 1973 landslide election",
+     "when": "1973-1977",
+     "explicitness": "implied",
+     "words_used": [
+      "viljerne kan synes mindre og mindre villige til at bøje sig mod hinanden herhjemme"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "togetherness"
+   ],
+   "topics": [],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "togetherness"
+   ],
+   "topics": [
+    "history_anniversary",
+    "culture_arts_language",
+    "public_debate_tone"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Ancient origins of the names 'Danmark' and 'danskere'",
+     "when": "early medieval",
+     "explicitness": "described",
+     "words_used": [
+      "Danmark er vort land. Danskere kalder vi os"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "world_situation",
+   "themes": [
+    "responsibility",
+    "togetherness"
+   ],
+   "topics": [
+    "economy_jobs",
+    "development_aid_poverty_abroad",
+    "climate_green_transition"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "World economic crisis",
+     "when": "ongoing since 1973",
+     "explicitness": "described",
+     "words_used": [
+      "den økonomiske krise, som hærger verden"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Line of quotation begun in [9]"
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Line of quotation begun in [9]"
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Line of quotation begun in [9]"
+  },
+  {
+   "i": 8,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Line of quotation begun in [9]"
+  },
+  {
+   "i": 9,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "responsibility"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "John Donne, Devotions upon Emergent Occasions, Meditation XVII ('No man is an island')",
+     "when": "1624",
+     "explicitness": "named",
+     "words_used": [
+      "John Donne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "world_situation",
+   "themes": [
+    "responsibility",
+    "hope"
+   ],
+   "topics": [
+    "development_aid_poverty_abroad",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish official development aid and international engagement",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "det officielle Danmark"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "hope"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "H.C. Andersen's song 'I Danmark er jeg født'",
+     "when": "1850",
+     "explicitness": "described",
+     "words_used": [
+      "den gamle sang"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Line of song quotation begun in [11]"
+  },
+  {
+   "i": 13,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Line of song quotation begun in [11]"
+  },
+  {
+   "i": 14,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "heritage_identity"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Prince Henrik and the two princes Frederik and Joachim",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "prinsen og jeg og vore to drenge"
+     ]
+    }
+   ],
+   "note": "Appeal on open debate, then a royal family thank-you at the end"
+  },
+  {
+   "i": 15,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Public servants at home and abroad",
+     "when": "1977",
+     "explicitness": "described",
+     "words_used": [
+      "alle i det danske samfunds tjeneste"
+     ]
+    },
+    {
+     "what": "Armed forces, police and others risking life and limb",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "med liv og førlighed som indsats"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "greenland",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Faroe Islands",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    },
+    {
+     "what": "Greenland",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland"
+     ]
+    },
+    {
+     "what": "Planned royal visit to the Faroes",
+     "when": "summer 1978",
+     "explicitness": "described",
+     "words_used": [
+      "til sommer at gense Færøerne"
+     ]
+    },
+    {
+     "what": "Hoped-for visit to Godthåb (Nuuk)",
+     "when": "1978",
+     "explicitness": "named",
+     "words_used": [
+      "Godthåb"
+     ]
+    }
+   ],
+   "note": "Joint greeting to Faroes and Greenland"
+  },
+  {
+   "i": 17,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "care"
+   ],
+   "topics": [
+    "economy_jobs",
+    "youth_wellbeing"
+   ],
+   "tone": "worried",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "High unemployment, especially youth unemployment, in Denmark",
+     "when": "1977-1978",
+     "explicitness": "described",
+     "words_used": [
+      "de mange unge, som ser sig ude af stand til at finde beskæftigelse"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "closing",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

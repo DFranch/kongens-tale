@@ -1,0 +1,504 @@
+{
+ "year": 1977,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 21,
+ "headline_themes": [
+  "heritage_identity",
+  "responsibility",
+  "togetherness"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "responsibility"
+   ],
+   "topics": [
+    "terrorism",
+    "economy_jobs",
+    "public_debate_tone"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "International economic crisis",
+     "when": "ongoing since 1973",
+     "explicitness": "described",
+     "words_used": [
+      "den internationale økonomiske krise"
+     ]
+    },
+    {
+     "what": "Left-wing terrorism in West Germany ('German Autumn': Schleyer kidnapping, Mogadishu hijacking)",
+     "when": "1977-09 to 1977-10",
+     "explicitness": "described",
+     "words_used": [
+      "den blinde terror har også vist sig meget nær ved vore grænser"
+     ]
+    },
+    {
+     "what": "Rising violence in Denmark",
+     "when": "1977",
+     "explicitness": "described",
+     "words_used": [
+      "vold er ikke længere et sjældent fænomen i vort eget land"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "togetherness"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "togetherness"
+   ],
+   "topics": [
+    "culture_arts_language",
+    "public_debate_tone"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "world_situation",
+   "themes": [
+    "responsibility",
+    "togetherness"
+   ],
+   "topics": [
+    "economy_jobs",
+    "development_aid_poverty_abroad",
+    "climate_green_transition"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "World economic crisis",
+     "when": "1970s",
+     "explicitness": "described",
+     "words_used": [
+      "den økonomiske krise, som hærger verden"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "John Donne, Devotions upon Emergent Occasions, Meditation XVII (quoted)",
+     "when": "1624",
+     "explicitness": "described",
+     "words_used": [
+      "Hvert menneskes død"
+     ]
+    }
+   ],
+   "note": "poem quotation split over paragraphs 5-8"
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "poem line"
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "poem line"
+  },
+  {
+   "i": 8,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "poem line"
+  },
+  {
+   "i": 9,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "responsibility"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "John Donne",
+     "when": "17th century",
+     "explicitness": "named",
+     "words_used": [
+      "John Donne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "world_situation",
+   "themes": [
+    "responsibility",
+    "gratitude"
+   ],
+   "topics": [
+    "development_aid_poverty_abroad",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish development aid and international contributions",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "Dansk indsats"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "1977",
+     "explicitness": "described",
+     "words_used": [
+      "Prinsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "H.C. Andersen's song 'I Danmark er jeg født'",
+     "when": "1850",
+     "explicitness": "described",
+     "words_used": [
+      "den gamle sang"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Line from H.C. Andersen's 'I Danmark er jeg født'",
+     "when": "1850",
+     "explicitness": "implied",
+     "words_used": [
+      "der har jeg rod"
+     ]
+    }
+   ],
+   "note": "song line"
+  },
+  {
+   "i": 13,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "song line"
+  },
+  {
+   "i": 14,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "trust"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Prince Henrik",
+     "when": "1977",
+     "explicitness": "described",
+     "words_used": [
+      "prinsen"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik and Prince Joachim",
+     "when": "1977",
+     "explicitness": "described",
+     "words_used": [
+      "vore to drenge"
+     ]
+    }
+   ],
+   "note": "ends with royal family's thanks"
+  },
+  {
+   "i": 15,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services",
+    "deployed_personnel"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Armed forces, police and others in public service",
+     "when": "1977",
+     "explicitness": "implied",
+     "words_used": [
+      "med liv og førlighed som indsats"
+     ]
+    },
+    {
+     "what": "Possibly Danish personnel serving abroad (e.g. UN peacekeeping)",
+     "when": "1977",
+     "explicitness": "implied",
+     "words_used": [
+      "hjemme som ude"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "greenland",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Planned royal visit to the Faroe Islands",
+     "when": "summer 1978",
+     "explicitness": "described",
+     "words_used": [
+      "til sommer at gense Færøerne"
+     ]
+    },
+    {
+     "what": "Hoped-for visit to Godthåb (Nuuk)",
+     "when": "1978",
+     "explicitness": "named",
+     "words_used": [
+      "Godthåb"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "1977",
+     "explicitness": "described",
+     "words_used": [
+      "Prinsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "care"
+   ],
+   "topics": [
+    "economy_jobs",
+    "youth_wellbeing"
+   ],
+   "tone": "worried",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "High (youth) unemployment in Denmark",
+     "when": "1977-78",
+     "explicitness": "described",
+     "words_used": [
+      "mange unge, som ser sig ude af stand til at finde beskæftigelse"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "closing",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

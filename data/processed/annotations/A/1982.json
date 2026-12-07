@@ -1,0 +1,424 @@
+{
+ "year": 1982,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 15,
+ "headline_themes": [
+  "togetherness",
+  "care",
+  "responsibility"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The year 1982",
+     "when": "1982",
+     "explicitness": "named",
+     "words_used": [
+      "1982"
+     ]
+    },
+    {
+     "what": "Long-running economic crisis and unemployment in Denmark",
+     "when": "ongoing since late 1970s",
+     "explicitness": "described",
+     "words_used": [
+      "Den krise, som vi længe har levet med"
+     ]
+    },
+    {
+     "what": "Earlier economic crises, e.g. the 1930s depression",
+     "when": "1930s",
+     "explicitness": "implied",
+     "words_used": [
+      "tidligere tiders kriser"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude",
+    "change"
+   ],
+   "topics": [
+    "welfare_elderly_health",
+    "technology_social_media_ai"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Post-war growth of the Danish welfare society",
+     "when": "c. 1950-1980",
+     "explicitness": "described",
+     "words_used": [
+      "De fremskridt, vi har oplevet i den sidste menneskealder"
+     ]
+    }
+   ],
+   "note": "Looks back over a generation, not just the past year"
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "admonishing",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Unnamed post-war commentator who feared Danes would become 'spoiled, selfish and ungrateful'",
+     "when": "late 1940s",
+     "explicitness": "implied",
+     "words_used": [
+      "en bekymret sortseer"
+     ]
+    },
+    {
+     "what": "Post-war economic upswing",
+     "when": "late 1940s",
+     "explicitness": "described",
+     "words_used": [
+      "et par år efter krigen, da opgangen så småt kunne skimtes"
+     ]
+    },
+    {
+     "what": "Second World War",
+     "when": "1939-1945",
+     "explicitness": "described",
+     "words_used": [
+      "krigen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "gratitude"
+   ],
+   "topics": [
+    "economy_jobs",
+    "climate_green_transition"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The recycling ('genbrug') trend",
+     "when": "early 1980s",
+     "explicitness": "described",
+     "words_used": [
+      "genbrug"
+     ]
+    },
+    {
+     "what": "Long-running economic crisis and unemployment in Denmark",
+     "when": "ongoing since late 1970s",
+     "explicitness": "described",
+     "words_used": [
+      "krisetider"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "care",
+    "youth"
+   ],
+   "topics": [
+    "economy_jobs",
+    "youth_wellbeing"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Unemployment, especially youth unemployment",
+     "when": "1982",
+     "explicitness": "described",
+     "words_used": [
+      "dem, som er uden arbejde",
+      "de unge, der ikke kan komme i gang med et aktivt arbejdsliv"
+     ]
+    },
+    {
+     "what": "Weak international economic outlook for 1983",
+     "when": "1983",
+     "explicitness": "implied",
+     "words_used": [
+      "ikke udefra, vi skal vente blidere vinde"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "moral_appeal",
+   "themes": [
+    "newcomers",
+    "trust"
+   ],
+   "topics": [
+    "integration",
+    "refugees_migration"
+   ],
+   "tone": "admonishing",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Immigrants and guest workers who came to Denmark during the boom years",
+     "when": "1960s-1970s",
+     "explicitness": "described",
+     "words_used": [
+      "I de gode år åbnede vi vore døre for mange mennesker fra andre egne af verden"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "gratitude"
+   ],
+   "topics": [
+    "greenland",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal family's visit to Greenland",
+     "when": "summer 1982",
+     "explicitness": "named",
+     "words_used": [
+      "Grønlandsrejsen i sommer"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "n/a",
+     "explicitness": "described",
+     "words_used": [
+      "min mand"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik and Prince Joachim",
+     "when": "n/a",
+     "explicitness": "described",
+     "words_used": [
+      "vore to drenge"
+     ]
+    },
+    {
+     "what": "Social change in Greenland under Home Rule",
+     "when": "since 1979",
+     "explicitness": "implied",
+     "words_used": [
+      "Der sker så meget i det grønlandske samfund i disse år"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity",
+    "heritage_identity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "The Faroe Islands",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    },
+    {
+     "what": "Danes abroad and Danish minorities such as South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "alle danske i det fremmede"
+     ]
+    }
+   ],
+   "note": "Combines Faroe greeting and greeting to Danes abroad"
+  },
+  {
+   "i": 11,
+   "slot": "services",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "police_emergency_services"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "The police and difficulties they face",
+     "when": "1982",
+     "explicitness": "described",
+     "words_used": [
+      "ordenens håndhævere"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "responsibility"
+   ],
+   "topics": [
+    "development_aid_poverty_abroad",
+    "welfare_elderly_health",
+    "loneliness"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The global economic crisis hitting the Third World",
+     "when": "early 1980s",
+     "explicitness": "described",
+     "words_used": [
+      "folk i den tredje verden, for hvem den globale krise er en ulykke"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "closing",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

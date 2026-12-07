@@ -1,0 +1,628 @@
+{
+ "year": 2015,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 27,
+ "headline_themes": [
+  "security",
+  "newcomers",
+  "hope"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "togetherness"
+   ],
+   "topics": [
+    "terrorism"
+   ],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Charlie Hebdo attack in Paris",
+     "when": "2015-01-07",
+     "explicitness": "described",
+     "words_used": [
+      "attentat mod det franske satireblad i Paris"
+     ]
+    },
+    {
+     "what": "Copenhagen shootings at Krudttønden and the Krystalgade synagogue",
+     "when": "2015-02-14/15",
+     "explicitness": "named",
+     "words_used": [
+      "Krudttønden",
+      "Synagogen i Krystalgade"
+     ]
+    },
+    {
+     "what": "the two victims, Finn Nørgaard and Dan Uzan",
+     "when": "2015-02-14/15",
+     "explicitness": "described",
+     "words_used": [
+      "To danskere mistede livet"
+     ]
+    },
+    {
+     "what": "public gatherings and memorials after the attacks",
+     "when": "2015-02",
+     "explicitness": "described",
+     "words_used": [
+      "den store opslutning"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "togetherness"
+   ],
+   "topics": [
+    "terrorism",
+    "eu_europe"
+   ],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Paris terrorist attacks (Bataclan etc.)",
+     "when": "2015-11-13",
+     "explicitness": "described",
+     "words_used": [
+      "ramte terroren igen i Paris"
+     ]
+    },
+    {
+     "what": "worldwide solidarity with France",
+     "when": "2015-11",
+     "explicitness": "named",
+     "words_used": [
+      "solidaritet med Frankrig"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "security"
+   ],
+   "topics": [
+    "terrorism"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "allusion to John Donne's 'No man is an island'",
+     "when": "1624",
+     "explicitness": "implied",
+     "words_used": [
+      "ingen er en ø"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "security",
+    "hope"
+   ],
+   "topics": [
+    "terrorism"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "world_situation",
+   "themes": [
+    "newcomers",
+    "security"
+   ],
+   "topics": [
+    "refugees_migration",
+    "other_war_conflict"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "European refugee crisis, including refugees arriving in Denmark",
+     "when": "2015",
+     "explicitness": "described",
+     "words_used": [
+      "nødstedte mennesker og hele familier desperat søge til Europa"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "responsibility"
+   ],
+   "topics": [
+    "refugees_migration",
+    "integration"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "asylum seekers in Denmark and the political debate on how many to receive",
+     "when": "2015",
+     "explicitness": "described",
+     "words_used": [
+      "Mange flygtninge har søgt beskyttelse i Danmark"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "thanks",
+   "themes": [
+    "gratitude",
+    "newcomers"
+   ],
+   "topics": [
+    "refugees_migration",
+    "volunteering_civil_society"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude",
+    "hope"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "moral_appeal",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "welfare_elderly_health",
+    "technology_social_media_ai"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "moral_appeal",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "children_school",
+    "youth_wellbeing"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "moral_appeal",
+   "themes": [
+    "youth",
+    "responsibility"
+   ],
+   "topics": [
+    "children_school",
+    "youth_wellbeing"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "gratitude"
+   ],
+   "topics": [
+    "greenland",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "two-week royal visit to Greenland",
+     "when": "summer 2015",
+     "explicitness": "described",
+     "words_used": [
+      "En fjortendages rejse"
+     ]
+    },
+    {
+     "what": "Greenland, 'the Land of the People' (Kalaallit Nunaat)",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Menneskenes Land"
+     ]
+    },
+    {
+     "what": "Prince Consort Henrik",
+     "when": "2015",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsgemalen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits",
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "cancelled royal visit to the Faroe Islands, possibly due to the Danish general election",
+     "when": "2015-06",
+     "explicitness": "described",
+     "words_used": [
+      "vores besøg, som desværre måtte opgives"
+     ]
+    },
+    {
+     "what": "planned visit to the Faroe Islands",
+     "when": "summer 2016",
+     "explicitness": "described",
+     "words_used": [
+      "På gensyn til sommer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "terrorism",
+    "refugees_migration"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "strain on the Danish police from the February terror attack, refugee arrivals and border tasks",
+     "when": "2015",
+     "explicitness": "implied",
+     "words_used": [
+      "store udfordringer, ikke mindst for Politiet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "services",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "deployed_personnel"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "care"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "nature_weather_disaster",
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish Emergency Management specialists after the Nepal earthquakes",
+     "when": "2015-04/05",
+     "explicitness": "named",
+     "words_used": [
+      "Beredskabet",
+      "Nepal"
+     ]
+    },
+    {
+     "what": "Danish doctors and nurses in the West African Ebola epidemic",
+     "when": "2014-2015",
+     "explicitness": "named",
+     "words_used": [
+      "Vestafrika",
+      "ebola-epidemien"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "services",
+   "themes": [
+    "security",
+    "gratitude"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "defence_nato_conscription",
+    "other_war_conflict"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish Army, Navy and Air Force on international missions, incl. against ISIL in Iraq",
+     "when": "2015",
+     "explicitness": "named",
+     "words_used": [
+      "Hæren",
+      "Søværnet",
+      "Flyvevåbnet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "services",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "deployed_personnel"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "trust"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "equality_minorities"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "de danske sydslesvigere"
+     ]
+    },
+    {
+     "what": "German minority in North Schleswig",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "det tyske mindretal nord for grænsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 21,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity",
+    "gratitude"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Consort Henrik's retirement from official duties, announced in this speech",
+     "when": "effective 2016-01-01",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsgemalen",
+      "gå på pension"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 23,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 24,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 25,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 26,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

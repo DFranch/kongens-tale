@@ -1,0 +1,669 @@
+{
+ "year": 2009,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 26,
+ "headline_themes": [
+  "youth",
+  "nature_climate",
+  "change"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "change",
+    "responsibility"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "economy_jobs"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "global financial crisis and recession",
+     "when": "2008-2009",
+     "explicitness": "described",
+     "words_used": [
+      "Krisen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "economy_jobs",
+    "youth_wellbeing"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "rising youth unemployment during the crisis",
+     "when": "2009",
+     "explicitness": "described",
+     "words_used": [
+      "Det er blevet sværere at finde et arbejde"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "hope"
+   ],
+   "topics": [
+    "children_school",
+    "youth_wellbeing"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "change",
+    "care"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "global financial crisis and recession",
+     "when": "2008-2009",
+     "explicitness": "described",
+     "words_used": [
+      "en økonomisk krise, der er verdensomspændende"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Topic is ageing and the youth-fixated culture; no topic for ageing/age."
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Ageing and youth-worship; no matching topic."
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "youth"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Value of older people's experience; no matching topic."
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": "Contentment in growing older; no matching topic or theme."
+  },
+  {
+   "i": 8,
+   "slot": "world_situation",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "UN climate summit COP15 in Copenhagen",
+     "when": "2009-12-07 to 2009-12-18",
+     "explicitness": "named",
+     "words_used": [
+      "COP15",
+      "Klimatopmøde i København"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "world_situation",
+   "themes": [
+    "nature_climate",
+    "hope"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "COP15 negotiations in Copenhagen",
+     "when": "2009-12",
+     "explicitness": "described",
+     "words_used": [
+      "tolv hektiske decemberdage"
+     ]
+    },
+    {
+     "what": "the Copenhagen Accord as limited outcome of COP15",
+     "when": "2009-12-18",
+     "explicitness": "implied",
+     "words_used": [
+      "et grundlag blev lagt"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "climate_green_transition",
+    "police_emergency_services"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "COP15 in Copenhagen",
+     "when": "2009-12",
+     "explicitness": "named",
+     "words_used": [
+      "Klimatopmødet i København"
+     ]
+    },
+    {
+     "what": "police security operation around COP15",
+     "when": "2009-12",
+     "explicitness": "described",
+     "words_used": [
+      "Politiet har haft den vanskelige opgave"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Copenhageners hosting COP15 delegates amid disruption",
+     "when": "2009-12",
+     "explicitness": "named",
+     "words_used": [
+      "Københavnerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "COP15",
+     "when": "2009-12",
+     "explicitness": "named",
+     "words_used": [
+      "Klimatopmødet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "new national flag day for Danish deployed personnel",
+     "when": "first held 2009-09-05",
+     "explicitness": "named",
+     "words_used": [
+      "ny flagdag, den 5. september"
+     ]
+    },
+    {
+     "what": "Danish soldiers killed on international missions",
+     "when": "since 1948, esp. 2002-2009",
+     "explicitness": "described",
+     "words_used": [
+      "betalt den højeste pris"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "other_war_conflict",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Danish troops in Afghanistan",
+     "when": "ongoing since 2002",
+     "explicitness": "named",
+     "words_used": [
+      "Afghanistan"
+     ]
+    },
+    {
+     "what": "Crown Princess Mary's visit to Danish troops in Helmand",
+     "when": "2009-12",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsessen har netop besøgt dem"
+     ]
+    },
+    {
+     "what": "allied ISAF forces, chiefly British, alongside the Danes",
+     "when": "2009",
+     "explicitness": "described",
+     "words_used": [
+      "vore allierede"
+     ]
+    },
+    {
+     "what": "Prince Consort and Crown Prince couple",
+     "when": "2009",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsgemalen",
+      "Kronprinsparret"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services",
+    "welfare_elderly_health"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish defence, emergency services, police and health service",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "forsvaret, beredskabet, politiet og sundhedsvæsenet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "greenland",
+    "democracy_elections_politics",
+    "royal_travel_state_visits"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "introduction of Greenland self-government",
+     "when": "2009-06-21",
+     "explicitness": "named",
+     "words_used": [
+      "den nye selvstyreordning"
+     ]
+    },
+    {
+     "what": "royal attendance at Greenland's national day celebrations",
+     "when": "2009-06-21",
+     "explicitness": "named",
+     "words_used": [
+      "nationaldagen den 21. juni"
+     ]
+    },
+    {
+     "what": "Prince Consort and Crown Prince couple",
+     "when": "2009",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsgemalen",
+      "Kronprinsparret"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "planned royal visit to the Faroe Islands",
+     "when": "summer 2010",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne",
+      "til sommer atter at kunne besøge øerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "de danske i Sydslesvig"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "danes_abroad",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude",
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_births_weddings_children",
+    "royal_travel_state_visits"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "birth of Prince Henrik, son of Prince Joachim and Princess Marie",
+     "when": "2009-05-04",
+     "explicitness": "named",
+     "words_used": [
+      "lille Prins Henriks fødsel i maj"
+     ]
+    },
+    {
+     "what": "christening of Prince Henrik",
+     "when": "summer 2009",
+     "explicitness": "described",
+     "words_used": [
+      "dåben i sommer"
+     ]
+    },
+    {
+     "what": "Prince Consort Henrik's 75th birthday",
+     "when": "2009-06-11",
+     "explicitness": "named",
+     "words_used": [
+      "75-års fødselsdag"
+     ]
+    },
+    {
+     "what": "state visit to Vietnam",
+     "when": "2009-11",
+     "explicitness": "named",
+     "words_used": [
+      "besøg i Vietnam i november"
+     ]
+    },
+    {
+     "what": "Prince Consort's childhood in French Indochina (Hanoi)",
+     "when": "1930s-1950s",
+     "explicitness": "described",
+     "words_used": [
+      "hvor han oplevede sine tidligste år"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 21,
+   "slot": "closing",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "worried",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Copenhagen City Hall bells striking midnight on the broadcast",
+     "when": "2009-12-31",
+     "explicitness": "described",
+     "words_used": [
+      "rådhusklokkerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 23,
+   "slot": "closing",
+   "themes": [
+    "togetherness",
+    "hope"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 24,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 25,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

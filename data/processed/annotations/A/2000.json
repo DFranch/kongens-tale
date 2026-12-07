@@ -1,0 +1,397 @@
+{
+ "year": 2000,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 15,
+ "headline_themes": [
+  "care",
+  "togetherness",
+  "gratitude"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "change",
+    "care"
+   ],
+   "topics": [
+    "technology_social_media_ai",
+    "loneliness"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "beginning of the 21st century",
+     "when": "2000-2001",
+     "explicitness": "named",
+     "words_used": [
+      "det 21. århundrede"
+     ]
+    },
+    {
+     "what": "internet and mobile communication revolution",
+     "when": "late 1990s-2000",
+     "explicitness": "described",
+     "words_used": [
+      "trykke på nogle knapper"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "togetherness"
+   ],
+   "topics": [
+    "technology_social_media_ai",
+    "loneliness"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "care",
+    "togetherness"
+   ],
+   "topics": [
+    "loneliness",
+    "church_faith_christmas"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "responsibility"
+   ],
+   "topics": [
+    "loneliness"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "care",
+    "change"
+   ],
+   "topics": [
+    "loneliness"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "responsibility"
+   ],
+   "topics": [
+    "loneliness"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_illness_death"
+   ],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "death of Queen Ingrid, the Queen's mother",
+     "when": "2000-11-07",
+     "explicitness": "named",
+     "words_used": [
+      "dronning Ingrid"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_illness_death"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "day of Queen Ingrid's death and public condolences",
+     "when": "2000-11",
+     "explicitness": "described",
+     "words_used": [
+      "Den dag"
+     ]
+    },
+    {
+     "what": "Princess Benedikte",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "prinsesse Benedikte"
+     ]
+    },
+    {
+     "what": "Queen Anne-Marie of Greece",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "dronning Anne-Marie"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "prins Henrik"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "care"
+   ],
+   "topics": [],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": "Wish for the bereaved; no dedicated slot."
+  },
+  {
+   "i": 9,
+   "slot": "royal_family",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "royal_illness_death"
+   ],
+   "tone": "mourning",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen Ingrid",
+     "when": "1910-2000",
+     "explicitness": "described",
+     "words_used": [
+      "min moder"
+     ]
+    },
+    {
+     "what": "Sweden, Queen Ingrid's native country",
+     "when": "n/a",
+     "explicitness": "described",
+     "words_used": [
+      "et andet land"
+     ]
+    },
+    {
+     "what": "Sønderjylland and Queen Ingrid's attachment to it (Gråsten Palace)",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Sønderjylland"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity",
+    "gratitude"
+   ],
+   "topics": [
+    "faroe_islands",
+    "greenland",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "royal visits to the Faroe Islands and Greenland",
+     "when": "summer 2000",
+     "explicitness": "described",
+     "words_used": [
+      "I sommer kunne Prinsen og jeg besøge både Færøerne og Grønland"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik",
+     "when": "n/a",
+     "explicitness": "described",
+     "words_used": [
+      "Kronprinsen"
+     ]
+    },
+    {
+     "what": "Qaanaaq; possibly linked to the Crown Prince's Sirius 2000 sledge expedition in Greenland",
+     "when": "2000",
+     "explicitness": "named",
+     "words_used": [
+      "Qaanaaq"
+     ]
+    },
+    {
+     "what": "Queen Ingrid",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "dronning Ingrids"
+     ]
+    }
+   ],
+   "note": "Covers both Faroe Islands and Greenland; slot by first mention."
+  },
+  {
+   "i": 11,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "newcomers"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services",
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish armed forces, emergency services and police",
+     "when": "2000",
+     "explicitness": "named",
+     "words_used": [
+      "forsvaret",
+      "beredskabet",
+      "politiet"
+     ]
+    },
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    },
+    {
+     "what": "immigrants living in Denmark",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "dem, der er kommet hertil"
+     ]
+    }
+   ],
+   "note": "Combines services, Danes abroad and newcomers; topic list capped at 3 (integration also relevant)."
+  },
+  {
+   "i": 12,
+   "slot": "thanks",
+   "themes": [
+    "care",
+    "gratitude"
+   ],
+   "topics": [
+    "volunteering_civil_society"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "closing",
+   "themes": [
+    "gratitude",
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

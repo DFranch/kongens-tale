@@ -1,0 +1,517 @@
+{
+ "year": 1993,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 21,
+ "headline_themes": [
+  "heritage_identity",
+  "newcomers",
+  "responsibility"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "change"
+   ],
+   "topics": [
+    "eu_europe",
+    "democracy_elections_politics"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish referendum approving the Maastricht Treaty with the Edinburgh exemptions",
+     "when": "1993-05-18",
+     "explicitness": "described",
+     "words_used": [
+      "folkeafstemningen i maj"
+     ]
+    },
+    {
+     "what": "European Union / entry into force of the Maastricht Treaty",
+     "when": "1993-11-01",
+     "explicitness": "named",
+     "words_used": [
+      "Den Europæiske Union",
+      "den 1. november i år",
+      "EU"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "newcomers"
+   ],
+   "topics": [
+    "eu_europe"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Dannebrog, the Danish flag",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Dannebrog"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "newcomers"
+   ],
+   "topics": [
+    "integration"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "youth"
+   ],
+   "topics": [
+    "culture_arts_language",
+    "children_school",
+    "history_anniversary"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish language",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "det danske"
+     ]
+    },
+    {
+     "what": "Formation of Denmark's land by the Ice Age",
+     "when": "prehistory",
+     "explicitness": "named",
+     "words_used": [
+      "istiden"
+     ]
+    },
+    {
+     "what": "Baltic Sea and North Sea",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Østersø og Vesterhav"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language",
+    "history_anniversary"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "moral_appeal",
+   "themes": [
+    "newcomers",
+    "heritage_identity"
+   ],
+   "topics": [
+    "integration",
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Immigrants and refugees living in Denmark",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "indbyggere, der er kommet hertil udefra"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "history_anniversary",
+    "other_war_conflict"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "German occupation of Denmark in World War II",
+     "when": "1940-1945",
+     "explicitness": "named",
+     "words_used": [
+      "besættelsestiden under Anden Verdenskrig"
+     ]
+    },
+    {
+     "what": "End of the cooperation policy (29 August 1943)",
+     "when": "1943-08-29",
+     "explicitness": "named",
+     "words_used": [
+      "den 29. august 1943",
+      "samarbejdspolitikken"
+     ]
+    },
+    {
+     "what": "Rescue of the Danish Jews to Sweden",
+     "when": "1943-10",
+     "explicitness": "named",
+     "words_used": [
+      "de danske jøder til Sverige"
+     ]
+    }
+   ],
+   "note": "Historical 50-year anniversary marked in 1993"
+  },
+  {
+   "i": 12,
+   "slot": "domestic_theme",
+   "themes": [
+    "responsibility",
+    "heritage_identity"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "history_anniversary"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Danish UN service",
+     "when": "ongoing 1993",
+     "explicitness": "named",
+     "words_used": [
+      "FN-tjeneste"
+     ]
+    },
+    {
+     "what": "Humanitarian work abroad",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "humanitært arbejde"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "services",
+   "themes": [
+    "care",
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "other_war_conflict"
+   ],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Danish peacekeepers killed or injured (former Yugoslavia)",
+     "when": "1992-1993",
+     "explicitness": "implied",
+     "words_used": [
+      "det har allerede krævet ofre"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity",
+    "hope"
+   ],
+   "topics": [
+    "faroe_islands",
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Faroese government and parliament",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Landsstyre og Lagting"
+     ]
+    },
+    {
+     "what": "Faroese economic and banking crisis",
+     "when": "1992-1994",
+     "explicitness": "implied",
+     "words_used": [
+      "endnu et svært år"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "heritage_identity"
+   ],
+   "topics": [
+    "greenland",
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Greenland Home Rule government",
+     "when": "since 1979",
+     "explicitness": "named",
+     "words_used": [
+      "det grønlandske hjemmestyre"
+     ]
+    },
+    {
+     "what": "Greenland as Kalaallit Nunaat",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Menneskenes Land"
+     ]
+    },
+    {
+     "what": "Greenlandic cultural and historical awakening",
+     "when": "1990s",
+     "explicitness": "described",
+     "words_used": [
+      "ny bevidsthed om sine rødder og sin historie"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish emigrants",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "Mange danske har i tidens løb bosat sig i det fremmede"
+     ]
+    },
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "celebratory",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Description of NYE celebrations and fireworks, mild caution"
+  },
+  {
+   "i": 18,
+   "slot": "moral_appeal",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "welfare_elderly_health",
+    "loneliness",
+    "disability_vulnerable_groups"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

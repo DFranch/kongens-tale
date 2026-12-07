@@ -1,0 +1,532 @@
+{
+ "year": 1983,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 24,
+ "headline_themes": [
+  "freedom_democracy",
+  "trust",
+  "hope"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "freedom_democracy",
+    "change"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "worried",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "George Orwell's novel 'Nineteen Eighty-Four'",
+     "when": "published 1949",
+     "explicitness": "named",
+     "words_used": [
+      "`1984'"
+     ]
+    },
+    {
+     "what": "The year 1984",
+     "when": "1984",
+     "explicitness": "named",
+     "words_used": [
+      "1984"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "opening",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Orwell's novel 'Nineteen Eighty-Four' (title said to invert 1948, year of writing)",
+     "when": "1948",
+     "explicitness": "described",
+     "words_used": [
+      "det år romanen udkom"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "gratitude"
+   ],
+   "topics": [
+    "other_war_conflict"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Dangerous international situation (Cold War, Euromissile crisis)",
+     "when": "1983",
+     "explicitness": "implied",
+     "words_used": [
+      "Vi lever i vanskelige og farlige tider"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "freedom_democracy",
+    "gratitude"
+   ],
+   "topics": [
+    "democracy_elections_politics"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Denmark and the Western world as free societies",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "i Danmark, i den vestlige verden"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "freedom_democracy",
+    "trust"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Denmark's population of about five million",
+     "when": "1983",
+     "explicitness": "described",
+     "words_used": [
+      "fem millioner"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "moral_appeal",
+   "themes": [
+    "newcomers",
+    "trust"
+   ],
+   "topics": [
+    "integration"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Immigrants and refugees settled in Denmark",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "andre har en identitet, som de ikke vil miste, selv om de har slået sig ned her hos os"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "thanks",
+   "themes": [
+    "gratitude",
+    "realm_unity"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Denmark, the Faroe Islands and Greenland",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "i Danmark, på Færøerne og i Grønland"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "greenland",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "greenland",
+    "nature_weather_disaster"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Greenland",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland"
+     ]
+    },
+    {
+     "what": "Possibly the cold climate period/hard winters affecting Greenland's fishing and hunting",
+     "when": "early 1980s",
+     "explicitness": "implied",
+     "words_used": [
+      "det uberegnelige klima"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Planned royal visit to the Faroe Islands",
+     "when": "1984-05",
+     "explicitness": "described",
+     "words_used": [
+      "Til maj går turen atter til nordover"
+     ]
+    },
+    {
+     "what": "The Faroe Islands",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "seafarers_fishing_farming",
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "services",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "police_emergency_services"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "services",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "defence_nato_conscription"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish police and armed forces",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "politiet og forsvaret"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "domestic_theme",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "welfare_elderly_health",
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The year 1983",
+     "when": "1983",
+     "explicitness": "named",
+     "words_used": [
+      "1983"
+     ]
+    },
+    {
+     "what": "Long-term unemployment",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de står uden arbejde måske gennem lange tider"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "moral_appeal",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 21,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The year 1984",
+     "when": "1984",
+     "explicitness": "named",
+     "words_used": [
+      "1984"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Quotation from a Danish hymn/song by Thomas Kingo ('Sorrig og glæde de vandre til hobe')",
+     "when": "1681",
+     "explicitness": "implied",
+     "words_used": [
+      "sorrig og glæde, de vandre til hobe"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 23,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

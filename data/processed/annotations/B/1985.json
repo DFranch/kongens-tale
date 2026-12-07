@@ -1,0 +1,509 @@
+{
+ "year": 1985,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 20,
+ "headline_themes": [
+  "heritage_identity",
+  "togetherness",
+  "freedom_democracy"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "royal_continuity"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "royal_continuity",
+    "gratitude"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "freedom_democracy",
+    "gratitude"
+   ],
+   "topics": [
+    "democracy_elections_politics"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "domestic_theme",
+   "themes": [
+    "freedom_democracy",
+    "heritage_identity"
+   ],
+   "topics": [
+    "democracy_elections_politics",
+    "sport",
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "celebratory",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish international aid campaigns, possibly the 1985 famine relief drives",
+     "when": "1984-1985",
+     "explicitness": "implied",
+     "words_used": [
+      "de store kampagner"
+     ]
+    },
+    {
+     "what": "Danish national football team and its fans (qualified for 1986 World Cup)",
+     "when": "1985",
+     "explicitness": "described",
+     "words_used": [
+      "vort dygtige landshold",
+      "den rød-hvide skare"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "heritage_identity"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "admonishing",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Violent incidents in Denmark, possibly the July 1985 Copenhagen bombings and attacks on refugees (e.g. Kalundborg)",
+     "when": "1985 and preceding years",
+     "explicitness": "implied",
+     "words_used": [
+      "voldeligt fremfærd, kynisk råhed også herhjemme"
+     ]
+    },
+    {
+     "what": "A well-known Danish patriotic song, quoted with one word changed (song not identified with certainty)",
+     "when": "unknown",
+     "explicitness": "described",
+     "words_used": [
+      "den kendte fædrelandssang"
+     ]
+    }
+   ],
+   "note": "Topic 'other': domestic violence/crime and national responsibility"
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Quotation from the patriotic song (altered)",
+     "when": "unknown",
+     "explicitness": "implied",
+     "words_used": [
+      "Hver glans, hver plet må jeg bære"
+     ]
+    }
+   ],
+   "note": "Quoted verse line"
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Quotation from the patriotic song, second line",
+     "when": "unknown",
+     "explicitness": "implied",
+     "words_used": [
+      "som falder på Danmarks navn"
+     ]
+    }
+   ],
+   "note": "Quoted verse line"
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "care"
+   ],
+   "topics": [
+    "development_aid_poverty_abroad",
+    "volunteering_civil_society"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish development aid budget",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "u-landshjælp"
+     ]
+    },
+    {
+     "what": "Large fundraising campaigns with songs, likely 1985 African famine relief (Band Aid/Live Aid era)",
+     "when": "1984-1985",
+     "explicitness": "implied",
+     "words_used": [
+      "store indsamlingskampagner",
+      "penge og sang"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "newcomers"
+   ],
+   "topics": [
+    "integration"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "care"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Growing flood of media and entertainment offerings (new TV/media channels)",
+     "when": "mid-1980s",
+     "explicitness": "described",
+     "words_used": [
+      "medietilbud om under-holdning"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity",
+    "gratitude"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Jubilee of Queen Ingrid's 50 years in Denmark",
+     "when": "1985",
+     "explicitness": "named",
+     "words_used": [
+      "dronning Ingrid",
+      "jubilæet"
+     ]
+    }
+   ],
+   "note": "Source text has OCR errors in this paragraph"
+  },
+  {
+   "i": 12,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "kronprins Frederik"
+     ]
+    },
+    {
+     "what": "Prince Joachim",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "prins Joachim"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "gratitude"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Faroe Islands and Greenland",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne",
+      "Grønland"
+     ]
+    },
+    {
+     "what": "Royal visit to Scoresbysund and North-East Greenland stations",
+     "when": "1985-04",
+     "explicitness": "named",
+     "words_used": [
+      "Nordøstgrønland",
+      "Scoresbysund",
+      "i april"
+     ]
+    }
+   ],
+   "note": "Covers both Faroe Islands and Greenland; slot chosen for the longer Greenland part"
+  },
+  {
+   "i": 14,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "seafarers_fishing_farming",
+    "police_emergency_services",
+    "defence_nato_conscription"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Fishermen and merchant navy",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "fiskere og folk i handelsflåden"
+     ]
+    },
+    {
+     "what": "Armed forces and police",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "værn og politi"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "danes_abroad",
+   "themes": [
+    "newcomers",
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "integration"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danes abroad",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "alle danske uden for landet"
+     ]
+    },
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    },
+    {
+     "what": "Immigrants/refugees in Denmark",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "vore gæster i Danmark"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Turn-of-year reflection placed late in speech"
+  },
+  {
+   "i": 17,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "togetherness"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "closing",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

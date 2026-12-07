@@ -1,0 +1,841 @@
+{
+ "year": 2016,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 37,
+ "headline_themes": [
+  "newcomers",
+  "heritage_identity",
+  "togetherness"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "hope"
+   ],
+   "topics": [
+    "terrorism"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "terrorist attacks in Europe in 2016 (Brussels, Nice, Berlin)",
+     "when": "2016-03-22, 2016-07-14, 2016-12-19",
+     "explicitness": "described",
+     "words_used": [
+      "terrorangreb"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "terrorism"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "responsibility"
+   ],
+   "topics": [
+    "refugees_migration",
+    "integration",
+    "other_war_conflict"
+   ],
+   "tone": "admonishing",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "refugees from war (esp. Syria) arriving in Denmark",
+     "when": "2015-2016",
+     "explicitness": "described",
+     "words_used": [
+      "Krig og fattigdom har fået mange til at flygte, også til Danmark"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "newcomers"
+   ],
+   "topics": [
+    "integration"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "togetherness"
+   ],
+   "topics": [
+    "integration",
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "trust"
+   ],
+   "topics": [
+    "integration",
+    "refugees_migration"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "large refugee flows and public scepticism",
+     "when": "2015-2016",
+     "explicitness": "described",
+     "words_used": [
+      "nye store flygtningestrømme"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "heritage_identity"
+   ],
+   "topics": [
+    "integration"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": "One-line rhetorical exclamation."
+  },
+  {
+   "i": 10,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "trust"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "celebratory",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness",
+    "care"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "togetherness"
+   ],
+   "topics": [
+    "loneliness"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "moral_appeal",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "loneliness"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness",
+    "hope"
+   ],
+   "topics": [
+    "royal_travel_state_visits",
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "the Queen's summer cruises around Denmark on the royal yacht",
+     "when": "2016 and earlier",
+     "explicitness": "named",
+     "words_used": [
+      "Kongeskibet Dannebrog"
+     ]
+    },
+    {
+     "what": "regional disparities ('Udkantsdanmark')",
+     "when": "ongoing",
+     "explicitness": "implied",
+     "words_used": [
+      "Andre steder er forholdene vanskeligere"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "domestic_theme",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "economic upturn in Denmark",
+     "when": "2016-2017",
+     "explicitness": "described",
+     "words_used": [
+      "Økonomien er i vækst"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude",
+    "responsibility"
+   ],
+   "topics": [
+    "economy_jobs",
+    "business_innovation",
+    "seafarers_fishing_farming"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness",
+    "gratitude"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "celebratory",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "sport"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Olympic and Paralympic Games in Rio de Janeiro",
+     "when": "2016-08/09",
+     "explicitness": "named",
+     "words_used": [
+      "Rio de Janeiro",
+      "de olympiske lege",
+      "paralympiske lege"
+     ]
+    },
+    {
+     "what": "the Queen's reception for the Danish Olympic and Paralympic athletes",
+     "when": "autumn 2016",
+     "explicitness": "described",
+     "words_used": [
+      "møde mange af deltagerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "celebratory",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Aarhus as European Capital of Culture",
+     "when": "2017",
+     "explicitness": "named",
+     "words_used": [
+      "Aarhus",
+      "europæisk kulturhovedstad"
+     ]
+    },
+    {
+     "what": "the Queen's studies at Aarhus University",
+     "when": "1960s",
+     "explicitness": "described",
+     "words_used": [
+      "jeg boede og studerede i Aarhus"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik's studies at Aarhus University",
+     "when": "1990s",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsen har også taget sin uddannelse i Aarhus"
+     ]
+    },
+    {
+     "what": "royal residence Marselisborg in Aarhus",
+     "when": "ongoing",
+     "explicitness": "implied",
+     "words_used": [
+      "vores familie fejrer ofte påske og jul i byen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 21,
+   "slot": "domestic_theme",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "celebratory",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Aarhus European Capital of Culture 2017",
+     "when": "2017",
+     "explicitness": "named",
+     "words_used": [
+      "kulturhovedstad"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "other_war_conflict"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 23,
+   "slot": "services",
+   "themes": [
+    "security",
+    "gratitude"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "other_war_conflict",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish soldiers training Iraqi forces (coalition against ISIL)",
+     "when": "2016",
+     "explicitness": "named",
+     "words_used": [
+      "Irak"
+     ]
+    },
+    {
+     "what": "Danish trainers in Afghanistan (Resolute Support)",
+     "when": "2016",
+     "explicitness": "named",
+     "words_used": [
+      "Afghanistan"
+     ]
+    },
+    {
+     "what": "Crown Prince's visits to Danish troops in Iraq and Mali",
+     "when": "2016",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsen",
+      "Mali"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 24,
+   "slot": "services",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "terrorism"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish Air Force F-16s in the coalition campaign against ISIL in Iraq/Syria",
+     "when": "2016",
+     "explicitness": "named",
+     "words_used": [
+      "Flyvevåbnet",
+      "kampen mod terrorismen i Mellemøsten"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 25,
+   "slot": "services",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "defence_nato_conscription"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish-led naval removal of Libya's remaining chemical weapons",
+     "when": "2016-08/09",
+     "explicitness": "named",
+     "words_used": [
+      "Libyens kemiske våbenlagre"
+     ]
+    },
+    {
+     "what": "Royal Danish Navy sovereignty enforcement and search and rescue in the North Atlantic and Danish waters",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Søværnet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 26,
+   "slot": "services",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "deployed_personnel"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 27,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 28,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "culture_arts_language"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig and its associations",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "de danske i Sydslesvig"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 29,
+   "slot": "thanks",
+   "themes": [
+    "care",
+    "gratitude"
+   ],
+   "topics": [
+    "volunteering_civil_society",
+    "loneliness"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 30,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "defence_nato_conscription",
+    "welfare_elderly_health"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Police, Defence, Emergency Management and hospital staff",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Politiet og Forsvaret, Beredskabet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 31,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity",
+    "gratitude"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits",
+    "culture_arts_language"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "the Queen's visit to the Faroe Islands",
+     "when": "summer 2016",
+     "explicitness": "named",
+     "words_used": [
+      "i sommer igen rejste til Færøerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 32,
+   "slot": "faroe_islands",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "faroe_islands"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 33,
+   "slot": "greenland",
+   "themes": [
+    "nature_climate",
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland",
+    "climate_green_transition",
+    "usa_great_powers"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "growing tourism to Greenland",
+     "when": "2016",
+     "explicitness": "described",
+     "words_used": [
+      "trækker gæster til fra nær og fjern"
+     ]
+    },
+    {
+     "what": "climate change in Greenland",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "Et klima under forandring"
+     ]
+    },
+    {
+     "what": "increasing international (great-power) interest in the Arctic",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "øget international interesse for de arktiske områder"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 34,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity",
+    "gratitude"
+   ],
+   "topics": [
+    "royal_births_weddings_children",
+    "royal_transition_jubilee"
+   ],
+   "tone": "grateful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "golden wedding anniversary of the Queen and Prince Henrik",
+     "when": "2017-06-10",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Henrik",
+      "guldbryllup"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 35,
+   "slot": "closing",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Crown Prince couple and Prince Joachim and Princess Marie",
+     "when": "2016",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsen og Kronprinsessen",
+      "Prins Joachim og Prinsesse Marie"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 36,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

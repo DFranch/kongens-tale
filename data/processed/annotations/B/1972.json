@@ -1,0 +1,513 @@
+{
+ "year": 1972,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 16,
+ "headline_themes": [
+  "royal_continuity",
+  "change",
+  "security"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity",
+    "gratitude"
+   ],
+   "topics": [
+    "royal_illness_death",
+    "royal_transition_jubilee"
+   ],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "King Frederik IX's illness and death",
+     "when": "1972-01-14",
+     "explicitness": "named",
+     "words_used": [
+      "kong Frederiks sygdom og død"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "1972",
+     "explicitness": "named",
+     "words_used": [
+      "prins Henrik"
+     ]
+    },
+    {
+     "what": "Queen Ingrid, the Queen Mother",
+     "when": "1972",
+     "explicitness": "named",
+     "words_used": [
+      "dronning Ingrid"
+     ]
+    },
+    {
+     "what": "Margrethe II's accession and first New Year speech",
+     "when": "1972-01 to 1972-12",
+     "explicitness": "implied",
+     "words_used": [
+      "min første nytårshilsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "thanks",
+   "themes": [
+    "gratitude",
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Margrethe II's new role as reigning queen",
+     "when": "since 1972-01-14",
+     "explicitness": "named",
+     "words_used": [
+      "Danmarks dronning"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "change",
+    "heritage_identity"
+   ],
+   "topics": [
+    "eu_europe",
+    "democracy_elections_politics",
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish referendum approving EC membership",
+     "when": "1972-10-02",
+     "explicitness": "described",
+     "words_used": [
+      "beslutning, som det danske folk traf om Danmarks medlemskab"
+     ]
+    },
+    {
+     "what": "The enlarged European Communities (EC)",
+     "when": "accession 1973-01-01",
+     "explicitness": "named",
+     "words_used": [
+      "det udvidede europæiske fællesskab"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "togetherness"
+   ],
+   "topics": [
+    "eu_europe",
+    "nordic_neighbours",
+    "other"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "United Nations",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "FN"
+     ]
+    },
+    {
+     "what": "Conference on Security and Co-operation in Europe (CSCE), preparatory talks",
+     "when": "from 1972-11",
+     "explicitness": "named",
+     "words_used": [
+      "konference om sikkerhed og samarbejde i Europa"
+     ]
+    },
+    {
+     "what": "Nordic cooperation",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de andre nordiske lande"
+     ]
+    }
+   ],
+   "note": "other = UN / general international cooperation, no topic for it"
+  },
+  {
+   "i": 4,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "other_war_conflict",
+    "eu_europe"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Rapprochement between West and East Germany (Basic Treaty)",
+     "when": "1972-12-21",
+     "explicitness": "described",
+     "words_used": [
+      "udsoning af modsætningsforholdet mellem de to Tysklande"
+     ]
+    },
+    {
+     "what": "Vietnam War",
+     "when": "ongoing since 1950s/60s",
+     "explicitness": "named",
+     "words_used": [
+      "krig i Vietnam"
+     ]
+    },
+    {
+     "what": "US 'Christmas bombing' of North Vietnam (Linebacker II)",
+     "when": "1972-12-18 to 1972-12-29",
+     "explicitness": "described",
+     "words_used": [
+      "genopblusning af krigshandlingerne"
+     ]
+    },
+    {
+     "what": "Halt of the bombing and announced resumption of Paris peace talks",
+     "when": "1972-12-30",
+     "explicitness": "implied",
+     "words_used": [
+      "Det seneste døgns efterretninger"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "hope"
+   ],
+   "topics": [
+    "usa_great_powers"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Superpower détente (Nixon in Beijing and Moscow, SALT I)",
+     "when": "1972",
+     "explicitness": "described",
+     "words_used": [
+      "forholdet mellem de store magter"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "change",
+    "nature_climate"
+   ],
+   "topics": [
+    "welfare_elderly_health",
+    "economy_jobs",
+    "climate_green_transition"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Rising environmental awareness, possibly the 1972 UN Stockholm conference and 'Limits to Growth'",
+     "when": "1972",
+     "explicitness": "implied",
+     "words_used": [
+      "miljømæssig karakter"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "security",
+    "responsibility"
+   ],
+   "topics": [
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Poverty in developing countries",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de fattigste dele af verden"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude",
+    "realm_unity"
+   ],
+   "topics": [
+    "royal_travel_state_visits",
+    "greenland",
+    "faroe_islands"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal tours around Denmark with the children",
+     "when": "1972",
+     "explicitness": "described",
+     "words_used": [
+      "besøg rundt omkring i landet"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "1972",
+     "explicitness": "described",
+     "words_used": [
+      "min mand"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik and Prince Joachim",
+     "when": "1972",
+     "explicitness": "described",
+     "words_used": [
+      "vore børn"
+     ]
+    },
+    {
+     "what": "Planned future royal visits to Greenland and the Faroe Islands",
+     "when": "coming years",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland og Færøerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "heritage_identity"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Greenland and its people",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "grønlandske"
+     ]
+    },
+    {
+     "what": "Faroe Islands and its people",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "færøske"
+     ]
+    },
+    {
+     "what": "Social and economic modernisation in Greenland and the Faroes",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "stærk samfundsmæssig og erhvervsmæssig udbygning"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish armed forces",
+     "when": "1972",
+     "explicitness": "named",
+     "words_used": [
+      "forsvaret"
+     ]
+    },
+    {
+     "what": "Danish police",
+     "when": "1972",
+     "explicitness": "named",
+     "words_used": [
+      "politiet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "danes_abroad",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "seafarers_fishing_farming"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "landsmænd syd for grænsen"
+     ]
+    },
+    {
+     "what": "Danish seafarers",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "på søen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "closing",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "welfare_elderly_health",
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

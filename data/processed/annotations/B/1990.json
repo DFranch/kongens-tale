@@ -1,0 +1,510 @@
+{
+ "year": 1990,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 20,
+ "headline_themes": [
+  "freedom_democracy",
+  "care",
+  "gratitude"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Janus, Roman god of January",
+     "when": "antiquity",
+     "explicitness": "named",
+     "words_used": [
+      "Janus",
+      "I det gamle Rom"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "world_situation",
+   "themes": [
+    "freedom_democracy",
+    "change"
+   ],
+   "topics": [
+    "eu_europe",
+    "other_war_conflict"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "End of the Cold War division of Europe; fall of the Berlin Wall and German reunification",
+     "when": "1989-11 to 1990-10",
+     "explicitness": "implied",
+     "words_used": [
+      "Mure blev nedbrudt",
+      "skel, vi troede uoverstigelige, forsvandt"
+     ]
+    },
+    {
+     "what": "Thaw after the Cold War",
+     "when": "1989-1990",
+     "explicitness": "implied",
+     "words_used": [
+      "tøbrud efter en lang, lang vinter"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "world_situation",
+   "themes": [
+    "freedom_democracy",
+    "togetherness"
+   ],
+   "topics": [
+    "eu_europe"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Revelations of repression under the Eastern Bloc communist regimes",
+     "when": "1989-1990",
+     "explicitness": "implied",
+     "words_used": [
+      "undertrykkelse"
+     ]
+    },
+    {
+     "what": "Opening of the Iron Curtain and reunification of Europe",
+     "when": "1989-1990",
+     "explicitness": "described",
+     "words_used": [
+      "de mure",
+      "Europa, er ved at blive hel igen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "other_war_conflict"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "other_war_conflict"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Possibly the Gulf crisis after Iraq's invasion of Kuwait, and other regional conflicts",
+     "when": "from 1990-08",
+     "explicitness": "implied",
+     "words_used": [
+      "konflikter bryder ud på nye steder"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Reflection on human nature (light and dark in each person); no theme fits well"
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "domestic_theme",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "welfare_elderly_health",
+    "economy_jobs",
+    "youth_wellbeing"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Unemployment and lack of education places for young people in Denmark",
+     "when": "ongoing around 1990",
+     "explicitness": "described",
+     "words_used": [
+      "uden arbejde",
+      "unge der ikke har kunnet komme i gang med en uddannelse"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "economy_jobs",
+    "welfare_elderly_health"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Former communist countries in Eastern Europe having to rebuild",
+     "when": "1990",
+     "explicitness": "described",
+     "words_used": [
+      "lande, som slet ikke ligger langt herfra",
+      "efter årtiers ørkesløs indsats til at begynde forfra"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "moral_appeal",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "responsibility"
+   ],
+   "topics": [
+    "volunteering_civil_society"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "services",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "south_schleswig_danes_abroad",
+    "other_war_conflict"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish personnel in UN peacekeeping",
+     "when": "1990",
+     "explicitness": "named",
+     "words_used": [
+      "FN's flag"
+     ]
+    },
+    {
+     "what": "Danish corvette Olfert Fischer deployed to the Persian Gulf during the Gulf crisis",
+     "when": "from 1990-08",
+     "explicitness": "named",
+     "words_used": [
+      "korvetten »Olfert Fischer«"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Greenland",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland"
+     ]
+    },
+    {
+     "what": "Faroe Islands",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    },
+    {
+     "what": "Royal couple's visit to the Faroe Islands",
+     "when": "summer 1990",
+     "explicitness": "described",
+     "words_used": [
+      "vort besøg i sommer"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "Prinsen"
+     ]
+    },
+    {
+     "what": "Bishop's consecration in Tórshavn attended by the Queen",
+     "when": "1990-11",
+     "explicitness": "named",
+     "words_used": [
+      "bispevielsen i Tórshavn"
+     ]
+    }
+   ],
+   "note": "Greets both Greenland and Faroes; Faroes passage longer"
+  },
+  {
+   "i": 14,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "eu_europe"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "syd for grænsen"
+     ]
+    },
+    {
+     "what": "The new post-Cold War Europe taking shape",
+     "when": "1990",
+     "explicitness": "implied",
+     "words_used": [
+      "det Europa, som nu tegner sig"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen Margrethe's 50th birthday",
+     "when": "1990-04-16",
+     "explicitness": "described",
+     "words_used": [
+      "det år, hvor jeg fyldte halvtreds"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Celebration of the Queen's 50th birthday",
+     "when": "1990-04-16",
+     "explicitness": "described",
+     "words_used": [
+      "den dag så stor for mig"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen Ingrid's 80th birthday",
+     "when": "1990-03-28",
+     "explicitness": "named",
+     "words_used": [
+      "dronning Ingrid"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "Prinsen"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik and Prince Joachim",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "vore to sønner"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

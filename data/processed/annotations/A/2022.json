@@ -1,0 +1,943 @@
+{
+ "year": 2022,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 41,
+ "headline_themes": [
+  "security",
+  "youth",
+  "togetherness"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "possibly the war in Ukraine and the global energy/price crisis",
+     "when": "2022",
+     "explicitness": "implied",
+     "words_used": [
+      "Det har sjældent stået mere klart end i denne tid"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "ukraine_war"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Russia's full-scale invasion of Ukraine (Russia not named)",
+     "when": "2022-02-24",
+     "explicitness": "named",
+     "words_used": [
+      "Den 24. februar blev Ukraine overfaldet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "domestic_theme",
+   "themes": [
+    "care",
+    "newcomers"
+   ],
+   "topics": [
+    "refugees_migration",
+    "ukraine_war",
+    "volunteering_civil_society"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Ukrainian refugees received in Denmark",
+     "when": "2022",
+     "explicitness": "named",
+     "words_used": [
+      "Mange ukrainere er kommet til Danmark"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "care"
+   ],
+   "topics": [
+    "refugees_migration",
+    "ukraine_war"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Ukrainian refugees, mostly women and children",
+     "when": "2022",
+     "explicitness": "described",
+     "words_used": [
+      "de flygtende"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "world_situation",
+   "themes": [
+    "hope",
+    "security"
+   ],
+   "topics": [
+    "ukraine_war",
+    "refugees_migration"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Ukrainians in Denmark and the Ukrainian people; the war",
+     "when": "2022",
+     "explicitness": "named",
+     "words_used": [
+      "ukrainerne i Danmark",
+      "det ukrainske folk",
+      "denne frygtelige krig"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "care",
+    "responsibility"
+   ],
+   "topics": [
+    "economy_jobs",
+    "ukraine_war"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Inflation, rising energy, food and housing costs following the war",
+     "when": "2022",
+     "explicitness": "described",
+     "words_used": [
+      "energipriserne, fødevarepriserne og huslejen stiger"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "domestic_theme",
+   "themes": [
+    "hope",
+    "togetherness"
+   ],
+   "topics": [
+    "economy_jobs",
+    "history_anniversary",
+    "business_innovation"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Inflation and the oil/energy crises of the 1970s",
+     "when": "1973-1979",
+     "explicitness": "named",
+     "words_used": [
+      "inflationen og energikriserne tilbage i 1970’erne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "world_situation",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "eu_europe",
+    "history_anniversary"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "50th anniversary of Denmark's accession to the European Communities (EC)",
+     "when": "1973-01-01 / 2023-01-01",
+     "explicitness": "named",
+     "words_used": [
+      "EF det Europæiske Fællesskab"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "hope"
+   ],
+   "topics": [
+    "eu_europe",
+    "ukraine_war",
+    "other_war_conflict"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Fall of the Berlin Wall",
+     "when": "1989-11",
+     "explicitness": "named",
+     "words_used": [
+      "Berlinmurens fald"
+     ]
+    },
+    {
+     "what": "Wars in the Balkans",
+     "when": "1990s",
+     "explicitness": "named",
+     "words_used": [
+      "krigene på Balkan i 1990’erne"
+     ]
+    },
+    {
+     "what": "War in Ukraine and European support for Ukraine",
+     "when": "2022",
+     "explicitness": "described",
+     "words_used": [
+      "igen krig i Europa",
+      "ukrainerne i deres frihedskamp"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "world_situation",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "world_situation",
+   "themes": [
+    "responsibility",
+    "security"
+   ],
+   "topics": [
+    "royal_travel_state_visits",
+    "other"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Crown Prince couple at the UN General Assembly in New York",
+     "when": "2022-09",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsparret",
+      "FN’s generalforsamling i New York"
+     ]
+    },
+    {
+     "what": "Danish candidacy for a seat on the UN Security Council (2025-26)",
+     "when": "2022",
+     "explicitness": "named",
+     "words_used": [
+      "FN’s Sikkerhedsråd"
+     ]
+    }
+   ],
+   "note": "Topic missing: UN / international diplomacy."
+  },
+  {
+   "i": 12,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "change"
+   ],
+   "topics": [
+    "youth_wellbeing"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "change"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Topic missing: relations between generations."
+  },
+  {
+   "i": 14,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "change"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "possibly young climate activists' criticism of older generations",
+     "when": "2022",
+     "explicitness": "implied",
+     "words_used": [
+      "de unge, der er forargede på forældregenerationen"
+     ]
+    }
+   ],
+   "note": "Topic missing: relations between generations."
+  },
+  {
+   "i": 15,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "trust"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "moral_appeal",
+   "themes": [
+    "youth",
+    "nature_climate"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "moral_appeal",
+   "themes": [
+    "youth",
+    "trust"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Topic missing: relations between generations."
+  },
+  {
+   "i": 18,
+   "slot": "moral_appeal",
+   "themes": [
+    "youth",
+    "trust"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Topic missing: relations between generations."
+  },
+  {
+   "i": 19,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness",
+    "heritage_identity"
+   ],
+   "topics": [
+    "sport"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Tour de France Grand Départ in Denmark",
+     "when": "2022-07-01/03",
+     "explicitness": "named",
+     "words_used": [
+      "Tour de France"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "sport"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Jonas Vingegaard's Tour de France victory in Paris",
+     "when": "2022-07-24",
+     "explicitness": "described",
+     "words_used": [
+      "Paris med Danmark på sejrsskamlen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 21,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "sport"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "possibly Viktor Axelsen's badminton world title and Holger Rune's tennis breakthrough (Paris Masters)",
+     "when": "2022",
+     "explicitness": "implied",
+     "words_used": [
+      "badminton og tennis"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness",
+    "responsibility"
+   ],
+   "topics": [
+    "sport",
+    "volunteering_civil_society",
+    "royal_initiatives"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Royal Run, started for the Crown Prince's 50th birthday",
+     "when": "since 2018",
+     "explicitness": "named",
+     "words_used": [
+      "Royal Run",
+      "Kronprinsens 50-års fødselsdag"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 23,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude",
+    "youth"
+   ],
+   "topics": [
+    "science_research"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Morten Meldal's Nobel Prize in Chemistry",
+     "when": "2022-10",
+     "explicitness": "described",
+     "words_used": [
+      "Nobelprisen i kemi til en dansk forsker"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 24,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "ukraine_war",
+    "defence_nato_conscription"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "War in Ukraine",
+     "when": "2022",
+     "explicitness": "described",
+     "words_used": [
+      "krig i Europa"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 25,
+   "slot": "services",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "defence_nato_conscription"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish troops in NATO's presence in the Baltic states",
+     "when": "2022",
+     "explicitness": "named",
+     "words_used": [
+      "de baltiske lande"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 26,
+   "slot": "services",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 27,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "trust"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "culture_arts_language"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danes in South Schleswig; Danish and German minorities",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "de danske i Sydslesvig",
+      "det danske og det tyske mindretal"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 28,
+   "slot": "other",
+   "themes": [
+    "realm_unity",
+    "security"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands",
+    "ukraine_war"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Heightened security tension in the North Atlantic and Arctic",
+     "when": "2022",
+     "explicitness": "described",
+     "words_used": [
+      "Den usikre situation i verden mærkes også i Nordatlanten og Arktis"
+     ]
+    },
+    {
+     "what": "Faroe Islands and Greenland",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne",
+      "Grønland"
+     ]
+    }
+   ],
+   "note": "Slot missing: joint Greenland/Faroe passage."
+  },
+  {
+   "i": 29,
+   "slot": "other",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands",
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Slot missing: joint greeting to Greenland and the Faroes."
+  },
+  {
+   "i": 30,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 31,
+   "slot": "thanks",
+   "themes": [
+    "gratitude",
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The Queen's 50th jubilee celebrations",
+     "when": "2022",
+     "explicitness": "named",
+     "words_used": [
+      "mit regeringsjubilæum"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 32,
+   "slot": "royal_family",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Topic missing: family life. General lead-in to the royal family passage."
+  },
+  {
+   "i": 33,
+   "slot": "royal_family",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Public dispute after the Queen's decision to remove the prince/princess titles of Prince Joachim's children",
+     "when": "2022-09/10",
+     "explicitness": "implied",
+     "words_used": [
+      "Vanskeligheder og uenighed kan opstå i enhver familie, også i min"
+     ]
+    }
+   ],
+   "note": "Topic missing: royal family conflict / titles."
+  },
+  {
+   "i": 34,
+   "slot": "royal_family",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Joachim and Princess Marie; strained relations after the titles decision",
+     "when": "2022-09/10",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Joachim og Prinsesse Marie"
+     ]
+    }
+   ],
+   "note": "Topic missing: royal family conflict / titles. Tone is regret rather than mourning."
+  },
+  {
+   "i": 35,
+   "slot": "royal_family",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [],
+   "note": "Topic missing: royal family conflict."
+  },
+  {
+   "i": 36,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "pandemic"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Crown Prince couple resuming a full programme after COVID-19",
+     "when": "2022",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsparret",
+      "coronaen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 37,
+   "slot": "royal_family",
+   "themes": [
+    "youth",
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "celebratory",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Christian's 18th birthday",
+     "when": "2023-10-15",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Christian"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 38,
+   "slot": "closing",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Tensions, unrest and economic difficulties in 2022",
+     "when": "2022",
+     "explicitness": "described",
+     "words_used": [
+      "spændinger, uro og økonomiske udfordringer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 39,
+   "slot": "closing",
+   "themes": [
+    "hope",
+    "security"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 40,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "year": 1996,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 19,
+ "headline_themes": [
+  "responsibility",
+  "security",
+  "youth"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [],
+   "topics": [
+    "church_faith_christmas",
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "emerging 'information society' (internet, satellite/cable TV)",
+     "when": "mid-1990s",
+     "explicitness": "named",
+     "words_used": [
+      "informationssamfundet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "change"
+   ],
+   "topics": [
+    "youth_wellbeing"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "care"
+   ],
+   "topics": [
+    "refugees_migration",
+    "other_war_conflict",
+    "technology_social_media_ai"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "refugee crisis in Central Africa (Rwandan refugees in Zaire/Great Lakes region)",
+     "when": "autumn 1996",
+     "explicitness": "described",
+     "words_used": [
+      "hundredetusinder af trætte flygtninge på Afrikas støvede veje"
+     ]
+    },
+    {
+     "what": "possibly war-damaged cities in Bosnia or Chechnya",
+     "when": "1990s",
+     "explicitness": "implied",
+     "words_used": [
+      "sønderskudte byer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "domestic_theme",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "possibly specific violent crimes in Denmark during 1996 (incl. the biker war)",
+     "when": "1996",
+     "explicitness": "implied",
+     "words_used": [
+      "bliver offer for det utænkelige"
+     ]
+    }
+   ],
+   "note": "Topic 'crime/violence' missing; used other"
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "perceived rise of brutal violence in Danish society, possibly incl. the biker war and street violence",
+     "when": "1996",
+     "explicitness": "implied",
+     "words_used": [
+      "noget råt og brutalt ind i tiden"
+     ]
+    }
+   ],
+   "note": "Topic 'crime/violence' missing; used other"
+  },
+  {
+   "i": 9,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "About self-control and violence; topic 'crime/violence' missing"
+  },
+  {
+   "i": 10,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "youth"
+   ],
+   "topics": [
+    "youth_wellbeing",
+    "children_school"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "hope"
+   ],
+   "topics": [
+    "youth_wellbeing",
+    "other"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "possibly violence among/against young people in Denmark",
+     "when": "1996",
+     "explicitness": "implied",
+     "words_used": [
+      "deres kammerater, det går ud over"
+     ]
+    }
+   ],
+   "note": "Topic 'crime/violence' missing; used other"
+  },
+  {
+   "i": 12,
+   "slot": "domestic_theme",
+   "themes": [
+    "care",
+    "security"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "mourning",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [],
+   "note": "Victims of violence and accidents; topic 'crime/violence' missing"
+  },
+  {
+   "i": 13,
+   "slot": "services",
+   "themes": [
+    "security",
+    "gratitude"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "other_war_conflict",
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish forces in the former Yugoslavia (IFOR in Bosnia)",
+     "when": "1996",
+     "explicitness": "named",
+     "words_used": [
+      "det krigshærgede tidligere Jugoslavien"
+     ]
+    },
+    {
+     "what": "peacekeeping and humanitarian work abroad",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "fredsbevarende opgaver og humanitært hjælpearbejde"
+     ]
+    },
+    {
+     "what": "Danish peacekeepers killed or wounded in the former Yugoslavia",
+     "when": "1992-1996",
+     "explicitness": "implied",
+     "words_used": [
+      "det har krævet ofre"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "seafarers_fishing_farming"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig (Germany)",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    },
+    {
+     "what": "Danish seafarers",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "på havet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "greenland",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "planned royal visit to the Faroe Islands and Greenland",
+     "when": "summer 1997",
+     "explicitness": "named",
+     "words_used": [
+      "Til sommer vil turen atter gå til Færøerne og Grønland"
+     ]
+    },
+    {
+     "what": "Prince Henrik, the Prince Consort",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen"
+     ]
+    },
+    {
+     "what": "Faroese and Greenlandic governments and parliaments",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "landsstyrer",
+      "Lagring og Landsting"
+     ]
+    }
+   ],
+   "note": "Equally about Greenland; slot faroe_islands chosen because named first"
+  },
+  {
+   "i": 16,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik, the Prince Consort",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

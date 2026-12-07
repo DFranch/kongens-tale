@@ -1,0 +1,822 @@
+bookmaker,selection,accepted_forms,odds,observed_date,implied_prob,n_speeches,n_said,rate_all,rate_last10,said_2024,said_2025,last_year_said,years_said_last10
+Betano,Dronning Mary,dronning mary,1.05,2026-12-04,0.9524,53,2,0.0377,0.2,1,1,2025,2024 2025
+Betano,Folk(et),folk | folket,1.05,2026-12-04,0.9524,53,33,0.6226,0.9,1,1,2025,2016 2018 2019 2020 2021 2022 2023 2024 2025
+Betano,Verden,verden,1.05,2026-12-04,0.9524,53,50,0.9434,1.0,1,1,2025,2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+Betano,Europa,europa,1.1,2026-12-04,0.9091,53,15,0.283,0.4,1,1,2025,2020 2022 2024 2025
+Betano,Glæde,glæde,1.1,2026-12-04,0.9091,53,37,0.6981,1.0,1,1,2025,2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+Betano,Kronprinsen,kronprinsen,1.1,2026-12-04,0.9091,53,16,0.3019,0.8,1,1,2025,2016 2017 2018 2019 2021 2023 2024 2025
+Betano,Børn,børn,1.15,2026-12-04,0.8696,53,24,0.4528,0.9,1,1,2025,2016 2017 2018 2019 2020 2022 2023 2024 2025
+Betano,Isabella,isabella,1.25,2026-12-04,0.8,53,2,0.0377,0.1,0,1,2025,2025
+Betano,Ukraine,ukraine,1.25,2026-12-04,0.8,53,3,0.0566,0.3,1,0,2024,2022 2023 2024
+Betano,Unge,unge,1.25,2026-12-04,0.8,53,33,0.6226,0.9,1,1,2025,2016 2017 2018 2019 2020 2022 2023 2024 2025
+Betano,Dronning Margrethe,dronning margrethe,1.4,2026-12-04,0.7143,53,1,0.0189,0.1,1,0,2024,2024
+Betano,Håb,håb,1.5,2026-12-04,0.6667,53,28,0.5283,0.8,1,0,2024,2016 2017 2018 2020 2021 2022 2023 2024
+Betano,Særlig,særlig,1.5,2026-12-04,0.6667,53,36,0.6792,0.8,1,0,2024,2016 2017 2018 2020 2021 2022 2023 2024
+Betano,Generationer,generationer,1.75,2026-12-04,0.5714,53,27,0.5094,0.5,1,1,2025,2017 2021 2022 2024 2025
+Betano,Forskellige,forskellige,1.85,2026-12-04,0.5405,53,20,0.3774,0.7,1,1,2025,2016 2017 2020 2022 2023 2024 2025
+Betano,Sommer,sommer,1.85,2026-12-04,0.5405,53,29,0.5472,0.7,1,0,2024,2016 2017 2018 2020 2021 2023 2024
+Betano,Fødselsdag(e),fødselsdag | fødselsdage,2.5,2026-12-04,0.4,53,13,0.2453,0.5,0,0,2022,2018 2019 2020 2021 2022
+Betano,Hverdag,hverdag,2.5,2026-12-04,0.4,53,18,0.3396,0.5,1,1,2025,2016 2017 2022 2024 2025
+Betano,Muligheder,muligheder,2.5,2026-12-04,0.4,53,22,0.4151,0.5,0,1,2025,2016 2017 2018 2019 2025
+Betano,Norge,norge,2.5,2026-12-04,0.4,53,1,0.0189,0.0,0,0,1973,
+Betano,Respekt,respekt,2.5,2026-12-04,0.4,53,18,0.3396,0.5,0,1,2025,2017 2018 2021 2023 2025
+Betano,USA,usa,2.5,2026-12-04,0.4,53,3,0.0566,0.0,0,0,2005,
+Betano,Josephine,josephine,3.0,2026-12-04,0.3333,53,1,0.0189,0.1,0,1,2025,2025
+Betano,Nordatlanten,nordatlanten,3.0,2026-12-04,0.3333,53,3,0.0566,0.3,1,0,2024,2020 2022 2024
+Betano,Afstand,afstand,4.0,2026-12-04,0.25,53,10,0.1887,0.2,0,1,2025,2020 2025
+Betano,Ensomhed,ensomhed,4.0,2026-11-19,0.25,53,4,0.0755,0.2,0,0,2020,2019 2020
+Betano,Jul,jul,4.0,2026-12-04,0.25,53,15,0.283,0.4,0,0,2022,2016 2017 2020 2022
+Betano,Kultur,kultur,4.0,2026-12-04,0.25,53,14,0.2642,0.4,0,0,2023,2016 2017 2018 2023
+Betano,Skærm,skærm,4.0,2026-11-19,0.25,53,2,0.0377,0.0,0,0,2000,
+Betano,Håndbold,håndbold,8.0,2026-12-04,0.125,53,0,0.0,0.0,0,0,,
+Betano,Sygeplejersker,sygeplejersker,8.0,2026-11-19,0.125,53,2,0.0377,0.0,0,0,2015,
+Betano,Penge,penge,10.0,2026-11-19,0.1,53,2,0.0377,0.0,0,0,2010,
+Betano,Beskæftigelse / Besættelse,beskæftigelse | besættelse,12.0,2026-12-04,0.0833,53,4,0.0755,0.1,0,1,2025,2025
+Betano,Kreativitet,kreativitet,12.0,2026-11-19,0.0833,53,1,0.0189,0.1,0,0,2023,2023
+Betano,Folk på søen,folk på søen,18.0,2026-11-19,0.0556,53,0,0.0,0.0,0,0,,
+Betano,Fake News,fake news,25.0,2026-11-19,0.04,53,0,0.0,0.0,0,0,,
+Betano,Udkants Danmark,udkants danmark,25.0,2026-11-19,0.04,53,0,0.0,0.0,0,0,,
+Betano,Deepfake,deepfake,50.0,2026-12-04,0.02,53,0,0.0,0.0,0,0,,
+Betano,Mors dreng,mors dreng,50.0,2026-12-04,0.02,53,0,0.0,0.0,0,0,,
+Betano,Six Seven,six seven,50.0,2026-12-04,0.02,53,0,0.0,0.0,0,0,,
+Betano,Skibidi,skibidi,50.0,2026-12-04,0.02,53,0,0.0,0.0,0,0,,
+Betano,Sonderthon,sonderthon,200.0,2026-12-04,0.005,53,0,0.0,0.0,0,0,,
+Danske Spil,Dronning Mary,dronning mary,1.05,2026-12-07,0.9524,53,2,0.0377,0.2,1,1,2025,2024 2025
+Danske Spil,Folk/-et,folk | folket,1.05,2026-12-07,0.9524,53,33,0.6226,0.9,1,1,2025,2016 2018 2019 2020 2021 2022 2023 2024 2025
+Danske Spil,Krig/-en,krig | krigen,1.05,2026-12-07,0.9524,53,18,0.3396,0.5,1,1,2025,2016 2022 2023 2024 2025
+Danske Spil,Verden,verden,1.05,2026-12-07,0.9524,53,50,0.9434,1.0,1,1,2025,2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+Danske Spil,Europa,europa,1.1,2026-12-07,0.9091,53,15,0.283,0.4,1,1,2025,2020 2022 2024 2025
+Danske Spil,Forsvaret,forsvaret,1.1,2026-12-07,0.9091,53,21,0.3962,0.8,1,1,2025,2016 2017 2019 2020 2021 2023 2024 2025
+Danske Spil,Glæde/-r,glæde | glæder,1.1,2026-12-07,0.9091,53,50,0.9434,1.0,1,1,2025,2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+Danske Spil,Kronprinsen,kronprinsen,1.1,2026-12-07,0.9091,53,16,0.3019,0.8,1,1,2025,2016 2017 2018 2019 2021 2023 2024 2025
+Danske Spil,Udsendte,udsendte,1.1,2026-12-07,0.9091,53,15,0.283,0.8,1,1,2025,2016 2018 2019 2021 2022 2023 2024 2025
+Danske Spil,Børn,børn,1.15,2026-12-07,0.8696,53,24,0.4528,0.9,1,1,2025,2016 2017 2018 2019 2020 2022 2023 2024 2025
+Danske Spil,Australien,australien,1.25,2026-12-07,0.8,53,1,0.0189,0.0,0,0,1987,
+Danske Spil,Beredskabet,beredskabet,1.25,2026-12-07,0.8,53,16,0.3019,0.7,1,1,2025,2016 2019 2020 2021 2023 2024 2025
+Danske Spil,Fred/-en,fred | freden,1.25,2026-12-07,0.8,53,18,0.3396,0.4,1,1,2025,2016 2022 2024 2025
+Danske Spil,Isabella,isabella,1.25,2026-12-07,0.8,53,2,0.0377,0.1,0,1,2025,2025
+Danske Spil,Politi/-et,politi | politiet,1.25,2026-12-07,0.8,53,32,0.6038,0.8,1,1,2025,2016 2017 2019 2020 2021 2023 2024 2025
+Danske Spil,Stolt/-e,stolt | stolte,1.25,2026-12-07,0.8,53,26,0.4906,0.9,1,1,2025,2016 2018 2019 2020 2021 2022 2023 2024 2025
+Danske Spil,Taknemmelig/-hed,taknemmelig | taknemmelighed,1.25,2026-12-07,0.8,53,16,0.3019,0.6,1,1,2025,2016 2018 2019 2022 2024 2025
+Danske Spil,Ukraine,ukraine,1.25,2026-12-07,0.8,53,3,0.0566,0.3,1,0,2024,2022 2023 2024
+Danske Spil,Unge,unge,1.25,2026-12-07,0.8,53,33,0.6226,0.9,1,1,2025,2016 2017 2018 2019 2020 2022 2023 2024 2025
+Danske Spil,2026,2026,1.3,2026-12-07,0.7692,53,0,0.0,0.0,0,0,,
+Danske Spil,Nytårsaften,nytårsaften,1.3,2026-12-07,0.7692,53,36,0.6792,0.6,1,0,2024,2017 2018 2021 2022 2023 2024
+Danske Spil,Royal Run,royal run,1.4,2026-12-07,0.7143,53,3,0.0566,0.3,1,0,2024,2018 2022 2024
+Danske Spil,Soldater,soldater,1.4,2026-12-07,0.7143,53,14,0.2642,0.5,0,0,2022,2016 2017 2018 2019 2022
+Danske Spil,Nytårshilsen,nytårshilsen,1.45,2026-12-07,0.6897,53,36,0.6792,0.8,0,1,2025,2016 2017 2018 2019 2021 2022 2023 2025
+Danske Spil,2027,2027,1.5,2026-12-07,0.6667,53,0,0.0,0.0,0,0,,
+Danske Spil,Arbejde/-t,arbejde | arbejdet,1.5,2026-12-07,0.6667,53,33,0.6226,0.7,1,1,2025,2016 2017 2019 2020 2023 2024 2025
+Danske Spil,Christian,christian,1.5,2026-12-07,0.6667,53,7,0.1321,0.5,0,0,2023,2019 2020 2021 2022 2023
+Danske Spil,Frihed/-en,frihed | friheden,1.5,2026-12-07,0.6667,53,17,0.3208,0.5,1,1,2025,2019 2022 2023 2024 2025
+Danske Spil,Håb/-et,håb | håbet,1.5,2026-12-07,0.6667,53,29,0.5472,0.8,1,0,2024,2016 2017 2018 2020 2021 2022 2023 2024
+Danske Spil,Nærmeste,nærmeste,1.5,2026-12-07,0.6667,53,21,0.3962,0.4,1,1,2025,2016 2021 2024 2025
+Danske Spil,Sikkerhed,sikkerhed,1.5,2026-12-07,0.6667,53,15,0.283,0.6,1,1,2025,2016 2017 2022 2023 2024 2025
+Danske Spil,Sydslesvig,sydslesvig,1.5,2026-12-07,0.6667,53,15,0.283,0.8,1,0,2024,2016 2017 2018 2020 2021 2022 2023 2024
+Danske Spil,Særlig/-t,særlig | særligt,1.5,2026-12-07,0.6667,53,43,0.8113,0.8,1,0,2024,2016 2017 2018 2020 2021 2022 2023 2024
+Danske Spil,Uro/-en,uro | uroen,1.5,2026-12-07,0.6667,53,3,0.0566,0.2,0,1,2025,2022 2025
+Danske Spil,Zelenskyj,zelenskyj,1.5,2026-12-07,0.6667,53,1,0.0189,0.1,0,0,2023,2023
+Danske Spil,Dronning Margrethe,dronning margrethe,1.75,2026-12-07,0.5714,53,1,0.0189,0.1,1,0,2024,2024
+Danske Spil,Forpligtet,forpligtet,1.75,2026-12-07,0.5714,53,3,0.0566,0.2,1,1,2025,2024 2025
+Danske Spil,Fællesskab/-et,fællesskab | fællesskabet,1.75,2026-12-07,0.5714,53,20,0.3774,0.5,0,1,2025,2016 2017 2018 2022 2025
+Danske Spil,Generationer,generationer,1.75,2026-12-07,0.5714,53,27,0.5094,0.5,1,1,2025,2017 2021 2022 2024 2025
+Danske Spil,Kongeriget Danmark,kongeriget danmark,1.75,2026-12-07,0.5714,53,2,0.0377,0.2,1,1,2025,2024 2025
+Danske Spil,Mindretal,mindretal,1.75,2026-12-07,0.5714,53,10,0.1887,0.6,1,0,2024,2017 2018 2019 2021 2022 2024
+Danske Spil,Ansvar,ansvar,1.85,2026-12-07,0.5405,53,18,0.3396,0.4,0,1,2025,2016 2018 2021 2025
+Danske Spil,Forskellige,forskellige,1.85,2026-12-07,0.5405,53,20,0.3774,0.7,1,1,2025,2016 2017 2020 2022 2023 2024 2025
+Danske Spil,Klima/-et,klima | klimaet,1.85,2026-12-07,0.5405,53,7,0.1321,0.4,0,0,2023,2016 2018 2020 2023
+Danske Spil,NATO,nato,1.85,2026-12-07,0.5405,53,4,0.0755,0.2,1,1,2025,2024 2025
+Danske Spil,Rigsfællesskab/-et,rigsfællesskab | rigsfællesskabet,1.85,2026-12-07,0.5405,53,4,0.0755,0.1,0,0,2023,2023
+Danske Spil,Sommer/-en,sommer | sommeren,1.85,2026-12-07,0.5405,53,29,0.5472,0.7,1,0,2024,2016 2017 2018 2020 2021 2023 2024
+Danske Spil,Traditioner,traditioner,1.85,2026-12-07,0.5405,53,11,0.2075,0.3,0,0,2022,2016 2017 2022
+Danske Spil,Arktis,arktis,2.0,2026-12-07,0.5,53,2,0.0377,0.2,0,1,2025,2022 2025
+Danske Spil,Forbundne,forbundne,2.0,2026-12-07,0.5,53,4,0.0755,0.3,1,0,2024,2022 2023 2024
+Danske Spil,Kunstig intelligens,kunstig intelligens,2.0,2026-12-07,0.5,53,1,0.0189,0.1,0,0,2023,2023
+Danske Spil,Kærlighed,kærlighed,2.0,2026-12-07,0.5,53,4,0.0755,0.2,1,0,2024,2022 2024
+Danske Spil,Mellemøsten,mellemøsten,2.0,2026-12-07,0.5,53,6,0.1132,0.3,1,0,2024,2016 2023 2024
+Danske Spil,Mor,mor,2.0,2026-12-07,0.5,53,5,0.0943,0.3,1,0,2024,2016 2017 2024
+Danske Spil,Prins Joachim,prins joachim,2.0,2026-12-07,0.5,53,20,0.3774,0.8,1,0,2024,2016 2017 2018 2019 2020 2021 2022 2024
+Danske Spil,Prinsesse Marie,prinsesse marie,2.0,2026-12-07,0.5,53,11,0.2075,0.8,1,0,2024,2016 2017 2018 2019 2020 2021 2022 2024
+Danske Spil,Tillid/-en,tillid | tilliden,2.0,2026-12-07,0.5,53,13,0.2453,0.5,1,1,2025,2018 2020 2023 2024 2025
+Danske Spil,Ungdommen,ungdommen,2.0,2026-12-07,0.5,53,1,0.0189,0.1,1,0,2024,2024
+Danske Spil,Allierede,allierede,2.5,2026-12-07,0.4,53,4,0.0755,0.1,0,1,2025,2025
+Danske Spil,Baltikum/De baltiske lande,baltikum | de baltiske lande,2.5,2026-12-07,0.4,53,2,0.0377,0.2,0,0,2022,2018 2022
+Danske Spil,Befolkning/-en,befolkning | befolkningen,2.5,2026-12-07,0.4,53,9,0.1698,0.3,0,0,2023,2017 2019 2023
+Danske Spil,Dagligdag/-en,dagligdag | dagligdagen,2.5,2026-12-07,0.4,53,26,0.4906,0.7,1,0,2024,2016 2017 2018 2020 2021 2022 2024
+Danske Spil,Demokrati/-et,demokrati | demokratiet,2.5,2026-12-07,0.4,53,2,0.0377,0.0,0,0,2004,
+Danske Spil,Forventning/-er,forventning | forventninger,2.5,2026-12-07,0.4,53,19,0.3585,0.5,0,0,2023,2016 2020 2021 2022 2023
+Danske Spil,Frankrig,frankrig,2.5,2026-12-07,0.4,53,2,0.0377,0.1,0,0,2018,2018
+Danske Spil,Frivillig/-e,frivillig | frivillige,2.5,2026-12-07,0.4,53,6,0.1132,0.4,1,0,2024,2016 2018 2022 2024
+Danske Spil,Fødselsdag/-e,fødselsdag | fødselsdage,2.5,2026-12-07,0.4,53,13,0.2453,0.5,0,0,2022,2018 2019 2020 2021 2022
+Danske Spil,Hybridkrig,hybridkrig,2.5,2026-12-07,0.4,53,0,0.0,0.0,0,0,,
+Danske Spil,Jord/-en,jord | jorden,2.5,2026-12-07,0.4,53,10,0.1887,0.7,1,1,2025,2016 2018 2019 2020 2023 2024 2025
+Danske Spil,Muligheder,muligheder,2.5,2026-12-07,0.4,53,22,0.4151,0.5,0,1,2025,2016 2017 2018 2019 2025
+Danske Spil,Naturen/-s,naturen | naturens,2.5,2026-12-07,0.4,53,14,0.2642,0.6,1,0,2024,2016 2018 2020 2021 2022 2024
+Danske Spil,Norden,norden,2.5,2026-12-07,0.4,53,1,0.0189,0.1,1,0,2024,2024
+Danske Spil,Norge,norge,2.5,2026-12-07,0.4,53,1,0.0189,0.0,0,0,1973,
+Danske Spil,Omsorg,omsorg,2.5,2026-12-07,0.4,53,12,0.2264,0.4,1,0,2024,2016 2017 2023 2024
+Danske Spil,Opgaver,opgaver,2.5,2026-12-07,0.4,53,20,0.3774,0.4,0,1,2025,2016 2020 2021 2025
+Danske Spil,Respekt,respekt,2.5,2026-12-07,0.4,53,18,0.3396,0.5,0,1,2025,2017 2018 2021 2023 2025
+Danske Spil,Student/-er,student | studenter,2.5,2026-12-07,0.4,53,0,0.0,0.0,0,0,,
+Danske Spil,Dannebrog,dannebrog,3.0,2026-12-07,0.3333,53,5,0.0943,0.2,0,1,2025,2016 2025
+Danske Spil,Drone/-r,drone | droner,3.0,2026-12-07,0.3333,53,1,0.0189,0.1,0,1,2025,2025
+Danske Spil,EU,eu,3.0,2026-12-07,0.3333,53,3,0.0566,0.0,0,0,2011,
+Danske Spil,Far,far,3.0,2026-12-07,0.3333,53,6,0.1132,0.5,0,1,2025,2016 2017 2020 2023 2025
+Danske Spil,Forsvarssystem,forsvarssystem,3.0,2026-12-07,0.3333,53,0,0.0,0.0,0,0,,
+Danske Spil,Gensyn/-et,gensyn | gensynet,3.0,2026-12-07,0.3333,53,14,0.2642,0.3,0,0,2021,2017 2020 2021
+Danske Spil,Gæstfrihed,gæstfrihed,3.0,2026-12-07,0.3333,53,12,0.2264,0.5,0,1,2025,2017 2018 2021 2023 2025
+Danske Spil,Harald,harald,3.0,2026-12-07,0.3333,53,0,0.0,0.0,0,0,,
+Danske Spil,Israel,israel,3.0,2026-12-07,0.3333,53,1,0.0189,0.1,0,0,2023,2023
+Danske Spil,Josephine,josephine,3.0,2026-12-07,0.3333,53,1,0.0189,0.1,0,1,2025,2025
+Danske Spil,Konflikt/-en,konflikt | konflikten,3.0,2026-12-07,0.3333,53,0,0.0,0.0,0,0,,
+Danske Spil,Løjtnantsuddannelse,løjtnantsuddannelse,3.0,2026-12-07,0.3333,53,0,0.0,0.0,0,0,,
+Danske Spil,Medmennesker,medmennesker,3.0,2026-12-07,0.3333,53,8,0.1509,0.3,0,0,2023,2018 2021 2023
+Danske Spil,Nordatlanten,nordatlanten,3.0,2026-12-07,0.3333,53,3,0.0566,0.3,1,0,2024,2020 2022 2024
+Danske Spil,Nytårsønsker,nytårsønsker,3.0,2026-12-07,0.3333,53,31,0.5849,0.7,0,0,2022,2016 2017 2018 2019 2020 2021 2022
+Danske Spil,Opmærksomhed/-en,opmærksomhed | opmærksomheden,3.0,2026-12-07,0.3333,53,16,0.3019,0.4,0,0,2023,2016 2019 2021 2023
+Danske Spil,Samarbejde,samarbejde,3.0,2026-12-07,0.3333,53,10,0.1887,0.1,0,0,2022,2022
+Danske Spil,Samhørighed/-en,samhørighed | samhørigheden,3.0,2026-12-07,0.3333,53,3,0.0566,0.2,1,1,2025,2024 2025
+Danske Spil,Skole/-r,skole | skoler,3.0,2026-12-07,0.3333,53,3,0.0566,0.1,0,0,2016,2016
+Danske Spil,Sociale Medier,sociale medier,3.0,2026-12-07,0.3333,53,1,0.0189,0.1,0,0,2018,2018
+Danske Spil,Stolthed,stolthed,3.0,2026-12-07,0.3333,53,11,0.2075,0.3,0,1,2025,2019 2022 2025
+Danske Spil,Trusler/Truslen,trusler | truslen,3.0,2026-12-07,0.3333,53,2,0.0377,0.1,0,1,2025,2025
+Danske Spil,Vincent,vincent,3.0,2026-12-07,0.3333,53,0,0.0,0.0,0,0,,
+Danske Spil,Værnepligt,værnepligt,3.0,2026-12-07,0.3333,53,1,0.0189,0.1,0,1,2025,2025
+Danske Spil,Ældre,ældre,3.0,2026-12-07,0.3333,53,18,0.3396,0.6,0,0,2022,2016 2017 2018 2019 2020 2022
+Danske Spil,Estland,estland,3.5,2026-12-07,0.2857,53,0,0.0,0.0,0,0,,
+Danske Spil,Letland,letland,3.5,2026-12-07,0.2857,53,1,0.0189,0.1,0,1,2025,2025
+Danske Spil,Litauen,litauen,3.5,2026-12-07,0.2857,53,0,0.0,0.0,0,0,,
+Danske Spil,AI,ai,4.0,2026-12-07,0.25,53,0,0.0,0.0,0,0,,
+Danske Spil,Afstand,afstand,4.0,2026-12-07,0.25,53,10,0.1887,0.2,0,1,2025,2020 2025
+Danske Spil,Alvor/-en,alvor | alvoren,4.0,2026-12-07,0.25,53,18,0.3396,0.2,0,0,2023,2020 2023
+Danske Spil,Atleter,atleter,4.0,2026-12-07,0.25,53,0,0.0,0.0,0,0,,
+Danske Spil,Civil/-e,civil | civile,4.0,2026-12-07,0.25,53,3,0.0566,0.2,0,0,2023,2019 2023
+Danske Spil,Cyberangreb,cyberangreb,4.0,2026-12-07,0.25,53,0,0.0,0.0,0,0,,
+Danske Spil,Danske værdier,danske værdier,4.0,2026-12-07,0.25,53,2,0.0377,0.2,0,0,2022,2016 2022
+Danske Spil,Ensom/-hed,ensom | ensomhed,4.0,2026-12-07,0.25,53,5,0.0943,0.3,0,0,2020,2016 2019 2020
+Danske Spil,Fredsaftale,fredsaftale,4.0,2026-12-07,0.25,53,0,0.0,0.0,0,0,,
+Danske Spil,Global/-e,global | globale,4.0,2026-12-07,0.25,53,3,0.0566,0.0,0,0,2011,
+Danske Spil,Grænse/-n,grænse | grænsen,4.0,2026-12-07,0.25,53,30,0.566,0.3,0,0,2020,2017 2019 2020
+Danske Spil,Historie/-r,historie | historier,4.0,2026-12-07,0.25,53,20,0.3774,0.4,0,1,2025,2016 2019 2023 2025
+Danske Spil,Hjemmeberedskab,hjemmeberedskab,4.0,2026-12-07,0.25,53,0,0.0,0.0,0,0,,
+Danske Spil,Hjerte/-t,hjerte | hjertet,4.0,2026-12-07,0.25,53,15,0.283,0.3,0,0,2021,2019 2020 2021
+Danske Spil,Jul/-en,jul | julen,4.0,2026-12-07,0.25,53,23,0.434,0.5,0,0,2023,2016 2017 2020 2022 2023
+Danske Spil,Klimaforandringer/-ne,klimaforandringer | klimaforandringerne,4.0,2026-12-07,0.25,53,4,0.0755,0.3,0,0,2023,2019 2022 2023
+Danske Spil,Konfirmation,konfirmation,4.0,2026-12-07,0.25,53,0,0.0,0.0,0,0,,
+Danske Spil,Kongeskibet,kongeskibet,4.0,2026-12-07,0.25,53,1,0.0189,0.1,0,0,2016,2016
+Danske Spil,Kultur/-en,kultur | kulturen,4.0,2026-12-07,0.25,53,14,0.2642,0.4,0,0,2023,2016 2017 2018 2023
+Danske Spil,Livgarde/-n,livgarde | livgarden,4.0,2026-12-07,0.25,53,0,0.0,0.0,0,0,,
+Danske Spil,Medfølelse,medfølelse,4.0,2026-12-07,0.25,53,7,0.1321,0.1,0,0,2023,2023
+Danske Spil,Medmenneskelighed/-en,medmenneskelighed | medmenneskeligheden,4.0,2026-12-07,0.25,53,2,0.0377,0.1,1,0,2024,2024
+Danske Spil,Minder,minder,4.0,2026-12-07,0.25,53,8,0.1509,0.3,0,0,2022,2016 2019 2022
+Danske Spil,Nabo/-er,nabo | naboer,4.0,2026-12-07,0.25,53,4,0.0755,0.1,0,0,2016,2016
+Danske Spil,Odense,odense,4.0,2026-12-07,0.25,53,0,0.0,0.0,0,0,,
+Danske Spil,Pårørende,pårørende,4.0,2026-12-07,0.25,53,10,0.1887,0.2,0,0,2021,2020 2021
+Danske Spil,Siriuspatruljen,siriuspatruljen,4.0,2026-12-07,0.25,53,0,0.0,0.0,0,0,,
+Danske Spil,Skærm/-en,skærm | skærmen,4.0,2026-12-07,0.25,53,2,0.0377,0.0,0,0,2000,
+Danske Spil,Statsministeren,statsministeren,4.0,2026-12-07,0.25,53,0,0.0,0.0,0,0,,
+Danske Spil,Støtte,støtte,4.0,2026-12-07,0.25,53,11,0.2075,0.2,1,0,2024,2023 2024
+Danske Spil,Sundhedspersonale/-t,sundhedspersonale | sundhedspersonalet,4.0,2026-12-07,0.25,53,1,0.0189,0.1,0,0,2023,2023
+Danske Spil,Sygdom,sygdom,4.0,2026-12-07,0.25,53,16,0.3019,0.2,0,0,2021,2020 2021
+Danske Spil,Teknologi/-en,teknologi | teknologien,4.0,2026-12-07,0.25,53,5,0.0943,0.2,0,0,2023,2018 2023
+Danske Spil,Terror/-en,terror | terroren,4.0,2026-12-07,0.25,53,6,0.1132,0.1,0,0,2023,2023
+Danske Spil,Trivsel,trivsel,4.0,2026-12-07,0.25,53,0,0.0,0.0,0,0,,
+Danske Spil,Tryghed/-en,tryghed | trygheden,4.0,2026-12-07,0.25,53,13,0.2453,0.1,1,0,2024,2024
+Danske Spil,Udsatte,udsatte,4.0,2026-12-07,0.25,53,3,0.0566,0.1,0,0,2019,2019
+Danske Spil,Urolig/-e,urolig | urolige,4.0,2026-12-07,0.25,53,2,0.0377,0.2,1,0,2024,2022 2024
+Danske Spil,Antisemetisme/-n,antisemetisme | antisemetismen,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Danske Spil,Cybersikkerhed,cybersikkerhed,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Danske Spil,Flygtninge,flygtninge,5.0,2026-12-07,0.2,53,5,0.0943,0.1,0,0,2023,2023
+Danske Spil,Foreningsliv/-et,foreningsliv | foreningslivet,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Danske Spil,Forskelligheder,forskelligheder,5.0,2026-12-07,0.2,53,1,0.0189,0.0,0,0,1985,
+Danske Spil,Geopolitisk/-e,geopolitisk | geopolitiske,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Danske Spil,Jøder/jødisk,jøder | jødisk,5.0,2026-12-07,0.2,53,3,0.0566,0.1,0,0,2023,2023
+Danske Spil,Kong Harald,kong harald,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Danske Spil,Kongehuset,kongehuset,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Danske Spil,Kriminel/-le,kriminel | kriminelle,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Danske Spil,Krise/-n,krise | krisen,5.0,2026-12-07,0.2,53,19,0.3585,0.2,0,0,2020,2017 2020
+Danske Spil,Mangfoldighed,mangfoldighed,5.0,2026-12-07,0.2,53,1,0.0189,0.0,0,0,2002,
+Danske Spil,Miljø/-et,miljø | miljøet,5.0,2026-12-07,0.2,53,4,0.0755,0.1,0,0,2018,2018
+Danske Spil,Mistrives,mistrives,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Danske Spil,Mistrivsel,mistrivsel,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Danske Spil,Nærvær,nærvær,5.0,2026-12-07,0.2,53,2,0.0377,0.0,0,0,2003,
+Danske Spil,Online,online,5.0,2026-12-07,0.2,53,1,0.0189,0.1,0,0,2018,2018
+Danske Spil,Optimisme/-n,optimisme | optimismen,5.0,2026-12-07,0.2,53,6,0.1132,0.1,0,0,2016,2016
+Danske Spil,Rigshospitalet/Riget,rigshospitalet | riget,5.0,2026-12-07,0.2,53,4,0.0755,0.2,1,0,2024,2023 2024
+Danske Spil,Sverige,sverige,5.0,2026-12-07,0.2,53,4,0.0755,0.2,1,0,2024,2023 2024
+Danske Spil,Teenager/-e,teenager | teenagere,5.0,2026-12-07,0.2,53,1,0.0189,0.1,1,0,2024,2024
+Danske Spil,Tilbageblik,tilbageblik,5.0,2026-12-07,0.2,53,1,0.0189,0.0,0,0,1983,
+Danske Spil,USA,usa,5.0,2026-12-07,0.2,53,3,0.0566,0.0,0,0,2005,
+Danske Spil,Uddannelse,uddannelse,5.0,2026-12-07,0.2,53,5,0.0943,0.2,0,0,2023,2016 2023
+Danske Spil,Udlændinge,udlændinge,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Danske Spil,Udvikle/-t,udvikle | udviklet,5.0,2026-12-07,0.2,53,10,0.1887,0.2,0,0,2021,2019 2021
+Danske Spil,Økonomi/-en,økonomi | økonomien,5.0,2026-12-07,0.2,53,4,0.0755,0.2,0,0,2022,2016 2022
+Danske Spil,Amalienborg,amalienborg,6.0,2026-12-07,0.1667,53,0,0.0,0.0,0,0,,
+Danske Spil,Atter,atter,6.0,2026-12-07,0.1667,53,13,0.2453,0.1,0,0,2020,2020
+Danske Spil,Energi,energi,6.0,2026-12-07,0.1667,53,5,0.0943,0.3,0,0,2023,2018 2021 2023
+Danske Spil,Fejle,fejle,6.0,2026-12-07,0.1667,53,0,0.0,0.0,0,0,,
+Danske Spil,Frivillighed,frivillighed,6.0,2026-12-07,0.1667,53,2,0.0377,0.1,1,0,2024,2024
+Danske Spil,Grenaa,grenaa,6.0,2026-12-07,0.1667,53,0,0.0,0.0,0,0,,
+Danske Spil,Helbred/-et,helbred | helbredet,6.0,2026-12-07,0.1667,53,2,0.0377,0.0,0,0,2006,
+Danske Spil,Hensyn/-et,hensyn | hensynet,6.0,2026-12-07,0.1667,53,3,0.0566,0.1,0,0,2021,2021
+Danske Spil,Holbæk,holbæk,6.0,2026-12-07,0.1667,53,0,0.0,0.0,0,0,,
+Danske Spil,Idræt,idræt,6.0,2026-12-07,0.1667,53,1,0.0189,0.1,0,0,2022,2022
+Danske Spil,Innovation,innovation,6.0,2026-12-07,0.1667,53,0,0.0,0.0,0,0,,
+Danske Spil,Juleaften,juleaften,6.0,2026-12-07,0.1667,53,2,0.0377,0.0,0,0,2011,
+Danske Spil,Katastrofe/-r,katastrofe | katastrofer,6.0,2026-12-07,0.1667,53,2,0.0377,0.0,0,0,1982,
+Danske Spil,Klode/-n,klode | kloden,6.0,2026-12-07,0.1667,53,6,0.1132,0.3,0,0,2023,2019 2021 2023
+Danske Spil,Konsekvenser,konsekvenser,6.0,2026-12-07,0.1667,53,7,0.1321,0.0,0,0,2013,
+Danske Spil,Krisetid/-er,krisetid | krisetider,6.0,2026-12-07,0.1667,53,5,0.0943,0.0,0,0,2012,
+Danske Spil,København,københavn,6.0,2026-12-07,0.1667,53,7,0.1321,0.1,0,0,2021,2021
+Danske Spil,Miste/-t,miste | mistet,6.0,2026-12-07,0.1667,53,12,0.2264,0.2,0,0,2020,2016 2020
+Danske Spil,Nytårsfest/-en,nytårsfest | nytårsfesten,6.0,2026-12-07,0.1667,53,1,0.0189,0.0,0,0,2013,
+Danske Spil,PISA-undersøgelse/-n,pisa-undersøgelse | pisa-undersøgelsen,6.0,2026-12-07,0.1667,53,0,0.0,0.0,0,0,,
+Danske Spil,Positiv/-e,positiv | positive,6.0,2026-12-07,0.1667,53,1,0.0189,0.0,0,0,1975,
+Danske Spil,Rådhusklokkerne,rådhusklokkerne,6.0,2026-12-07,0.1667,53,4,0.0755,0.1,0,0,2017,2017
+Danske Spil,Skive,skive,6.0,2026-12-07,0.1667,53,0,0.0,0.0,0,0,,
+Danske Spil,Stormagt/-er,stormagt | stormagter,6.0,2026-12-07,0.1667,53,0,0.0,0.0,0,0,,
+Danske Spil,Stunder,stunder,6.0,2026-12-07,0.1667,53,6,0.1132,0.1,0,0,2017,2017
+Danske Spil,Succes,succes,6.0,2026-12-07,0.1667,53,1,0.0189,0.0,0,0,1990,
+Danske Spil,Time/-r,time | timer,6.0,2026-12-07,0.1667,53,12,0.2264,0.3,0,0,2022,2016 2017 2022
+Danske Spil,Valdemar,valdemar,6.0,2026-12-07,0.1667,53,1,0.0189,0.1,0,1,2025,2025
+Danske Spil,Velvilje,velvilje,6.0,2026-12-07,0.1667,53,1,0.0189,0.1,0,0,2021,2021
+Danske Spil,Vinder,vinder,6.0,2026-12-07,0.1667,53,1,0.0189,0.1,0,0,2016,2016
+Danske Spil,Washington,washington,6.0,2026-12-07,0.1667,53,2,0.0377,0.1,1,0,2024,2024
+Danske Spil,Afsavn,afsavn,8.0,2026-12-07,0.125,53,1,0.0189,0.1,0,0,2020,2020
+Danske Spil,Beskytte/-r,beskytte | beskytter,8.0,2026-12-07,0.125,53,2,0.0377,0.1,0,0,2017,2017
+Danske Spil,Bæredygtighed,bæredygtighed,8.0,2026-12-07,0.125,53,1,0.0189,0.1,0,0,2021,2021
+Danske Spil,ChatGPT,chatgpt,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Digitalisering,digitalisering,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Ekstremisme,ekstremisme,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Festlighed/-er,festlighed | festligheder,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Folkefest,folkefest,8.0,2026-12-07,0.125,53,1,0.0189,0.1,0,0,2022,2022
+Danske Spil,Folkeskole/-n,folkeskole | folkeskolen,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Folketinget,folketinget,8.0,2026-12-07,0.125,53,1,0.0189,0.1,0,0,2023,2023
+Danske Spil,Freya/Freyja,freya | freyja,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Gaza,gaza,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Grøn/-ne omstilling,grøn omstilling | grønne omstilling,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Guld,guld,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,H.C.Andersens hus,h c andersens hus,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Hackerangreb,hackerangreb,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Herrelandsholdet,herrelandsholdet,8.0,2026-12-07,0.125,53,1,0.0189,0.1,0,0,2021,2021
+Danske Spil,Hygge/-r,hygge | hygger,8.0,2026-12-07,0.125,53,3,0.0566,0.0,0,0,2013,
+Danske Spil,Håndbold,håndbold,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Identitet,identitet,8.0,2026-12-07,0.125,53,4,0.0755,0.2,0,0,2023,2016 2023
+Danske Spil,Inflation/-en,inflation | inflationen,8.0,2026-12-07,0.125,53,1,0.0189,0.1,0,0,2022,2022
+Danske Spil,Institution/-er,institution | institutioner,8.0,2026-12-07,0.125,53,6,0.1132,0.3,0,0,2018,2016 2017 2018
+Danske Spil,Klimaansvar,klimaansvar,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Klimakrise/-n,klimakrise | klimakrisen,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Landbrug/-et,landbrug | landbruget,8.0,2026-12-07,0.125,53,2,0.0377,0.2,0,0,2017,2016 2017
+Danske Spil,Læger,læger,8.0,2026-12-07,0.125,53,2,0.0377,0.0,0,0,2015,
+Danske Spil,Mobning,mobning,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Nytårsforsæt,nytårsforsæt,8.0,2026-12-07,0.125,53,4,0.0755,0.1,0,0,2016,2016
+Danske Spil,Paris,paris,8.0,2026-12-07,0.125,53,4,0.0755,0.3,0,0,2022,2019 2021 2022
+Danske Spil,Preppe,preppe,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Rekord,rekord,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Samfundssind,samfundssind,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Skandinavien,skandinavien,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Skolelærer/-e,skolelærer | skolelærere,8.0,2026-12-07,0.125,53,1,0.0189,0.0,0,0,2014,
+Danske Spil,Slagelse,slagelse,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Sorg,sorg,8.0,2026-12-07,0.125,53,12,0.2264,0.0,0,0,2014,
+Danske Spil,Sportsudøvere,sportsudøvere,8.0,2026-12-07,0.125,53,1,0.0189,0.1,0,0,2022,2022
+Danske Spil,Sygeplejersker/-ne,sygeplejersker | sygeplejerskerne,8.0,2026-12-07,0.125,53,2,0.0377,0.0,0,0,2015,
+Danske Spil,Sønderjylland,sønderjylland,8.0,2026-12-07,0.125,53,2,0.0377,0.1,0,0,2020,2020
+Danske Spil,Tolerance,tolerance,8.0,2026-12-07,0.125,53,4,0.0755,0.1,0,0,2017,2017
+Danske Spil,Vejr/-et,vejr | vejret,8.0,2026-12-07,0.125,53,5,0.0943,0.3,0,0,2023,2016 2018 2023
+Danske Spil,Verdenssamfundet,verdenssamfundet,8.0,2026-12-07,0.125,53,3,0.0566,0.0,0,0,2012,
+Danske Spil,Værdig,værdig,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Danske Spil,Aarhus,aarhus,10.0,2026-12-07,0.1,53,1,0.0189,0.1,0,0,2016,2016
+Danske Spil,Afkald,afkald,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Bevægende,bevægende,10.0,2026-12-07,0.1,53,1,0.0189,0.0,0,0,1989,
+Danske Spil,Bornholm,bornholm,10.0,2026-12-07,0.1,53,1,0.0189,0.1,0,0,2019,2019
+Danske Spil,Den amerikanske præsident,den amerikanske præsident,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Dialog,dialog,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Elbil/-er,elbil | elbiler,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Erhvervslivet,erhvervslivet,10.0,2026-12-07,0.1,53,2,0.0377,0.2,0,0,2021,2016 2021
+Danske Spil,Fattigdom,fattigdom,10.0,2026-12-07,0.1,53,2,0.0377,0.1,0,0,2016,2016
+Danske Spil,Ferie/-r,ferie | ferier,10.0,2026-12-07,0.1,53,1,0.0189,0.0,0,0,1997,
+Danske Spil,Folketingsvalg/-et,folketingsvalg | folketingsvalget,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Fredserklæring/-en,fredserklæring | fredserklæringen,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Global/-e opvarmning,global opvarmning | globale opvarmning,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Hospital/-er,hospital | hospitaler,10.0,2026-12-07,0.1,53,1,0.0189,0.1,0,0,2017,2017
+Danske Spil,Integration,integration,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Julehjælp,julehjælp,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Kvindelandsholdet,kvindelandsholdet,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Kyiv,kyiv,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Landshold/-et,landshold | landsholdet,10.0,2026-12-07,0.1,53,1,0.0189,0.0,0,0,1985,
+Danske Spil,Lighed/-er,lighed | ligheder,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Menneskerettigheder,menneskerettigheder,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Myndig,myndig,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Mærkedag,mærkedag,10.0,2026-12-07,0.1,53,3,0.0566,0.2,0,0,2022,2019 2022
+Danske Spil,Norges kongehus,norges kongehus,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Palæstina,palæstina,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Penge/-ne,penge | pengene,10.0,2026-12-07,0.1,53,2,0.0377,0.0,0,0,2010,
+Danske Spil,Populær/-e,populær | populære,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Selvbestemmelse,selvbestemmelse,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Skelsættende,skelsættende,10.0,2026-12-07,0.1,53,7,0.1321,0.1,0,0,2020,2020
+Danske Spil,Sømænd,sømænd,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Danske Spil,Tyskland,tyskland,10.0,2026-12-07,0.1,53,3,0.0566,0.2,0,0,2021,2019 2021
+Danske Spil,Uanset hvad,uanset hvad,10.0,2026-12-07,0.1,53,2,0.0377,0.1,0,0,2021,2021
+Danske Spil,Økonomiske,økonomiske,10.0,2026-12-07,0.1,53,14,0.2642,0.3,0,0,2022,2017 2020 2022
+Danske Spil,Alderdom/-men,alderdom | alderdommen,12.0,2026-12-07,0.0833,53,0,0.0,0.0,0,0,,
+Danske Spil,Donald Trump,donald trump,12.0,2026-12-07,0.0833,53,0,0.0,0.0,0,0,,
+Danske Spil,Erhverv,erhverv,12.0,2026-12-07,0.0833,53,1,0.0189,0.1,0,0,2016,2016
+Danske Spil,Eventyr/-et,eventyr | eventyret,12.0,2026-12-07,0.0833,53,3,0.0566,0.0,0,0,2004,
+Danske Spil,Flag/-et,flag | flaget,12.0,2026-12-07,0.0833,53,6,0.1132,0.1,0,0,2021,2021
+Danske Spil,Fodbold,fodbold,12.0,2026-12-07,0.0833,53,2,0.0377,0.1,0,0,2021,2021
+Danske Spil,Fyrværkeri,fyrværkeri,12.0,2026-12-07,0.0833,53,0,0.0,0.0,0,0,,
+Danske Spil,Globalisering,globalisering,12.0,2026-12-07,0.0833,53,0,0.0,0.0,0,0,,
+Danske Spil,Helt sikker,helt sikker,12.0,2026-12-07,0.0833,53,0,0.0,0.0,0,0,,
+Danske Spil,Influencer/-e,influencer | influencere,12.0,2026-12-07,0.0833,53,0,0.0,0.0,0,0,,
+Danske Spil,Juletræ/-et,juletræ | juletræet,12.0,2026-12-07,0.0833,53,2,0.0377,0.2,0,0,2023,2017 2023
+Danske Spil,Kreativitet,kreativitet,12.0,2026-12-07,0.0833,53,1,0.0189,0.1,0,0,2023,2023
+Danske Spil,Krone,krone,12.0,2026-12-07,0.0833,53,0,0.0,0.0,0,0,,
+Danske Spil,Ligestilling/-en,ligestilling | ligestillingen,12.0,2026-12-07,0.0833,53,0,0.0,0.0,0,0,,
+Danske Spil,Likes,likes,12.0,2026-12-07,0.0833,53,0,0.0,0.0,0,0,,
+Danske Spil,Mette Frederiksen,mette frederiksen,12.0,2026-12-07,0.0833,53,0,0.0,0.0,0,0,,
+Danske Spil,Negativ/-e,negativ | negative,12.0,2026-12-07,0.0833,53,0,0.0,0.0,0,0,,
+Danske Spil,Plejehjem/-mene,plejehjem | plejehjemmene,12.0,2026-12-07,0.0833,53,3,0.0566,0.3,0,0,2020,2017 2018 2020
+Danske Spil,Prisstigning/-er,prisstigning | prisstigninger,12.0,2026-12-07,0.0833,53,0,0.0,0.0,0,0,,
+Danske Spil,Told,told,12.0,2026-12-07,0.0833,53,0,0.0,0.0,0,0,,
+Danske Spil,Tronen,tronen,12.0,2026-12-07,0.0833,53,1,0.0189,0.1,0,0,2023,2023
+Danske Spil,Verdensmesterskaber/-ne,verdensmesterskaber | verdensmesterskaberne,12.0,2026-12-07,0.0833,53,0,0.0,0.0,0,0,,
+Danske Spil,Voksnes rækker,voksnes rækker,12.0,2026-12-07,0.0833,53,0,0.0,0.0,0,0,,
+Danske Spil,Vækst/-en,vækst | væksten,12.0,2026-12-07,0.0833,53,3,0.0566,0.2,0,0,2018,2016 2018
+Danske Spil,Begavet,begavet,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Danske Spil,Beskyttelsesrum,beskyttelsesrum,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Danske Spil,Cykling,cykling,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Danske Spil,Erhvervsdrivende,erhvervsdrivende,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Danske Spil,Folketingsvalg,folketingsvalg,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Danske Spil,Hjemløs/-e,hjemløs | hjemløse,15.0,2026-12-07,0.0667,53,1,0.0189,0.0,0,0,2005,
+Danske Spil,Instagram,instagram,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Danske Spil,Kram,kram,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Danske Spil,Landmænd/-ene,landmænd | landmændene,15.0,2026-12-07,0.0667,53,1,0.0189,0.0,0,0,1985,
+Danske Spil,Luksus,luksus,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Danske Spil,Mærkeår,mærkeår,15.0,2026-12-07,0.0667,53,3,0.0566,0.0,0,0,1998,
+Danske Spil,Nettet,nettet,15.0,2026-12-07,0.0667,53,1,0.0189,0.1,0,0,2020,2020
+Danske Spil,Nordsøen,nordsøen,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Danske Spil,Nytårskur,nytårskur,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Danske Spil,Scrolle/-r,scrolle | scroller,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Danske Spil,Smartphone/-s,smartphone | smartphones,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Danske Spil,Søfolk,søfolk,15.0,2026-12-07,0.0667,53,4,0.0755,0.0,0,0,2014,
+Danske Spil,TikTok,tiktok,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Danske Spil,Søens Folk,søens folk,18.0,2026-12-07,0.0556,53,0,0.0,0.0,0,0,,
+Danske Spil,Søens folk,søens folk,18.0,2026-11-11,0.0556,53,0,0.0,0.0,0,0,,
+Danske Spil,DNA,dna,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Danske Spil,Datacentre,datacentre,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Danske Spil,Er du helt væk,er du helt væk,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Danske Spil,Folketingets talerstol,folketingets talerstol,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Danske Spil,Herning,herning,20.0,2026-12-07,0.05,53,1,0.0189,0.1,0,1,2025,2025
+Danske Spil,Island,island,20.0,2026-12-07,0.05,53,1,0.0189,0.0,0,0,1973,
+Danske Spil,Krænke/-t,krænke | krænket,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Danske Spil,Krænkelseskultur,krænkelseskultur,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Danske Spil,Novo Nordisk,novo nordisk,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Danske Spil,Onkel,onkel,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Danske Spil,Pokémon kort,pokémon kort,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Danske Spil,Swipe/-r,swipe | swiper,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Danske Spil,Topmøde/-t,topmøde | topmødet,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Danske Spil,Ulve/-n,ulve | ulven,20.0,2026-12-07,0.05,53,1,0.0189,0.0,0,0,1997,
+Danske Spil,Verdensmålene,verdensmålene,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Danske Spil,Det plejede mor at gøre,det plejede mor at gøre,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Danske Spil,Fake News,fake news,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Danske Spil,Familier som vores,familier som vores,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Danske Spil,Fodboldlandsholdet,fodboldlandsholdet,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Danske Spil,Folkemøde/-t,folkemøde | folkemødet,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Danske Spil,Jernmarker,jernmarker,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Danske Spil,Julekalender,julekalender,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Danske Spil,MeToo,metoo,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Danske Spil,Skyggeflåde/-r,skyggeflåde | skyggeflåder,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Danske Spil,Store Bededag,store bededag,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Danske Spil,Toldkrig,toldkrig,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Danske Spil,Udkantsdanmark,udkantsdanmark,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Danske Spil,VM i fodbold,vm i fodbold,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Danske Spil,Vi er danskerne,vi er danskerne,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Danske Spil,Youtuber/-e,youtuber | youtubere,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Danske Spil,Økologi/-sk,økologi | økologisk,25.0,2026-12-07,0.04,53,1,0.0189,0.1,0,0,2018,2018
+Danske Spil,Det er typisk dansk,det er typisk dansk,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Danske Spil,Jonas Vingegaard,jonas vingegaard,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Danske Spil,Mors dreng,mors dreng,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Danske Spil,Problemulv,problemulv,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Danske Spil,Deepfake,deepfake,75.0,2026-12-07,0.0133,53,0,0.0,0.0,0,0,,
+Danske Spil,GTA 6,gta 6,75.0,2026-12-07,0.0133,53,0,0.0,0.0,0,0,,
+Danske Spil,Ged/Goat,ged | goat,75.0,2026-12-07,0.0133,53,0,0.0,0.0,0,0,,
+Danske Spil,Rizz,rizz,75.0,2026-12-07,0.0133,53,0,0.0,0.0,0,0,,
+Danske Spil,Six Seven,six seven,75.0,2026-12-07,0.0133,53,0,0.0,0.0,0,0,,
+Danske Spil,Woke,woke,75.0,2026-12-07,0.0133,53,0,0.0,0.0,0,0,,
+Danske Spil,AI-slop,ai-slop,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Danske Spil,Aura-farming,aura-farming,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Danske Spil,Cooked,cooked,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Danske Spil,Crash out,crash out,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Danske Spil,Hydration break,hydration break,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Danske Spil,Lock/-ed in,lock in | locked in,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Danske Spil,Maxxing,maxxing,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Danske Spil,Mogging,mogging,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Danske Spil,Skibidi,skibidi,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Danske Spil,Unc,unc,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Danske Spil,Alle elsker god stil,alle elsker god stil,150.0,2026-12-07,0.0067,53,0,0.0,0.0,0,0,,
+Danske Spil,Alle elsker Rasmus,alle elsker rasmus,200.0,2026-12-07,0.005,53,0,0.0,0.0,0,0,,
+Danske Spil,Miraklet i Portugal,miraklet i portugal,200.0,2026-12-07,0.005,53,0,0.0,0.0,0,0,,
+Danske Spil,Rasmus Wallbridge,rasmus wallbridge,200.0,2026-11-11,0.005,53,0,0.0,0.0,0,0,,
+Danske Spil,Sønderthon,sønderthon,200.0,2026-12-07,0.005,53,0,0.0,0.0,0,0,,
+Danske Spil,Brian Riemer,brian riemer,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Danske Spil,Dolly Parton,dolly parton,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Danske Spil,Hr. Stig,hr stig,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Danske Spil,Jørn Hjorting,jørn hjorting,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Danske Spil,Lars Løkke Rasmussen,lars løkke rasmussen,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Danske Spil,Larven fra helvede,larven fra helvede,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Merkur Bets,Folk / Folket,folk | folket,1.05,2026-12-01,0.9524,53,33,0.6226,0.9,1,1,2025,2016 2018 2019 2020 2021 2022 2023 2024 2025
+Merkur Bets,Europa,europa,1.1,2026-12-01,0.9091,53,15,0.283,0.4,1,1,2025,2020 2022 2024 2025
+Merkur Bets,Forsvaret,forsvaret,1.1,2026-12-01,0.9091,53,21,0.3962,0.8,1,1,2025,2016 2017 2019 2020 2021 2023 2024 2025
+Merkur Bets,Glæde / Glæder,glæde | glæder,1.1,2026-12-01,0.9091,53,50,0.9434,1.0,1,1,2025,2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+Merkur Bets,Krig / Krigen,krig | krigen,1.1,2026-12-01,0.9091,53,18,0.3396,0.5,1,1,2025,2016 2022 2023 2024 2025
+Merkur Bets,Kronprinsen,kronprinsen,1.1,2026-12-01,0.9091,53,16,0.3019,0.8,1,1,2025,2016 2017 2018 2019 2021 2023 2024 2025
+Merkur Bets,Udsendte,udsendte,1.1,2026-12-01,0.9091,53,15,0.283,0.8,1,1,2025,2016 2018 2019 2021 2022 2023 2024 2025
+Merkur Bets,Verden,verden,1.1,2026-12-01,0.9091,53,50,0.9434,1.0,1,1,2025,2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+Merkur Bets,Børn,børn,1.15,2026-12-01,0.8696,53,24,0.4528,0.9,1,1,2025,2016 2017 2018 2019 2020 2022 2023 2024 2025
+Merkur Bets,Australien,australien,1.25,2026-12-01,0.8,53,1,0.0189,0.0,0,0,1987,
+Merkur Bets,Beredskabet,beredskabet,1.25,2026-12-01,0.8,53,16,0.3019,0.7,1,1,2025,2016 2019 2020 2021 2023 2024 2025
+Merkur Bets,Fred / Freden,fred | freden,1.25,2026-12-01,0.8,53,18,0.3396,0.4,1,1,2025,2016 2022 2024 2025
+Merkur Bets,Isabella,isabella,1.25,2026-12-01,0.8,53,2,0.0377,0.1,0,1,2025,2025
+Merkur Bets,Politi / Politiet,politi | politiet,1.25,2026-12-01,0.8,53,32,0.6038,0.8,1,1,2025,2016 2017 2019 2020 2021 2023 2024 2025
+Merkur Bets,Stolt / Stolte,stolt | stolte,1.25,2026-12-01,0.8,53,26,0.4906,0.9,1,1,2025,2016 2018 2019 2020 2021 2022 2023 2024 2025
+Merkur Bets,Ukraine,ukraine,1.25,2026-12-01,0.8,53,3,0.0566,0.3,1,0,2024,2022 2023 2024
+Merkur Bets,Unge,unge,1.25,2026-12-01,0.8,53,33,0.6226,0.9,1,1,2025,2016 2017 2018 2019 2020 2022 2023 2024 2025
+Merkur Bets,Nytårsaften,nytårsaften,1.3,2026-12-01,0.7692,53,36,0.6792,0.6,1,0,2024,2017 2018 2021 2022 2023 2024
+Merkur Bets,Taknemmelig / Taknemmelighed,taknemmelig | taknemmelighed,1.3,2026-12-01,0.7692,53,16,0.3019,0.6,1,1,2025,2016 2018 2019 2022 2024 2025
+Merkur Bets,Dronning Margrethe,dronning margrethe,1.4,2026-12-01,0.7143,53,1,0.0189,0.1,1,0,2024,2024
+Merkur Bets,Arbejde / Arbejdet,arbejde | arbejdet,1.5,2026-12-01,0.6667,53,33,0.6226,0.7,1,1,2025,2016 2017 2019 2020 2023 2024 2025
+Merkur Bets,Christian,christian,1.5,2026-12-01,0.6667,53,7,0.1321,0.5,0,0,2023,2019 2020 2021 2022 2023
+Merkur Bets,Frihed / Friheden,frihed | friheden,1.5,2026-12-01,0.6667,53,17,0.3208,0.5,1,1,2025,2019 2022 2023 2024 2025
+Merkur Bets,Håb / Håbet,håb | håbet,1.5,2026-12-01,0.6667,53,29,0.5472,0.8,1,0,2024,2016 2017 2018 2020 2021 2022 2023 2024
+Merkur Bets,Nytårshilsen,nytårshilsen,1.5,2026-12-01,0.6667,53,36,0.6792,0.8,0,1,2025,2016 2017 2018 2019 2021 2022 2023 2025
+Merkur Bets,Nærmeste,nærmeste,1.5,2026-12-01,0.6667,53,21,0.3962,0.4,1,1,2025,2016 2021 2024 2025
+Merkur Bets,Sikkerhed,sikkerhed,1.5,2026-12-01,0.6667,53,15,0.283,0.6,1,1,2025,2016 2017 2022 2023 2024 2025
+Merkur Bets,Soldater,soldater,1.5,2026-12-01,0.6667,53,14,0.2642,0.5,0,0,2022,2016 2017 2018 2019 2022
+Merkur Bets,Sydslesvig,sydslesvig,1.5,2026-12-01,0.6667,53,15,0.283,0.8,1,0,2024,2016 2017 2018 2020 2021 2022 2023 2024
+Merkur Bets,Særligt / Særligt,særligt,1.5,2026-12-01,0.6667,53,21,0.3962,0.4,1,0,2024,2018 2021 2023 2024
+Merkur Bets,Østersøen,østersøen,1.5,2026-12-01,0.6667,53,0,0.0,0.0,0,0,,
+Merkur Bets,2027,2027,1.55,2026-12-01,0.6452,53,0,0.0,0.0,0,0,,
+Merkur Bets,Royal Run,royal run,1.6,2026-12-01,0.625,53,3,0.0566,0.3,1,0,2024,2018 2022 2024
+Merkur Bets,Generationer,generationer,1.75,2026-12-01,0.5714,53,27,0.5094,0.5,1,1,2025,2017 2021 2022 2024 2025
+Merkur Bets,Mindretal,mindretal,1.75,2026-12-01,0.5714,53,10,0.1887,0.6,1,0,2024,2017 2018 2019 2021 2022 2024
+Merkur Bets,Fællesskab / Fællesskabet,fællesskab | fællesskabet,1.8,2026-12-01,0.5556,53,20,0.3774,0.5,0,1,2025,2016 2017 2018 2022 2025
+Merkur Bets,NATO,nato,1.8,2026-12-01,0.5556,53,4,0.0755,0.2,1,1,2025,2024 2025
+Merkur Bets,Rigsfællesskab / Rigsfællesskabet,rigsfællesskab | rigsfællesskabet,1.8,2026-12-01,0.5556,53,4,0.0755,0.1,0,0,2023,2023
+Merkur Bets,Uro / Uroen,uro | uroen,1.8,2026-12-01,0.5556,53,3,0.0566,0.2,0,1,2025,2022 2025
+Merkur Bets,Ansvar,ansvar,1.85,2026-12-01,0.5405,53,18,0.3396,0.4,0,1,2025,2016 2018 2021 2025
+Merkur Bets,Forpligtet,forpligtet,1.85,2026-12-01,0.5405,53,3,0.0566,0.2,1,1,2025,2024 2025
+Merkur Bets,Klima / Klimaet,klima | klimaet,1.85,2026-12-01,0.5405,53,7,0.1321,0.4,0,0,2023,2016 2018 2020 2023
+Merkur Bets,Traditioner,traditioner,1.85,2026-12-01,0.5405,53,11,0.2075,0.3,0,0,2022,2016 2017 2022
+Merkur Bets,Prins Joachim,prins joachim,1.9,2026-12-01,0.5263,53,20,0.3774,0.8,1,0,2024,2016 2017 2018 2019 2020 2021 2022 2024
+Merkur Bets,Arktis,arktis,2.0,2026-12-01,0.5,53,2,0.0377,0.2,0,1,2025,2022 2025
+Merkur Bets,Kærlighed,kærlighed,2.0,2026-12-01,0.5,53,4,0.0755,0.2,1,0,2024,2022 2024
+Merkur Bets,Mellemøsten,mellemøsten,2.0,2026-12-01,0.5,53,6,0.1132,0.3,1,0,2024,2016 2023 2024
+Merkur Bets,Tillid / Tilliden,tillid | tilliden,2.0,2026-12-01,0.5,53,13,0.2453,0.5,1,1,2025,2018 2020 2023 2024 2025
+Merkur Bets,Ungdommen,ungdommen,2.0,2026-12-01,0.5,53,1,0.0189,0.1,1,0,2024,2024
+Merkur Bets,Zelenskyj,zelenskyj,2.0,2026-12-01,0.5,53,1,0.0189,0.1,0,0,2023,2023
+Merkur Bets,Dronning Mary,dronning mary,2.05,2026-12-01,0.4878,53,2,0.0377,0.2,1,1,2025,2024 2025
+Merkur Bets,Prinsesse Marie,prinsesse marie,2.25,2026-12-01,0.4444,53,11,0.2075,0.8,1,0,2024,2016 2017 2018 2019 2020 2021 2022 2024
+Merkur Bets,Allierede,allierede,2.5,2026-12-01,0.4,53,4,0.0755,0.1,0,1,2025,2025
+Merkur Bets,Befolkning / Befolkningen,befolkning | befolkningen,2.5,2026-12-01,0.4,53,9,0.1698,0.3,0,0,2023,2017 2019 2023
+Merkur Bets,Dagligdag / Dagligdagen,dagligdag | dagligdagen,2.5,2026-12-01,0.4,53,26,0.4906,0.7,1,0,2024,2016 2017 2018 2020 2021 2022 2024
+Merkur Bets,Demokrati / Demokratiet,demokrati | demokratiet,2.5,2026-12-01,0.4,53,2,0.0377,0.0,0,0,2004,
+Merkur Bets,Forbundne,forbundne,2.5,2026-12-01,0.4,53,4,0.0755,0.3,1,0,2024,2022 2023 2024
+Merkur Bets,Frivillig / Frivillige,frivillig | frivillige,2.5,2026-12-01,0.4,53,6,0.1132,0.4,1,0,2024,2016 2018 2022 2024
+Merkur Bets,Gamere,gamere,2.5,2026-12-01,0.4,53,0,0.0,0.0,0,0,,
+Merkur Bets,Kunstig intelligens,kunstig intelligens,2.5,2026-12-01,0.4,53,1,0.0189,0.1,0,0,2023,2023
+Merkur Bets,Muligheder,muligheder,2.5,2026-12-01,0.4,53,22,0.4151,0.5,0,1,2025,2016 2017 2018 2019 2025
+Merkur Bets,Natur / Naturen,natur | naturen,2.5,2026-12-01,0.4,53,12,0.2264,0.5,0,0,2023,2016 2017 2018 2020 2023
+Merkur Bets,Norge,norge,2.5,2026-12-01,0.4,53,1,0.0189,0.0,0,0,1973,
+Merkur Bets,Omsorg,omsorg,2.5,2026-12-01,0.4,53,12,0.2264,0.4,1,0,2024,2016 2017 2023 2024
+Merkur Bets,Opgaver,opgaver,2.5,2026-12-01,0.4,53,20,0.3774,0.4,0,1,2025,2016 2020 2021 2025
+Merkur Bets,Respekt,respekt,2.5,2026-12-01,0.4,53,18,0.3396,0.5,0,1,2025,2017 2018 2021 2023 2025
+Merkur Bets,Værnepligt,værnepligt,2.5,2026-12-01,0.4,53,1,0.0189,0.1,0,1,2025,2025
+Merkur Bets,Ældre,ældre,2.5,2026-12-01,0.4,53,18,0.3396,0.6,0,0,2022,2016 2017 2018 2019 2020 2022
+Merkur Bets,Norden,norden,2.75,2026-12-01,0.3636,53,1,0.0189,0.1,1,0,2024,2024
+Merkur Bets,EU,eu,3.0,2026-12-01,0.3333,53,3,0.0566,0.0,0,0,2011,
+Merkur Bets,Hybridkrig,hybridkrig,3.0,2026-12-01,0.3333,53,0,0.0,0.0,0,0,,
+Merkur Bets,Israel,israel,3.0,2026-12-01,0.3333,53,1,0.0189,0.1,0,0,2023,2023
+Merkur Bets,Josephine,josephine,3.0,2026-12-01,0.3333,53,1,0.0189,0.1,0,1,2025,2025
+Merkur Bets,Konflikt / Konflikten,konflikt | konflikten,3.0,2026-12-01,0.3333,53,0,0.0,0.0,0,0,,
+Merkur Bets,Sociale medier,sociale medier,3.0,2026-12-01,0.3333,53,1,0.0189,0.1,0,0,2018,2018
+Merkur Bets,Trusler / Truslen,trusler | truslen,3.0,2026-12-01,0.3333,53,2,0.0377,0.1,0,1,2025,2025
+Merkur Bets,Vincent,vincent,3.0,2026-12-01,0.3333,53,0,0.0,0.0,0,0,,
+Merkur Bets,Dannebrog,dannebrog,3.25,2026-12-01,0.3077,53,5,0.0943,0.2,0,1,2025,2016 2025
+Merkur Bets,Medmennesker,medmennesker,3.25,2026-12-01,0.3077,53,8,0.1509,0.3,0,0,2023,2018 2021 2023
+Merkur Bets,Samarbejde,samarbejde,3.25,2026-12-01,0.3077,53,10,0.1887,0.1,0,0,2022,2022
+Merkur Bets,Alvor / Alvoren,alvor | alvoren,3.5,2026-12-01,0.2857,53,18,0.3396,0.2,0,0,2023,2020 2023
+Merkur Bets,Drone / Droner,drone | droner,3.5,2026-12-01,0.2857,53,1,0.0189,0.1,0,1,2025,2025
+Merkur Bets,Nytårsønsker,nytårsønsker,3.5,2026-12-01,0.2857,53,31,0.5849,0.7,0,0,2022,2016 2017 2018 2019 2020 2021 2022
+Merkur Bets,Samhørighed / Samhørigheden,samhørighed | samhørigheden,3.5,2026-12-01,0.2857,53,3,0.0566,0.2,1,1,2025,2024 2025
+Merkur Bets,Teknologi / Teknologien,teknologi | teknologien,3.5,2026-12-01,0.2857,53,5,0.0943,0.2,0,0,2023,2018 2023
+Merkur Bets,AI,ai,4.0,2026-12-01,0.25,53,0,0.0,0.0,0,0,,
+Merkur Bets,Ensom / Ensomhed,ensom | ensomhed,4.0,2026-12-01,0.25,53,5,0.0943,0.3,0,0,2020,2016 2019 2020
+Merkur Bets,Gæstfrihed,gæstfrihed,4.0,2026-12-01,0.25,53,12,0.2264,0.5,0,1,2025,2017 2018 2021 2023 2025
+Merkur Bets,Kongeskibet,kongeskibet,4.0,2026-12-01,0.25,53,1,0.0189,0.1,0,0,2016,2016
+Merkur Bets,Kultur / Kulturen,kultur | kulturen,4.0,2026-12-01,0.25,53,14,0.2642,0.4,0,0,2023,2016 2017 2018 2023
+Merkur Bets,Siriuspatruljen,siriuspatruljen,4.0,2026-12-01,0.25,53,0,0.0,0.0,0,0,,
+Merkur Bets,Sundhedspersonale / Sundhedspersonalet,sundhedspersonale | sundhedspersonalet,4.0,2026-12-01,0.25,53,1,0.0189,0.1,0,0,2023,2023
+Merkur Bets,Tryghed / Trygheden,tryghed | trygheden,4.0,2026-12-01,0.25,53,13,0.2453,0.1,1,0,2024,2024
+Merkur Bets,Økonomi / Økonomien,økonomi | økonomien,4.0,2026-12-01,0.25,53,4,0.0755,0.2,0,0,2022,2016 2022
+Merkur Bets,Medmenneskelighed / Medmenneskeligheden,medmenneskelighed | medmenneskeligheden,4.25,2026-12-01,0.2353,53,2,0.0377,0.1,1,0,2024,2024
+Merkur Bets,Cyberangreb,cyberangreb,4.5,2026-12-01,0.2222,53,0,0.0,0.0,0,0,,
+Merkur Bets,Hjemmeberedskab,hjemmeberedskab,4.5,2026-12-01,0.2222,53,0,0.0,0.0,0,0,,
+Merkur Bets,Livgarden,livgarden,4.5,2026-12-01,0.2222,53,0,0.0,0.0,0,0,,
+Merkur Bets,Trivsel,trivsel,4.5,2026-12-01,0.2222,53,0,0.0,0.0,0,0,,
+Merkur Bets,Cybersikkerhed,cybersikkerhed,5.0,2026-12-01,0.2,53,0,0.0,0.0,0,0,,
+Merkur Bets,Energi,energi,5.0,2026-12-01,0.2,53,5,0.0943,0.3,0,0,2023,2018 2021 2023
+Merkur Bets,Flygtninge,flygtninge,5.0,2026-12-01,0.2,53,5,0.0943,0.1,0,0,2023,2023
+Merkur Bets,Foreningslivet,foreningslivet,5.0,2026-12-01,0.2,53,0,0.0,0.0,0,0,,
+Merkur Bets,Frivillighed,frivillighed,5.0,2026-12-01,0.2,53,2,0.0377,0.1,1,0,2024,2024
+Merkur Bets,Kong Harald,kong harald,5.0,2026-12-01,0.2,53,0,0.0,0.0,0,0,,
+Merkur Bets,Mangfoldighed,mangfoldighed,5.0,2026-12-01,0.2,53,1,0.0189,0.0,0,0,2002,
+Merkur Bets,Miljø / Miljøet,miljø | miljøet,5.0,2026-12-01,0.2,53,4,0.0755,0.1,0,0,2018,2018
+Merkur Bets,Online,online,5.0,2026-12-01,0.2,53,1,0.0189,0.1,0,0,2018,2018
+Merkur Bets,USA,usa,5.0,2026-12-01,0.2,53,3,0.0566,0.0,0,0,2005,
+Merkur Bets,Uddannelse,uddannelse,5.0,2026-12-01,0.2,53,5,0.0943,0.2,0,0,2023,2016 2023
+Merkur Bets,Digitalisering,digitalisering,6.0,2026-12-01,0.1667,53,0,0.0,0.0,0,0,,
+Merkur Bets,Idræt,idræt,6.0,2026-12-01,0.1667,53,1,0.0189,0.1,0,0,2022,2022
+Merkur Bets,Verdenssamfundet,verdenssamfundet,6.0,2026-12-01,0.1667,53,3,0.0566,0.0,0,0,2012,
+Merkur Bets,Bæredygtighed,bæredygtighed,8.0,2026-12-01,0.125,53,1,0.0189,0.1,0,0,2021,2021
+Merkur Bets,Gaza,gaza,8.0,2026-12-01,0.125,53,0,0.0,0.0,0,0,,
+Merkur Bets,Grøn omstilling,grøn omstilling,8.0,2026-12-01,0.125,53,0,0.0,0.0,0,0,,
+Merkur Bets,Klimakrise / Klimakrisen,klimakrise | klimakrisen,8.0,2026-12-01,0.125,53,0,0.0,0.0,0,0,,
+Merkur Bets,Samfundssind,samfundssind,8.0,2026-12-01,0.125,53,0,0.0,0.0,0,0,,
+Merkur Bets,ChatGPT,chatgpt,10.0,2026-12-01,0.1,53,0,0.0,0.0,0,0,,
+Merkur Bets,Håndbold,håndbold,10.0,2026-12-01,0.1,53,0,0.0,0.0,0,0,,
+Merkur Bets,Influencere,influencere,10.0,2026-12-01,0.1,53,0,0.0,0.0,0,0,,
+Merkur Bets,Landshold / Landsholdet,landshold | landsholdet,10.0,2026-12-01,0.1,53,1,0.0189,0.0,0,0,1985,
+Merkur Bets,Likes,likes,12.0,2026-12-01,0.0833,53,0,0.0,0.0,0,0,,
+Merkur Bets,Donald Trump,donald trump,15.0,2026-12-01,0.0667,53,0,0.0,0.0,0,0,,
+Merkur Bets,Pokémon kort,pokémon kort,15.0,2026-12-01,0.0667,53,0,0.0,0.0,0,0,,
+Merkur Bets,Søens folk,søens folk,15.0,2026-12-01,0.0667,53,0,0.0,0.0,0,0,,
+Merkur Bets,TikTok,tiktok,15.0,2026-12-01,0.0667,53,0,0.0,0.0,0,0,,
+Merkur Bets,AGF,agf,25.0,2026-12-01,0.04,53,0,0.0,0.0,0,0,,
+Merkur Bets,Det plejede mor at gøre,det plejede mor at gøre,25.0,2026-12-01,0.04,53,0,0.0,0.0,0,0,,
+Merkur Bets,Facebook,facebook,25.0,2026-12-01,0.04,53,2,0.0377,0.1,0,0,2019,2019
+Merkur Bets,Skyggeflade / Skyggeflader,skyggeflade | skyggeflader,25.0,2026-12-01,0.04,53,0,0.0,0.0,0,0,,
+Merkur Bets,Tour de France,tour de france,25.0,2026-12-01,0.04,53,2,0.0377,0.2,0,0,2022,2021 2022
+Merkur Bets,Vi er danskerne,vi er danskerne,25.0,2026-12-01,0.04,53,0,0.0,0.0,0,0,,
+Merkur Bets,Alle elsker Rasmus,alle elsker rasmus,50.0,2026-12-01,0.02,53,0,0.0,0.0,0,0,,
+Merkur Bets,Cooked,cooked,50.0,2026-12-01,0.02,53,0,0.0,0.0,0,0,,
+Merkur Bets,Jonas Vingegaard,jonas vingegaard,50.0,2026-12-01,0.02,53,0,0.0,0.0,0,0,,
+Merkur Bets,GTA VI / GTA 6,gta vi | gta 6,66.0,2026-12-01,0.0152,53,0,0.0,0.0,0,0,,
+Merkur Bets,Six Seven,six seven,67.0,2026-12-01,0.0149,53,0,0.0,0.0,0,0,,
+Merkur Bets,Brøndby,brøndby,100.0,2026-12-01,0.01,53,0,0.0,0.0,0,0,,
+Merkur Bets,Christian Eriksen,christian eriksen,100.0,2026-12-01,0.01,53,0,0.0,0.0,0,0,,
+Merkur Bets,FC København,fc københavn,100.0,2026-12-01,0.01,53,0,0.0,0.0,0,0,,
+Merkur Bets,FC Midtjylland,fc midtjylland,100.0,2026-12-01,0.01,53,0,0.0,0.0,0,0,,
+Merkur Bets,Holger Rune,holger rune,100.0,2026-12-01,0.01,53,0,0.0,0.0,0,0,,
+Merkur Bets,Merkur,merkur,100.0,2026-12-01,0.01,53,0,0.0,0.0,0,0,,
+Merkur Bets,Sønderthon,sønderthon,100.0,2026-12-01,0.01,53,0,0.0,0.0,0,0,,
+Merkur Bets,Viktor Axelsen,viktor axelsen,100.0,2026-12-01,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Europa,europa,1.05,2026-12-07,0.9524,53,15,0.283,0.4,1,1,2025,2020 2022 2024 2025
+Unibet,Færøerne,færøerne,1.05,2026-12-07,0.9524,53,52,0.9811,1.0,1,1,2025,2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+Unibet,Verden,verden,1.05,2026-12-07,0.9524,53,50,0.9434,1.0,1,1,2025,2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+Unibet,Dronning Mary,dronning mary,1.1,2026-12-07,0.9091,53,2,0.0377,0.2,1,1,2025,2024 2025
+Unibet,Forsvaret,forsvaret,1.1,2026-12-07,0.9091,53,21,0.3962,0.8,1,1,2025,2016 2017 2019 2020 2021 2023 2024 2025
+Unibet,Grønland,grønland,1.1,2026-12-07,0.9091,53,52,0.9811,1.0,1,1,2025,2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+Unibet,Krig,krig,1.1,2026-12-07,0.9091,53,14,0.2642,0.4,0,1,2025,2016 2022 2023 2025
+Unibet,Ukraine,ukraine,1.1,2026-12-07,0.9091,53,3,0.0566,0.3,1,0,2024,2022 2023 2024
+Unibet,Beredskab,beredskab,1.25,2026-12-07,0.8,53,5,0.0943,0.2,0,0,2018,2017 2018
+Unibet,Fred,fred,1.25,2026-12-07,0.8,53,17,0.3208,0.4,1,1,2025,2016 2022 2024 2025
+Unibet,Frihed,frihed,1.25,2026-12-07,0.8,53,17,0.3208,0.5,1,1,2025,2019 2022 2023 2024 2025
+Unibet,Militær,militær,1.25,2026-12-07,0.8,53,1,0.0189,0.0,0,0,2006,
+Unibet,Royal Run,royal run,1.25,2026-12-07,0.8,53,3,0.0566,0.3,1,0,2024,2018 2022 2024
+Unibet,Soldat/Soldater,soldat | soldater,1.25,2026-12-07,0.8,53,14,0.2642,0.5,0,0,2022,2016 2017 2018 2019 2022
+Unibet,Christian,christian,1.3,2026-12-07,0.7692,53,7,0.1321,0.5,0,0,2023,2019 2020 2021 2022 2023
+Unibet,Prinsesse Isabella,prinsesse isabella,1.3,2026-12-07,0.7692,53,1,0.0189,0.1,0,1,2025,2025
+Unibet,Taknemmeglihed,taknemmeglihed,1.3,2026-12-07,0.7692,53,0,0.0,0.0,0,0,,
+Unibet,Nytårshilsen,nytårshilsen,1.4,2026-12-07,0.7143,53,36,0.6792,0.8,0,1,2025,2016 2017 2018 2019 2021 2022 2023 2025
+Unibet,Arbejde,arbejde,1.5,2026-12-07,0.6667,53,30,0.566,0.7,1,1,2025,2016 2017 2019 2020 2023 2024 2025
+Unibet,Kronprins Christian,kronprins christian,1.5,2026-12-07,0.6667,53,0,0.0,0.0,0,0,,
+Unibet,Moderne,moderne,1.5,2026-12-07,0.6667,53,11,0.2075,0.3,0,0,2018,2016 2017 2018
+Unibet,Ansvar,ansvar,1.75,2026-12-07,0.5714,53,18,0.3396,0.4,0,1,2025,2016 2018 2021 2025
+Unibet,Dronning Margrethe,dronning margrethe,1.75,2026-12-07,0.5714,53,1,0.0189,0.1,1,0,2024,2024
+Unibet,Håb,håb,1.75,2026-12-07,0.5714,53,28,0.5283,0.8,1,0,2024,2016 2017 2018 2020 2021 2022 2023 2024
+Unibet,Prins Joachim,prins joachim,1.75,2026-12-07,0.5714,53,20,0.3774,0.8,1,0,2024,2016 2017 2018 2019 2020 2021 2022 2024
+Unibet,Sydslesvig,sydslesvig,1.75,2026-12-07,0.5714,53,15,0.283,0.8,1,0,2024,2016 2017 2018 2020 2021 2022 2023 2024
+Unibet,Fællesskab,fællesskab,1.85,2026-12-07,0.5405,53,13,0.2453,0.3,0,0,2022,2016 2017 2022
+Unibet,Generationer,generationer,1.85,2026-12-07,0.5405,53,27,0.5094,0.5,1,1,2025,2017 2021 2022 2024 2025
+Unibet,Arktis,arktis,2.0,2026-12-07,0.5,53,2,0.0377,0.2,0,1,2025,2022 2025
+Unibet,Hybridkrig,hybridkrig,2.0,2026-12-07,0.5,53,0,0.0,0.0,0,0,,
+Unibet,Klima,klima,2.0,2026-12-07,0.5,53,4,0.0755,0.2,0,0,2023,2016 2023
+Unibet,Kunstig inteligens,kunstig inteligens,2.0,2026-12-07,0.5,53,0,0.0,0.0,0,0,,
+Unibet,Mor,mor,2.0,2026-12-07,0.5,53,5,0.0943,0.3,1,0,2024,2016 2017 2024
+Unibet,NATO,nato,2.0,2026-12-07,0.5,53,4,0.0755,0.2,1,1,2025,2024 2025
+Unibet,Pligt,pligt,2.0,2026-12-07,0.5,53,5,0.0943,0.2,0,1,2025,2018 2025
+Unibet,Rigsfællesskabet,rigsfællesskabet,2.0,2026-12-07,0.5,53,4,0.0755,0.1,0,0,2023,2023
+Unibet,Zelenskjy,zelenskjy,2.0,2026-12-07,0.5,53,0,0.0,0.0,0,0,,
+Unibet,kærlighed,kærlighed,2.0,2026-12-07,0.5,53,4,0.0755,0.2,1,0,2024,2022 2024
+Unibet,Modstandskraft,modstandskraft,2.25,2026-12-07,0.4444,53,0,0.0,0.0,0,0,,
+Unibet,Tillid,tillid,2.25,2026-12-07,0.4444,53,11,0.2075,0.3,0,1,2025,2018 2023 2025
+Unibet,Ungdom,ungdom,2.25,2026-12-07,0.4444,53,3,0.0566,0.1,0,0,2016,2016
+Unibet,EU,eu,2.5,2026-12-07,0.4,53,3,0.0566,0.0,0,0,2011,
+Unibet,Fordragelighed,fordragelighed,2.5,2026-12-07,0.4,53,4,0.0755,0.1,0,0,2022,2022
+Unibet,Frankrig,frankrig,2.5,2026-12-07,0.4,53,2,0.0377,0.1,0,0,2018,2018
+Unibet,Iran,iran,2.5,2026-12-07,0.4,53,0,0.0,0.0,0,0,,
+Unibet,Israel,israel,2.5,2026-12-07,0.4,53,1,0.0189,0.1,0,0,2023,2023
+Unibet,Muligheder,muligheder,2.5,2026-12-07,0.4,53,22,0.4151,0.5,0,1,2025,2016 2017 2018 2019 2025
+Unibet,Norge,norge,2.5,2026-12-07,0.4,53,1,0.0189,0.0,0,0,1973,
+Unibet,Demokrati,demokrati,2.75,2026-12-07,0.3636,53,2,0.0377,0.0,0,0,2004,
+Unibet,Sociale medier,sociale medier,2.75,2026-12-07,0.3636,53,1,0.0189,0.1,0,0,2018,2018
+Unibet,Bror,bror,3.0,2026-12-07,0.3333,53,0,0.0,0.0,0,0,,
+Unibet,Børnebørn,børnebørn,3.0,2026-12-07,0.3333,53,8,0.1509,0.4,0,0,2022,2016 2017 2018 2022
+Unibet,Dannebrog,dannebrog,3.0,2026-12-07,0.3333,53,5,0.0943,0.2,0,1,2025,2016 2025
+Unibet,Droner,droner,3.0,2026-12-07,0.3333,53,1,0.0189,0.1,0,1,2025,2025
+Unibet,Frivillige,frivillige,3.0,2026-12-07,0.3333,53,5,0.0943,0.4,1,0,2024,2016 2018 2022 2024
+Unibet,Jul,jul,3.0,2026-12-07,0.3333,53,15,0.283,0.4,0,0,2022,2016 2017 2020 2022
+Unibet,Sammenhold,sammenhold,3.0,2026-12-07,0.3333,53,3,0.0566,0.1,0,0,2019,2019
+Unibet,Usikkerhed,usikkerhed,3.0,2026-12-07,0.3333,53,11,0.2075,0.2,0,1,2025,2020 2025
+Unibet,Værnepligt,værnepligt,3.0,2026-12-07,0.3333,53,1,0.0189,0.1,0,1,2025,2025
+Unibet,Cyberangreb,cyberangreb,3.5,2026-12-07,0.2857,53,0,0.0,0.0,0,0,,
+Unibet,AI,ai,4.0,2026-12-07,0.25,53,0,0.0,0.0,0,0,,
+Unibet,Gardehusar,gardehusar,4.0,2026-12-07,0.25,53,0,0.0,0.0,0,0,,
+Unibet,Gardehusarregimentet,gardehusarregimentet,4.0,2026-12-07,0.25,53,0,0.0,0.0,0,0,,
+Unibet,Klimaforandringer,klimaforandringer,4.0,2026-12-07,0.25,53,1,0.0189,0.0,0,0,2013,
+Unibet,Kongehus/Kongehuset,kongehus | kongehuset,4.0,2026-12-07,0.25,53,0,0.0,0.0,0,0,,
+Unibet,Kongeskibet,kongeskibet,4.0,2026-12-07,0.25,53,1,0.0189,0.1,0,0,2016,2016
+Unibet,Kultur,kultur,4.0,2026-12-07,0.25,53,14,0.2642,0.4,0,0,2023,2016 2017 2018 2023
+Unibet,Terror,terror,4.0,2026-12-07,0.25,53,5,0.0943,0.1,0,0,2023,2023
+Unibet,USA,usa,4.0,2026-12-07,0.25,53,3,0.0566,0.0,0,0,2005,
+Unibet,Utryghed,utryghed,4.0,2026-12-07,0.25,53,3,0.0566,0.1,0,1,2025,2025
+Unibet,Cybersikkerhed,cybersikkerhed,4.5,2026-12-07,0.2222,53,0,0.0,0.0,0,0,,
+Unibet,COP30,cop30,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Unibet,COP32,cop32,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Unibet,Forskelligheder,forskelligheder,5.0,2026-12-07,0.2,53,1,0.0189,0.0,0,0,1985,
+Unibet,H.C. Andersen,h c andersen,5.0,2026-12-07,0.2,53,3,0.0566,0.0,0,0,2004,
+Unibet,Inflation,inflation,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Unibet,Innovation,innovation,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Unibet,Kina,kina,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Unibet,Kloden,kloden,5.0,2026-12-07,0.2,53,2,0.0377,0.0,0,0,2009,
+Unibet,Kong Frederik,kong frederik,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Unibet,København,københavn,5.0,2026-12-07,0.2,53,7,0.1321,0.1,0,0,2021,2021
+Unibet,Mistrivsel,mistrivsel,5.0,2026-12-07,0.2,53,0,0.0,0.0,0,0,,
+Unibet,Pension,pension,5.0,2026-12-07,0.2,53,1,0.0189,0.0,0,0,2015,
+Unibet,Tilbageblik,tilbageblik,5.0,2026-12-07,0.2,53,1,0.0189,0.0,0,0,1983,
+Unibet,Tjeneste,tjeneste,5.0,2026-12-07,0.2,53,22,0.4151,0.2,0,0,2021,2016 2021
+Unibet,Flygtninge,flygtninge,6.0,2026-12-07,0.1667,53,5,0.0943,0.1,0,0,2023,2023
+Unibet,Folkesundhed,folkesundhed,6.0,2026-12-07,0.1667,53,0,0.0,0.0,0,0,,
+Unibet,Geopolitisk,geopolitisk,6.0,2026-12-07,0.1667,53,0,0.0,0.0,0,0,,
+Unibet,Hormuzstrædet,hormuzstrædet,6.0,2026-12-07,0.1667,53,0,0.0,0.0,0,0,,
+Unibet,Katastrofe,katastrofe,6.0,2026-12-07,0.1667,53,1,0.0189,0.0,0,0,1982,
+Unibet,Krænket,krænket,6.0,2026-12-07,0.1667,53,0,0.0,0.0,0,0,,
+Unibet,Polarisering,polarisering,6.0,2026-12-07,0.1667,53,2,0.0377,0.1,1,0,2024,2024
+Unibet,Foreningsliv,foreningsliv,7.0,2026-12-07,0.1429,53,0,0.0,0.0,0,0,,
+Unibet,Boligmangel,boligmangel,7.5,2026-12-07,0.1333,53,0,0.0,0.0,0,0,,
+Unibet,Digital dannelse,digital dannelse,7.5,2026-12-07,0.1333,53,0,0.0,0.0,0,0,,
+Unibet,Festligheder,festligheder,7.5,2026-12-07,0.1333,53,0,0.0,0.0,0,0,,
+Unibet,Gen Z,gen z,7.5,2026-12-07,0.1333,53,0,0.0,0.0,0,0,,
+Unibet,Mobning,mobning,7.5,2026-12-07,0.1333,53,0,0.0,0.0,0,0,,
+Unibet,Guld,guld,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Unibet,Hackerangreb,hackerangreb,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Unibet,Hjemmeværnet,hjemmeværnet,8.0,2026-12-07,0.125,53,1,0.0189,0.0,0,0,2008,
+Unibet,Klimatopmøde,klimatopmøde,8.0,2026-12-07,0.125,53,2,0.0377,0.1,0,0,2023,2023
+Unibet,Krypto,krypto,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Unibet,Ordre,ordre,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Unibet,Palæstina,palæstina,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Unibet,Prepping,prepping,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Unibet,Ulighed,ulighed,8.0,2026-12-07,0.125,53,0,0.0,0.0,0,0,,
+Unibet,Anthropic,anthropic,9.0,2026-12-07,0.1111,53,0,0.0,0.0,0,0,,
+Unibet,Automatisering,automatisering,9.0,2026-12-07,0.1111,53,0,0.0,0.0,0,0,,
+Unibet,Danskhed,danskhed,9.0,2026-12-07,0.1111,53,0,0.0,0.0,0,0,,
+Unibet,Dømmekraft,dømmekraft,9.0,2026-12-07,0.1111,53,1,0.0189,0.0,0,0,1999,
+Unibet,Ekstremisme,ekstremisme,9.0,2026-12-07,0.1111,53,0,0.0,0.0,0,0,,
+Unibet,Grøn omstilling,grøn omstilling,9.0,2026-12-07,0.1111,53,0,0.0,0.0,0,0,,
+Unibet,Asyl,asyl,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Bevægelse,bevægelse,10.0,2026-12-07,0.1,53,1,0.0189,0.0,0,0,2003,
+Unibet,Bornholm,bornholm,10.0,2026-12-07,0.1,53,1,0.0189,0.1,0,0,2019,2019
+Unibet,ChatGPT,chatgpt,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Diagnoser,diagnoser,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Efterskole,efterskole,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Ekstremvejr,ekstremvejr,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Elbiler,elbiler,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Fattigdom,fattigdom,10.0,2026-12-07,0.1,53,2,0.0377,0.1,0,0,2016,2016
+Unibet,Ferie,ferie,10.0,2026-12-07,0.1,53,1,0.0189,0.0,0,0,1997,
+Unibet,Flyve fra reden,flyve fra reden,10.0,2026-12-07,0.1,53,1,0.0189,0.1,0,1,2025,2025
+Unibet,Folkefest,folkefest,10.0,2026-12-07,0.1,53,1,0.0189,0.1,0,0,2022,2022
+Unibet,Fordybelse,fordybelse,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Fyrværkeri,fyrværkeri,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Hjemmefronten,hjemmefronten,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Håndbold,håndbold,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,I trøjen,i trøjen,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Klimakrise,klimakrise,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Kommunalvalg,kommunalvalg,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Landbruget,landbruget,10.0,2026-12-07,0.1,53,2,0.0377,0.2,0,0,2017,2016 2017
+Unibet,Mobiltelefon,mobiltelefon,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Sverige,sverige,10.0,2026-12-07,0.1,53,4,0.0755,0.2,1,0,2024,2023 2024
+Unibet,Sømand,sømand,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Trump,trump,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Våben,våben,10.0,2026-12-07,0.1,53,0,0.0,0.0,0,0,,
+Unibet,Donald Trump,donald trump,13.0,2026-12-07,0.0769,53,0,0.0,0.0,0,0,,
+Unibet,Beskyttelsesbriller,beskyttelsesbriller,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Unibet,Billige boliger,billige boliger,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Unibet,Cykling,cykling,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Unibet,Det Hvide Hus,det hvide hus,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Unibet,Facebook,facebook,15.0,2026-12-07,0.0667,53,2,0.0377,0.1,0,0,2019,2019
+Unibet,Folketingsvalg,folketingsvalg,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Unibet,Handelskrig,handelskrig,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Unibet,Instagram,instagram,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Unibet,Integration,integration,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Unibet,Landsholdet,landsholdet,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Unibet,Mette Frederiksen,mette frederiksen,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Unibet,Misinformation,misinformation,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Unibet,Renter,renter,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Unibet,Søens Folk,søens folk,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Unibet,VM,vm,15.0,2026-12-07,0.0667,53,0,0.0,0.0,0,0,,
+Unibet,X,x,15.0,2026-12-07,0.0667,53,4,0.0755,0.3,0,0,2023,2019 2020 2023
+Unibet,Beklage,beklage,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Unibet,Bitcoin,bitcoin,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Unibet,Fodbold,fodbold,20.0,2026-12-07,0.05,53,2,0.0377,0.1,0,0,2021,2021
+Unibet,Grev Felix,grev felix,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Unibet,Influencer,influencer,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Unibet,Kong Charles,kong charles,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Unibet,Overvågning,overvågning,20.0,2026-12-07,0.05,53,0,0.0,0.0,0,0,,
+Unibet,Badabing,badabing,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Bred regering,bred regering,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Christian Eriksen,christian eriksen,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Christiania,christiania,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Datacentre,datacentre,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Doomscrolling,doomscrolling,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Fake News,fake news,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Femern forbindelsen,femern forbindelsen,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Folkemødet,folkemødet,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Frømand,frømand,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,G20,g20,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Gen AI,gen ai,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Grev Henrik,grev henrik,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Grev Nikolai,grev nikolai,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Grundloven,grundloven,25.0,2026-12-07,0.04,53,2,0.0377,0.0,0,0,2010,
+Unibet,Grænsekontrol,grænsekontrol,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Iværksætter,iværksætter,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Jensen Huang,jensen huang,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Karantæne,karantæne,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Kærshovedgård,kærshovedgård,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Mobilskuffe,mobilskuffe,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Novo Nordisk,novo nordisk,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Putin,putin,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Smukfest,smukfest,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Snapchat,snapchat,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Sommerhus,sommerhus,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,SpaceX,spacex,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Tiktok,tiktok,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Østerbro,østerbro,25.0,2026-12-07,0.04,53,0,0.0,0.0,0,0,,
+Unibet,Biohacking,biohacking,30.0,2026-12-07,0.0333,53,0,0.0,0.0,0,0,,
+Unibet,Amazonas,amazonas,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Apanage,apanage,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Benjamin Netanyahu,benjamin netanyahu,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Cannabis,cannabis,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Champagne,champagne,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Cigaret,cigaret,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Co2 afgift,co2 afgift,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Den store bagedyst,den store bagedyst,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Eliten,eliten,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Elon Musk,elon musk,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Faktaresistens,faktaresistens,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Fredagsøl,fredagsøl,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Haaland,haaland,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Jonas Vingegaard,jonas vingegaard,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Mike Doustar,mike doustar,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Pyha,pyha,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Remigration,remigration,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Sofaen,sofaen,50.0,2026-12-07,0.02,53,0,0.0,0.0,0,0,,
+Unibet,Komtesse Athena,komtesse athena,75.0,2026-12-07,0.0133,53,0,0.0,0.0,0,0,,
+Unibet,deepfake,deepfake,75.0,2026-12-07,0.0133,53,0,0.0,0.0,0,0,,
+Unibet,Barbara Bertelsen,barbara bertelsen,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Benjamin Hav,benjamin hav,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Cooked,cooked,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,FCK,fck,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Halloween,halloween,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Harry Kane,harry kane,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Kaffemik,kaffemik,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Kondisko,kondisko,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Lars Løkke Rasmussen,lars løkke rasmussen,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Ozempic,ozempic,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Pete Hegseth,pete hegseth,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Radio Nova,radio nova,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Ramasjang,ramasjang,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Rasmus Søndergaard,rasmus søndergaard,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Roblox,roblox,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Snøre løbeskoene,snøre løbeskoene,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Temu,temu,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Tesla,tesla,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Topskat,topskat,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Ulla Pors,ulla pors,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Vabler,vabler,100.0,2026-12-07,0.01,53,0,0.0,0.0,0,0,,
+Unibet,Brøndby IF,brøndby if,200.0,2026-12-07,0.005,53,0,0.0,0.0,0,0,,
+Unibet,Brian Riemer,brian riemer,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Unibet,Champions League,champions league,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Unibet,Cringe,cringe,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Unibet,Cristiano Ronaldo,cristiano ronaldo,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Unibet,GTA VI,gta vi,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Unibet,Infantino,infantino,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Unibet,Kom så de hviie / kå så de hviie,kom så de hviie | kå så de hviie,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Unibet,Lamine Yamal,lamine yamal,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Unibet,OnlyFans,onlyfans,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Unibet,Peace Out,peace out,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Unibet,Rasmus Wallbridge,rasmus wallbridge,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Unibet,Slette-Mette,slette-mette,250.0,2026-12-07,0.004,53,0,0.0,0.0,0,0,,
+Unibet,Fuck,fuck,500.0,2026-12-07,0.002,53,0,0.0,0.0,0,0,,
+Unibet,Inger Støjberg,inger støjberg,500.0,2026-12-07,0.002,53,0,0.0,0.0,0,0,,
+Unibet,The King Has Left the Building,the king has left the building,500.0,2026-12-07,0.002,53,0,0.0,0.0,0,0,,
+Unibet,Unibet,unibet,500.0,2026-12-07,0.002,53,0,0.0,0.0,0,0,,

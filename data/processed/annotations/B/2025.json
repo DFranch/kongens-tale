@@ -1,0 +1,1722 @@
+{
+ "year": 2025,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 89,
+ "headline_themes": [
+  "security",
+  "togetherness",
+  "heritage_identity"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "royal_family",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "royal_family",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen Mary and the King as parents of their children",
+     "when": "2025",
+     "explicitness": "named",
+     "words_used": [
+      "Dronning Mary og jeg"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "royal_family",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "royal_births_weddings_children",
+    "royal_transition_jubilee"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Princess Isabella's 18th birthday",
+     "when": "2025-04-21",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsesse Isabella 18 år"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "royal_family",
+   "themes": [
+    "youth",
+    "change"
+   ],
+   "topics": [
+    "children_school"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "royal_family",
+   "themes": [
+    "youth"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "transition from children to the world situation"
+  },
+  {
+   "i": 10,
+   "slot": "world_situation",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "world_situation",
+   "themes": [
+    "change",
+    "security"
+   ],
+   "topics": [],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "other_war_conflict"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "High number of armed conflicts worldwide (e.g. Sudan, Gaza, Ukraine)",
+     "when": "2025",
+     "explicitness": "described",
+     "words_used": [
+      "Antallet af krige er højt"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "ukraine_war"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Russia's war against Ukraine",
+     "when": "2022 onwards",
+     "explicitness": "described",
+     "words_used": [
+      "En af dem foregår tæt på os"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "ukraine_war"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Ukrainians fighting for their freedom",
+     "when": "2025",
+     "explicitness": "named",
+     "words_used": [
+      "ukrainerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "world_situation",
+   "themes": [
+    "freedom_democracy"
+   ],
+   "topics": [
+    "ukraine_war"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Nearly four years of full-scale war since the Russian invasion",
+     "when": "2022-02-24 to 2025-12",
+     "explicitness": "described",
+     "words_used": [
+      "I snart fire år har de holdt ud"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "ukraine_war",
+    "eu_europe"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "ukraine_war",
+    "eu_europe"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "ukraine_war"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Possibly the US-led peace negotiations on Ukraine in late 2025",
+     "when": "2025-11/12",
+     "explicitness": "implied",
+     "words_used": [
+      "derfor fortjener de fred"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "domestic_theme",
+   "themes": [
+    "security",
+    "heritage_identity"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "80th anniversary of the Liberation of Denmark",
+     "when": "1945-05-05; anniversary 2025",
+     "explicitness": "described",
+     "words_used": [
+      "befrielsen for 80 år siden"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 21,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "responsibility"
+   ],
+   "topics": [
+    "nordic_neighbours",
+    "defence_nato_conscription"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Finland and its harsh history (Winter War, Continuation War)",
+     "when": "20th century",
+     "explicitness": "named",
+     "words_used": [
+      "Finland",
+      "sin barske historie"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "nordic_neighbours",
+    "royal_travel_state_visits"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The threat from Russia as felt in Finland",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "truslen fra øst"
+     ]
+    },
+    {
+     "what": "The King and Queen Mary's visit to Finland",
+     "when": "2025",
+     "explicitness": "named",
+     "words_used": [
+      "vi besøgte Finland tidligere i år"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 23,
+   "slot": "world_situation",
+   "themes": [
+    "freedom_democracy"
+   ],
+   "topics": [
+    "history_anniversary",
+    "other"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Latvia, independent again since 1991",
+     "when": "1991 onwards",
+     "explicitness": "named",
+     "words_used": [
+      "Letland"
+     ]
+    },
+    {
+     "what": "Frederik's first visit to Latvia as a student",
+     "when": "spring 1992",
+     "explicitness": "described",
+     "words_used": [
+      "da jeg som studerende besøgte landet første gang i foråret 1992"
+     ]
+    }
+   ],
+   "note": "topic: Baltic states/Latvia; no matching topic"
+  },
+  {
+   "i": 24,
+   "slot": "world_situation",
+   "themes": [
+    "freedom_democracy",
+    "heritage_identity"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Soviet (and Nazi) occupation of Latvia",
+     "when": "1940-1991",
+     "explicitness": "described",
+     "words_used": [
+      "50 års besættelse"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 25,
+   "slot": "world_situation",
+   "themes": [
+    "freedom_democracy"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Latvia",
+     "when": "1992",
+     "explicitness": "named",
+     "words_used": [
+      "Letland"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 26,
+   "slot": "domestic_theme",
+   "themes": [
+    "security",
+    "change"
+   ],
+   "topics": [],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 27,
+   "slot": "domestic_theme",
+   "themes": [
+    "security",
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai",
+    "other"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Hybrid attacks in the grey zone between peace and war (widely attributed to Russia)",
+     "when": "2025",
+     "explicitness": "described",
+     "words_used": [
+      "i gråzonen mellem fred og ufred forsøger anonyme angreb at skabe uro"
+     ]
+    }
+   ],
+   "note": "topic: hybrid threats; no matching topic"
+  },
+  {
+   "i": 28,
+   "slot": "domestic_theme",
+   "themes": [
+    "security",
+    "trust"
+   ],
+   "topics": [
+    "technology_social_media_ai",
+    "defence_nato_conscription"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Cyberattacks taking down websites (e.g. DDoS attacks around the 2025 municipal elections)",
+     "when": "2025",
+     "explicitness": "described",
+     "words_used": [
+      "hjemmesider, der pludselig går ned"
+     ]
+    },
+    {
+     "what": "Disinformation videos spreading distrust",
+     "when": "2025",
+     "explicitness": "described",
+     "words_used": [
+      "vildledende videoer, der spreder mistillid"
+     ]
+    },
+    {
+     "what": "Drone sightings over Danish airports and military installations",
+     "when": "2025-09",
+     "explicitness": "described",
+     "words_used": [
+      "droner, der dukker op på himlen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 29,
+   "slot": "domestic_theme",
+   "themes": [
+    "security"
+   ],
+   "topics": [],
+   "tone": "worried",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 30,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 31,
+   "slot": "moral_appeal",
+   "themes": [
+    "security",
+    "trust"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 32,
+   "slot": "domestic_theme",
+   "themes": [
+    "trust",
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 33,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 34,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "freedom_democracy"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 35,
+   "slot": "domestic_theme",
+   "themes": [
+    "trust",
+    "togetherness"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 36,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 37,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "security"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "eu_europe"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Kingdom of Denmark, Europe and NATO",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Kongeriget Danmark",
+      "Europa",
+      "NATO"
+     ]
+    },
+    {
+     "what": "Possibly the 2025 US pressure on Greenland, prompting emphasis on unity of the Kingdom",
+     "when": "2025",
+     "explicitness": "implied",
+     "words_used": [
+      "stå sammen – i Kongeriget Danmark"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 38,
+   "slot": "services",
+   "themes": [
+    "security",
+    "responsibility"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "deployed_personnel",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The royal couple's visit to Latvia and the Danish battle battalion at Camp Valdemar (NATO forward land forces)",
+     "when": "2025",
+     "explicitness": "named",
+     "words_used": [
+      "Letland",
+      "Camp Valdemar"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 39,
+   "slot": "services",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "deployed_personnel"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "NATO allies defending the Baltic Sea region",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "NATO",
+      "Østersøregionen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 40,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 41,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "defence_nato_conscription"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 42,
+   "slot": "services",
+   "themes": [
+    "responsibility",
+    "youth"
+   ],
+   "topics": [
+    "defence_nato_conscription"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Crown Prince Christian's recent conscript service",
+     "when": "2025",
+     "explicitness": "described",
+     "words_used": [
+      "Kronprinsen for nylig"
+     ]
+    },
+    {
+     "what": "King Frederik's own military service",
+     "when": "1980s",
+     "explicitness": "described",
+     "words_used": [
+      "jeg selv i sin tid"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 43,
+   "slot": "services",
+   "themes": [
+    "security",
+    "responsibility"
+   ],
+   "topics": [
+    "defence_nato_conscription"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Planned extension of Danish conscription in length and numbers",
+     "when": "from 2026",
+     "explicitness": "described",
+     "words_used": [
+      "fremover bliver styrket – både hvad angår varighed, og hvad angår mandskab"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 44,
+   "slot": "services",
+   "themes": [
+    "security",
+    "realm_unity"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "greenland",
+    "equality_minorities"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Conscription extended to women",
+     "when": "from 2025-07-01",
+     "explicitness": "described",
+     "words_used": [
+      "Værneret er blevet til værnepligt for alle"
+     ]
+    },
+    {
+     "what": "New Arctic basic training for Greenlandic youth in Kangerlussuaq",
+     "when": "2025",
+     "explicitness": "named",
+     "words_used": [
+      "arktiske basisuddannelse i Kangerlussuaq"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 45,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "defence_nato_conscription"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 46,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "heritage_identity"
+   ],
+   "topics": [
+    "church_faith_christmas"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Christian commandment to love one's neighbour",
+     "when": "timeless",
+     "explicitness": "described",
+     "words_used": [
+      "Vores kristne kulturarv"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 47,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "trust"
+   ],
+   "topics": [
+    "church_faith_christmas"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 48,
+   "slot": "moral_appeal",
+   "themes": [
+    "care"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 49,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "gratitude"
+   ],
+   "topics": [
+    "greenland",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The King's visit to Greenland",
+     "when": "spring 2025 (April)",
+     "explicitness": "named",
+     "words_used": [
+      "tilbage i Grønland"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 50,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "security"
+   ],
+   "topics": [
+    "greenland",
+    "usa_great_powers"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "US President Trump's pressure to acquire Greenland",
+     "when": "2025",
+     "explicitness": "implied",
+     "words_used": [
+      "en turbulent tid"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 51,
+   "slot": "greenland",
+   "themes": [
+    "heritage_identity",
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Greenlandic people",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "det stærke folk i Arktis"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 52,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The royal couple's visit to the Faroe Islands",
+     "when": "early summer 2025 (June)",
+     "explicitness": "named",
+     "words_used": [
+      "besøge Færøerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 53,
+   "slot": "faroe_islands",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen Mary and Princess Josephine on the Faroe visit",
+     "when": "2025-06",
+     "explicitness": "named",
+     "words_used": [
+      "Dronning Mary",
+      "Prinsesse Josephine"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 54,
+   "slot": "faroe_islands",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "faroe_islands"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 55,
+   "slot": "faroe_islands",
+   "themes": [
+    "togetherness",
+    "heritage_identity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "culture_arts_language"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Faroese chain dance (kædedans)",
+     "when": "tradition; 2025 visit",
+     "explicitness": "named",
+     "words_used": [
+      "kædedans"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 56,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 57,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "care"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 58,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 59,
+   "slot": "other",
+   "themes": [
+    "gratitude",
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "greenland",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [],
+   "note": "thanks to both Faroe Islands and Greenland; no combined slot"
+  },
+  {
+   "i": 60,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 61,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_travel_state_visits",
+    "royal_initiatives"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal Run routes",
+     "when": "2025",
+     "explicitness": "implied",
+     "words_used": [
+      "løberuter"
+     ]
+    },
+    {
+     "what": "The royal yacht Dannebrog",
+     "when": "2025",
+     "explicitness": "named",
+     "words_used": [
+      "Dannebrog i havnen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 62,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "royal_travel_state_visits"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 63,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "celebratory",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 64,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "celebratory",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 65,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language",
+    "seafarers_fishing_farming"
+   ],
+   "tone": "celebratory",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Glassblowing in Sæby, recreational fishing in Vorupør, seaweed thatching on Læsø",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Sæby",
+      "Vorupør",
+      "Læsø"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 66,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language",
+    "economy_jobs"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 67,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Five young Danish skilled workers met by the King (Augusta, Casper, Niels, Sofie, Magnus)",
+     "when": "2025",
+     "explicitness": "named",
+     "words_used": [
+      "Augusta, Casper, Niels, Sofie og Magnus"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 68,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "economy_jobs",
+    "children_school"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "EuroSkills 2025 in Herning",
+     "when": "2025-09",
+     "explicitness": "described",
+     "words_used": [
+      "europamesterskabet for unge lærlinge og faglærte i Herning"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 69,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 70,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "gratitude"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Denmark's large medal haul at EuroSkills 2025",
+     "when": "2025-09",
+     "explicitness": "described",
+     "words_used": [
+      "Danmark endte med at høste et hav af medaljer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 71,
+   "slot": "moral_appeal",
+   "themes": [
+    "youth",
+    "responsibility"
+   ],
+   "topics": [
+    "economy_jobs",
+    "children_school"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 72,
+   "slot": "moral_appeal",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "economy_jobs",
+    "children_school"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 73,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai",
+    "economy_jobs"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Possibly generative AI that solves tasks instantly on command",
+     "when": "2020s",
+     "explicitness": "implied",
+     "words_used": [
+      "mange opgaver kan løses øjeblikkeligt med den rette kommando"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 74,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 75,
+   "slot": "closing",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 76,
+   "slot": "closing",
+   "themes": [
+    "togetherness",
+    "newcomers"
+   ],
+   "topics": [
+    "integration",
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 77,
+   "slot": "closing",
+   "themes": [
+    "change",
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 78,
+   "slot": "closing",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 79,
+   "slot": "closing",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 80,
+   "slot": "closing",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 81,
+   "slot": "closing",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 82,
+   "slot": "closing",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 83,
+   "slot": "closing",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 84,
+   "slot": "closing",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 85,
+   "slot": "closing",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 86,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 87,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 88,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

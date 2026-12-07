@@ -1,0 +1,656 @@
+{
+ "year": 2019,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 27,
+ "headline_themes": [
+  "heritage_identity",
+  "care",
+  "nature_climate"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "world_situation",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "history_anniversary",
+    "science_research"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "50th anniversary of the Apollo 11 moon landing and the view of Earth from space",
+     "when": "1969-07 / 2019",
+     "explicitness": "described",
+     "words_used": [
+      "50 år siden, at mennesket landede på månen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "moral_appeal",
+   "themes": [
+    "nature_climate",
+    "responsibility"
+   ],
+   "topics": [
+    "climate_green_transition",
+    "youth_wellbeing"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Climate change and young people's climate worry/climate movement",
+     "when": "2019",
+     "explicitness": "described",
+     "words_used": [
+      "mange unge, som ser klimaforandringerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "domestic_theme",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "loneliness"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "loneliness",
+    "welfare_elderly_health",
+    "youth_wellbeing"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Facebook",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Facebook"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "togetherness"
+   ],
+   "topics": [
+    "loneliness"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "history_anniversary",
+    "other_war_conflict"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "German occupation of Denmark, 80th anniversary",
+     "when": "1940-04-09 / 2020",
+     "explicitness": "named",
+     "words_used": [
+      "Den 9. april",
+      "Danmark blev besat"
+     ]
+    },
+    {
+     "what": "Liberation of Denmark",
+     "when": "1945-05-04/05",
+     "explicitness": "named",
+     "words_used": [
+      "Befrielsen den 4. og 5. maj 1945"
+     ]
+    },
+    {
+     "what": "Soviet bombing of Bornholm (Rønne and Nexø)",
+     "when": "1945-05-07/08",
+     "explicitness": "named",
+     "words_used": [
+      "Bornholm",
+      "Rønne og Nexø",
+      "bombardement"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Occupation years 1940-45 and the resistance",
+     "when": "1940-1945",
+     "explicitness": "described",
+     "words_used": [
+      "5 år"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "equality_minorities",
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Rising antisemitism",
+     "when": "2019",
+     "explicitness": "named",
+     "words_used": [
+      "antisemitismen"
+     ]
+    },
+    {
+     "what": "possibly the vandalism of Jewish graves in Randers",
+     "when": "2019-11-09",
+     "explicitness": "implied",
+     "words_used": [
+      "også her hos os"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "history_anniversary",
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "celebratory",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Centenary of the Reunification of Southern Jutland with Denmark",
+     "when": "1920-07-10 / 2020",
+     "explicitness": "named",
+     "words_used": [
+      "Sønderjyllands genforening",
+      "Genforeningsdagen"
+     ]
+    },
+    {
+     "what": "King Christian X riding across the old border on a white horse",
+     "when": "1920-07-10",
+     "explicitness": "named",
+     "words_used": [
+      "Kong Christian X",
+      "den hvide hest"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "danes_abroad",
+   "themes": [
+    "trust"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The Queen's visit to Schleswig-Holstein",
+     "when": "late summer 2019",
+     "explicitness": "named",
+     "words_used": [
+      "Slesvig-Holsten"
+     ]
+    },
+    {
+     "what": "German-Danish relations",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Tyskland og Danmark"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "det danske mindretal"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "history_anniversary"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "1920 plebiscites leaving South Schleswig in Germany",
+     "when": "1920",
+     "explicitness": "described",
+     "words_used": [
+      "I kom ikke hjem til Danmark for 100 år siden"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "danes_abroad",
+   "themes": [
+    "trust"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish minority in Germany and German minority in Denmark",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "det danske mindretal",
+      "det tyske mindretal"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "nature_climate"
+   ],
+   "topics": [
+    "greenland",
+    "climate_green_transition",
+    "usa_great_powers"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Melting ice in Greenland",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "isen er ved at slippe sit tag om Grønland"
+     ]
+    },
+    {
+     "what": "Growing great-power interest in Greenland, incl. President Trump's wish to buy Greenland",
+     "when": "2019-08",
+     "explicitness": "implied",
+     "words_used": [
+      "verdens opmærksomhed i stigende grad vendt mod landet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "services",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "services",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "services",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "defence_nato_conscription",
+    "welfare_elderly_health"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "The Queen's visit to Argentina and Danish-Argentines",
+     "when": "spring 2019",
+     "explicitness": "named",
+     "words_used": [
+      "Argentina"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Crown Prince couple and their four children",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsen og Kronprinsessen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 21,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "culture_arts_language",
+    "history_anniversary"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Joachim's further training at the French military academy (École de Guerre) in Paris",
+     "when": "2019-2020",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Joachim",
+      "Paris",
+      "det franske militærakademi"
+     ]
+    },
+    {
+     "what": "Prince Joachim's TV series about Danish history",
+     "when": "2019",
+     "explicitness": "described",
+     "words_used": [
+      "hans fortællinger om Danmarks historie på fjernsynet"
+     ]
+    }
+   ],
+   "note": "Topic missing: royal family members' activities."
+  },
+  {
+   "i": 22,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity",
+    "youth"
+   ],
+   "topics": [
+    "royal_births_weddings_children",
+    "royal_transition_jubilee"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Christian's confirmation",
+     "when": "2020",
+     "explicitness": "named",
+     "words_used": [
+      "skal Prins Christian konfirmeres"
+     ]
+    },
+    {
+     "what": "The Queen's 80th birthday",
+     "when": "2020-04-16",
+     "explicitness": "described",
+     "words_used": [
+      "rund fødselsdag"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 23,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 24,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 25,
+   "slot": "closing",
+   "themes": [
+    "hope",
+    "togetherness"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 26,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

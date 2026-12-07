@@ -1,0 +1,451 @@
+{
+ "year": 1997,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 19,
+ "headline_themes": [
+  "change",
+  "responsibility",
+  "realm_unity"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "opening",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "opening",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "change",
+    "heritage_identity"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Denmark's inward turn and neutrality after the defeat of 1864",
+     "when": "from late 19th century",
+     "explicitness": "implied",
+     "words_used": [
+      "for over 100 år siden søgte tilflugt"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "domestic_theme",
+   "themes": [
+    "change",
+    "heritage_identity"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Denmark's active foreign policy / internationalism",
+     "when": "1990s",
+     "explicitness": "described",
+     "words_used": [
+      "er Danmark til stede, hvor det gælder",
+      "aktiv medspiller"
+     ]
+    }
+   ],
+   "note": "Topic missing: Denmark's foreign policy / international role"
+  },
+  {
+   "i": 8,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "nature_climate"
+   ],
+   "topics": [
+    "climate_green_transition",
+    "development_aid_poverty_abroad",
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "CO2 emissions and climate debate (possibly the Kyoto conference)",
+     "when": "1997-12",
+     "explicitness": "implied",
+     "words_used": [
+      "CO-udslip"
+     ]
+    },
+    {
+     "what": "Ozone layer depletion",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "huller i ozonlaget"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "defence_nato_conscription",
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "OSCE",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "OSCE"
+     ]
+    },
+    {
+     "what": "NATO",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "NATOsammenhæng"
+     ]
+    },
+    {
+     "what": "United Nations",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "FN's flag"
+     ]
+    },
+    {
+     "what": "International aid workers",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "det internationale hjælpearbejde"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity",
+    "hope"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal visit to Tórshavn with Crown Prince Frederik",
+     "when": "1997",
+     "explicitness": "named",
+     "words_used": [
+      "kronprins Frederik",
+      "Tórshavn"
+     ]
+    },
+    {
+     "what": "Faroese recovery after the economic crisis",
+     "when": "1997",
+     "explicitness": "described",
+     "words_used": [
+      "ved at finde optimismen og livsmodet igen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland",
+    "royal_travel_state_visits",
+    "royal_illness_death"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen's Greenland journey cut short because of her health",
+     "when": "summer 1997",
+     "explicitness": "described",
+     "words_used": [
+      "måtte afbryde turen på grund af helbredet"
+     ]
+    },
+    {
+     "what": "Northern Greenland settlements",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "de nordlige grønlandske bygder"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik, Prince Joachim and Princess Alexandra completing the Greenland tour",
+     "when": "summer 1997",
+     "explicitness": "named",
+     "words_used": [
+      "prins Joachim og prinsesse Alexandra",
+      "Prinsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "togetherness"
+   ],
+   "topics": [
+    "greenland"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "services",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "welfare_elderly_health"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude",
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_transition_jubilee",
+    "royal_illness_death"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen Margrethe's 25th jubilee as monarch",
+     "when": "1997-01-14",
+     "explicitness": "named",
+     "words_used": [
+      "regeringsjubilæet"
+     ]
+    },
+    {
+     "what": "Queen Ingrid's illness",
+     "when": "1997",
+     "explicitness": "named",
+     "words_used": [
+      "dronning Ingrid",
+      "sin sygdom"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "closing",
+   "themes": [
+    "hope",
+    "care"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

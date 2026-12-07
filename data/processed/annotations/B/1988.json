@@ -1,0 +1,425 @@
+{
+ "year": 1988,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 15,
+ "headline_themes": [
+  "responsibility",
+  "trust",
+  "care"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "world_situation",
+   "themes": [
+    "care",
+    "change"
+   ],
+   "topics": [
+    "other_war_conflict",
+    "nature_weather_disaster",
+    "technology_social_media_ai"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Line from an old Danish hymn (hymn and author not identified with certainty)",
+     "when": "unknown",
+     "explicitness": "described",
+     "words_used": [
+      "en af vore gamle salmer",
+      "salmedigteren"
+     ]
+    },
+    {
+     "what": "Violence and vandalism in Denmark",
+     "when": "1988",
+     "explicitness": "described",
+     "words_used": [
+      "vold og hærværk i vore egne omgivelser"
+     ]
+    },
+    {
+     "what": "Famine and wars abroad shown on TV, possibly Sudan/Ethiopia famine, Iran-Iraq war, Afghanistan",
+     "when": "1988",
+     "explicitness": "implied",
+     "words_used": [
+      "andres sult og nød",
+      "krigsskuepladser"
+     ]
+    },
+    {
+     "what": "Natural disasters abroad, possibly the Armenian earthquake",
+     "when": "1988-12-07",
+     "explicitness": "implied",
+     "words_used": [
+      "naturkatastrofer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Television and news media overload",
+     "when": "1980s",
+     "explicitness": "described",
+     "words_used": [
+      "Fjernsynet og de andre nyhedsmedier"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "moral_appeal",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "change",
+    "youth"
+   ],
+   "topics": [
+    "youth_wellbeing"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "trust"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "world_situation",
+   "themes": [
+    "responsibility",
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "UN peacekeeping forces awarded the Nobel Peace Prize",
+     "when": "autumn 1988",
+     "explicitness": "named",
+     "words_used": [
+      "FN's fredsbevarende styrker",
+      "Nobels Fredspris for 1988"
+     ]
+    },
+    {
+     "what": "Danish participation in UN peacekeeping since the beginning (e.g. UNEF 1956, Cyprus)",
+     "when": "since 1956",
+     "explicitness": "described",
+     "words_used": [
+      "Danmark været med fra første færd"
+     ]
+    },
+    {
+     "what": "Danish emergency disaster relief abroad",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "akut katastrofehjælp"
+     ]
+    }
+   ],
+   "note": "Also contains greeting to deployed peacekeepers"
+  },
+  {
+   "i": 7,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "gratitude"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danes abroad",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "har deres rødder i Danmark"
+     ]
+    },
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Greenland and the Faroe Islands",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland",
+      "Færøerne"
+     ]
+    },
+    {
+     "what": "Planned royal visit to Greenland",
+     "when": "summer 1989",
+     "explicitness": "described",
+     "words_used": [
+      "i sommer atter at gense Grønland"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "Min mand"
+     ]
+    }
+   ],
+   "note": "Covers both Greenland and Faroe Islands"
+  },
+  {
+   "i": 9,
+   "slot": "services",
+   "themes": [
+    "security",
+    "care"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "defence_nato_conscription"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Accidents or violent incidents in Denmark that shocked the public (unspecified)",
+     "when": "1988",
+     "explicitness": "implied",
+     "words_used": [
+      "ulykke eller vold pludselig bryder det vante mønster"
+     ]
+    },
+    {
+     "what": "Armed forces and police",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "forsvaret",
+      "politiet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "min mand"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik and Prince Joachim",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "vore to sønner"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "trust"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "trust"
+   ],
+   "topics": [
+    "other_war_conflict"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Torture and atrocities abroad",
+     "when": "1988",
+     "explicitness": "described",
+     "words_used": [
+      "mishandling og anden grusomhed ude i verden"
+     ]
+    },
+    {
+     "what": "Natural disasters, possibly the Armenian earthquake",
+     "when": "1988-12",
+     "explicitness": "implied",
+     "words_used": [
+      "naturens voldsomhed"
+     ]
+    },
+    {
+     "what": "Violence in Denmark",
+     "when": "1988",
+     "explicitness": "described",
+     "words_used": [
+      "vold og ondskab herhjemme"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "closing",
+   "themes": [
+    "responsibility",
+    "trust"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

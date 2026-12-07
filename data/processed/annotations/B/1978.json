@@ -1,0 +1,417 @@
+{
+ "year": 1978,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 15,
+ "headline_themes": [
+  "hope",
+  "realm_unity",
+  "heritage_identity"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "The Christmas Gospel (Luke 2:10, 'Fear not')",
+     "when": "biblical",
+     "explicitness": "described",
+     "words_used": [
+      "juleevangeliets ord"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope",
+    "trust"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "gratitude"
+   ],
+   "topics": [
+    "nature_weather_disaster",
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "King Frederik IX",
+     "when": "before 1972",
+     "explicitness": "described",
+     "words_used": [
+      "Min fader"
+     ]
+    },
+    {
+     "what": "Frederik IX's New Year speech calling for 'the Danish smile' (year not known)",
+     "when": "1950s-1960s",
+     "explicitness": "described",
+     "words_used": [
+      "efterlyste det danske smil"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "world_situation",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "other_war_conflict",
+    "nature_weather_disaster"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "hope"
+   ],
+   "topics": [
+    "other_war_conflict"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Camp David Accords between Egypt and Israel",
+     "when": "1978-09",
+     "explicitness": "described",
+     "words_used": [
+      "de første konkrete skridt mod fred i Mellemøsten"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "International economic crisis felt in Denmark",
+     "when": "ongoing since 1973",
+     "explicitness": "described",
+     "words_used": [
+      "Den internationale økonomiske krise"
+     ]
+    },
+    {
+     "what": "Economic boom of the 1960s",
+     "when": "1960s",
+     "explicitness": "named",
+     "words_used": [
+      "de glade tresser"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "gratitude"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal visits to the Faroe Islands and Greenland",
+     "when": "1978",
+     "explicitness": "named",
+     "words_used": [
+      "rejser til Færøerne og Grønland"
+     ]
+    },
+    {
+     "what": "Royal visit to South Schleswig, first ever by the couple",
+     "when": "1978-06",
+     "explicitness": "named",
+     "words_used": [
+      "Sydslesvig"
+     ]
+    },
+    {
+     "what": "Good Danish-German neighbourly relations",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Danmark og Tyskland"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "1978",
+     "explicitness": "described",
+     "words_used": [
+      "Prinsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "change"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands",
+    "democracy_elections_politics"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Royal visit to the Faroe Islands with the two sons",
+     "when": "1978",
+     "explicitness": "described",
+     "words_used": [
+      "Gensynet med Færøerne"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik and Prince Joachim",
+     "when": "1978",
+     "explicitness": "described",
+     "words_used": [
+      "vore to drenge"
+     ]
+    },
+    {
+     "what": "Godthåb (Nuuk) 250th anniversary",
+     "when": "1978",
+     "explicitness": "named",
+     "words_used": [
+      "Godthåbs 250 års jubilæum"
+     ]
+    },
+    {
+     "what": "Greenland home rule referendum",
+     "when": "1979-01-17",
+     "explicitness": "described",
+     "words_used": [
+      "i 1979 skal Grønlands befolkning tage stilling til indførelse af en hjemmestyreordning"
+     ]
+    },
+    {
+     "what": "Faroese home rule",
+     "when": "since 1948",
+     "explicitness": "described",
+     "words_used": [
+      "som Færøerne allerede har det"
+     ]
+    },
+    {
+     "what": "The Danish Realm",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Det Danske Rige"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "thanks",
+   "themes": [
+    "gratitude",
+    "heritage_identity"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Prince Henrik",
+     "when": "1978",
+     "explicitness": "described",
+     "words_used": [
+      "Prinsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "closing",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "church_faith_christmas"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Quotation from Thomas Kingo's hymn 'Sorrig og glæde de vandre til hobe'",
+     "when": "1681",
+     "explicitness": "described",
+     "words_used": [
+      "sorrig og glæde de vandrer til hobe"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "royal_family",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "celebratory",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik, absent on New Year's Eve",
+     "when": "1978-12-31",
+     "explicitness": "named",
+     "words_used": [
+      "Henrik"
+     ]
+    },
+    {
+     "what": "Prince Joachim, absent on New Year's Eve",
+     "when": "1978-12-31",
+     "explicitness": "named",
+     "words_used": [
+      "Joachim"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

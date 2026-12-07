@@ -1,0 +1,562 @@
+{
+ "year": 2001,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 20,
+ "headline_themes": [
+  "security",
+  "togetherness",
+  "newcomers"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "terrorism",
+    "sport",
+    "new_year_ritual"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Terrorist attacks of 11 September 2001",
+     "when": "2001-09-11",
+     "explicitness": "implied",
+     "words_used": [
+      "en bestemt dato"
+     ]
+    },
+    {
+     "what": "Possibly Denmark's European football championship 1992 as example of a shared memorable year",
+     "when": "1992",
+     "explicitness": "implied",
+     "words_used": [
+      "et sportsmesterskab"
+     ]
+    },
+    {
+     "what": "Possibly the Great Belt bridge (1998) or Øresund bridge (2000) as example of a shared memorable year",
+     "when": "1998/2000",
+     "explicitness": "implied",
+     "words_used": [
+      "en ny stor bro"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "terrorism",
+    "usa_great_powers"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Terrorist attacks of 11 September 2001 on the United States",
+     "when": "2001-09-11",
+     "explicitness": "named",
+     "words_used": [
+      "den 11. september",
+      "Amerikas Forenede Stater"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "terrorism"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Terrorist attacks of 11 September 2001",
+     "when": "2001-09-11",
+     "explicitness": "described",
+     "words_used": [
+      "den villede ondskab"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "terrorism",
+    "usa_great_powers"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Attacks on New York and Washington",
+     "when": "2001-09-11",
+     "explicitness": "named",
+     "words_used": [
+      "New York",
+      "Washington",
+      "Den tirsdag eftermiddag i september"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "terrorism"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Terrorist attacks of 11 September 2001",
+     "when": "2001-09-11",
+     "explicitness": "named",
+     "words_used": [
+      "den 11. september"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "world_situation",
+   "themes": [
+    "responsibility",
+    "security"
+   ],
+   "topics": [
+    "other_war_conflict",
+    "defence_nato_conscription",
+    "deployed_personnel"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish decision to contribute military forces to the international operation in Afghanistan",
+     "when": "2001-12",
+     "explicitness": "named",
+     "words_used": [
+      "Afghanistan",
+      "stille danske militære styrker til rådighed"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "terrorism"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The 9/11 attacks and their aftermath, incl. the war in Afghanistan",
+     "when": "autumn 2001",
+     "explicitness": "described",
+     "words_used": [
+      "De voldsomme begivenheder"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "freedom_democracy",
+    "security"
+   ],
+   "topics": [
+    "terrorism"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "togetherness"
+   ],
+   "topics": [
+    "integration",
+    "refugees_migration"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Immigration to Denmark over recent decades and a more diverse population",
+     "when": "1970s-2001",
+     "explicitness": "described",
+     "words_used": [
+      "en mere sammensat befolkning"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness",
+    "newcomers"
+   ],
+   "topics": [
+    "integration"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Tensions around immigration, possibly the heated debate during the November 2001 general election",
+     "when": "2001",
+     "explicitness": "implied",
+     "words_used": [
+      "gnidninger"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "heritage_identity"
+   ],
+   "topics": [
+    "integration",
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Possibly both Islamist extremism and anti-immigrant extremist views in the 2001 debate",
+     "when": "2001",
+     "explicitness": "implied",
+     "words_used": [
+      "ekstreme standpunkter"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "newcomers"
+   ],
+   "topics": [
+    "integration"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "change"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Greenland and the Faroe Islands",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland",
+      "Færøerne"
+     ]
+    },
+    {
+     "what": "Pending decisions on self-government: Faroese independence process (planned referendum 2001) and Greenland's home-rule development",
+     "when": "2001-2002",
+     "explicitness": "implied",
+     "words_used": [
+      "står over for væsentlige afgørelser"
+     ]
+    }
+   ],
+   "note": "Covers both Greenland and the Faroe Islands"
+  },
+  {
+   "i": 14,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "deployed_personnel"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Danish armed forces",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "det danske forsvar"
+     ]
+    },
+    {
+     "what": "Expected Danish deployment to Afghanistan in 2002",
+     "when": "2002",
+     "explicitness": "implied",
+     "words_used": [
+      "det kommende år kan blive særlig krævende"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "welfare_elderly_health"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The 9/11 attacks and aftermath (e.g. anthrax scares)",
+     "when": "autumn 2001",
+     "explicitness": "described",
+     "words_used": [
+      "Efterårets voldsomme begivenheder"
+     ]
+    },
+    {
+     "what": "Danish emergency management agency, police and hospitals",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Beredskabet",
+      "Politiet",
+      "hospitalerne"
+     ]
+    },
+    {
+     "what": "Danish disaster relief abroad",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "verdens katastrofecentre"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "change"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "seafarers_fishing_farming"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danes living abroad",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske i udlandet"
+     ]
+    },
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Sydslesvig"
+     ]
+    },
+    {
+     "what": "Possibly the changing political climate in Denmark after the 2001 election",
+     "when": "2001",
+     "explicitness": "implied",
+     "words_used": [
+      "Danmark i disse år forandrer sig meget"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "world_situation",
+   "themes": [
+    "hope",
+    "security"
+   ],
+   "topics": [
+    "other_war_conflict",
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Tensions and conflicts in the world, possibly Afghanistan and the Middle East",
+     "when": "2001",
+     "explicitness": "implied",
+     "words_used": [
+      "så mange spændinger i verden",
+      "hårde konfrontationer"
+     ]
+    },
+    {
+     "what": "The year 2002",
+     "when": "2002",
+     "explicitness": "named",
+     "words_used": [
+      "året 2002"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Fixed closing formula"
+  }
+ ]
+}

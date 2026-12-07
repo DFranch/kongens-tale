@@ -1,0 +1,578 @@
+{
+ "year": 1999,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 21,
+ "headline_themes": [
+  "trust",
+  "change",
+  "togetherness"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "history_anniversary",
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "End of the 20th century and turn of the millennium",
+     "when": "1999-12-31",
+     "explicitness": "described",
+     "words_used": [
+      "1900-tallet",
+      "det nye årtusinde"
+     ]
+    },
+    {
+     "what": "Debate over whether the new millennium starts on 1 Jan 2000 or 1 Jan 2001",
+     "when": "1999",
+     "explicitness": "implied",
+     "words_used": [
+      "Ikke alle mener, at det nye årtusinde begynder netop i morgen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "youth",
+    "change"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "The coming 21st century",
+     "when": "2000 onwards",
+     "explicitness": "named",
+     "words_used": [
+      "det 21. århundrede"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "world_situation",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "history_anniversary",
+    "science_research",
+    "technology_social_media_ai"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Scientific and technical breakthroughs around 1900: nuclear physics, X-rays, microbiology, telephone, car, aeroplane",
+     "when": "c. 1895-1905",
+     "explicitness": "named",
+     "words_used": [
+      "kernefysikken",
+      "røntgenstrålerne",
+      "mikrobiologien",
+      "telefonen",
+      "bilen og flyvemaskinen"
+     ]
+    },
+    {
+     "what": "Cultural and political currents around 1900: abstract art, labour movement, parliamentarism, women's emancipation",
+     "when": "c. 1900",
+     "explicitness": "named",
+     "words_used": [
+      "den abstrakte kunst",
+      "arbejderbevægelsen",
+      "parlamentarismen",
+      "kvindefrigørelsen"
+     ]
+    },
+    {
+     "what": "Atrocities and terror of the 20th century (world wars, genocides, totalitarian regimes)",
+     "when": "20th century",
+     "explicitness": "implied",
+     "words_used": [
+      "rædsler"
+     ]
+    }
+   ],
+   "note": "Looks back over the whole 20th century, not just the past year"
+  },
+  {
+   "i": 3,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "other_war_conflict",
+    "history_anniversary"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The First and Second World Wars",
+     "when": "1914-1918; 1939-1945",
+     "explicitness": "described",
+     "words_used": [
+      "to verdenskrige"
+     ]
+    },
+    {
+     "what": "The Iron Curtain / Cold War division of Europe",
+     "when": "1945-1989",
+     "explicitness": "described",
+     "words_used": [
+      "jerntæppe"
+     ]
+    },
+    {
+     "what": "Possibly the Yugoslav wars and other conflicts after the end of the Cold War, incl. Kosovo 1999",
+     "when": "1990s",
+     "explicitness": "implied",
+     "words_used": [
+      "det ikke kun var de gode kræfter, som endelig var sat fri"
+     ]
+    }
+   ],
+   "note": "Looks back over the century"
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude",
+    "change"
+   ],
+   "topics": [
+    "welfare_elderly_health",
+    "history_anniversary"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Second World War and Denmark's comparatively mild occupation",
+     "when": "1939-1945 (occupation 1940-1945)",
+     "explicitness": "named",
+     "words_used": [
+      "Den Anden Verdenskrig"
+     ]
+    },
+    {
+     "what": "The Danish welfare state",
+     "when": "20th century",
+     "explicitness": "described",
+     "words_used": [
+      "vi har sikret et velfærd"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "change",
+    "responsibility"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Rapid technological development (IT, internet) and growing news flow over the last decades",
+     "when": "c. 1980-1999",
+     "explicitness": "described",
+     "words_used": [
+      "den vældige teknologiske udvikling",
+      "nyhedsstrøm"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "togetherness"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The year 1999 as the last year of the century",
+     "when": "1999",
+     "explicitness": "described",
+     "words_used": [
+      "det sidste år i århundredet"
+     ]
+    }
+   ],
+   "note": "Transition to looking back on the year 1999"
+  },
+  {
+   "i": 9,
+   "slot": "royal_family",
+   "themes": [
+    "youth",
+    "gratitude"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Birth of Prince Nikolai, the Queen's first grandchild",
+     "when": "1999-08-28",
+     "explicitness": "implied",
+     "words_used": [
+      "Det har vi oplevet i min familie",
+      "bedsteforældre"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "domestic_theme",
+   "themes": [
+    "care",
+    "hope"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [],
+   "note": "Wish for those who grieve or struggle"
+  },
+  {
+   "i": 11,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity",
+    "heritage_identity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "greenland",
+    "church_faith_christmas"
+   ],
+   "tone": "celebratory",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Millennium of Christianity in the Faroe Islands and Greenland",
+     "when": "2000",
+     "explicitness": "described",
+     "words_used": [
+      "1000-året for kristendommens komme"
+     ]
+    },
+    {
+     "what": "Planned royal visits to the Faroe Islands and Greenland for the celebrations",
+     "when": "summer 2000",
+     "explicitness": "described",
+     "words_used": [
+      "vi til sommer skal være med til at fejre"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen"
+     ]
+    },
+    {
+     "what": "Faroe Islands",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    },
+    {
+     "what": "Greenland",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland"
+     ]
+    }
+   ],
+   "note": "Covers both Faroe Islands and Greenland"
+  },
+  {
+   "i": 12,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "gratitude"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "gratitude"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The Queen's and Prince Henrik's travels abroad during the year",
+     "when": "1999",
+     "explicitness": "described",
+     "words_used": [
+      "på vore rejser"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "services",
+   "themes": [
+    "responsibility",
+    "gratitude"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services",
+    "volunteering_civil_society"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Danish armed forces",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "forsvaret"
+     ]
+    },
+    {
+     "what": "Danish personnel deployed abroad, e.g. in the Balkans (SFOR/KFOR)",
+     "when": "1999",
+     "explicitness": "implied",
+     "words_used": [
+      "ude såvel som hjemme"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "closing",
+   "themes": [
+    "hope",
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Turn of the millennium, farewell to 1999",
+     "when": "1999-12-31",
+     "explicitness": "named",
+     "words_used": [
+      "1999",
+      "det nye årtusinde"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": "Metaphor of migratory birds"
+  },
+  {
+   "i": 17,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "care"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "closing",
+   "themes": [
+    "trust",
+    "heritage_identity"
+   ],
+   "topics": [
+    "church_faith_christmas"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Traditional Danish farewell blessing 'Gud i vold'",
+     "when": "traditional",
+     "explicitness": "named",
+     "words_used": [
+      "Gud i vold"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Traditional Danish farewell blessing 'Gud i vold'",
+     "when": "traditional",
+     "explicitness": "named",
+     "words_used": [
+      "Gud i vold"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Fixed closing formula"
+  }
+ ]
+}

@@ -1,0 +1,499 @@
+{
+ "year": 1995,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 17,
+ "headline_themes": [
+  "care",
+  "togetherness",
+  "heritage_identity"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "culture_arts_language",
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Hans Christian Andersen",
+     "when": "1805-1875",
+     "explicitness": "named",
+     "words_used": [
+      "H.C. Andersen"
+     ]
+    },
+    {
+     "what": "fairy tale 'The Little Match Girl'",
+     "when": "1845",
+     "explicitness": "named",
+     "words_used": [
+      "Den lille Pige med Svovlstikkerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "domestic_theme",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "culture_arts_language",
+    "welfare_elderly_health"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "'The Little Match Girl'",
+     "when": "1845",
+     "explicitness": "described",
+     "words_used": [
+      "Det eventyr"
+     ]
+    },
+    {
+     "what": "old Copenhagen",
+     "when": "19th century",
+     "explicitness": "named",
+     "words_used": [
+      "det gamle København"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "welfare_elderly_health",
+    "economy_jobs"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish welfare state",
+     "when": "post-war",
+     "explicitness": "described",
+     "words_used": [
+      "et samfund med velfærd og velordnet forsorg"
+     ]
+    },
+    {
+     "what": "economic boom and urbanisation of the 1950s and 1960s",
+     "when": "1950s-1960s",
+     "explicitness": "named",
+     "words_used": [
+      "50'erne og 60'erne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "domestic_theme",
+   "themes": [
+    "care",
+    "togetherness"
+   ],
+   "topics": [
+    "loneliness",
+    "welfare_elderly_health",
+    "youth_wellbeing"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude",
+    "care"
+   ],
+   "topics": [
+    "welfare_elderly_health"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "'The Little Match Girl'",
+     "when": "1845",
+     "explicitness": "named",
+     "words_used": [
+      "Den lille Pige med Svovlstikkerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "togetherness"
+   ],
+   "topics": [
+    "welfare_elderly_health"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish social safety net / welfare system",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "socialt sikkerhedsnet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "gratitude"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "50th anniversary of the Liberation of Denmark",
+     "when": "1995-05-04/05",
+     "explicitness": "named",
+     "words_used": [
+      "Danmarks befrielse 1945"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "gratitude"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Liberation anniversary celebrations",
+     "when": "1995-05",
+     "explicitness": "described",
+     "words_used": [
+      "folkelig fest"
+     ]
+    },
+    {
+     "what": "the Allies of the Second World War",
+     "when": "1939-1945",
+     "explicitness": "described",
+     "words_used": [
+      "vore allierede"
+     ]
+    },
+    {
+     "what": "Danish resistance movement",
+     "when": "1940-1945",
+     "explicitness": "implied",
+     "words_used": [
+      "vore egne, som i de år viste sig parat til at vove og ofre alt"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "services",
+   "themes": [
+    "security",
+    "responsibility"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "other_war_conflict"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "wars in the former Yugoslavia / Balkans and Danish personnel there",
+     "when": "1991-1995",
+     "explicitness": "named",
+     "words_used": [
+      "det krigshærgede Balkan"
+     ]
+    },
+    {
+     "what": "Danish peacekeepers killed or wounded in the former Yugoslavia",
+     "when": "1992-1995",
+     "explicitness": "implied",
+     "words_used": [
+      "Indsatsen har kostet menneskeliv"
+     ]
+    }
+   ],
+   "note": "Tone mixes gratitude and mourning"
+  },
+  {
+   "i": 9,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "history_anniversary",
+    "south_schleswig_danes_abroad",
+    "seafarers_fishing_farming"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "75th anniversary of the reunification of Southern Jutland with Denmark",
+     "when": "1920 (commemorated summer 1995)",
+     "explicitness": "named",
+     "words_used": [
+      "Sønderjyllands genforening"
+     ]
+    },
+    {
+     "what": "Danish minority in South Schleswig (Germany)",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    },
+    {
+     "what": "Danish seafarers",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "på havet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity",
+    "hope"
+   ],
+   "topics": [
+    "faroe_islands",
+    "economy_jobs",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Faroe Islands",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    },
+    {
+     "what": "Queen's visit to the Faroe Islands",
+     "when": "summer 1995",
+     "explicitness": "described",
+     "words_used": [
+      "mit besøg i sommer"
+     ]
+    },
+    {
+     "what": "Faroese economic crisis",
+     "when": "1992-1995",
+     "explicitness": "described",
+     "words_used": [
+      "krisen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland",
+    "royal_travel_state_visits",
+    "church_faith_christmas"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen's short visit to Greenland",
+     "when": "1995",
+     "explicitness": "described",
+     "words_used": [
+      "et kort besøg i Grønland"
+     ]
+    },
+    {
+     "what": "consecration of a new bishop of Greenland (possibly Sofie Petersen)",
+     "when": "1995",
+     "explicitness": "described",
+     "words_used": [
+      "bispeindvielse"
+     ]
+    },
+    {
+     "what": "Greenland Home Rule",
+     "when": "since 1979",
+     "explicitness": "named",
+     "words_used": [
+      "hjemmestyret"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_illness_death",
+    "royal_births_weddings_children"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik's long illness",
+     "when": "1995",
+     "explicitness": "named",
+     "words_used": [
+      "prins Henriks lange, smertefulde sygdomsperiode"
+     ]
+    },
+    {
+     "what": "engagement and wedding of Prince Joachim and Princess Alexandra",
+     "when": "1995-05 (engagement), 1995-11-18 (wedding)",
+     "explicitness": "named",
+     "words_used": [
+      "prins Joachims og prinsesse Alexandras forlovelse og bryllup"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "closing",
+   "themes": [
+    "togetherness",
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

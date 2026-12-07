@@ -1,0 +1,493 @@
+{
+ "year": 1991,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 20,
+ "headline_themes": [
+  "freedom_democracy",
+  "responsibility",
+  "security"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "other_war_conflict"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Threat of war in the Persian Gulf (Gulf War)",
+     "when": "1990-12 to 1991-01",
+     "explicitness": "named",
+     "words_used": [
+      "en truende krig i Golfen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "world_situation",
+   "themes": [
+    "change",
+    "security"
+   ],
+   "topics": [
+    "other_war_conflict",
+    "eu_europe"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "End of the Cold War polarisation",
+     "when": "1989-1991",
+     "explicitness": "described",
+     "words_used": [
+      "den isnende polarisering er borte"
+     ]
+    },
+    {
+     "what": "Possibly Baltic independence and the dissolution of the Soviet Union",
+     "when": "1991-08 to 1991-12",
+     "explicitness": "implied",
+     "words_used": [
+      "håb, der synes umulige, gå i opfyldelse"
+     ]
+    },
+    {
+     "what": "War in Yugoslavia (Croatia)",
+     "when": "from 1991-06",
+     "explicitness": "implied",
+     "words_used": [
+      "ufredens tider langt fra forbi, end ikke her på vort eget kontinent"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "world_situation",
+   "themes": [
+    "freedom_democracy",
+    "change"
+   ],
+   "topics": [
+    "eu_europe"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Democratic transformation of Central and Eastern Europe",
+     "when": "1989-1991",
+     "explicitness": "described",
+     "words_used": [
+      "Europa har undergået en forvandling"
+     ]
+    },
+    {
+     "what": "The West's Cold War defence of freedom",
+     "when": "1945-1991",
+     "explicitness": "described",
+     "words_used": [
+      "den vestlige verden i hele den lange efterkrigsperiode"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "freedom_democracy",
+    "responsibility"
+   ],
+   "topics": [
+    "democracy_elections_politics"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "freedom_democracy",
+    "responsibility"
+   ],
+   "topics": [
+    "democracy_elections_politics"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish Constitution and Danish democracy",
+     "when": "since 1849",
+     "explicitness": "described",
+     "words_used": [
+      "demokratiet er indbygget i forfatningen",
+      "mere end hundrede år"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "democracy_elections_politics"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "freedom_democracy",
+    "responsibility"
+   ],
+   "topics": [
+    "democracy_elections_politics",
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "togetherness"
+   ],
+   "topics": [
+    "democracy_elections_politics"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "other_war_conflict",
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Corvette Olfert Fischer and Danish medical team in the Gulf War",
+     "when": "1990-08 to 1991",
+     "explicitness": "named",
+     "words_used": [
+      "korvetten ‘Olfert Fischer’",
+      "lægeholdet under udsendelsen til Golfen"
+     ]
+    },
+    {
+     "what": "UN peacekeeping forces",
+     "when": "1991",
+     "explicitness": "named",
+     "words_used": [
+      "FN's fredsbevarende styrker"
+     ]
+    },
+    {
+     "what": "EC monitoring mission in Yugoslavia",
+     "when": "from 1991-07",
+     "explicitness": "implied",
+     "words_used": [
+      "EF's flag"
+     ]
+    },
+    {
+     "what": "Danish humanitarian aid workers",
+     "when": "1991",
+     "explicitness": "described",
+     "words_used": [
+      "humanitært hjælpearbejde"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "gratitude"
+   ],
+   "topics": [
+    "royal_travel_state_visits",
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal visits to the USA and Canada",
+     "when": "1991-02 and 1991-10",
+     "explicitness": "named",
+     "words_used": [
+      "USA og Canada"
+     ]
+    },
+    {
+     "what": "Danish emigrants and descendants in North America",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "udvandrere og deres efterkommere"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland",
+    "royal_travel_state_visits"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Crown Prince Frederik's first solo journey in Greenland",
+     "when": "1991",
+     "explicitness": "described",
+     "words_used": [
+      "Kronprinsens første rejse i Grønland på egen hånd"
+     ]
+    },
+    {
+     "what": "Royal couple's visit to Greenland",
+     "when": "summer 1991",
+     "explicitness": "described",
+     "words_used": [
+      "vort eget besøg i sommer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Faroe Islands",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik, the two princes and Queen Ingrid",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "dronning Ingrid",
+      "Prinsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "hope"
+   ],
+   "topics": [
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Christmas message",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "julens budskab"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "closing",
+   "themes": [
+    "togetherness",
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "year": 2003,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 17,
+ "headline_themes": [
+  "trust",
+  "freedom_democracy",
+  "care"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "2004 as a leap year",
+     "when": "2004",
+     "explicitness": "described",
+     "words_used": [
+      "et skudår"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness",
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai",
+    "loneliness"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "E-mail and SMS as new communication technologies",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "e-mails og SMS-beskeder"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "world_situation",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "freedom_democracy",
+    "trust"
+   ],
+   "topics": [
+    "other_war_conflict",
+    "public_debate_tone",
+    "history_anniversary"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Iraq war, with Danish participation",
+     "when": "2003-03 onwards",
+     "explicitness": "named",
+     "words_used": [
+      "Krigen i Irak"
+     ]
+    },
+    {
+     "what": "Heated domestic political issues, possibly immigration policy",
+     "when": "2003",
+     "explicitness": "implied",
+     "words_used": [
+      "spørgsmål på den hjemlige dagsorden"
+     ]
+    },
+    {
+     "what": "Possibly the debate over Denmark's WWII cooperation policy sparked by the Prime Minister's speech of 29 Aug 2003",
+     "when": "2003-08",
+     "explicitness": "implied",
+     "words_used": [
+      "begivenheder fra vores fjernere eller nærmere fortid"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "freedom_democracy",
+    "trust"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "care"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "responsibility"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "police_emergency_services",
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish military, police and aid workers deployed abroad (e.g. Iraq, Afghanistan, Balkans)",
+     "when": "2003",
+     "explicitness": "described",
+     "words_used": [
+      "Danmarks internationale engagement"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Faroe Islands and the Faroese flag",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne",
+      "det færøske flag"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Planned royal visit to Greenland with the Crown Prince and his fiancée",
+     "when": "summer 2004",
+     "explicitness": "described",
+     "words_used": [
+      "Til sommer vil Prinsen og jeg på ny besøge Grønland",
+      "Kronprinsparret"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "General thanks to everyone working on New Year's Eve"
+  },
+  {
+   "i": 13,
+   "slot": "moral_appeal",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "loneliness",
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The year 2004",
+     "when": "2004",
+     "explicitness": "named",
+     "words_used": [
+      "2004"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Engagement of Crown Prince Frederik and Mary Donaldson",
+     "when": "2003-10-08",
+     "explicitness": "described",
+     "words_used": [
+      "Kronprinsens forlovelse"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "closing",
+   "themes": [
+    "hope",
+    "care"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The year 2004",
+     "when": "2004",
+     "explicitness": "named",
+     "words_used": [
+      "2004"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Fixed closing formula"
+  }
+ ]
+}

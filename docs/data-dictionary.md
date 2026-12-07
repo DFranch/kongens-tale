@@ -101,6 +101,18 @@ What was publicly known about the year before the speech. For past years the cut
 
 `notes.md` lists thin areas and where hindsight may still have crept in.
 
+## `data/raw/wikipedia_asof/<year>/` (Phase 1)
+
+Wikipedia year pages as they stood on 20 December of each year, fetched with `scripts/fetch_wikipedia_asof.py`. They are the dated starting point for year dossiers, so that event selection does not depend on hindsight.
+
+| File | Contents |
+|---|---|
+| `da.wikitext` | Danish Wikipedia page "<year>" at the last revision on or before the cutoff |
+| `en.wikitext` | English Wikipedia page "<year> in Denmark" at the same cutoff |
+| `../index.json` | Per year and language: page title, revision id, revision timestamp, length |
+
+Text from Wikipedia, licensed CC BY-SA 4.0; the revision ids in `index.json` identify the exact versions and their authors.
+
 ## `data/raw/mood/` (Phase 1)
 
 Measurements of national mood that are public before the speech.
@@ -121,3 +133,73 @@ Only use a value in a backtest if its publication date is before the cutoff for 
 |---|---|
 | `literature.json` | Papers, datasets and tools: `area`, `title`, `authors`, `year`, `venue`, `url`, `type`, `verified`, `summary`, `relevance`, `implication_for_project` |
 | `review.md` | The findings that matter most, with recommendations |
+
+## `data/processed/` (Phase 2)
+
+Word tables are built by `python scripts/build_tables.py` from the speech texts and the bookmaker files. Label tables are built by `python scripts/merge_annotations.py`.
+
+### `word_counts_by_year.csv`
+
+One row per speech and word, 1972–2025 (1979 missing). Words are lower-cased; a hyphenated word is one word.
+
+| Column | Meaning |
+|---|---|
+| `year` | The year that was ending when the speech was given |
+| `speaker` | Margrethe II or Frederik X |
+| `word` | The word exactly as written, lower-cased (no stemming) |
+| `count` | Times it occurs in that speech |
+
+### `selections_2026.csv`
+
+One row per bookmaker and "will it be said" selection for the 2026 speech, with its history.
+
+| Column | Meaning |
+|---|---|
+| `bookmaker`, `selection` | As offered |
+| `accepted_forms` | The exact wordings that would win, as read by `src/kongens_tale/settlement.py` |
+| `odds`, `observed_date` | Latest price seen and when |
+| `implied_prob` | 1 / odds, before removing the bookmaker's margin |
+| `n_speeches`, `n_said`, `rate_all` | How many of the 53 past speeches would have paid out on this selection |
+| `rate_last10` | The same for the last ten speeches |
+| `said_2024`, `said_2025` | Whether Frederik X's two speeches would have paid out |
+| `last_year_said`, `years_said_last10` | When it last paid out |
+
+The settlement matcher assumes that upper and lower case do not matter; no bookmaker's rules confirm this.
+
+### `annotations/A/<year>.json`, `annotations/B/<year>.json`
+
+Two independent labellings of every speech 1972–2025 (1979 missing), following `docs/codebook.md`. Labels are stored by paragraph number; the only speech text in them is the few words that carry a reference (`words_used`).
+
+| Field | Meaning |
+|---|---|
+| `year`, `annotator`, `codebook_version`, `n_paragraphs` | Which speech, which pass |
+| `headline_themes` | One to three themes for the speech as a whole, most important first |
+| `paragraphs[].i` | Paragraph number, from 0 |
+| `paragraphs[].slot`, `themes`, `topics`, `tone`, `time_direction`, `voice` | Codebook labels |
+| `paragraphs[].referents` | Real-world events, people or things referred to: `what`, `when`, `explicitness`, `words_used` |
+| `paragraphs[].note` | Annotator's remark, mostly on doubtful cases |
+
+Identifications marked "possibly" in `what` are the annotator's guess at a hint, not a fact.
+
+### `paragraph_labels.csv`
+
+One row per paragraph with both annotators' labels side by side.
+
+| Column | Meaning |
+|---|---|
+| `year`, `i` | Speech and paragraph number |
+| `n_tokens` | Words in the paragraph |
+| `<field>_a`, `<field>_b` | Each annotator's label; `themes` and `topics` are joined with a vertical bar |
+
+### `speech_labels.csv`
+
+One row per speech, field and value: how much of the speech carries each label.
+
+| Column | Meaning |
+|---|---|
+| `year`, `field`, `value` | For example 2022, `themes`, `togetherness` |
+| `share_paragraphs` | Share of paragraphs with that label, each annotator counting half |
+| `share_tokens` | The same, weighted by paragraph length |
+
+For `field` = `headline_theme`, `share_paragraphs` is the share of annotators (0.5 or 1.0) who named the theme, and `share_tokens` is empty. A paragraph can carry up to two themes and three topics, so those shares can add to more than 1.
+

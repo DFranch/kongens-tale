@@ -1,0 +1,592 @@
+{
+ "year": 2024,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 23,
+ "headline_themes": [
+  "royal_continuity",
+  "trust",
+  "togetherness"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_transition_jubilee",
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen Margrethe, the King's mother, and her abdication",
+     "when": "2024-01-14",
+     "explicitness": "named",
+     "words_used": [
+      "Dronning Margrethe",
+      "noget er forandret"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Accession day: Queen Margrethe's last council of state and the proclamation at Christiansborg",
+     "when": "2024-01-14",
+     "explicitness": "named",
+     "words_used": [
+      "Den 14. januar",
+      "Christiansborg",
+      "Min mors sidste statsråd",
+      "Christiansborg Slotsplads"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity",
+    "gratitude"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The new royal couple on the Christiansborg balcony",
+     "when": "2024-01-14",
+     "explicitness": "named",
+     "words_used": [
+      "Dronning Mary",
+      "balkonen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_transition_jubilee",
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen Margrethe's 52nd and last New Year's speech announcing her abdication",
+     "when": "2023-12-31",
+     "explicitness": "described",
+     "words_used": [
+      "nytårstale nummer 52"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "royal_family",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "royal_births_weddings_children",
+    "children_school"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Crown Prince Christian's upper-secondary graduation (studenterfest)",
+     "when": "2024-06",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsen afsluttede gymnasiet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "care"
+   ],
+   "topics": [
+    "youth_wellbeing"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "trust"
+   ],
+   "topics": [
+    "youth_wellbeing",
+    "royal_births_weddings_children"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen Mary and the royal couple's four teenage children",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Mary",
+      "fire teenagere"
+     ]
+    }
+   ],
+   "note": "Slot borderline royal_family: own parenting used to speak about young people."
+  },
+  {
+   "i": 8,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Rising polarisation in public debate",
+     "when": "2024",
+     "explicitness": "described",
+     "words_used": [
+      "stigende polarisering"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "domestic_theme",
+   "themes": [
+    "care",
+    "togetherness"
+   ],
+   "topics": [
+    "volunteering_civil_society"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "thanks",
+   "themes": [
+    "gratitude",
+    "togetherness"
+   ],
+   "topics": [
+    "volunteering_civil_society",
+    "royal_initiatives"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal Run 2024 in five host cities with 2,500 volunteers",
+     "when": "2024",
+     "explicitness": "named",
+     "words_used": [
+      "Royal Run"
+     ]
+    },
+    {
+     "what": "Royal audiences for long-serving employees",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "audiens"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "responsibility"
+   ],
+   "topics": [
+    "economy_jobs",
+    "police_emergency_services",
+    "deployed_personnel"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Police, emergency services, armed forces and deployed personnel",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "politiet, beredskabet og forsvaret"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "other_war_conflict",
+    "ukraine_war",
+    "eu_europe"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "War and humanitarian suffering in the Middle East (Gaza, Lebanon)",
+     "when": "2024",
+     "explicitness": "named",
+     "words_used": [
+      "Mellemøsten"
+     ]
+    },
+    {
+     "what": "Russia's war in Ukraine",
+     "when": "since 2022-02",
+     "explicitness": "named",
+     "words_used": [
+      "Krigen i Ukraine"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "togetherness"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "history_anniversary",
+    "nordic_neighbours"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "75th anniversary of NATO's founding, Denmark a founding member",
+     "when": "1949-04-04 / 2024",
+     "explicitness": "named",
+     "words_used": [
+      "NATO",
+      "For 75 år siden"
+     ]
+    },
+    {
+     "what": "Finland's and Sweden's NATO accession",
+     "when": "2023-04 / 2024-03",
+     "explicitness": "named",
+     "words_used": [
+      "Finland og Sverige"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "moral_appeal",
+   "themes": [
+    "nature_climate",
+    "hope"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen Mary, their four children and two dogs",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Dronning Mary"
+     ]
+    },
+    {
+     "what": "Prince Joachim and Princess Marie living in Washington (defence attaché posting)",
+     "when": "since 2023",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Joachim og Prinsesse Marie",
+      "Washington"
+     ]
+    },
+    {
+     "what": "Queen Margrethe's life after abdication",
+     "when": "2024",
+     "explicitness": "described",
+     "words_used": [
+      "min mor nyder sin nye tilværelse"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Accession day",
+     "when": "2024-01-14",
+     "explicitness": "named",
+     "words_used": [
+      "den 14. januar"
+     ]
+    },
+    {
+     "what": "The royal couple's tours around the Kingdom",
+     "when": "2024",
+     "explicitness": "described",
+     "words_used": [
+      "rundt i Kongeriget Danmark"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "other",
+   "themes": [
+    "realm_unity",
+    "togetherness"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "greenland",
+    "faroe_islands"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig and the royal couple's visit",
+     "when": "2024",
+     "explicitness": "named",
+     "words_used": [
+      "det danske mindretal i Sydslesvig"
+     ]
+    },
+    {
+     "what": "Royal couple's visit to Greenland",
+     "when": "2024-06/07",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland"
+     ]
+    },
+    {
+     "what": "Planned visit to the Faroe Islands",
+     "when": "summer 2025",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne",
+      "til sommer"
+     ]
+    }
+   ],
+   "note": "Slot missing: Realm as a whole / joint passage on South Schleswig, Greenland, Faroes."
+  },
+  {
+   "i": 19,
+   "slot": "closing",
+   "themes": [
+    "trust",
+    "togetherness"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity",
+    "hope"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The King's first New Year's speech and first year as royal couple",
+     "when": "2024",
+     "explicitness": "described",
+     "words_used": [
+      "Min første nytårstale"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 21,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}
