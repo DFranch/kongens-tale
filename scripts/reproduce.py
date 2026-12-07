@@ -33,6 +33,9 @@ STEPS = [
     ("experiments after the locked run (development years)", ["scripts/run_experiment.py"]),
     ("combination bets on development years", ["scripts/combination_backtest.py"]),
     ("change of monarch, 1973-1981", ["scripts/monarch_change.py"]),
+    ("forecast 2026 from the later version", ["scripts/forecast_version.py", "v2", "2026"]),
+    ("look at the later version on 2020-2025, recomputed and compared", ["scripts/look_locked.py", "v2"]),
+    ("edge table at the collected prices", ["scripts/edge_table.py", "2026"]),
 ]
 RESULTS = ["data/processed/word_counts_by_year.csv", "data/processed/selections_2026.csv",
            "data/processed/paragraph_labels.csv", "data/processed/speech_labels.csv",
@@ -42,7 +45,9 @@ RESULTS = ["data/processed/word_counts_by_year.csv", "data/processed/selections_
            "data/forecasts/2026/combinations.csv",
            "data/forecasts/locked/predictions.csv", "data/forecasts/locked/report.txt",
            "data/processed/word_properties.csv", "data/processed/related_words.csv",
-           "results/combinations.csv", "results/monarch_change.csv"]
+           "results/combinations.csv", "results/monarch_change.csv",
+           "data/forecasts/2026-v2/word_probabilities.csv", "data/forecasts/2026-v2/combinations.csv",
+           "data/forecasts/locked/look_v2.csv", "data/forecasts/locked/look_v2.txt"]
 
 
 def main() -> int:
@@ -61,7 +66,8 @@ def main() -> int:
             print((done.stdout + done.stderr)[-1500:])
     print("\nResult files against the committed version:")
     different = []
-    experiments = sorted(str(p.relative_to(ROOT)) for p in (ROOT / "results/experiments").glob("*.csv"))
+    experiments = sorted(str(p.relative_to(ROOT)) for folder in ("results/experiments", "data/forecasts/2026/edge")
+                         for p in (ROOT / folder).glob("*.csv"))
     for name in RESULTS + experiments:
         tracked = subprocess.run(["git", "ls-files", "--error-unmatch", name], cwd=ROOT, capture_output=True)
         if tracked.returncode != 0:

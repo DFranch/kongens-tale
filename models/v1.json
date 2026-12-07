@@ -1,0 +1,7 @@
+{
+  "id": "v1",
+  "frozen": "2026-12-07",
+  "spec": {"model": "E4"},
+  "evidence": "Final model of the ladder: docs/backtest.md run 8 (development years), docs/locked-run.md (2020-2025, run once).",
+  "forecast": "data/forecasts/2026/ (scripts/forecast.py)"
+}

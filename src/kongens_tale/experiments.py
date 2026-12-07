@@ -281,10 +281,11 @@ SEGMENTS = (("all", lambda r: True), ("base rate under 20%", lambda r: r.preds["
             ("never said before", lambda r: bool(r.feats["never_said"])))
 
 
-def run(config: dict) -> list[list]:
-    """Fit base and candidate, return the score table (one row per period and segment)."""
+def scored_rows(config: dict, look: bool = False) -> list[bt.Row]:
+    """Test rows with preds "base", "candidate" and "B0". Test years from 2020 are refused unless `look`
+    is set, which only scripts/look_locked.py does (one labelled look per frozen version)."""
     first, last = config["test_years"]
-    if last >= bt.LOCKED_FROM:
+    if last >= bt.LOCKED_FROM and not look:
         raise ValueError("Experiments are scored on development years only (see docs/experiments.md).")
     test_years = list(range(first, last + 1))
     base = predict(config["base"], test_years)
@@ -298,6 +299,13 @@ def run(config: dict) -> list[list]:
             row.preds = {"base": base[key], "candidate": cand[key],
                          "B0": 1 / (1 + math.exp(-r.feats["logit_rate_all"]))}
             rows.append(row)
+    return rows
+
+
+def run(config: dict, look: bool = False) -> list[list]:
+    """Fit base and candidate, return the score table (one row per period and segment)."""
+    first, last = config["test_years"]
+    rows = scored_rows(config, look)
     table = []
     periods = [(f"{first}-{last}", first, last)] + [(f"{a}-{b}", a, b) for a, b in config.get("periods", [])]
     for label, a, b in periods:

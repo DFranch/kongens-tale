@@ -18,7 +18,7 @@ git clone https://github.com/DFranch/kongens-tale && cd kongens-tale
 python3.13 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.lock
 
-# recompute everything and compare with what is committed (a few minutes)
+# recompute everything and compare with what is committed (about a quarter of an hour)
 PYTHONPATH=src python scripts/reproduce.py
 
 # optional: download the speeches again from their sources and compare with the stored texts
@@ -77,7 +77,7 @@ They were first kept out of the repository because the publishers' reuse terms a
 
 ## Inputs made by agents
 
-The year records, the two labellings of every speech, the word and event tags and the panel's answers were written by language-model agents (Opus). They are data, like a hand-labelled dataset:
+The year records, the two labellings of every speech, the word and event tags, the word properties, the related-word lists and the panel's answers were written by language-model agents (Opus). They are data, like a hand-labelled dataset:
 
 - the stored output is what every result is computed from; rerunning an agent is not part of reproducing a result;
 - every brief is in `docs/agent-briefs/`, so the work can be repeated or audited;

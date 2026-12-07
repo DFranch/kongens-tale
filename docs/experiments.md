@@ -1,0 +1,87 @@
+# Experiments after the locked run
+
+The model ladder was frozen and tested once on 2020–2025 ([locked-run.md](locked-run.md)). This page is the log of what has been tried since: new features and settings that come out of what was learned, each run in a way that can be repeated exactly.
+
+## Rules
+
+1. **The frozen model stays.** The final model of the ladder (E4, here called **v1**) and its 2026 forecast in `data/forecasts/2026/` are not changed. A better model becomes a new numbered version with its own forecast next to v1.
+2. **Development years only.** Every experiment is scored on 1990–2019, each year predicted from earlier years. The runner refuses test years from 2020. The locked years have been seen once; choosing between candidates on them would be tuning to them.
+3. **Written down first.** An experiment is a file in `experiments/` holding the hypothesis, where the idea came from, and the rule that decides whether it is kept. The rule is written before the run.
+4. **The same yardstick.** The candidate is compared with v1 on log loss (the measure that reacts to rarely said words), on all selections, on those with a base rate under 20%, and on never-said words. Intervals come from 2,000 resamples of whole years, seed 0.
+5. **The clean test is the 2026 speech.** Ideas that came from the locked run cannot be confirmed on the locked years. A new version may be looked at once on 2020–2025, labelled as a look and not as a test.
+6. **The betting rule does not change.** It was fixed in [locked-run-protocol.md](locked-run-protocol.md).
+
+Run them: `PYTHONPATH=src python scripts/run_experiment.py` (all), or with ids (`X06 X07a`). Results go to `results/experiments/<id>.csv` with a run record. `scripts/reproduce.py` reruns all of them and compares.
+
+## From learnings to experiments
+
+| What was learned | Where | Experiment |
+|---|---|---|
+| Never-said words differ widely (a solemn word against a joke entry); the model only sees this year's and the last five years' government texts | Run 8 | X01, X02: has the word been used in earlier government texts or news signals at all |
+| The kind of word was the largest gain for never-said words; the panel's reasons were often about register | Run 5, panel round 1 | X06: word properties rated by two taggers |
+| The panel reasoned from the subject, not the exact word ("the subject is in his vocabulary") | Panel round 1, run 7 | X07: related words listed by two taggers |
+| Calibration slope 0.82 in the locked years; favourites predicted at 89% came in at 81% | Locked run | X03: calibration step; X04: other penalties |
+| Skill dropped in 2025, the second speech of a new monarch | Locked run | X05a: speeches from 1947; X05b: new-monarch features; X09: recent years weigh more; the change-of-monarch analysis below |
+| Never-said words were said twice to three times as often as predicted (1.7% on the 2026 list, 2.6% on the real lists, against 0.7–0.8%) | Locked run | X08: closeness to the year the list was made |
+| Combination bets ("A & B & C are all said") only had bounds | First forecast | The combination analysis below |
+
+## Results
+
+Log-loss skill of the candidate over v1, in percent, with 95% interval. Test years 1990–2019 unless stated.
+
+| Id | Change | All selections | Base rate under 20% | Never said before | Kept? |
+|---|---|---|---|---|---|
+| X01 | Earlier use in government texts and news, for every word | −0.7 (−2.1 to 0.3) | −0.1 (−1.1 to 0.8) | +1.5 (0.2 to 2.6) | No |
+| X02 | The same, for never-said words only | +0.4 (−0.0 to 0.8) | +0.4 (−0.2 to 1.2) | +1.9 (−0.4 to 4.4) | No (close) |
+| X03 | Calibration step on the model's own earlier predictions | +0.2 (−0.2 to 0.6); slope 0.93 → 0.95 | +0.2 (−0.5 to 0.8) | −0.3 (−0.7 to 0.1) | Yes, as a step |
+| X04 | Penalty 3 / 30 / 100 instead of 10 | −0.3 / +0.2 / +0.1 | −0.4 / +0.2 / +0.1 | −0.1 / +0.1 / −0.2 | No |
+| X05a | Speeches from 1947 instead of 1972 | −0.6 (−1.4 to 0.2) | −0.5 (−1.5 to 0.5) | +0.6 (−0.2 to 1.6) | No |
+| X05b | New-monarch features, 1973–1981 | −0.2 (−2.4 to 2.1) | +0.1 (−2.5 to 2.9) | −0.7 (−4.6 to 1.8) | No |
+| X06 | Word properties (register, how narrow, tone, how common) | +1.8 (1.1 to 2.5) | +2.5 (1.6 to 3.6) | +8.2 (5.9 to 10.5) | **Yes** |
+| X06a | … without the register rating | +0.7 (0.3 to 1.2) | +1.2 (0.6 to 2.0) | +5.3 (3.3 to 7.4) | (part of X06) |
+| X06b | … the register rating alone | +1.3 (0.8 to 2.0) | +1.7 (1.0 to 2.5) | +4.6 (2.5 to 6.5) | (part of X06) |
+| X08 | Closeness to the year the list was made | −0.2 (−0.5 to 0.1) | −0.3 (−0.8 to 0.1) | −1.1 (−2.8 to 0.2) | No |
+| X09 | A training year 15 years back counts half | −0.0 (−0.2 to 0.2) | −0.0 (−0.2 to 0.2) | −0.0 (−0.3 to 0.3) | No |
+
+RELATED_WORDS_ROWS
+
+### Reading the results
+
+- **Word properties are the one clear gain (X06).** Two taggers rated each of the 891 selections as words of the Danish language, without seeing speeches or odds: how well the word fits a solemn address, how narrow its meaning is, its tone, and how common it is. They agreed closely (correlation 0.92–0.97). For never-said words the gain is larger than anything on the original ladder.
+- **A caution about that gain.** The taggers are language models that know the speeches of the test years. "Fits a solemn address by a head of state" is the rating where that knowledge can leak in. Without it (X06a) about two thirds of the never-said gain remains, from ratings a dictionary could give. So the gain is real in kind, and its size on past years is an upper bound. The 2026 speech is the first test where no leak is possible.
+- **Earlier use by the government (X01, X02) points the same way but is weaker.** It is the leak-free cousin of the register rating: counted from texts, not rated. It helps never-said words in 2008–2019 (+4.8%, interval 0.9 to 8.4) and misses its rule on 1990–2019.
+- **Calibration (X03) does what it should and no more.** It pulls the slope toward 1 without costing log loss. It is a step after the model, so it is kept as an option for a new version and tested again there.
+- **The penalty is about right (X04)**, a longer corpus does not help (X05a), and nothing tried for the change of monarch helps (X05b, X09).
+- **The low level for never-said words is not fixed (X08).** On the 2026 list, never-said words were first said at a rate that fell until 2005–2009 (0.4%) and has risen since (1.2% in 2015–2019, 1.7% in 2020–2025). A closeness feature cannot learn a turn it has not seen yet, and it made the development years worse. This stays a known bias: **both v1 and anything built here understate never-said words on a fresh list, probably by a factor of two to three.** The betting rule does not depend on it: it needs a direct signal for a never-said word, and at the prices offered for them (median odds 15 in 2020–2025) even three times the model's probability is far from a bet.
+
+## Combination bets
+
+`scripts/combination_backtest.py` → `results/combinations.csv`. For each year 1990–2019 it draws 4,000 triples of selections (fixed seed), at random and from selections that share a subject tag, and asks how often all three were said, against what v1's three probabilities imply.
+
+| Triples | All three said | If independent (product) | If fully tied (smallest of the three) | Fitted between the two |
+|---|---|---|---|---|
+| Random | 1.48% | 1.22% | 7.59% | 1.52% (weight 0.15) |
+| Same subject | 2.79% | 1.54% | 7.89% | 2.16% (weight 0.20, each year fitted on earlier years) |
+
+- Words are said together more often than independence implies: by a fifth for unrelated words, by four fifths for words on the same subject.
+- The estimate used from now on is `product^(1 − w) × smallest^w` with `w = 0.2`. For same-subject triples it is still too low (the weight fitted on all years together is 0.4), so it is a cautious estimate, which is the right side to err on for a bet.
+
+## A change of monarch
+
+`scripts/monarch_change.py` → `results/monarch_change.csv`. The only earlier change in the data is 1972. For Margrethe II's speeches of 1973–1981 each selection is predicted from the predecessor's last ten speeches, from her own speeches so far, and from a blend of the two.
+
+| Her speech number | Best weight on her own speeches | Log loss: predecessor only | Own only | Last ten speeches, whoever gave them | Best blend |
+|---|---|---|---|---|---|
+| 2 (1973) | 0.5 | 0.151 | 0.153 | 0.146 | 0.140 |
+| 3 (1974) | 0.3 | 0.186 | 0.212 | 0.186 | 0.176 |
+| 4 (1975) | 0.4 | 0.127 | 0.143 | 0.121 | 0.116 |
+| 5 (1976) | 0.5 | 0.139 | 0.138 | 0.132 | 0.124 |
+| 6 (1977) | 0.6 | 0.142 | 0.132 | 0.126 | 0.123 |
+| 7 (1978) | 0.7 | 0.191 | 0.158 | 0.161 | 0.149 |
+| 8 (1980) | 0.6 | 0.152 | 0.145 | 0.139 | 0.134 |
+| 9 (1981) | 1.0 | 0.184 | 0.138 | 0.142 | 0.138 |
+
+- At the third speech, which is where Frederik X is in 2026, two own speeches deserved a weight of about a third to a half: more than their share of the last ten speeches (two in ten), but the predecessor's record still carried most of the information. From the fifth or sixth speech the monarch's own record weighs more.
+- This is one change of monarch and eight speeches, so it is a description and not a tested rule. It supports the judgement already in the count model (the King's own speeches count three times) and does not justify more. The features that tried to put it into the word model (X05b) did nothing.
+
+V2_SECTION

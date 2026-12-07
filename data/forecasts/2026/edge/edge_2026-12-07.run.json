@@ -1,0 +1,22 @@
+{
+  "command": "scripts/edge_table.py 2026",
+  "run_at_utc": "2026-12-07T22:04:26Z",
+  "git": {
+    "commit": "ce16704623daf3bc1e3bc6d4fe89632a25da34ef",
+    "uncommitted_changes": true
+  },
+  "inputs": {
+    "fingerprint": "e43fd4981e0cf59d9ee1c179991c459738becb1bfeb5410cf309ecd4f03a9539",
+    "texts_checked": 308,
+    "texts_missing": [],
+    "texts_changed": []
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39"
+  },
+  "outputs": {
+    "data/forecasts/2026/edge/edge_2026-12-07.csv": "604620e9b8aac09ada5bfeaec87ab208c5059bd151a4de20b26157d0fb9b2dc3"
+  }
+}
