@@ -15,6 +15,7 @@ from pathlib import Path
 import numpy as np
 
 from .settlement import accepted_forms, count_occurrences, tokenize
+from .events import EventContext
 from .themes import ThemeContext
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -33,6 +34,7 @@ TYPES = ("value", "event", "name", "personal", "ritual", "function", "other")   
 NEVER_TYPES = ("value", "event", "name", "function", "other")
 TYPE_FEATURES = tuple(f"type_{t}" for t in TYPES) + tuple(f"never_{t}" for t in NEVER_TYPES)
 THEME_FEATURES = ("theme_hist", "theme_last", "theme_up", "has_theme", "topic_hist", "topic_last", "has_topic")
+EVENT_FEATURES = ("has_dossier", "term_hit", "term_count", "topic_share", "topic_max", "evoked_share")
 OWN_FEATURES = ("own_said", "own_log_count", "own_before", "own_ny_rate", "has_own")
 FIRST_FREDERIK_YEAR = 2024   # Frederik X gave the speech from 2024; Margrethe II before that
 KING = ROOT / "data/raw/kings-voice"
@@ -187,6 +189,8 @@ class History:
         self.types = word_types()
         self.subjects = word_subjects()
         self.themes = ThemeContext(corpus) if (PROCESSED / "paragraph_labels.csv").exists() else None
+        self.events = EventContext(corpus.years[-1])
+        self.forms = {sel: accepted_forms(sel) for sel in selections}
         self.count = {}    # (selection, year) -> occurrences
         self.ritual = {}   # (selection, year) -> occurrences inside ritual slots
         self.up = {}       # (selection, (kind, year)) -> occurrences in a government text
@@ -255,8 +259,10 @@ class History:
                     subject[f"{short}_last"] = sum(w * ctx[v]["last"] for v, w in weights.items()) / total
                     if kind == "themes":
                         subject["theme_up"] = sum(w * ctx[v]["up_z"] for v, w in weights.items()) / total
+        event = self.events.features(year, self.forms[sel], (tags or {}).get("topics", {}),
+                                     (tags or {}).get("themes", {}))
         return {
-            **typed, **subject, **own,
+            **typed, **subject, **own, **event,
             "opening_said": float(opening > 0), "opening_log_count": math.log1p(opening),
             "opening_prev_rate": opening_prev, "pm_said": float(pm > 0), "pm_prev_rate": pm_prev,
             "wiki_said": float(wiki > 0), "wiki_log_count": math.log1p(wiki),
@@ -346,7 +352,8 @@ def walk_forward(test_years: list[int], selections: list[str] | None = None,
                            ("E1N", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES),
                            ("E1T", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES),
                            ("E3", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES + THEME_FEATURES),
-                           ("E4", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES + OWN_FEATURES)):
+                           ("E4", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES + OWN_FEATURES),
+                           ("E2", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES + EVENT_FEATURES)):
             model = fit_logistic(np.array([[r.feats[c] for c in cols] for r in train]), y, l2)
             p = predict_logistic(model, np.array([[r.feats[c] for c in cols] for r in test]))
             for r, v in zip(test, p):
