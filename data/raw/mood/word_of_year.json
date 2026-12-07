@@ -1,0 +1,283 @@
+[
+  {
+    "year": 2006,
+    "winner": "ommer",
+    "shortlist": [
+      "wellness",
+      "blog"
+    ],
+    "announced_date": null,
+    "announced_before_dec_31": null,
+    "organiser": "Mål & Mæle (language magazine) and readers",
+    "source_url": "https://da.wikipedia.org/wiki/%C3%85rets_ord",
+    "notes": "First Danish word-of-the-year contest. Announcement date unknown. Runners-up per Danish Wikipedia."
+  },
+  {
+    "year": 2007,
+    "winner": "klimaministerium",
+    "shortlist": [],
+    "announced_date": null,
+    "announced_before_dec_31": null,
+    "organiser": "Mål & Mæle",
+    "source_url": "https://da.wikipedia.org/wiki/%C3%85rets_ord",
+    "notes": "Announcement date unknown. Wikipedia cites Mål og Mæle issue 1/2008, which suggests publication in the following year, but this is not confirmed. Expression of the year: 'varme hænder'."
+  },
+  {
+    "year": 2008,
+    "winner": "Udlændingeservice",
+    "shortlist": [],
+    "announced_date": null,
+    "announced_before_dec_31": null,
+    "organiser": "Mål & Mæle",
+    "source_url": "https://da.wikipedia.org/wiki/%C3%85rets_ord",
+    "notes": "Announcement date unknown. Wikipedia cites Mål og Mæle issue 1/2009, which suggests publication in the following year (not confirmed). Expression of the year: 'Ritts billige boliger'."
+  },
+  {
+    "year": 2009,
+    "winner": "lømmelpakke",
+    "shortlist": [],
+    "announced_date": null,
+    "announced_before_dec_31": null,
+    "organiser": "Mål & Mæle + DR P1 Sproglaboratoriet",
+    "source_url": "https://da.wikipedia.org/wiki/%C3%85rets_ord",
+    "notes": "First year with the DR radio programme and a jury. Date not found."
+  },
+  {
+    "year": 2010,
+    "winner": "vuvuzela",
+    "shortlist": [],
+    "announced_date": null,
+    "announced_before_dec_31": null,
+    "organiser": "DR P1 Sproglaboratoriet + Dansk Sprognævn (Mål & Mæle separately chose 'askeramt')",
+    "source_url": "https://lex.dk/%C3%A5rets_ord",
+    "notes": "Two winners that year. Date not found."
+  },
+  {
+    "year": 2011,
+    "winner": "arabisk forår",
+    "shortlist": [],
+    "announced_date": null,
+    "announced_before_dec_31": null,
+    "organiser": "Mål & Mæle + DR P1 Sproglaboratoriet",
+    "source_url": "https://lex.dk/%C3%A5rets_ord",
+    "notes": "Date not found."
+  },
+  {
+    "year": 2012,
+    "winner": "stenalderkost",
+    "shortlist": [],
+    "announced_date": null,
+    "announced_before_dec_31": null,
+    "organiser": "DR P1 Sproglaboratoriet + Dansk Sprognævn (Mål & Mæle separately chose 'akutjob')",
+    "source_url": "https://lex.dk/%C3%A5rets_ord",
+    "notes": "Two winners that year. Date not found."
+  },
+  {
+    "year": 2013,
+    "winner": "undskyld",
+    "shortlist": [],
+    "announced_date": null,
+    "announced_before_dec_31": null,
+    "organiser": "DR P1 Sproglaboratoriet + Dansk Sprognævn",
+    "source_url": "https://lex.dk/%C3%A5rets_ord",
+    "notes": "Date not found."
+  },
+  {
+    "year": 2014,
+    "winner": "MobilePay",
+    "shortlist": [],
+    "announced_date": null,
+    "announced_before_dec_31": true,
+    "organiser": "DR P1 Sproglaboratoriet + Dansk Sprognævn",
+    "source_url": "https://cphpost.dk/2014-12-13/news/english-word-is-danish-word-of-the-year",
+    "notes": "Exact date not found. Copenhagen Post reported the result on 2014-12-13, so it was announced on or before that date. Sub-awards: 'på den lange bane' (expression), 'søstjernemel', 'shabab/shababe' (per Wikipedia/Lex)."
+  },
+  {
+    "year": 2015,
+    "winner": "flygtningestrømme",
+    "shortlist": [
+      "deleøkonomi",
+      "grænse"
+    ],
+    "announced_date": null,
+    "announced_before_dec_31": true,
+    "organiser": "DR P1 Sproglaboratoriet + Dansk Sprognævn",
+    "source_url": "https://apiwp.thelocal.com/20151221/refugee-flow-is-danish-word-of-the-year/",
+    "notes": "Exact date not found. The Local's URL is dated 2015-12-21, so it was announced on or before that date (the article body is behind a login). Runners-up come from a Mental Floss round-up seen only as a search snippet, not checked against a primary source."
+  },
+  {
+    "year": 2016,
+    "winner": "danskhed",
+    "shortlist": [],
+    "announced_date": null,
+    "announced_before_dec_31": null,
+    "organiser": "DR P1 Sproglaboratoriet (+ Dansk Sprognævn per Lex)",
+    "source_url": "https://lex.dk/%C3%A5rets_ord",
+    "notes": "Date not found."
+  },
+  {
+    "year": 2017,
+    "winner": "kvindelandsholdet",
+    "shortlist": [],
+    "announced_date": null,
+    "announced_before_dec_31": null,
+    "organiser": "Dansk Sprognævn + DR P1 Klog på Sprog",
+    "source_url": "https://lex.dk/%C3%A5rets_ord",
+    "notes": "Date not found. A jury wildcard word won (per DR 2024 article)."
+  },
+  {
+    "year": 2018,
+    "winner": "hvidvask",
+    "shortlist": [
+      "identitetspolitik",
+      "svindel",
+      "samtykke"
+    ],
+    "announced_date": null,
+    "announced_before_dec_31": true,
+    "organiser": "Dansk Sprognævn + DR P1 Klog på Sprog",
+    "source_url": "https://test.cphpost.dk/2018-12-14/news/money-laundering-is-danish-word-of-the-year-for-2018",
+    "notes": "Chosen from a shortlist of 12; only 3 other shortlisted words are named in the source. Copenhagen Post reported it on 2018-12-14, so it was announced on or before that date."
+  },
+  {
+    "year": 2019,
+    "winner": "klimatosse",
+    "shortlist": [
+      "flyskam",
+      "minimumsnormeringer",
+      "el-løbehjul",
+      "kønsneutral",
+      "skrivebordstomat",
+      "forståelsespapir",
+      "krænkelsesparat",
+      "pandalåner"
+    ],
+    "announced_date": "2019-12-13",
+    "announced_before_dec_31": true,
+    "organiser": "Dansk Sprognævn + DR P1 Klog på Sprog",
+    "source_url": "https://web.archive.org/web/2020/https://sproget.dk/nyheder/arets-ord-2019-er-klimatosse",
+    "notes": "Live broadcast from Nordfyns Gymnasium on Friday 13 December. The final was between kønsneutral and klimatosse."
+  },
+  {
+    "year": 2020,
+    "winner": "samfundssind",
+    "shortlist": [
+      "afstand",
+      "albuehilsen",
+      "bodegavirolog",
+      "corona",
+      "flokimmunitet",
+      "hjemmelsudfordring",
+      "hudsult",
+      "mundbind",
+      "seriekrænker"
+    ],
+    "announced_date": null,
+    "announced_before_dec_31": true,
+    "organiser": "Dansk Sprognævn + DR P1 Klog på Sprog",
+    "source_url": "https://sproget.dk/nyheder/samfundssind-og-corona-er-aarets-ord-og-aarets-tegn-2020",
+    "notes": "The sproget.dk article dated 2020-12-18 says the word was chosen 'this week' (14-18 December 2020). The exact day was not found."
+  },
+  {
+    "year": 2021,
+    "winner": "coronapas",
+    "shortlist": [
+      "croptop",
+      "krænkelse",
+      "landsholdseufori",
+      "vaccineskeptiker"
+    ],
+    "announced_date": "2021-12-17",
+    "announced_before_dec_31": true,
+    "organiser": "Dansk Sprognævn + DR P1 Klog på Sprog",
+    "source_url": "https://web.archive.org/web/2022/https://sproget.dk/nyheder/arets-ord-2021-er-fundet",
+    "notes": "Live broadcast from Svendborg Gymnasium on Friday 17 December. TV 2 also names 'klimaangst' as a finalist (https://nyheder.tv2.dk/samfund/2021-12-17-coronapas-er-karet-som-arets-ord-i-danmark)."
+  },
+  {
+    "year": 2022,
+    "winner": "Kyiv",
+    "shortlist": [
+      "inflation",
+      "elskam",
+      "sparetid"
+    ],
+    "announced_date": "2022-12-16",
+    "announced_before_dec_31": true,
+    "organiser": "Dansk Sprognævn + DR P1 Klog på Sprog",
+    "source_url": "https://web.archive.org/web/20221218002215/https://dsn.dk/nyheder-og-arrangementer/kyiv-er-kaaret-til-aarets-ord-2022/",
+    "notes": "DSN news item dated 16.12.2022. More than 300 suggestions were received. Only 3 other candidates are named."
+  },
+  {
+    "year": 2023,
+    "winner": "ChatGPT",
+    "shortlist": [
+      "AI",
+      "ejendomsvurderinger",
+      "store bededag",
+      "koranafbrænding",
+      "iltsvind",
+      "klimakollaps",
+      "varmerekord",
+      "Irmapige",
+      "Barbie"
+    ],
+    "announced_date": "2023-12-08",
+    "announced_before_dec_31": true,
+    "organiser": "Dansk Sprognævn + DR P1 Klog på Sprog",
+    "source_url": "https://www.dr.dk/presse/presse-koncern/saa-er-aarets-ord-2023-fundet",
+    "notes": "Friday 8 December, live from Frederikssund Gymnasium. Runners-up: koranafbrænding, iltsvind. Jury wildcards: vejrekstremer, 'når det så er sagt', utilbørlig, prompte, forperson, slankemedicin, Andreas Mogensen, dødshjælp, kolonialisme, spekulyse. Årets Ungeord 2023: 'rizz'."
+  },
+  {
+    "year": 2024,
+    "winner": "fedtemøg",
+    "shortlist": [
+      "abdikation",
+      "doomscrolling",
+      "grøn trepart",
+      "hjemmeberedskab",
+      "ladestress",
+      "prepping",
+      "prompte",
+      "oversvømmelse",
+      "tronskifte",
+      "trumpisme"
+    ],
+    "announced_date": "2024-12-13",
+    "announced_before_dec_31": true,
+    "organiser": "Dansk Sprognævn + DR P1 Klog på Sprog",
+    "source_url": "https://www.dr.dk/om-dr/nyheder/fedtemoeg-bliver-aarets-ord-2024",
+    "notes": "Friday 13 December, live from Skt. Knuds Gymnasium, Odense. 150 suggestions, cut to 11 plus 10 jury wildcards (e.g. friplejehjem, pro-palæstinensisk, klovnebus, neurodivergent, en orker, swiftie, tillidsstativ, ålerusemetode). Runners-up: neurodivergent, hjemmeberedskab."
+  },
+  {
+    "year": 2025,
+    "winner": "jernmarker",
+    "shortlist": [
+      "antisemitisme",
+      "folkedrab",
+      "hybridkrig",
+      "remigration",
+      "drone",
+      "skyggeflåde",
+      "preppe",
+      "slavegjort",
+      "grøn trepart",
+      "åndelig oprustning"
+    ],
+    "announced_date": "2025-12-12",
+    "announced_before_dec_31": true,
+    "organiser": "Dansk Sprognævn + DR P1 Klog på Sprog",
+    "source_url": "https://pov.international/povoverblik/nomineringer-til-aarets-ord-er-praeget-af-krig-og-usikkerhed/",
+    "notes": "Announced 12 December 2025 at 12:00, live from Allerød Gymnasium (POV, 12 Dec 2025). The sproget.dk article is dated 13 Dec (https://sproget.dk/jernmarker-er-aarets-ord-i-2025/). Runners-up: drone, skyggeflåde (also grøn trepart, åndelig oprustning per Wikipedia). The jury called the nominations the darkest yet (war and crisis)."
+  },
+  {
+    "year": 2026,
+    "winner": null,
+    "shortlist": [],
+    "announced_date": null,
+    "announced_before_dec_31": null,
+    "organiser": "Dansk Sprognævn + DR P1 K-Live (Klog på Sprog ended in 2025)",
+    "source_url": "https://www.dr.dk/om-dr/medvirkende-og-publikum/hvad-skal-vaere-aarets-ord-2026",
+    "notes": "NOT YET ANNOUNCED as of 2026-12-07. Public nominations opened 9-10 Nov 2026 and close Tuesday 8 Dec 2026. Announcement is scheduled for a live K-Live broadcast on P1 / DR Lyd on Monday 14 December 2026, 14:03-15:00 (DR, 2026-11-09; also https://sproget.dk/aarets-ord-2026-kom-med-dit-bud/ and https://dsn.dk/nyheder-og-arrangementer/vil-du-vaere-med-til-at-kaare-aarets-ord-2026/). No official 2026 shortlist or candidate list had been published. expected_announcement_date = 2026-12-14.",
+    "expected_announcement_date": "2026-12-14"
+  }
+]

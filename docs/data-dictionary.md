@@ -44,3 +44,52 @@ What the press said about each speech afterwards, 2015–2025. **Written after t
 |---|---|
 | `commentary.json` | One item each: `year`, `kind` (`headline_theme`, `surprise`, `expected_but_absent`, `singled_out_word`, `betting_outcome`, `spoken_vs_manuscript`), `content`, short `quote_da`, `source_url`, `publisher`, `published_date`, `post_hoc` (always true), `confidence` |
 | `summary.md` | One row per year, plus a short note on patterns |
+
+## `data/raw/speeches/` (Phase 1)
+
+The monarch's New Year's speeches: 1972–2025 (1979 missing), plus Frederik IX 1947–1971 as an optional extra. `year` is the calendar year that was ending.
+
+| File | Contents |
+|---|---|
+| `manifest.json` | One entry per speech: `year`, `date`, `speaker`, `text_file`, `sha256`, `n_words`, `sources[]` (link, publisher, date retrieved, `kind`), `second_source_check`, `notes` |
+| `fetch_speeches.py` | Rebuilds `text/<year>.txt` from the links in the manifest; `--check` confirms the checksums |
+| `text/` | The speech texts. **Not committed**; rebuilt with the script |
+| `reuse_terms.md` | What each source says about reuse of the texts |
+| `quality_report.md` | Per year: present or missing, word count, agreement between sources |
+
+From 2001 the text is the one published by the royal house, which is the text bookmakers settle on.
+
+## `data/raw/government-voice/` (Phase 1)
+
+Speeches from the Prime Minister's Office, which writes the first draft of the monarch's speech.
+
+| File | Contents |
+|---|---|
+| `manifest.json` | One entry per speech: `id`, `kind` (`opening_speech`, `pm_new_year`, `other_2026`), `delivered_date`, `follows_royal_speech_year`, `speaker`, link, `text_file`, `sha256`, `n_words`, `notes` |
+| `government_timeline.json` | Per year 1972–2026: Prime Minister on 1 October and 31 December, governing parties, election date, change of Prime Minister |
+| `fetch_government_voice.py` | Rebuilds `text/` from the manifest |
+| `text/` | **Not committed**; rebuilt with the script |
+| `coverage_report.md` | Coverage and gaps |
+
+The Prime Minister's New Year's speech is given the day **after** the monarch's, so it is never an input for the same year (`follows_royal_speech_year` says which royal speech it follows). The 2026 opening speech appears twice (two wordings); count it once.
+
+## `data/raw/mood/` (Phase 1)
+
+Measurements of national mood that are public before the speech.
+
+| File | Contents |
+|---|---|
+| `consumer_confidence.csv` | Monthly consumer confidence from Statistics Denmark (`month`, `value`), 1974-10 onward; `fetch_consumer_confidence.py` re-downloads it |
+| `word_of_year.json` | Per year: winner, shortlist, announcement date, and whether it was out before 31 December |
+| `year_lists.json` | December lists such as Google's Year in Search for Denmark, with publication dates |
+| `surveys.json` | Headline numbers from trust and security surveys, with publication dates |
+| `indicators.md` | Coverage, timing and caveats per indicator |
+
+Only use a value in a backtest if its publication date is before the cutoff for that year.
+
+## `docs/literature/`
+
+| File | Contents |
+|---|---|
+| `literature.json` | Papers, datasets and tools: `area`, `title`, `authors`, `year`, `venue`, `url`, `type`, `verified`, `summary`, `relevance`, `implication_for_project` |
+| `review.md` | The findings that matter most, with recommendations |

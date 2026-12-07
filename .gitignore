@@ -6,3 +6,7 @@ __pycache__/
 # never commit private notes (stakes, bankroll, accounts)
 private/
 *.private.*
+
+# speech texts are rebuilt with the fetch scripts, not committed (reuse terms unclear)
+data/raw/*/text/
+data/raw/*/cache/
