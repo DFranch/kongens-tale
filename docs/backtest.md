@@ -154,3 +154,28 @@ What this shows:
 - The score gain over E1N is small and not yet distinguishable from zero. E1T is kept because it removes a known error, not because of its score.
 - The rates for events and names are understated here: the stand-in vocabulary puts 2026 names and events into years when they could not have been said.
 
+## Run 6 (7 December 2026): the theme route, first version (H5, H7)
+
+Each selection was tagged with the themes and topics it belongs to. E3 adds, for the word's themes and topics: how much of the last five speeches carried them, how much of last year's speech did, and whether the government's opening speech of the same year leans unusually hard on the theme's characteristic words. Those words (40 per theme) are learned from the labelled paragraphs of earlier speeches (`src/kongens_tale/themes.py`).
+
+| Segment | Skill of E3 over E1T | 95% interval |
+|---|---|---|
+| All, 1990–2019 | −0.003 | −0.008 to 0.001 |
+| Base rate under 20%, 2008–2019 | −0.003 | −0.009 to 0.002 |
+| Never said before, 2008–2019 | −0.001 | −0.002 to −0.001 |
+
+At the level of themes themselves (15 themes × 30 years = 450 observations of "share of the speech carrying the theme"):
+
+| Predictor | Correlation with the theme's share |
+|---|---|
+| Average share in the last five speeches | 0.43 |
+| Share last year | 0.31 |
+| Opening speech leaning on the theme's words (vs. the theme's five-year average) | 0.06 |
+| Last year above its average (does a deviation carry over?) | 0.08 |
+
+What this shows:
+
+- E3 in this form does not help and is **dropped from the ladder**.
+- A theme's weight in the speech is partly habit (0.43), but year-to-year swings are not explained by the government's opening speech, at least not as measured by word clusters. There is also no sign that a theme prominent last year is avoided the next year.
+- This does not show that the "vibe" cannot be read, only that word-cluster counts in the opening speech do not read it. The remaining tests of the idea are the kind of year (from the year dossiers, 2011 onward) and the language-model panel, which can only be judged on the 2026 speech itself.
+

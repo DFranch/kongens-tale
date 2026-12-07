@@ -15,6 +15,7 @@ from pathlib import Path
 import numpy as np
 
 from .settlement import accepted_forms, count_occurrences, tokenize
+from .themes import ThemeContext
 
 ROOT = Path(__file__).resolve().parents[2]
 TEXT = ROOT / "data/raw/speeches/text"
@@ -31,6 +32,7 @@ NEWS_FEATURES = ("wiki_said", "wiki_log_count", "has_wiki", "royal_said", "royal
 TYPES = ("value", "event", "name", "personal", "ritual", "function", "other")   # "forward" is the reference
 NEVER_TYPES = ("value", "event", "name", "function", "other")
 TYPE_FEATURES = tuple(f"type_{t}" for t in TYPES) + tuple(f"never_{t}" for t in NEVER_TYPES)
+THEME_FEATURES = ("theme_hist", "theme_last", "theme_up", "has_theme", "topic_hist", "topic_last", "has_topic")
 GOV = ROOT / "data/raw/government-voice"
 WIKI = ROOT / "data/raw/wikipedia_asof"
 ROYAL = ROOT / "data/raw/royal_news"
@@ -110,6 +112,21 @@ def word_types() -> dict[str, dict[str, float]]:
     return out
 
 
+def word_subjects() -> dict[str, dict[str, dict[str, float]]]:
+    """Selection -> {"themes": {theme: weight}, "topics": {topic: weight}}, each tagger counting half."""
+    out: dict[str, dict[str, dict[str, float]]] = {}
+    path = PROCESSED / "word_tags.csv"
+    if path.exists():
+        with path.open(encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                tags = out.setdefault(row["selection"], {"themes": {}, "topics": {}})
+                for kind in ("themes", "topics"):
+                    for col in (f"{kind}_a", f"{kind}_b"):
+                        for v in filter(None, row[col].split("|")):
+                            tags[kind][v] = tags[kind].get(v, 0.0) + 0.5
+    return out
+
+
 def selections_from_2026_lists() -> list[str]:
     """Stand-in vocabulary: every distinct 2026 selection, one per set of accepted forms."""
     seen, out = set(), []
@@ -156,6 +173,8 @@ class History:
     def __init__(self, corpus: Corpus, selections: list[str]):
         self.corpus, self.selections = corpus, selections
         self.types = word_types()
+        self.subjects = word_subjects()
+        self.themes = ThemeContext(corpus) if (PROCESSED / "paragraph_labels.csv").exists() else None
         self.count = {}    # (selection, year) -> occurrences
         self.ritual = {}   # (selection, year) -> occurrences inside ritual slots
         self.up = {}       # (selection, (kind, year)) -> occurrences in a government text
@@ -204,8 +223,21 @@ class History:
         types = self.types.get(sel, {})
         typed = {f"type_{t}": types.get(t, 0.0) for t in TYPES}
         typed.update({f"never_{t}": types.get(t, 0.0) * float(last is None) for t in NEVER_TYPES})
+        subject = {name: 0.0 for name in THEME_FEATURES}
+        tags = self.subjects.get(sel)
+        if tags and self.themes:
+            for kind, short in (("themes", "theme"), ("topics", "topic")):
+                weights = tags[kind]
+                if weights:
+                    total = sum(weights.values())
+                    ctx = {v: self.themes.context(kind, v, year) for v in weights}
+                    subject[f"has_{short}"] = 1.0
+                    subject[f"{short}_hist"] = sum(w * ctx[v]["hist"] for v, w in weights.items()) / total
+                    subject[f"{short}_last"] = sum(w * ctx[v]["last"] for v, w in weights.items()) / total
+                    if kind == "themes":
+                        subject["theme_up"] = sum(w * ctx[v]["up_z"] for v, w in weights.items()) / total
         return {
-            **typed,
+            **typed, **subject,
             "opening_said": float(opening > 0), "opening_log_count": math.log1p(opening),
             "opening_prev_rate": opening_prev, "pm_said": float(pm > 0), "pm_prev_rate": pm_prev,
             "wiki_said": float(wiki > 0), "wiki_log_count": math.log1p(wiki),
@@ -293,7 +325,8 @@ def walk_forward(test_years: list[int], selections: list[str] | None = None,
         y = np.array([r.label for r in train], dtype=float)
         for name, cols in (("B3", BASELINE_FEATURES), ("E1", FEATURES), ("E1U", FEATURES + UPSTREAM_FEATURES),
                            ("E1N", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES),
-                           ("E1T", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES)):
+                           ("E1T", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES),
+                           ("E3", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES + THEME_FEATURES)):
             model = fit_logistic(np.array([[r.feats[c] for c in cols] for r in train]), y, l2)
             p = predict_logistic(model, np.array([[r.feats[c] for c in cols] for r in test]))
             for r, v in zip(test, p):
