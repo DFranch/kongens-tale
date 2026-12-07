@@ -1,0 +1,863 @@
+{
+ "year": 2021,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 39,
+ "headline_themes": [
+  "care",
+  "trust",
+  "change"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "pandemic"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The COVID-19 pandemic",
+     "when": "2020-2021",
+     "explicitness": "named",
+     "words_used": [
+      "Coronaen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "domestic_theme",
+   "themes": [
+    "responsibility",
+    "togetherness"
+   ],
+   "topics": [
+    "pandemic",
+    "welfare_elderly_health"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Easing of COVID-19 restrictions in Denmark",
+     "when": "2021 (restrictions lifted September 2021)",
+     "explicitness": "described",
+     "words_used": [
+      "I løbet af 2021 kunne vi lempe restriktionerne"
+     ]
+    },
+    {
+     "what": "The Omicron variant of COVID-19",
+     "when": "2021-11/12",
+     "explicitness": "described",
+     "words_used": [
+      "en endnu mere smitsom udgave"
+     ]
+    },
+    {
+     "what": "New COVID-19 restrictions imposed by the authorities",
+     "when": "2021-12",
+     "explicitness": "described",
+     "words_used": [
+      "Myndighederne har på ny været nødsaget til at træffe en række beslutninger"
+     ]
+    },
+    {
+     "what": "Contact tracers and healthcare staff",
+     "when": "2021",
+     "explicitness": "described",
+     "words_used": [
+      "dem, som hjælper med at opspore og begrænse smitte, og dem, som behandler de syge"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "science_research",
+    "pandemic"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Researchers who developed COVID-19 vaccines",
+     "when": "2020-2021",
+     "explicitness": "described",
+     "words_used": [
+      "forskere",
+      "udviklet vacciner mod corona"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "change",
+    "hope"
+   ],
+   "topics": [
+    "science_research",
+    "pandemic"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "nature_climate",
+    "responsibility"
+   ],
+   "topics": [
+    "climate_green_transition",
+    "science_research"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Large offshore wind farms",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "Store vindmølleparker rejser sig på havet"
+     ]
+    },
+    {
+     "what": "Green fuels for aviation/shipping and proposals for carbon capture and storage in the Danish subsoil",
+     "when": "2021",
+     "explicitness": "described",
+     "words_used": [
+      "”grønne” brændstoffer til fly og skibe",
+      "indfange CO2 og lagre det i undergrunden"
+     ]
+    },
+    {
+     "what": "Climate neutrality targets (Danish Climate Act; Paris Agreement)",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "målene for klimaneutralitet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Growth of Denmark's population from about 4 to nearly 6 million",
+     "when": "1940s-2021",
+     "explicitness": "described",
+     "words_used": [
+      "omkring fire millioner",
+      "tæt på seks millioner"
+     ]
+    }
+   ],
+   "note": "topic: population growth; no matching topic"
+  },
+  {
+   "i": 8,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "domestic_theme",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "disability_vulnerable_groups"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "domestic_theme",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "disability_vulnerable_groups",
+    "welfare_elderly_health"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "domestic_theme",
+   "themes": [
+    "care",
+    "trust"
+   ],
+   "topics": [
+    "disability_vulnerable_groups"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "care"
+   ],
+   "topics": [
+    "disability_vulnerable_groups",
+    "equality_minorities"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "moral_appeal",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "youth_wellbeing"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "moral_appeal",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "youth_wellbeing"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness",
+    "gratitude"
+   ],
+   "topics": [
+    "sport"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish men's national football team reaching the semi-final of Euro 2020",
+     "when": "2021-06/07",
+     "explicitness": "described",
+     "words_used": [
+      "Herrelandsholdet i fodbold"
+     ]
+    },
+    {
+     "what": "Tokyo Olympic and Paralympic Games",
+     "when": "2021-07/09",
+     "explicitness": "named",
+     "words_used": [
+      "Tokyo",
+      "De Olympiske Lege og De Paralympiske Lege"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness",
+    "hope"
+   ],
+   "topics": [
+    "sport"
+   ],
+   "tone": "celebratory",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Tour de France Grand Départ in Denmark (Copenhagen, Roskilde, Great Belt Bridge, Sønderborg)",
+     "when": "2022-07",
+     "explicitness": "named",
+     "words_used": [
+      "Tour de France",
+      "København",
+      "Roskilde",
+      "Storebæltsbroen",
+      "Sønderborg"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "gratitude"
+   ],
+   "topics": [
+    "history_anniversary",
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Postponed celebration of the centenary of the 1920 Reunification, with the Crown Prince and Prince Christian",
+     "when": "2021-06",
+     "explicitness": "named",
+     "words_used": [
+      "Genforeningen i 1920",
+      "Kronprinsen og Prins Christian"
+     ]
+    },
+    {
+     "what": "The Danes in South Schleswig and the German minority in Denmark",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "de danske i Sydslesvig",
+      "det tyske mindretal i Danmark"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "faroe_islands",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The Queen's visit to the Faroe Islands",
+     "when": "summer 2021",
+     "explicitness": "named",
+     "words_used": [
+      "jeg besøgte Færøerne i sommer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 21,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity",
+    "gratitude"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Development of Faroese society",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "Det færøske samfund er inde i en imponerende udvikling"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "faroe_islands",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "faroe_islands",
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 23,
+   "slot": "greenland",
+   "themes": [
+    "gratitude",
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland",
+    "royal_travel_state_visits",
+    "pandemic"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The Queen's visit to Greenland, postponed by COVID-19 and shortened",
+     "when": "planned summer 2021; held 2021-10",
+     "explicitness": "named",
+     "words_used": [
+      "besøg i Grønland",
+      "de få dage i oktober"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 24,
+   "slot": "services",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 25,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "care"
+   ],
+   "topics": [
+    "other_war_conflict",
+    "refugees_migration"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Taliban takeover of Afghanistan and chaotic scenes at Kabul airport",
+     "when": "2021-08",
+     "explicitness": "named",
+     "words_used": [
+      "Afghanistan",
+      "Kabuls lufthavn"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 26,
+   "slot": "services",
+   "themes": [
+    "security",
+    "gratitude"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "other_war_conflict"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish evacuation of several hundred people from Kabul",
+     "when": "2021-08",
+     "explicitness": "described",
+     "words_used": [
+      "det at evakuere flere hundrede"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 27,
+   "slot": "services",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 28,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "other_war_conflict"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish veterans of the war in Afghanistan and other international missions",
+     "when": "2001-2021",
+     "explicitness": "named",
+     "words_used": [
+      "Afghanistan"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 29,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "gratitude"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 30,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "defence_nato_conscription"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish Armed Forces, Emergency Management Agency and Police",
+     "when": "2021",
+     "explicitness": "named",
+     "words_used": [
+      "Forsvaret, Beredskabet og Politiet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 31,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_travel_state_visits",
+    "business_innovation"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "State visit to Germany with the Crown Prince",
+     "when": "2021-11",
+     "explicitness": "named",
+     "words_used": [
+      "statsbesøget i Tyskland"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 32,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Crown Princess Mary's 50th birthday",
+     "when": "2022-02-05",
+     "explicitness": "described",
+     "words_used": [
+      "hendes 50-års fødselsdag"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 33,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Joachim and Princess Marie in Paris, Joachim serving as defence attaché at the Danish embassy",
+     "when": "from 2020",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Joachim og Prinsesse Marie",
+      "Paris"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 34,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_transition_jubilee",
+    "pandemic"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The Queen's 50th regnal jubilee, celebrations postponed due to COVID-19",
+     "when": "2022-01-14",
+     "explicitness": "named",
+     "words_used": [
+      "mit 50-års regeringsjubilæum"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 35,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 36,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity",
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 37,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 38,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "year": 1975,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 19,
+ "headline_themes": [
+  "change",
+  "responsibility",
+  "youth"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "change",
+    "care"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Unemployment and economic uncertainty in Denmark",
+     "when": "1975",
+     "explicitness": "described",
+     "words_used": [
+      "Arbejdsløshed og økonomisk usikkerhed"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "responsibility"
+   ],
+   "topics": [
+    "culture_arts_language",
+    "economy_jobs"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Old Danish folk ballad (folkevise)",
+     "when": "medieval",
+     "explicitness": "described",
+     "words_used": [
+      "en gammel folkevise"
+     ]
+    },
+    {
+     "what": "Economic hard times",
+     "when": "1975",
+     "explicitness": "implied",
+     "words_used": [
+      "hårde tider"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "youth",
+    "change"
+   ],
+   "topics": [
+    "youth_wellbeing"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Youth critique of materialism / alternative movements of the 1970s",
+     "when": "1970s",
+     "explicitness": "implied",
+     "words_used": [
+      "prøver at gå andre veje"
+     ]
+    },
+    {
+     "what": "Mixed world events of 1975",
+     "when": "1975",
+     "explicitness": "described",
+     "words_used": [
+      "kalejdoskopisk opbud af begivenheder"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "change"
+   ],
+   "topics": [
+    "culture_arts_language",
+    "other"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Youth scepticism, possibly towards EC membership and NATO",
+     "when": "1970s",
+     "explicitness": "implied",
+     "words_used": [
+      "skepsis over for det etablerede officielle internationale samarbejde"
+     ]
+    }
+   ],
+   "note": "other = international cooperation"
+  },
+  {
+   "i": 6,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "hope"
+   ],
+   "topics": [
+    "eu_europe"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "CSCE Helsinki Final Act",
+     "when": "1975-08-01",
+     "explicitness": "named",
+     "words_used": [
+      "Den europæiske sikkerhedskonference"
+     ]
+    },
+    {
+     "what": "Family reunification across East-West borders (Helsinki provisions)",
+     "when": "1975",
+     "explicitness": "described",
+     "words_used": [
+      "familier om at kunne genforenes"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "world_situation",
+   "themes": [
+    "responsibility",
+    "togetherness"
+   ],
+   "topics": [
+    "economy_jobs",
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "International recession and unemployment",
+     "when": "1975",
+     "explicitness": "described",
+     "words_used": [
+      "arbejdsløshedsproblemerne"
+     ]
+    },
+    {
+     "what": "Developing countries' problems (North-South issue)",
+     "when": "1975",
+     "explicitness": "described",
+     "words_used": [
+      "u-landenes problemer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "world_situation",
+   "themes": [
+    "responsibility",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "eu_europe",
+    "defence_nato_conscription",
+    "nordic_neighbours"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "United Nations",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "De Forenede Nationer"
+     ]
+    },
+    {
+     "what": "NATO",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "NATO"
+     ]
+    },
+    {
+     "what": "European Communities",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "De Europæiske Fællesskaber"
+     ]
+    },
+    {
+     "what": "Nordic cooperation",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "det nordiske samarbejde"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "gratitude"
+   ],
+   "topics": [
+    "greenland",
+    "royal_travel_state_visits",
+    "democracy_elections_politics"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal visit to Greenland",
+     "when": "summer 1975",
+     "explicitness": "named",
+     "words_used": [
+      "bragte os til Grønland"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "1975",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Henrik"
+     ]
+    },
+    {
+     "what": "Previous royal visit to Greenland (possibly 1968)",
+     "when": "late 1960s",
+     "explicitness": "described",
+     "words_used": [
+      "vort forrige besøg"
+     ]
+    },
+    {
+     "what": "Greenland Home Rule Commission",
+     "when": "set up 1975",
+     "explicitness": "named",
+     "words_used": [
+      "hjemmestyrekommissionen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity",
+    "gratitude"
+   ],
+   "topics": [
+    "faroe_islands",
+    "church_faith_christmas",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Queen Ingrid",
+     "when": "1975",
+     "explicitness": "named",
+     "words_used": [
+      "dronning Ingrid"
+     ]
+    },
+    {
+     "what": "Church consecration on the Faroe Islands attended by Queen Ingrid (church not identified)",
+     "when": "summer 1975",
+     "explicitness": "described",
+     "words_used": [
+      "kirkeindvielsen i sommer"
+     ]
+    },
+    {
+     "what": "Faroe Islands",
+     "when": "1975",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "thanks",
+   "themes": [
+    "gratitude",
+    "care"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services",
+    "seafarers_fishing_farming"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Prince Henrik",
+     "when": "1975",
+     "explicitness": "described",
+     "words_used": [
+      "min mand"
+     ]
+    },
+    {
+     "what": "Danish armed forces",
+     "when": "1975",
+     "explicitness": "named",
+     "words_used": [
+      "forsvar"
+     ]
+    },
+    {
+     "what": "Danish police",
+     "when": "1975",
+     "explicitness": "named",
+     "words_used": [
+      "politi"
+     ]
+    },
+    {
+     "what": "Danish seafarers",
+     "when": "1975",
+     "explicitness": "named",
+     "words_used": [
+      "søfolk"
+     ]
+    }
+   ],
+   "note": "also contains services thanks"
+  },
+  {
+   "i": 12,
+   "slot": "closing",
+   "themes": [
+    "care",
+    "hope"
+   ],
+   "topics": [
+    "welfare_elderly_health",
+    "economy_jobs",
+    "loneliness"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Unemployment",
+     "when": "1975",
+     "explicitness": "described",
+     "words_used": [
+      "få eller beholde et arbejde"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "A traditional Danish morning hymn (not identified with certainty)",
+     "when": "older",
+     "explicitness": "described",
+     "words_used": [
+      "den gamle morgensang"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": "hymn line"
+  },
+  {
+   "i": 15,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": "hymn line"
+  },
+  {
+   "i": 16,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": "hymn line"
+  },
+  {
+   "i": 17,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": "hymn line"
+  },
+  {
+   "i": 18,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

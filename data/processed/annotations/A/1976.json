@@ -1,0 +1,410 @@
+{
+ "year": 1976,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 13,
+ "headline_themes": [
+  "responsibility",
+  "togetherness",
+  "care"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "domestic_theme",
+   "themes": [
+    "change",
+    "heritage_identity"
+   ],
+   "topics": [
+    "economy_jobs",
+    "history_anniversary"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Denmark's thousand-year history",
+     "when": "c. 10th century onward",
+     "explicitness": "described",
+     "words_used": [
+      "sin tusindårige historie"
+     ]
+    },
+    {
+     "what": "Unemployment and economic crisis in Denmark",
+     "when": "1976",
+     "explicitness": "described",
+     "words_used": [
+      "arbejdsløshed og økonomisk usikkerhed"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "togetherness"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Unidentified saying that we hold each other's fate in our hands, possibly K.E. Løgstrup's ethics",
+     "when": "unknown",
+     "explicitness": "implied",
+     "words_used": [
+      "der er nogen, der engang har sagt"
+     ]
+    }
+   ],
+   "note": "Includes traffic safety, for which no topic exists"
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "care"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "world_situation",
+   "themes": [
+    "responsibility",
+    "togetherness"
+   ],
+   "topics": [
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Third World / developing countries",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Den tredje verden"
+     ]
+    },
+    {
+     "what": "Developing countries' demand for a New International Economic Order (North-South dialogue)",
+     "when": "1974-1977",
+     "explicitness": "implied",
+     "words_used": [
+      "kæmper for bedre økonomiske vilkår"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "world_situation",
+   "themes": [
+    "nature_climate",
+    "responsibility"
+   ],
+   "topics": [
+    "climate_green_transition",
+    "culture_arts_language"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Adam Oehlenschläger, quoted",
+     "when": "19th century",
+     "explicitness": "named",
+     "words_used": [
+      "Oehlenschläger"
+     ]
+    },
+    {
+     "what": "Awareness of finite resources, possibly the 'Limits to Growth' debate",
+     "when": "1970s",
+     "explicitness": "implied",
+     "words_used": [
+      "de ikke er uudtømmelige"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_illness_death"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsens"
+     ]
+    },
+    {
+     "what": "Queen Ingrid",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "dronning Ingrid"
+     ]
+    },
+    {
+     "what": "Hereditary Princess Caroline-Mathilde",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "arveprinsesse Caroline-Mathilde"
+     ]
+    },
+    {
+     "what": "Death of Hereditary Prince Knud",
+     "when": "1976-06-14",
+     "explicitness": "named",
+     "words_used": [
+      "arveprins Knuds død"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "togetherness"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "royal_travel_state_visits",
+    "usa_great_powers"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal visit to the USA (bicentennial year)",
+     "when": "1976",
+     "explicitness": "named",
+     "words_used": [
+      "rejse til Amerika"
+     ]
+    },
+    {
+     "what": "Danish-Americans",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "dansk-amerikanerne"
+     ]
+    },
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "vore landsmænd syd for grænsen"
+     ]
+    },
+    {
+     "what": "Danes posted or working abroad",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "udsendte"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "togetherness"
+   ],
+   "topics": [
+    "refugees_migration",
+    "integration"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Foreigners living in Denmark (guest workers, refugees)",
+     "when": "ongoing 1970s",
+     "explicitness": "described",
+     "words_used": [
+      "for hvem Danmark er et fremmed land"
+     ]
+    }
+   ],
+   "note": "Greeting to foreigners in Denmark; no newcomers slot"
+  },
+  {
+   "i": 9,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "hope"
+   ],
+   "topics": [
+    "greenland",
+    "democracy_elections_politics"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Greenland",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland"
+     ]
+    },
+    {
+     "what": "Greenland Home Rule Commission",
+     "when": "1975-1978",
+     "explicitness": "named",
+     "words_used": [
+      "hjemmestyrekommissionens"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "seafarers_fishing_farming"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Faroe Islands",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    },
+    {
+     "what": "Seafarers and fishermen",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "for hvem havet er den altafgørende faktor"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "closing",
+   "themes": [
+    "care",
+    "hope"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services",
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish armed forces and police",
+     "when": "1976",
+     "explicitness": "named",
+     "words_used": [
+      "vort forsvar og politi"
+     ]
+    },
+    {
+     "what": "Unemployment in Denmark",
+     "when": "1976",
+     "explicitness": "described",
+     "words_used": [
+      "et nyt år uden arbejde"
+     ]
+    }
+   ],
+   "note": "Combines thanks to services with closing wishes for the sick and unemployed; closing chosen"
+  },
+  {
+   "i": 12,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

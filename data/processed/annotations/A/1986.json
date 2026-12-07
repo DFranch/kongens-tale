@@ -1,0 +1,486 @@
+{
+ "year": 1986,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 23,
+ "headline_themes": [
+  "nature_climate",
+  "responsibility",
+  "care"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "culture_arts_language",
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "H.C. Andersen's fairy tale 'Tolv med posten'",
+     "when": "1861",
+     "explicitness": "named",
+     "words_used": [
+      "H.C. Andersen",
+      "Tolv med posten"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The year 1986",
+     "when": "1986",
+     "explicitness": "named",
+     "words_used": [
+      "1986"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "world_situation",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "climate_green_transition",
+    "nature_weather_disaster"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Chernobyl nuclear disaster",
+     "when": "1986-04-26",
+     "explicitness": "implied",
+     "words_used": [
+      "hvor voldsomt, ja katastrofalt mennesket kan gribe ind i naturen"
+     ]
+    },
+    {
+     "what": "Possibly the Sandoz chemical spill into the Rhine",
+     "when": "1986-11-01",
+     "explicitness": "implied",
+     "words_used": [
+      "Forureningen er rykket os nær ind på livet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Rise of a throwaway consumer culture",
+     "when": "over many years",
+     "explicitness": "described",
+     "words_used": [
+      "vi kasserer og skifter ud som aldrig før"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "change",
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "care"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "admonishing",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "DSB poster campaign against vandalism on trains",
+     "when": "1986",
+     "explicitness": "named",
+     "words_used": [
+      "Det er også dit tog"
+     ]
+    }
+   ],
+   "note": "topic other: vandalism/public property"
+  },
+  {
+   "i": 9,
+   "slot": "moral_appeal",
+   "themes": [
+    "nature_climate",
+    "responsibility"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "moral_appeal",
+   "themes": [
+    "nature_climate",
+    "responsibility"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "moral_appeal",
+   "themes": [
+    "nature_climate",
+    "responsibility"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "heritage_identity"
+   ],
+   "topics": [
+    "climate_green_transition",
+    "welfare_elderly_health"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "nature_climate"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The coming year 1987",
+     "when": "1987",
+     "explicitness": "named",
+     "words_used": [
+      "1987"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "royal_family",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Transitional paragraph leading into the family passage"
+  },
+  {
+   "i": 15,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity",
+    "youth"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Crown Prince Frederik's 18th birthday",
+     "when": "1986-05-26",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprins Frederiks 18 års fødselsdag"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "n/a",
+     "explicitness": "described",
+     "words_used": [
+      "min mand"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "danes_abroad",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "royal_births_weddings_children"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Joachim, spending New Year abroad (possibly working in Australia)",
+     "when": "1986-12",
+     "explicitness": "named",
+     "words_used": [
+      "Joachim"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "greenland",
+    "democracy_elections_politics"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "The Faroe Islands and Greenland",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne og Grønland"
+     ]
+    },
+    {
+     "what": "The unity of the Realm",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "rigsfællesskabet"
+     ]
+    },
+    {
+     "what": "Faroese and Greenlandic home-rule governments and parliaments",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "landsstyrer",
+      "Lagting og Landsting"
+     ]
+    }
+   ],
+   "note": "Joint Faroe/Greenland greeting; slot faroe_islands chosen as named first"
+  },
+  {
+   "i": 18,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "togetherness"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "defence_nato_conscription"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "closing",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "closing",
+   "themes": [
+    "hope",
+    "security"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 21,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

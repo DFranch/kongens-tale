@@ -1,0 +1,387 @@
+{
+ "year": 2006,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 16,
+ "headline_themes": [
+  "newcomers",
+  "heritage_identity",
+  "trust"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Muhammad cartoon crisis",
+     "when": "2006-01 to 2006-03",
+     "explicitness": "implied",
+     "words_used": [
+      "ganske usædvanligt for vort land"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Muhammad cartoon crisis: protests, boycotts and attacks on Danish embassies",
+     "when": "2006-01 to 2006-03",
+     "explicitness": "implied",
+     "words_used": [
+      "genstand for ophidselse og vrede"
+     ]
+    }
+   ],
+   "note": "International crisis over the Muhammad cartoons; no topic value for a diplomatic crisis"
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "heritage_identity"
+   ],
+   "topics": [
+    "refugees_migration",
+    "integration",
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Immigration to Denmark and encounter with different cultures",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "Det har vi her i Danmark også måttet erfare"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "newcomers"
+   ],
+   "topics": [
+    "integration",
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "newcomers"
+   ],
+   "topics": [
+    "integration"
+   ],
+   "tone": "admonishing",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Lessons from the cartoon crisis about Danish values",
+     "when": "2006",
+     "explicitness": "implied",
+     "words_used": [
+      "Det forgangne år har nok lært os et og andet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "seafarers_fishing_farming",
+    "science_research"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    },
+    {
+     "what": "Galathea 3 expedition aboard the naval ship Vædderen",
+     "when": "2006-08 to 2007-04",
+     "explicitness": "named",
+     "words_used": [
+      "Vædderen",
+      "Galathea-ekspeditionen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "responsibility"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "defence_nato_conscription",
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish soldiers and aid workers deployed abroad (e.g. Iraq, Afghanistan)",
+     "when": "2006",
+     "explicitness": "described",
+     "words_used": [
+      "i offentlig tjeneste eller med en af nødhjælpsorganisationerne arbejder fjernt fra Danmark"
+     ]
+    },
+    {
+     "what": "Danish soldiers killed in Iraq and Afghanistan",
+     "when": "2006",
+     "explicitness": "implied",
+     "words_used": [
+      "nogen har betalt den højeste pris"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "greenland"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Faroe Islands and Greenland",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne og Grønland"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsgemalen"
+     ]
+    }
+   ],
+   "note": "Covers both Faroe Islands and Greenland"
+  },
+  {
+   "i": 11,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers"
+   ],
+   "topics": [
+    "integration",
+    "refugees_migration"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Immigrants who have settled in Denmark in recent years",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de mange, der i de senere år er kommet langvejs fra"
+     ]
+    }
+   ],
+   "note": "Greeting to immigrants; no slot for newcomers"
+  },
+  {
+   "i": 12,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_births_weddings_children",
+    "royal_illness_death"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Christening of Prince Christian",
+     "when": "2006-01-21",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Christians barnedåb"
+     ]
+    },
+    {
+     "what": "Public sympathy regarding the Queen's health, possibly a minor ailment during 2006",
+     "when": "2006",
+     "explicitness": "implied",
+     "words_used": [
+      "mit, stort set, udmærkede helbred"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope",
+    "change"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "closing",
+   "themes": [
+    "gratitude",
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The year 2007",
+     "when": "2007",
+     "explicitness": "named",
+     "words_used": [
+      "2007"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Fixed closing formula"
+  }
+ ]
+}

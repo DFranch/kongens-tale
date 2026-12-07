@@ -1,0 +1,523 @@
+{
+ "year": 2005,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 19,
+ "headline_themes": [
+  "care",
+  "freedom_democracy",
+  "security"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The years 2005 and 2006",
+     "when": "2005-2006",
+     "explicitness": "named",
+     "words_used": [
+      "År 2005",
+      "2006"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "world_situation",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "nature_weather_disaster"
+   ],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Indian Ocean tsunami and its Danish victims",
+     "when": "2004-12-26",
+     "explicitness": "described",
+     "words_used": [
+      "den katastrofale flodbølge i Sydøstasien"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "world_situation",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "nature_weather_disaster"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Kashmir earthquake in north-eastern Pakistan",
+     "when": "2005-10-08",
+     "explicitness": "named",
+     "words_used": [
+      "det nordøstlige Pakistan i oktober blev ramt af jordskælv"
+     ]
+    },
+    {
+     "what": "Hurricane season incl. Katrina, Stan, Rita and Wilma hitting Central America and the southern US",
+     "when": "2005-08 to 2005-10",
+     "explicitness": "described",
+     "words_used": [
+      "en serie af tropiske storme",
+      "Mellemamerika og det sydlige USA"
+     ]
+    },
+    {
+     "what": "Flooding of New Orleans after Hurricane Katrina",
+     "when": "2005-08-29",
+     "explicitness": "named",
+     "words_used": [
+      "New Orleans"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "thanks",
+   "themes": [
+    "gratitude",
+    "care"
+   ],
+   "topics": [
+    "development_aid_poverty_abroad",
+    "police_emergency_services",
+    "volunteering_civil_society"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish relief effort after the tsunami, the Pakistan earthquake and the storms",
+     "when": "2005",
+     "explicitness": "described",
+     "words_used": [
+      "den danske hjælp"
+     ]
+    },
+    {
+     "what": "Relief to Pakistan",
+     "when": "2005-10 onwards",
+     "explicitness": "named",
+     "words_used": [
+      "hjælpen til Pakistan"
+     ]
+    },
+    {
+     "what": "Danish Emergency Management Agency, Armed Forces, Police and the Red Cross",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Redningsberedskabet",
+      "Forsvaret og Politiet",
+      "Røde Kors"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Transition from natural disasters to terrorism"
+  },
+  {
+   "i": 5,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "terrorism"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "London bombings",
+     "when": "2005-07-07",
+     "explicitness": "named",
+     "words_used": [
+      "London i sommer blev ramt"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "security"
+   ],
+   "topics": [
+    "terrorism",
+    "youth_wellbeing"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Suicide attacks and radicalisation of young people, possibly incl. the Glostrup terror arrests in Denmark",
+     "when": "2005",
+     "explicitness": "implied",
+     "words_used": [
+      "ekstreme meninger og handlinger kan virke fristende for unge mennesker"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "freedom_democracy",
+    "youth"
+   ],
+   "topics": [
+    "public_debate_tone",
+    "democracy_elections_politics"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Possibly the Muhammad cartoons controversy beginning in autumn 2005",
+     "when": "2005-09 onwards",
+     "explicitness": "implied",
+     "words_used": [
+      "Skarptskårne synspunkter og kategoriske krav"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "democracy_elections_politics"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Municipal elections",
+     "when": "2005-11-15",
+     "explicitness": "named",
+     "words_used": [
+      "kommunalvalget i efteråret"
+     ]
+    },
+    {
+     "what": "Municipal (structural) reform taking effect 1 January 2007",
+     "when": "2005-2007",
+     "explicitness": "named",
+     "words_used": [
+      "kommunalreform"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "domestic_theme",
+   "themes": [
+    "change",
+    "togetherness"
+   ],
+   "topics": [
+    "democracy_elections_politics",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Municipal reform with merged municipalities and new regions",
+     "when": "2007-01-01",
+     "explicitness": "named",
+     "words_used": [
+      "kommunalreformen",
+      "nye regioner"
+     ]
+    },
+    {
+     "what": "Royal visits around Denmark during the year",
+     "when": "2005",
+     "explicitness": "described",
+     "words_used": [
+      "da vi tidligere på året var på besøg rundt omkring i landet"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsgemalen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "services",
+   "themes": [
+    "responsibility",
+    "security"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "deployed_personnel"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Restructuring of the Danish armed forces under the 2005-2009 defence agreement",
+     "when": "2005",
+     "explicitness": "described",
+     "words_used": [
+      "store omlægninger"
+     ]
+    },
+    {
+     "what": "International operations, e.g. Iraq and Afghanistan",
+     "when": "2005",
+     "explicitness": "implied",
+     "words_used": [
+      "den store indsats, som gøres internationalt"
+     ]
+    },
+    {
+     "what": "Danish soldiers killed in service abroad",
+     "when": "2005",
+     "explicitness": "implied",
+     "words_used": [
+      "det kan koste"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "royal_family",
+   "themes": [
+    "youth",
+    "gratitude"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Birth of Prince Christian, son of the Crown Prince couple",
+     "when": "2005-10-15",
+     "explicitness": "described",
+     "words_used": [
+      "Kronprinsparrets lille søn"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal visit to the Faroe Islands with the Crown Prince couple",
+     "when": "summer 2005",
+     "explicitness": "named",
+     "words_used": [
+      "I sommer gik turen atter til Færøerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Greenland",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "moral_appeal",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "loneliness"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "closing",
+   "themes": [
+    "responsibility",
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "closing",
+   "themes": [
+    "togetherness",
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The year 2006",
+     "when": "2006",
+     "explicitness": "named",
+     "words_used": [
+      "2006"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Fixed closing formula"
+  }
+ ]
+}

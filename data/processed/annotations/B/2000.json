@@ -1,0 +1,419 @@
+{
+ "year": 2000,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 15,
+ "headline_themes": [
+  "care",
+  "responsibility",
+  "gratitude"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "change",
+    "care"
+   ],
+   "topics": [
+    "technology_social_media_ai",
+    "loneliness",
+    "new_year_ritual"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Start of the 21st century",
+     "when": "2000-2001",
+     "explicitness": "named",
+     "words_used": [
+      "det 21. århundrede"
+     ]
+    },
+    {
+     "what": "Spread of mobile phones, internet and electronic communication",
+     "when": "late 1990s-2000",
+     "explicitness": "described",
+     "words_used": [
+      "trykke på nogle knapper"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "domestic_theme",
+   "themes": [
+    "care",
+    "togetherness"
+   ],
+   "topics": [
+    "technology_social_media_ai",
+    "loneliness"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "care",
+    "heritage_identity"
+   ],
+   "topics": [
+    "loneliness",
+    "church_faith_christmas"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Decline of the extended family and changing family patterns",
+     "when": "20th century",
+     "explicitness": "described",
+     "words_used": [
+      "Familierne er blevet så små"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "responsibility"
+   ],
+   "topics": [
+    "loneliness",
+    "welfare_elderly_health"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "loneliness"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Urban loneliness as a widespread social phenomenon",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "storbyensomheden"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "responsibility"
+   ],
+   "topics": [
+    "loneliness"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_illness_death"
+   ],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Death of Queen Ingrid, the Queen's mother",
+     "when": "2000-11-07",
+     "explicitness": "named",
+     "words_used": [
+      "dronning Ingrid",
+      "Min moder"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_illness_death"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen Ingrid's death and the public mourning around her funeral",
+     "when": "2000-11",
+     "explicitness": "described",
+     "words_used": [
+      "Den dag"
+     ]
+    },
+    {
+     "what": "Princess Benedikte",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "prinsesse Benedikte"
+     ]
+    },
+    {
+     "what": "Queen Anne-Marie of Greece",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "dronning Anne-Marie"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "prins Henrik"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "mourning",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [],
+   "note": "Wish for the bereaved; no topic value for grief/bereavement"
+  },
+  {
+   "i": 9,
+   "slot": "royal_family",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "royal_illness_death"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen Ingrid's Swedish origin",
+     "when": "1935 onwards",
+     "explicitness": "described",
+     "words_used": [
+      "kom fra et andet land"
+     ]
+    },
+    {
+     "what": "Sønderjylland (Southern Jutland) and Queen Ingrid's attachment to it",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Sønderjylland"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "gratitude"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal visits to the Faroe Islands and Greenland",
+     "when": "summer 2000",
+     "explicitness": "described",
+     "words_used": [
+      "I sommer kunne Prinsen og jeg besøge både Færøerne og Grønland"
+     ]
+    },
+    {
+     "what": "Qaanaaq, Greenland",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Qaanaaq"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik's stay in Greenland during the Sirius 2000 dog-sled expedition, starting from Qaanaaq",
+     "when": "2000-02 to 2000-05",
+     "explicitness": "implied",
+     "words_used": [
+      "de mennesker, han der lærte at kende"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsen"
+     ]
+    }
+   ],
+   "note": "Covers both Greenland and the Faroe Islands"
+  },
+  {
+   "i": 11,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "newcomers"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services",
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish armed forces, emergency services and police",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "forsvaret",
+      "beredskabet",
+      "politiet"
+     ]
+    },
+    {
+     "what": "Danish personnel deployed abroad (e.g. Balkans)",
+     "when": "2000",
+     "explicitness": "implied",
+     "words_used": [
+      "i udlandet"
+     ]
+    },
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    },
+    {
+     "what": "Immigrants and refugees living in Denmark",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "dem, der er kommet hertil"
+     ]
+    }
+   ],
+   "note": "Also greets Danes abroad, South Schleswig and immigrants"
+  },
+  {
+   "i": 12,
+   "slot": "thanks",
+   "themes": [
+    "care",
+    "responsibility"
+   ],
+   "topics": [
+    "volunteering_civil_society"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "closing",
+   "themes": [
+    "gratitude",
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Fixed closing formula"
+  }
+ ]
+}

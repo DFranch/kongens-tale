@@ -1,0 +1,563 @@
+{
+ "year": 1981,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 20,
+ "headline_themes": [
+  "togetherness",
+  "freedom_democracy",
+  "hope"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "nature_weather_disaster",
+    "new_year_ritual"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Severe storm over Denmark causing floods, fallen trees and deaths",
+     "when": "1981-11-24",
+     "explicitness": "described",
+     "words_used": [
+      "en storm fejede over landet"
+     ]
+    },
+    {
+     "what": "Early onset of a harsh winter",
+     "when": "December 1981",
+     "explicitness": "described",
+     "words_used": [
+      "vinteren satte tidligt ind"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "domestic_theme",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "nature_weather_disaster",
+    "seafarers_fishing_farming",
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "A Danish poet whose lines are quoted next (poet not identified with certainty)",
+     "when": "unknown",
+     "explicitness": "implied",
+     "words_used": [
+      "digteren"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Quotation from a Danish poem (first line)",
+     "when": "unknown",
+     "explicitness": "implied",
+     "words_used": [
+      "Under vejrs og vindes nåde"
+     ]
+    }
+   ],
+   "note": "Single quoted verse line"
+  },
+  {
+   "i": 3,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Quotation from a Danish poem (second line)",
+     "when": "unknown",
+     "explicitness": "implied",
+     "words_used": [
+      "ligger lander dybt i ro"
+     ]
+    }
+   ],
+   "note": "Single quoted verse line"
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "freedom_democracy",
+    "gratitude"
+   ],
+   "topics": [
+    "democracy_elections_politics",
+    "other_war_conflict"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Domestic political disagreement, possibly around the December 1981 general election",
+     "when": "autumn-winter 1981",
+     "explicitness": "implied",
+     "words_used": [
+      "uenigheden herhjemme"
+     ]
+    },
+    {
+     "what": "Peoples without freedom or with threatened freedom, most likely Poland under martial law",
+     "when": "1981-12-13 onward",
+     "explicitness": "implied",
+     "words_used": [
+      "som ikke er fri, eller som føler deres frihed truet"
+     ]
+    },
+    {
+     "what": "Denmark's thousand-year history as a free kingdom",
+     "when": "c. 10th century to 1981",
+     "explicitness": "described",
+     "words_used": [
+      "som det har været i tusind år"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "public_debate_tone",
+    "democracy_elections_politics"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "domestic_theme",
+   "themes": [
+    "change",
+    "care"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The economic crisis in Denmark and internationally",
+     "when": "ongoing since c. 1979",
+     "explicitness": "described",
+     "words_used": [
+      "Den økonomiske krise"
+     ]
+    },
+    {
+     "what": "High unemployment in Denmark",
+     "when": "1981",
+     "explicitness": "described",
+     "words_used": [
+      "den arbejdsløse"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "security"
+   ],
+   "topics": [
+    "economy_jobs",
+    "youth_wellbeing",
+    "usa_great_powers"
+   ],
+   "tone": "worried",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The economic crisis",
+     "when": "ongoing since c. 1979",
+     "explicitness": "described",
+     "words_used": [
+      "Krisen"
+     ]
+    },
+    {
+     "what": "Youth unemployment",
+     "when": "1981",
+     "explicitness": "described",
+     "words_used": [
+      "de unge",
+      "uden arbejde"
+     ]
+    },
+    {
+     "what": "Cold War tension, likely the euromissile/NATO double-track debate and the peace movement",
+     "when": "1979-1983",
+     "explicitness": "implied",
+     "words_used": [
+      "den verdenspolitiske usikkerhed",
+      "der tales om sikkerhed som sjældent før"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "services",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "volunteering_civil_society"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Rescue workers and emergency personnel, some of whom died in 1981 (possibly including during the November storm)",
+     "when": "1981",
+     "explicitness": "implied",
+     "words_used": [
+      "redde mennesker i nød",
+      "kostet nogle livet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "danes_abroad",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "seafarers_fishing_farming"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish seafarers and fishermen",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "søfolk",
+      "fiskerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The Faroese people",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "færøske folk"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland",
+    "royal_travel_state_visits",
+    "royal_births_weddings_children"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Greenland and the Greenlandic people",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "grønlandske folk",
+      "Grønland"
+     ]
+    },
+    {
+     "what": "Planned royal visit to Greenland with the two princes",
+     "when": "summer 1982",
+     "explicitness": "described",
+     "words_used": [
+      "gensynet",
+      "næste sommer"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "min mand"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik and Prince Joachim",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "vore drenge"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "danes_abroad",
+   "themes": [
+    "newcomers",
+    "gratitude"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "development_aid_poverty_abroad",
+    "integration"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danes working abroad, especially aid and development workers",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "hjælpe rundt omkring i verden"
+     ]
+    },
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "landsmænd syd for grænsen"
+     ]
+    },
+    {
+     "what": "Immigrants living in Denmark",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "medborgere, som er kommet hertil fra andre himmelstrøg"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik and Prince Joachim",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "vore to drenge"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope",
+    "togetherness"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Economically difficult times",
+     "when": "early 1980s",
+     "explicitness": "described",
+     "words_used": [
+      "økonomisk vanskelige tider"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Quotation, probably from Shelley's 'Ode to the West Wind' in Danish translation",
+     "when": "1819 (poem)",
+     "explicitness": "implied",
+     "words_used": [
+      "Er vinter kommen, kan vår da være fjern?"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "thanks",
+   "themes": [
+    "gratitude",
+    "hope"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

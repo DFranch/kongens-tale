@@ -1,0 +1,591 @@
+{
+ "year": 2008,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 21,
+ "headline_themes": [
+  "responsibility",
+  "togetherness",
+  "gratitude"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "church_faith_christmas"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "worried",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "global financial crisis and recession",
+     "when": "autumn 2008",
+     "explicitness": "described",
+     "words_used": [
+      "verdensøkonomien, der er ved at tabe pusten"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "global financial crisis and recession (end of long boom)",
+     "when": "2008",
+     "explicitness": "implied",
+     "words_used": [
+      "Nu males der med mørkere farver"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "world_situation",
+   "themes": [
+    "responsibility",
+    "gratitude"
+   ],
+   "topics": [
+    "development_aid_poverty_abroad",
+    "other_war_conflict"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish development aid and international engagement",
+     "when": "ongoing since the 1950s",
+     "explicitness": "described",
+     "words_used": [
+      "bistand til udviklingsarbejde"
+     ]
+    },
+    {
+     "what": "global financial crisis and recession",
+     "when": "2008",
+     "explicitness": "implied",
+     "words_used": [
+      "nedgangstider"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "world_situation",
+   "themes": [
+    "nature_climate",
+    "responsibility"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "UN climate conference COP15 hosted by Denmark in Copenhagen",
+     "when": "2009-12",
+     "explicitness": "named",
+     "words_used": [
+      "FN’s klimakonference"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "gratitude"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "global financial crisis and recession",
+     "when": "2008",
+     "explicitness": "described",
+     "words_used": [
+      "den økonomiske krise"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "gratitude",
+    "trust"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "thanks",
+   "themes": [
+    "togetherness",
+    "gratitude"
+   ],
+   "topics": [
+    "children_school",
+    "welfare_elderly_health",
+    "police_emergency_services"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "services",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "deployed_personnel"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish personnel deployed abroad",
+     "when": "2008",
+     "explicitness": "implied",
+     "words_used": [
+      "langt fra hjemmet og fra Danmark"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "other_war_conflict",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish troops in Afghanistan (ISAF)",
+     "when": "ongoing since 2002",
+     "explicitness": "named",
+     "words_used": [
+      "Afghanistan"
+     ]
+    },
+    {
+     "what": "Helmand province, where the Danish battle group was based",
+     "when": "2006-2014",
+     "explicitness": "named",
+     "words_used": [
+      "Helmand provinsen"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik's visit to Danish soldiers in Helmand",
+     "when": "2008",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsen"
+     ]
+    },
+    {
+     "what": "Danish soldiers killed in Afghanistan and their bereaved",
+     "when": "2008",
+     "explicitness": "described",
+     "words_used": [
+      "de ofre, det har krævet",
+      "de efterladte"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish Defence, Home Guard and Emergency Management Agency",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Forsvaret",
+      "Hjemmeværnet",
+      "Beredskabet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "world_situation",
+   "themes": [
+    "freedom_democracy",
+    "security"
+   ],
+   "topics": [
+    "terrorism"
+   ],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "car bomb at the Danish embassy in Islamabad, Pakistan",
+     "when": "2008-06-02",
+     "explicitness": "named",
+     "words_used": [
+      "den danske ambassade",
+      "Islamabad"
+     ]
+    },
+    {
+     "what": "Marriott hotel bombing in Islamabad",
+     "when": "2008-09-20",
+     "explicitness": "described",
+     "words_used": [
+      "et hotel i Islamabad"
+     ]
+    },
+    {
+     "what": "possibly the Muhammad cartoons controversy as the cause of hostility to Denmark",
+     "when": "2005-2008",
+     "explicitness": "implied",
+     "words_used": [
+      "Danmark åbent forfægter synspunkter"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "danes_abroad",
+   "themes": [
+    "gratitude",
+    "responsibility"
+   ],
+   "topics": [
+    "royal_travel_state_visits",
+    "development_aid_poverty_abroad",
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "state visit of the Queen and Prince Consort to Tanzania",
+     "when": "autumn 2008",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsgemalen",
+      "Tanzania"
+     ]
+    },
+    {
+     "what": "Danish aid workers in developing countries",
+     "when": "2008",
+     "explicitness": "described",
+     "words_used": [
+      "danske, som er med til at skabe bedre vilkår"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "danes_abroad",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "seafarers_fishing_farming",
+    "defence_nato_conscription"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Royal Danish Navy ship HDMS Absalon and crew, then on anti-piracy duty off Somalia",
+     "when": "2008-09 to 2009-01",
+     "explicitness": "named",
+     "words_used": [
+      "Søværnets skib Absalon"
+     ]
+    }
+   ],
+   "note": "Slot covers Danes abroad, seafarers and a naval ship; services would also fit for the ship."
+  },
+  {
+   "i": 14,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "children_school"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Sydslesvig",
+      "sydslesvigerne"
+     ]
+    },
+    {
+     "what": "inauguration of the Danish upper-secondary school A.P. Møller Skolen in Schleswig",
+     "when": "2008-09",
+     "explicitness": "described",
+     "words_used": [
+      "det nye danske gymnasium i Slesvig"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Faroe Islands",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "greenland",
+    "democracy_elections_politics"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Greenland referendum on self-government",
+     "when": "2008-11-25",
+     "explicitness": "named",
+     "words_used": [
+      "folkeafstemningen den 25. november"
+     ]
+    },
+    {
+     "what": "Greenland Self-Government Act entering into force on Greenland's national day",
+     "when": "2009-06-21",
+     "explicitness": "described",
+     "words_used": [
+      "nationaldagen den 21. juni",
+      "det nye grundlag for relationerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude",
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "wedding of Prince Joachim and Princess Marie",
+     "when": "2008-05-24",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Joachim og Prinsesse Maries bryllup"
+     ]
+    },
+    {
+     "what": "Schackenborg Castle area, Møgeltønder",
+     "when": "2008-05",
+     "explicitness": "named",
+     "words_used": [
+      "Schackenborg"
+     ]
+    },
+    {
+     "what": "Prince Consort Henrik",
+     "when": "2008",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsgemalen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "closing",
+   "themes": [
+    "togetherness",
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "global financial crisis and recession expected to hit in 2009",
+     "when": "2009",
+     "explicitness": "implied",
+     "words_used": [
+      "blæse lidt koldere vinde"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "year": 1980,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 12,
+ "headline_themes": [
+  "hope",
+  "heritage_identity",
+  "responsibility"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude",
+    "change"
+   ],
+   "topics": [
+    "royal_transition_jubilee",
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal tours in Denmark",
+     "when": "1980",
+     "explicitness": "described",
+     "words_used": [
+      "rejser rundt i landet"
+     ]
+    },
+    {
+     "what": "Prince Henrik and the princes Frederik and Joachim",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "min mand og vore to drenge"
+     ]
+    },
+    {
+     "what": "The Queen's 40th birthday",
+     "when": "1980-04-16",
+     "explicitness": "named",
+     "words_used": [
+      "min 40 års fødselsdag"
+     ]
+    },
+    {
+     "what": "Queen Ingrid's 70th birthday",
+     "when": "1980-03-28",
+     "explicitness": "described",
+     "words_used": [
+      "min moders fødselsdag"
+     ]
+    }
+   ],
+   "note": "Opens with thanks and royal birthdays, then a reflection on time and the ageing of civilisation"
+  },
+  {
+   "i": 1,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "change"
+   ],
+   "topics": [
+    "youth_wellbeing",
+    "economy_jobs"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Economic downturn in Denmark",
+     "when": "late 1970s-1980",
+     "explicitness": "described",
+     "words_used": [
+      "den økonomiske nedgang, vi oplever i disse år"
+     ]
+    },
+    {
+     "what": "Drug abuse among young people",
+     "when": "late 1970s-1980",
+     "explicitness": "described",
+     "words_used": [
+      "narkotika"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "security",
+    "change"
+   ],
+   "topics": [
+    "economy_jobs",
+    "other_war_conflict"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Possibly international tensions of 1980 (Soviet invasion of Afghanistan, Iran-Iraq war, Polish crisis)",
+     "when": "1979-12 to 1980",
+     "explicitness": "implied",
+     "words_used": [
+      "ufreden i verden"
+     ]
+    },
+    {
+     "what": "Unemployment in Denmark at its highest in a long time",
+     "when": "1980",
+     "explicitness": "described",
+     "words_used": [
+      "arbejdsløsheden, der i år er mere omfattende"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "hope"
+   ],
+   "topics": [
+    "disability_vulnerable_groups"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language",
+    "children_school"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Echo of H.C. Andersen's 'I Danmark er jeg født' ('der har jeg rod, derfra min verden går')",
+     "when": "1850",
+     "explicitness": "implied",
+     "words_used": [
+      "herfra vor verden går"
+     ]
+    },
+    {
+     "what": "Quoted phrase 'hygge os i smug' (source not identified)",
+     "when": "unknown",
+     "explicitness": "implied",
+     "words_used": [
+      "hygge os i smug"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "togetherness"
+   ],
+   "topics": [
+    "refugees_migration",
+    "integration"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Immigrants and refugees who have come to Denmark in recent years (e.g. guest workers, Vietnamese boat refugees)",
+     "when": "1970s-1980",
+     "explicitness": "described",
+     "words_used": [
+      "mange mennesker kommet til Danmark ude fra den store verden"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "gratitude"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danes living abroad, near (South Schleswig) and far",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "mange danske tiden for landets grænser"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity",
+    "trust"
+   ],
+   "topics": [
+    "faroe_islands",
+    "greenland"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Faroe Islands",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    },
+    {
+     "what": "Greenland",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland"
+     ]
+    },
+    {
+     "what": "The Danish Realm and its three peoples",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Det Danske Rige"
+     ]
+    },
+    {
+     "what": "Possibly the new relationship after Greenland home rule",
+     "when": "since 1979-05-01",
+     "explicitness": "implied",
+     "words_used": [
+      "den gensidige respekt og samhørighed"
+     ]
+    }
+   ],
+   "note": "Joint greeting to Faroes and Greenland"
+  },
+  {
+   "i": 8,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "responsibility"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services",
+    "welfare_elderly_health"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Armed forces, police and hospitals and others working around the clock",
+     "when": "1980",
+     "explicitness": "named",
+     "words_used": [
+      "forsvar og politi eller sygehuse"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope",
+    "responsibility"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "admonishing",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Popular label for the 1980s as 'the poor eighties'",
+     "when": "1980s",
+     "explicitness": "named",
+     "words_used": [
+      "fattigfirserne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "closing",
+   "themes": [
+    "responsibility",
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "admonishing",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "year": 1988,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 15,
+ "headline_themes": [
+  "responsibility",
+  "trust",
+  "care"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "security",
+    "care"
+   ],
+   "topics": [
+    "church_faith_christmas",
+    "other_war_conflict",
+    "nature_weather_disaster"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Line from an old Danish hymn (author not certain)",
+     "when": "n/a",
+     "explicitness": "described",
+     "words_used": [
+      "en af vore gamle salmer",
+      "Man siger, livet har mange kår"
+     ]
+    },
+    {
+     "what": "Violence and vandalism in Denmark",
+     "when": "1980s",
+     "explicitness": "described",
+     "words_used": [
+      "vold og hærværk i vore egne omgivelser"
+     ]
+    },
+    {
+     "what": "TV coverage of famine, wars and natural disasters abroad (possibly the Armenian earthquake of December 1988, Bangladesh floods, Sudan famine)",
+     "when": "1988",
+     "explicitness": "implied",
+     "words_used": [
+      "krigsskuepladser og naturkatastrofer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The flood of news media (TV and other media)",
+     "when": "1980s",
+     "explicitness": "described",
+     "words_used": [
+      "Fjernsynet og de andre nyhedsmedier"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "responsibility"
+   ],
+   "topics": [
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "change",
+    "youth"
+   ],
+   "topics": [
+    "youth_wellbeing"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "trust"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "services",
+   "themes": [
+    "responsibility",
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Nobel Peace Prize awarded to the UN peacekeeping forces",
+     "when": "1988 (announced 1988-09, autumn)",
+     "explicitness": "named",
+     "words_used": [
+      "FN's fredsbevarende styrker",
+      "Nobels Fredspris for 1988"
+     ]
+    },
+    {
+     "what": "Danish participation in UN peacekeeping since the first mission (UNEF, 1956)",
+     "when": "since 1956",
+     "explicitness": "described",
+     "words_used": [
+      "Her har Danmark været med fra første færd"
+     ]
+    },
+    {
+     "what": "Danish emergency disaster relief abroad",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "akut katastrofehjælp"
+     ]
+    }
+   ],
+   "note": "Starts as reflection on Denmark's role in the world, ends with greeting to peacekeepers; slot services chosen"
+  },
+  {
+   "i": 7,
+   "slot": "danes_abroad",
+   "themes": [
+    "gratitude",
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Greenland and the Faroe Islands",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland og Færøerne"
+     ]
+    },
+    {
+     "what": "Planned royal visit to Greenland",
+     "when": "summer 1989",
+     "explicitness": "described",
+     "words_used": [
+      "i sommer atter at gense Grønland"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "n/a",
+     "explicitness": "described",
+     "words_used": [
+      "min mand"
+     ]
+    }
+   ],
+   "note": "Joint Greenland/Faroe greeting; slot greenland as visit detail is Greenlandic"
+  },
+  {
+   "i": 9,
+   "slot": "services",
+   "themes": [
+    "care",
+    "security"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "defence_nato_conscription"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Possibly specific accidents or violent incidents in Denmark during 1988 (not identifiable from the text)",
+     "when": "1988",
+     "explicitness": "implied",
+     "words_used": [
+      "når ulykke eller vold pludselig bryder det vante mønster"
+     ]
+    },
+    {
+     "what": "Danish armed forces and police",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "forsvaret og politiet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik",
+     "when": "n/a",
+     "explicitness": "described",
+     "words_used": [
+      "min mand"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik and Prince Joachim",
+     "when": "n/a",
+     "explicitness": "described",
+     "words_used": [
+      "vore to sønner"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "trust"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Reports of torture and cruelty abroad (unspecified)",
+     "when": "1988",
+     "explicitness": "implied",
+     "words_used": [
+      "mishandling og anden grusomhed ude i verden"
+     ]
+    },
+    {
+     "what": "Violence in Denmark",
+     "when": "1988",
+     "explicitness": "described",
+     "words_used": [
+      "vold og ondskab herhjemme"
+     ]
+    }
+   ],
+   "note": "topic other: violence/cruelty and human nature"
+  },
+  {
+   "i": 13,
+   "slot": "closing",
+   "themes": [
+    "responsibility",
+    "trust"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

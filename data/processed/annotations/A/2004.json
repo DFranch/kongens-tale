@@ -1,0 +1,625 @@
+{
+ "year": 2004,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 25,
+ "headline_themes": [
+  "care",
+  "freedom_democracy",
+  "togetherness"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "world_situation",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "nature_weather_disaster"
+   ],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Indian Ocean tsunami, incl. many Danish victims",
+     "when": "2004-12-26",
+     "explicitness": "described",
+     "words_used": [
+      "naturkatastrofe i Sydøstasien",
+      "flodbølgen",
+      "Det Indiske Ocean"
+     ]
+    }
+   ],
+   "note": "Opens the speech but content is world disaster."
+  },
+  {
+   "i": 1,
+   "slot": "world_situation",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "nature_weather_disaster",
+    "development_aid_poverty_abroad",
+    "volunteering_civil_society"
+   ],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Indian Ocean tsunami; Danish tourists hit, esp. in Thailand",
+     "when": "2004-12-26",
+     "explicitness": "described",
+     "words_used": [
+      "glade turister"
+     ]
+    },
+    {
+     "what": "Danish families originating from affected areas (e.g. Thailand, Sri Lanka)",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "familier her i landet, som har deres oprindelse"
+     ]
+    },
+    {
+     "what": "Danish relief effort and private donations",
+     "when": "2004-12",
+     "explicitness": "described",
+     "words_used": [
+      "sende hjælp ud til de hårdest ramte samfund"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "freedom_democracy",
+    "trust"
+   ],
+   "topics": [
+    "public_debate_tone",
+    "economy_jobs"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "tensions in Danish society, possibly over immigration and Islam",
+     "when": "2004",
+     "explicitness": "implied",
+     "words_used": [
+      "der er spændinger også i vort samfund"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "freedom_democracy"
+   ],
+   "topics": [
+    "democracy_elections_politics",
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "possible threats to democracy, possibly Islamist extremism after the murder of Theo van Gogh",
+     "when": "2004-11",
+     "explicitness": "implied",
+     "words_used": [
+      "noget truer vores samfundsform"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "change",
+    "care"
+   ],
+   "topics": [
+    "disability_vulnerable_groups"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "heritage_identity"
+   ],
+   "topics": [
+    "integration"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "possibly parallel societies / isolated groups",
+     "when": "ongoing",
+     "explicitness": "implied",
+     "words_used": [
+      "ingen grupper lukker sig om sig selv"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude",
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "wedding of Crown Prince Frederik and Mary",
+     "when": "2004-05-14",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprins Frederiks og Kronprinsesse Marys",
+      "brylluppet"
+     ]
+    },
+    {
+     "what": "Prince Henrik's 70th birthday",
+     "when": "2004-06-11",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsens 70 års dag"
+     ]
+    },
+    {
+     "what": "Princess Benedikte's 60th birthday",
+     "when": "2004-04-29",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsesse Benedikte",
+      "runde fødselsdag i april"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "separation of Prince Joachim and Princess Alexandra",
+     "when": "2004-09-16",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Joachim og Prinsesse Alexandra",
+      "separation"
+     ]
+    },
+    {
+     "what": "Kingo's hymn 'Sorrig og glæde de vandre til hobe'",
+     "when": "1681",
+     "explicitness": "named",
+     "words_used": [
+      "sorrig og glæde de vandre til hobe"
+     ]
+    }
+   ],
+   "note": "Topic 'other': royal separation/divorce has no topic value."
+  },
+  {
+   "i": 10,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "police_emergency_services"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Seest fireworks factory explosion in Kolding, a firefighter killed",
+     "when": "2004-11-03",
+     "explicitness": "described",
+     "words_used": [
+      "en voldsom eksplosionsbrand",
+      "et stille villakvarter"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "domestic_theme",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "nature_weather_disaster"
+   ],
+   "tone": "mourning",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "the tsunami and the Seest explosion",
+     "when": "2004",
+     "explicitness": "described",
+     "words_used": [
+      "Naturkatastrofer og så voldsomme ulykker"
+     ]
+    }
+   ],
+   "note": "Expression of sympathy; no dedicated slot."
+  },
+  {
+   "i": 13,
+   "slot": "services",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "deployed_personnel"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish armed forces",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "forsvaret"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "danes_abroad",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "development_aid_poverty_abroad",
+    "nature_weather_disaster"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish relief workers in Southeast Asia after the tsunami",
+     "when": "2004-12",
+     "explicitness": "named",
+     "words_used": [
+      "hjælpearbejdet i Sydøstasien"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "history_anniversary",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Danes in South Schleswig",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Sydslesvig"
+     ]
+    },
+    {
+     "what": "1200th anniversary of the town of Schleswig",
+     "when": "2004",
+     "explicitness": "named",
+     "words_used": [
+      "Slesvig bys 1200 års jubilæum"
+     ]
+    },
+    {
+     "what": "Danevirke and Gottorp Castle church",
+     "when": "2004",
+     "explicitness": "named",
+     "words_used": [
+      "Dannevirke",
+      "Gottorp Slot"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland",
+    "history_anniversary",
+    "royal_travel_state_visits"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "25th anniversary of Greenland Home Rule",
+     "when": "2004-06-21",
+     "explicitness": "named",
+     "words_used": [
+      "Grønlands Hjemmestyre sit 25 års jubilæum"
+     ]
+    },
+    {
+     "what": "royal visit to Greenland with the Crown Prince couple",
+     "when": "summer 2004",
+     "explicitness": "described",
+     "words_used": [
+      "hele vores rejse sammen med Kronprinsparret"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "planned royal visit to the Faroe Islands",
+     "when": "summer 2005",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language",
+    "history_anniversary"
+   ],
+   "tone": "celebratory",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "bicentenary of Hans Christian Andersen's birth",
+     "when": "2005-04-02",
+     "explicitness": "named",
+     "words_used": [
+      "H.C. Andersen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "other",
+   "themes": [
+    "change",
+    "gratitude"
+   ],
+   "topics": [
+    "science_research",
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "H.C. Andersen's phrase 'Vor tid er eventyrets tid'",
+     "when": "19th century",
+     "explicitness": "named",
+     "words_used": [
+      "Vor tid er eventyrets tid"
+     ]
+    }
+   ],
+   "note": "Philosophical reflection on modern science and simple joys; no fitting slot."
+  },
+  {
+   "i": 20,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 21,
+   "slot": "closing",
+   "themes": [
+    "hope",
+    "togetherness"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "2005",
+     "when": "2005",
+     "explicitness": "named",
+     "words_used": [
+      "2005"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 23,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 24,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

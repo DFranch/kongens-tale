@@ -1,0 +1,443 @@
+{
+ "year": 1987,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 17,
+ "headline_themes": [
+  "heritage_identity",
+  "newcomers",
+  "hope"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "history_anniversary",
+    "new_year_ritual"
+   ],
+   "tone": "celebratory",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The coming year 1988",
+     "when": "1988",
+     "explicitness": "named",
+     "words_used": [
+      "1988"
+     ]
+    },
+    {
+     "what": "400th anniversary of Christian IV's accession to the throne",
+     "when": "1588/1988",
+     "explicitness": "named",
+     "words_used": [
+      "400-året for Christian 4.'s tronbestigelse"
+     ]
+    },
+    {
+     "what": "200th anniversary of the abolition of the stavnsbånd (adscription)",
+     "when": "1788/1988",
+     "explicitness": "named",
+     "words_used": [
+      "200-året for stavnsbåndets ophævelse"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "celebratory",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "King Christian IV",
+     "when": "1588-1648",
+     "explicitness": "named",
+     "words_used": [
+      "Christian 4."
+     ]
+    },
+    {
+     "what": "The great Danish agrarian reforms",
+     "when": "1788",
+     "explicitness": "named",
+     "words_used": [
+      "de store landboreformer i 1788"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "change"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The two 1988 anniversaries",
+     "when": "1988",
+     "explicitness": "described",
+     "words_used": [
+      "Sådan at fejre og mindes fortiden"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "hope"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "The 1988 anniversaries",
+     "when": "1988",
+     "explicitness": "described",
+     "words_used": [
+      "Disse jubilæer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "hope"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The 'Law of Jante' (Janteloven), from Aksel Sandemose's novel",
+     "when": "1933",
+     "explicitness": "named",
+     "words_used": [
+      "jantelov"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "trust"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "The 'Law of Jante' (Janteloven), from Aksel Sandemose's novel",
+     "when": "1933",
+     "explicitness": "named",
+     "words_used": [
+      "Janteloven"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "newcomers"
+   ],
+   "topics": [
+    "history_anniversary",
+    "integration"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "moral_appeal",
+   "themes": [
+    "newcomers",
+    "heritage_identity"
+   ],
+   "topics": [
+    "integration"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "newcomers"
+   ],
+   "topics": [
+    "culture_arts_language",
+    "integration"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal state visits to Australia and New Zealand",
+     "when": "1987",
+     "explicitness": "named",
+     "words_used": [
+      "Australien og New Zealand"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "hope"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands",
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Greenland and the Faroe Islands as parts of the Realm",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland og Færøerne",
+      "Det Danske Rige"
+     ]
+    },
+    {
+     "what": "Economic and social difficulties in Greenland and the Faroes (e.g. fishing problems, Faroese economic strain)",
+     "when": "late 1980s",
+     "explicitness": "implied",
+     "words_used": [
+      "oplever i disse år vanskelige tider"
+     ]
+    }
+   ],
+   "note": "Joint Greenland/Faroe greeting; slot greenland as named first"
+  },
+  {
+   "i": 12,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "youth"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services",
+    "royal_births_weddings_children"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Crown Prince Frederik and Prince Joachim doing military service",
+     "when": "1987",
+     "explicitness": "described",
+     "words_used": [
+      "mine egne sønner"
+     ]
+    },
+    {
+     "what": "Danish armed forces and police",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "forsvar, politi"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "hope"
+   ],
+   "topics": [
+    "youth_wellbeing"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "The coming year 1988",
+     "when": "1988",
+     "explicitness": "named",
+     "words_used": [
+      "88"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "trust"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "closing",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik and Prince Joachim",
+     "when": "n/a",
+     "explicitness": "described",
+     "words_used": [
+      "vore to sønner"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

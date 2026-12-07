@@ -1,0 +1,490 @@
+{
+ "year": 2007,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 20,
+ "headline_themes": [
+  "responsibility",
+  "care",
+  "nature_climate"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "the years 2007 and 2008",
+     "when": "2007-2008",
+     "explicitness": "named",
+     "words_used": [
+      "år 2008",
+      "år 2007"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "economy_jobs",
+    "welfare_elderly_health"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "economic boom in Denmark",
+     "when": "mid-2000s",
+     "explicitness": "described",
+     "words_used": [
+      "gode tider med øget velstand"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "allusion to the national anthem 'Der er et yndigt land'",
+     "when": "n/a",
+     "explicitness": "implied",
+     "words_used": [
+      "Landet skal være yndigt"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "youth_wellbeing"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "care"
+   ],
+   "topics": [
+    "children_school",
+    "welfare_elderly_health",
+    "youth_wellbeing"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "possibly media cases of neglected children and poor elderly care",
+     "when": "2007",
+     "explicitness": "implied",
+     "words_used": [
+      "børn eller ældre mennesker, der vantrives"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "trust"
+   ],
+   "topics": [
+    "integration",
+    "refugees_migration"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "immigrants who settled in Denmark over the last generation",
+     "when": "c. 1970-2007",
+     "explicitness": "described",
+     "words_used": [
+      "slået sig ned i Danmark"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "nature_climate"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "domestic_theme",
+   "themes": [
+    "change",
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "possibly the Great Belt / Øresund bridges",
+     "when": "1998-2000",
+     "explicitness": "implied",
+     "words_used": [
+      "broen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "crossing the Great Belt before the fixed link (Nyborg-Korsør)",
+     "when": "historical",
+     "explicitness": "named",
+     "words_used": [
+      "Nyborg",
+      "Korsør",
+      "Storebælt"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "domestic_theme",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "global climate change",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "klimaet tilsyneladende for alvor at blive påvirket"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "moral_appeal",
+   "themes": [
+    "nature_climate",
+    "responsibility"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "other_war_conflict",
+    "defence_nato_conscription"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish soldiers in Afghanistan (Helmand) and their losses",
+     "when": "2007",
+     "explicitness": "named",
+     "words_used": [
+      "Afghanistan"
+     ]
+    },
+    {
+     "what": "Danish soldiers killed in Iraq",
+     "when": "2003-2007",
+     "explicitness": "named",
+     "words_used": [
+      "Irak"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "seafarers_fishing_farming"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "n/a",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "greenland",
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "the Faroe Islands",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    },
+    {
+     "what": "Greenland",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland"
+     ]
+    }
+   ],
+   "note": "Covers both; slot by first mention."
+  },
+  {
+   "i": 14,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "welfare_elderly_health"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish emergency services, police and hospitals",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Beredskabet",
+      "Politiet",
+      "hospitalerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude",
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "birth of Princess Isabella",
+     "when": "2007-04-21",
+     "explicitness": "named",
+     "words_used": [
+      "Isabella"
+     ]
+    },
+    {
+     "what": "engagement of Prince Joachim and Marie Cavallier",
+     "when": "2007-10-03",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Joachim og hans forlovede Marie Cavallier"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsgemalen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "closing",
+   "themes": [
+    "care",
+    "hope"
+   ],
+   "topics": [
+    "loneliness",
+    "welfare_elderly_health"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "2008",
+     "when": "2008",
+     "explicitness": "named",
+     "words_used": [
+      "år 2008"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,450 @@
+{
+ "year": 1994,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 18,
+ "headline_themes": [
+  "responsibility",
+  "hope",
+  "change"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "End of the 20th century",
+     "when": "1990s",
+     "explicitness": "described",
+     "words_used": [
+      "sent i århundredet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "world_situation",
+   "themes": [
+    "change",
+    "security"
+   ],
+   "topics": [
+    "history_anniversary",
+    "science_research",
+    "other_war_conflict"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Optimism and belief in progress of the 1890s",
+     "when": "1890s",
+     "explicitness": "described",
+     "words_used": [
+      "hundrede år tilbage"
+     ]
+    },
+    {
+     "what": "Wars and conflicts of the 20th century, incl. the world wars",
+     "when": "1900s",
+     "explicitness": "described",
+     "words_used": [
+      "krige, større og værre end nogensinde før"
+     ]
+    }
+   ],
+   "note": "Historical reflection on the century rather than current world situation"
+  },
+  {
+   "i": 2,
+   "slot": "world_situation",
+   "themes": [
+    "change",
+    "security"
+   ],
+   "topics": [
+    "science_research",
+    "technology_social_media_ai"
+   ],
+   "tone": "worried",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The coming 21st century",
+     "when": "from 2001",
+     "explicitness": "named",
+     "words_used": [
+      "det 21. århundrede"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope",
+    "change"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Faith in the future of the 1890s",
+     "when": "1890s",
+     "explicitness": "named",
+     "words_used": [
+      "1890'ernes fremtidstro"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Rise of ethics and morality in public debate in Denmark and abroad",
+     "when": "1990s",
+     "explicitness": "described",
+     "words_used": [
+      "etik og moral",
+      "den offentlige debat"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "trust"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "togetherness"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Princess Benedikte's 50th birthday",
+     "when": "1994-04-29",
+     "explicitness": "named",
+     "words_used": [
+      "prinsesse Benedikte"
+     ]
+    },
+    {
+     "what": "Prince Henrik's 60th birthday",
+     "when": "1994-06-11",
+     "explicitness": "named",
+     "words_used": [
+      "prins Henriks 60 års dag"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_illness_death"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The Queen's illness (nature not stated)",
+     "when": "summer 1994",
+     "explicitness": "described",
+     "words_used": [
+      "min sygdom"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "gratitude"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Crown Prince Frederik and Prince Joachim staying abroad (studies/work)",
+     "when": "1994",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsen og prins Joachim"
+     ]
+    },
+    {
+     "what": "Danes abroad and people of Danish descent",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "mennesker med danske rødder"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "trust"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "nature_climate"
+   ],
+   "topics": [
+    "greenland",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen's short visit to Greenland",
+     "when": "1994",
+     "explicitness": "described",
+     "words_used": [
+      "igen i år fik lejlighed til at gøre et kort besøg"
+     ]
+    },
+    {
+     "what": "Sirius Patrol, Northeast Greenland",
+     "when": "1994",
+     "explicitness": "named",
+     "words_used": [
+      "Sirius-patruljen"
+     ]
+    },
+    {
+     "what": "East coast of Greenland",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "østkystens"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity",
+    "hope"
+   ],
+   "topics": [
+    "faroe_islands",
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Faroese economic crisis",
+     "when": "1992-1995",
+     "explicitness": "described",
+     "words_used": [
+      "vanskelige tider for det færøske samfund"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "services",
+   "themes": [
+    "responsibility",
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "other_war_conflict"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish UN soldiers in the former Yugoslavia (UNPROFOR)",
+     "when": "since 1992",
+     "explicitness": "named",
+     "words_used": [
+      "det kaotiske tidligere Jugoslavien"
+     ]
+    },
+    {
+     "what": "Danish peacekeeping casualties",
+     "when": "1992-1994",
+     "explicitness": "described",
+     "words_used": [
+      "nogle har mistet livet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "closing",
+   "themes": [
+    "responsibility",
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

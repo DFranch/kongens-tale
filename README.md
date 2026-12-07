@@ -19,4 +19,6 @@ python scripts/validate_markets.py
 python scripts/validate_dossiers.py
 PYTHONPATH=src python -m unittest discover -s tests
 python scripts/build_tables.py
+python scripts/annotation_agreement.py
+python scripts/merge_annotations.py
 ```

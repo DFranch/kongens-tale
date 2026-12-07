@@ -1,0 +1,447 @@
+{
+ "year": 1973,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 14,
+ "headline_themes": [
+  "change",
+  "togetherness",
+  "security"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Sense of a turning point, likely the 1973 oil crisis",
+     "when": "autumn 1973",
+     "explicitness": "implied",
+     "words_used": [
+      "afgørende vendepunkt"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "domestic_theme",
+   "themes": [
+    "responsibility",
+    "gratitude"
+   ],
+   "topics": [
+    "eu_europe"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Denmark's accession to the European Communities",
+     "when": "1973-01-01",
+     "explicitness": "named",
+     "words_used": [
+      "de europæiske fællesskaber"
+     ]
+    },
+    {
+     "what": "Danish presidency of the EC Council of Ministers",
+     "when": "1973-07 to 1973-12",
+     "explicitness": "described",
+     "words_used": [
+      "overtog Danmark formandsposten"
+     ]
+    },
+    {
+     "what": "EC summit of heads of government in Copenhagen",
+     "when": "1973-12-14/15",
+     "explicitness": "described",
+     "words_used": [
+      "regeringschefmøde i København"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "hope"
+   ],
+   "topics": [
+    "other_war_conflict"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Vietnam ceasefire under the Paris Peace Accords",
+     "when": "1973-01-27",
+     "explicitness": "named",
+     "words_used": [
+      "våbenhvile i Vietnam"
+     ]
+    },
+    {
+     "what": "Yom Kippur War",
+     "when": "1973-10",
+     "explicitness": "described",
+     "words_used": [
+      "en ny voldsom krig brød ud i Mellemøsten"
+     ]
+    },
+    {
+     "what": "Middle East ceasefire after the Yom Kippur War",
+     "when": "1973-10/11",
+     "explicitness": "described",
+     "words_used": [
+      "den våbenstilstand, som nu er etableret"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "world_situation",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "1973 oil crisis / OAPEC oil embargo",
+     "when": "from 1973-10",
+     "explicitness": "described",
+     "words_used": [
+      "En reduktion af energiforsyningen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Effects of the oil crisis in Denmark (e.g. car-free Sundays, rationing)",
+     "when": "from 1973-11",
+     "explicitness": "described",
+     "words_used": [
+      "en sådan international krise"
+     ]
+    },
+    {
+     "what": "Possibly the scarcity of the Second World War years",
+     "when": "1940-1945",
+     "explicitness": "implied",
+     "words_used": [
+      "næsten en menneskealder"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "hope"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Earlier periods of scarcity in Denmark, possibly the occupation and post-war years",
+     "when": "1940s",
+     "explicitness": "implied",
+     "words_used": [
+      "vor nyere historie"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "world_situation",
+   "themes": [
+    "change",
+    "heritage_identity"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Challenge to Western countries from the energy crisis",
+     "when": "autumn 1973",
+     "explicitness": "implied",
+     "words_used": [
+      "De vestlige lande stilles i øjeblikket over for en udfordring"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "world_situation",
+   "themes": [
+    "togetherness",
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Recent events: Middle East war and oil embargo",
+     "when": "autumn 1973",
+     "explicitness": "implied",
+     "words_used": [
+      "De seneste begivenheder"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "royal_family",
+   "themes": [
+    "heritage_identity",
+    "togetherness"
+   ],
+   "topics": [
+    "royal_travel_state_visits",
+    "nordic_neighbours"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik, the Queen's husband",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "prins Henrik"
+     ]
+    },
+    {
+     "what": "Royal visits to Sweden, Norway, Iceland and Finland",
+     "when": "1973",
+     "explicitness": "named",
+     "words_used": [
+      "Sverige, Norge, Island og Finland"
+     ]
+    }
+   ],
+   "note": "Royal travel; no dedicated slot, royal_family used"
+  },
+  {
+   "i": 9,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_travel_state_visits",
+    "faroe_islands"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal tours in Denmark",
+     "when": "1973",
+     "explicitness": "described",
+     "words_used": [
+      "rundt i Danmark"
+     ]
+    },
+    {
+     "what": "Royal visit to the Faroe Islands",
+     "when": "1973",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_illness_death"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik, the Queen's husband",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "prins Henrik"
+     ]
+    },
+    {
+     "what": "Queen Ingrid",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "dronning Ingrid"
+     ]
+    },
+    {
+     "what": "Death of King Gustaf VI Adolf of Sweden, the Queen's grandfather",
+     "when": "1973-09-15",
+     "explicitness": "named",
+     "words_used": [
+      "kong Gustav 6. Adolfs død"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "greenland",
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Faroe Islands",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    },
+    {
+     "what": "Greenland",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland"
+     ]
+    },
+    {
+     "what": "World economic difficulties after the oil crisis",
+     "when": "1973-74",
+     "explicitness": "implied",
+     "words_used": [
+      "de vanskelige tider, som nu går over verden"
+     ]
+    }
+   ],
+   "note": "Joint greeting to Faroes and Greenland"
+  },
+  {
+   "i": 12,
+   "slot": "closing",
+   "themes": [
+    "hope",
+    "care"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services",
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish armed forces and police",
+     "when": "1973",
+     "explicitness": "named",
+     "words_used": [
+      "vort forsvar og politi"
+     ]
+    },
+    {
+     "what": "Energy-crisis winter ahead",
+     "when": "winter 1973-74",
+     "explicitness": "implied",
+     "words_used": [
+      "Foran os ligger vinteren"
+     ]
+    }
+   ],
+   "note": "Combines thanks to services with closing wishes; closing chosen as dominant"
+  },
+  {
+   "i": 13,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

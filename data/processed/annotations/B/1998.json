@@ -1,0 +1,465 @@
+{
+ "year": 1998,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 18,
+ "headline_themes": [
+  "freedom_democracy",
+  "responsibility",
+  "change"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The ageing 20th century",
+     "when": "1990s",
+     "explicitness": "described",
+     "words_used": [
+      "selve århundredet blevet gammelt"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The millennium change",
+     "when": "2000",
+     "explicitness": "named",
+     "words_used": [
+      "årtusindskiftet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The new millennium",
+     "when": "2000",
+     "explicitness": "named",
+     "words_used": [
+      "det nye årtusind"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "freedom_democracy",
+    "heritage_identity"
+   ],
+   "topics": [
+    "history_anniversary",
+    "democracy_elections_politics"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "150th anniversary of the Danish Constitution",
+     "when": "1999-06-05",
+     "explicitness": "named",
+     "words_used": [
+      "grundlov i 150 år",
+      "den 5. juni"
+     ]
+    },
+    {
+     "what": "UN Universal Declaration of Human Rights",
+     "when": "adopted 1948-12-10",
+     "explicitness": "named",
+     "words_used": [
+      "FN's Menneskerettighedserklæring"
+     ]
+    },
+    {
+     "what": "Drafting of the 1849 Constitution",
+     "when": "1848-1849",
+     "explicitness": "described",
+     "words_used": [
+      "vor grundlovs fædre",
+      "frie forfatning"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "freedom_democracy",
+    "responsibility"
+   ],
+   "topics": [
+    "democracy_elections_politics"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish Constitution",
+     "when": "1849/1953",
+     "explicitness": "named",
+     "words_used": [
+      "grundloven"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "freedom_democracy",
+    "responsibility"
+   ],
+   "topics": [
+    "democracy_elections_politics"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Human rights",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "menneskerettighederne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "world_situation",
+   "themes": [
+    "gratitude",
+    "responsibility"
+   ],
+   "topics": [
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Denmark's international engagement",
+     "when": "1990s",
+     "explicitness": "described",
+     "words_used": [
+      "Danmark også engageret sig så aktivt på mange fronter"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "defence_nato_conscription",
+    "nature_weather_disaster"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "UN, OSCE and NATO missions",
+     "when": "1998",
+     "explicitness": "named",
+     "words_used": [
+      "FN, OSCE"
+     ]
+    },
+    {
+     "what": "NATO stabilisation force (SFOR) in Bosnia",
+     "when": "1998",
+     "explicitness": "named",
+     "words_used": [
+      "NATO-styrkerne i Bosnien"
+     ]
+    },
+    {
+     "what": "Possibly aid workers in natural disasters such as Hurricane Mitch",
+     "when": "1998",
+     "explicitness": "implied",
+     "words_used": [
+      "naturkatastrofer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Danish emigrants worldwide",
+     "when": "",
+     "explicitness": "described",
+     "words_used": [
+      "mennesker, hvis rod er i Danmark"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "trust"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "royal_travel_state_visits",
+    "equality_minorities"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal visit to the Danish-German border region",
+     "when": "summer 1998",
+     "explicitness": "described",
+     "words_used": [
+      "vores besøg i grænselandet"
+     ]
+    },
+    {
+     "what": "German Federal President (Roman Herzog)",
+     "when": "1998",
+     "explicitness": "described",
+     "words_used": [
+      "den tyske forbundspræsident"
+     ]
+    },
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "sydslesvigere"
+     ]
+    },
+    {
+     "what": "German minority in North Schleswig",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "det tyske mindretal nord for grænsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "care"
+   ],
+   "topics": [
+    "refugees_migration",
+    "integration"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Immigrants and refugees in Denmark",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "kommet til Danmark fra fremmede egne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "greenland"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Faroe Islands and Greenland",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne og Grønland"
+     ]
+    }
+   ],
+   "note": "Covers both Faroes and Greenland"
+  },
+  {
+   "i": 14,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "celebratory",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "1999, last year of the century",
+     "when": "1999",
+     "explicitness": "named",
+     "words_used": [
+      "1999"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "closing",
+   "themes": [
+    "hope",
+    "responsibility"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

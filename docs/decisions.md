@@ -18,3 +18,5 @@ What was decided, tried, kept and dropped, and why. Newest last.
 | 2026-12-07 | Year dossiers are piloted on 2024, 2025 and 2026 before the other years are collected | Checks that the schema and the no-hindsight rule work before spending on 20+ more years |
 | 2026-12-07 | The prediction target is the text published on kongehuset.dk, in the exact forms a selection lists | That is what the bookmakers with readable rules settle on |
 | 2026-12-07 | Remaining year dossiers start from script-fetched, dated documents rather than agent search | Pilot agents reported that their event selection leaned on memory past the cutoff |
+| 2026-12-07 | Annotator disagreements are not sent to a third annotator; each label counts half | Agreement is high (kappa 0.79–0.94), and yearly shares average out paragraph-level noise |
+| 2026-12-07 | The codebook stays at version 1 for the 2026 forecast; reported gaps are listed for a later version | Re-labelling 53 speeches twice would cost more than the gaps are likely to change |

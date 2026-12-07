@@ -1,0 +1,1038 @@
+{
+ "year": 2018,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 54,
+ "headline_themes": [
+  "trust",
+  "responsibility",
+  "nature_climate"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "economy_jobs",
+    "business_innovation"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Economic upturn in Denmark",
+     "when": "2018, ongoing in recent years",
+     "explicitness": "described",
+     "words_used": [
+      "I disse år er der fremgang i Danmark"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Topic missing: pace of life / everyday pressure."
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "care"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Topic missing: self-promotion / social attitudes."
+  },
+  {
+   "i": 8,
+   "slot": "moral_appeal",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": "Topic missing: reflection and consideration (eftertanke/omtanke)."
+  },
+  {
+   "i": 9,
+   "slot": "domestic_theme",
+   "themes": [
+    "trust"
+   ],
+   "topics": [
+    "technology_social_media_ai",
+    "public_debate_tone"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "FaceTime video calling",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "facetime"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "care"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "children_school",
+    "youth_wellbeing"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "moral_appeal",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "children_school"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": "Direct address to children watching; slot is moral_appeal by function."
+  },
+  {
+   "i": 13,
+   "slot": "moral_appeal",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "children_school"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "moral_appeal",
+   "themes": [
+    "youth",
+    "trust"
+   ],
+   "topics": [
+    "children_school",
+    "youth_wellbeing"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "youth"
+   ],
+   "topics": [
+    "children_school"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 21,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust"
+   ],
+   "topics": [],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "trust"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "admonishing",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "possibly the 2018 scandals of misconduct by trusted institutions/persons: Danske Bank's Estonian money-laundering case, the Britta Nielsen fraud at Socialstyrelsen, the SKAT dividend-tax fraud",
+     "when": "2018",
+     "explicitness": "implied",
+     "words_used": [
+      "Er det noget vi genkender fra den senere tid?"
+     ]
+    }
+   ],
+   "note": "Topic missing: misconduct/scandals in business and public institutions."
+  },
+  {
+   "i": 23,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "possibly the 2018 scandals of misconduct by trusted institutions/persons: Danske Bank's Estonian money-laundering case, the Britta Nielsen fraud at Socialstyrelsen, the SKAT dividend-tax fraud",
+     "when": "2018",
+     "explicitness": "implied",
+     "words_used": [
+      "betroede positioner"
+     ]
+    }
+   ],
+   "note": "Topic missing: ethics of people in positions of trust."
+  },
+  {
+   "i": 24,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "possibly the Britta Nielsen embezzlement case at Socialstyrelsen and other 2018 fraud cases",
+     "when": "2018",
+     "explicitness": "implied",
+     "words_used": [
+      "forskel på dit og mit"
+     ]
+    }
+   ],
+   "note": "Topic missing: ethics / decency."
+  },
+  {
+   "i": 25,
+   "slot": "domestic_theme",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 26,
+   "slot": "domestic_theme",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "climate_green_transition",
+    "business_innovation"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 27,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "nature_climate"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "possibly the emerging youth climate movement",
+     "when": "2018",
+     "explicitness": "implied",
+     "words_used": [
+      "de unge, der går forrest"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 28,
+   "slot": "moral_appeal",
+   "themes": [
+    "youth",
+    "nature_climate"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 29,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "nature_climate"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 30,
+   "slot": "greenland",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "greenland",
+    "climate_green_transition"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Melting of the Greenland ice",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "I Grønland smelter isen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 31,
+   "slot": "greenland",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "greenland",
+    "seafarers_fishing_farming",
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Good fishing years and economic growth in Greenland",
+     "when": "2018, recent years",
+     "explicitness": "described",
+     "words_used": [
+      "Fiskeriet går godt"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 32,
+   "slot": "greenland",
+   "themes": [
+    "hope",
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "possibly Greenland's infrastructure/airport projects (Danish co-financing agreed 2018) and Greenland's ties to Denmark",
+     "when": "2018",
+     "explicitness": "implied",
+     "words_used": [
+      "bindes bedre sammen og knyttes tættere til Danmark og verden"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 33,
+   "slot": "greenland",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "greenland",
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 34,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Crown Prince couple and their four children's visit to the Faroe Islands",
+     "when": "summer 2018",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsparret",
+      "Færøerne",
+      "Denne sommer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 35,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity",
+    "heritage_identity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "economy_jobs"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Faroese society's growth and development",
+     "when": "2018",
+     "explicitness": "described",
+     "words_used": [
+      "et moderne samfund med høj vækst"
+     ]
+    },
+    {
+     "what": "Prince Henrik and the Queen's earlier visits to the Faroes",
+     "when": "past decades",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Henrik"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 36,
+   "slot": "faroe_islands",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "The 2018 Faroe visit of the Crown Prince family",
+     "when": "summer 2018",
+     "explicitness": "described",
+     "words_used": [
+      "besøget på Færøerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 37,
+   "slot": "faroe_islands",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "faroe_islands",
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 38,
+   "slot": "danes_abroad",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "det danske mindretal i Sydslesvig"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 39,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "trust"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "culture_arts_language"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "German majority and Danish/German institutions in the border region",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "det tyske flertal"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 40,
+   "slot": "services",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "other_war_conflict",
+    "defence_nato_conscription"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish deployments in Iraq, Afghanistan, Kosovo and the Baltic states",
+     "when": "2018",
+     "explicitness": "named",
+     "words_used": [
+      "Irak",
+      "Afghanistan",
+      "Kosovo",
+      "de baltiske lande"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 41,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 42,
+   "slot": "services",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 43,
+   "slot": "services",
+   "themes": [
+    "security",
+    "responsibility"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "defence_nato_conscription"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 44,
+   "slot": "services",
+   "themes": [
+    "care",
+    "responsibility"
+   ],
+   "topics": [
+    "welfare_elderly_health",
+    "volunteering_civil_society",
+    "seafarers_fishing_farming"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Also mentions transport workers and loneliness (homeless shelters)."
+  },
+  {
+   "i": 45,
+   "slot": "services",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 46,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_illness_death"
+   ],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Death of Prince Henrik",
+     "when": "2018-02-13",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Henriks død"
+     ]
+    },
+    {
+     "what": "Prince Henrik's family in France",
+     "when": "n/a",
+     "explicitness": "described",
+     "words_used": [
+      "hans familie i Frankrig"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 47,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude",
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_transition_jubilee",
+    "sport",
+    "royal_initiatives"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Crown Prince Frederik's 50th birthday",
+     "when": "2018-05-26",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprins Frederik",
+      "50-års fødselsdag"
+     ]
+    },
+    {
+     "what": "Royal Run, mass running event marking the birthday",
+     "when": "2018-05-21",
+     "explicitness": "named",
+     "words_used": [
+      "Royal Run"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 48,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 49,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Crown Prince couple, Prince Joachim, Princess Marie and the eight grandchildren",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsen, Kronprinsessen, Prins Joachim og Prinsesse Marie"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 50,
+   "slot": "closing",
+   "themes": [],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 51,
+   "slot": "closing",
+   "themes": [
+    "hope",
+    "responsibility"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 52,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 53,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

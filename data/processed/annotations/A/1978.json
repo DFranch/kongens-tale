@@ -1,0 +1,422 @@
+{
+ "year": 1978,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 15,
+ "headline_themes": [
+  "hope",
+  "realm_unity",
+  "heritage_identity"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Christmas Gospel (Luke 2:10, 'Fear not')",
+     "when": "timeless",
+     "explicitness": "named",
+     "words_used": [
+      "juleevangeliets ord"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope",
+    "trust"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "hope"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "King Frederik IX, the Queen's father",
+     "when": "d. 1972",
+     "explicitness": "described",
+     "words_used": [
+      "Min fader"
+     ]
+    },
+    {
+     "what": "King Frederik IX's call for 'the Danish smile', possibly in a New Year speech",
+     "when": "date unknown (1947-1971)",
+     "explicitness": "described",
+     "words_used": [
+      "han efterlyste det danske smil"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude",
+    "security"
+   ],
+   "topics": [
+    "other_war_conflict",
+    "nature_weather_disaster"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Unspecified wars and disasters elsewhere in 1978 (possibly Lebanon, Vietnam-Cambodia, Horn of Africa)",
+     "when": "1978",
+     "explicitness": "implied",
+     "words_used": [
+      "krig og katastrofer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "hope"
+   ],
+   "topics": [
+    "other_war_conflict"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Egypt-Israel peace process: Sadat's Jerusalem visit and the Camp David Accords",
+     "when": "1977-11 to 1978-09",
+     "explicitness": "described",
+     "words_used": [
+      "de første konkrete skridt mod fred i Mellemøsten"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "International economic crisis",
+     "when": "ongoing since 1973",
+     "explicitness": "described",
+     "words_used": [
+      "Den internationale økonomiske krise"
+     ]
+    },
+    {
+     "what": "The economic boom of the 1960s",
+     "when": "1960s",
+     "explicitness": "named",
+     "words_used": [
+      "de glade tresser"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity",
+    "gratitude"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "royal_travel_state_visits",
+    "culture_arts_language"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen"
+     ]
+    },
+    {
+     "what": "Royal visits to the Faroe Islands and Greenland",
+     "when": "1978",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne og Grønland"
+     ]
+    },
+    {
+     "what": "The royal couple's first visit to South Schleswig",
+     "when": "1978-06",
+     "explicitness": "named",
+     "words_used": [
+      "Sydslesvig"
+     ]
+    },
+    {
+     "what": "Danish-German good-neighbourly relations",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Danmark og Tyskland"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "hope"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands",
+    "democracy_elections_politics"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Royal visit to the Faroes with Crown Prince Frederik and Prince Joachim",
+     "when": "1978",
+     "explicitness": "described",
+     "words_used": [
+      "vore to drenge"
+     ]
+    },
+    {
+     "what": "Godthåb (Nuuk) 250th anniversary",
+     "when": "1978",
+     "explicitness": "named",
+     "words_used": [
+      "Godthåbs 250 års jubilæum"
+     ]
+    },
+    {
+     "what": "Greenland home rule referendum",
+     "when": "1979-01-17",
+     "explicitness": "described",
+     "words_used": [
+      "i 1979 skal Grønlands befolkning tage stilling til indførelse af en hjemmestyreordning"
+     ]
+    },
+    {
+     "what": "Faroese home rule",
+     "when": "since 1948",
+     "explicitness": "described",
+     "words_used": [
+      "som Færøerne allerede har det"
+     ]
+    },
+    {
+     "what": "The Danish Realm",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Det Danske Rige"
+     ]
+    }
+   ],
+   "note": "Covers both Faroes and Greenland; Greenland dominates"
+  },
+  {
+   "i": 10,
+   "slot": "thanks",
+   "themes": [
+    "gratitude",
+    "trust"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Prince Henrik and the royal children",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "Prinsen og jeg og vore børn"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "closing",
+   "themes": [
+    "hope",
+    "change"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Quotation from Thomas Kingo's hymn 'Sorrig og glæde de vandre tilhobe'",
+     "when": "1681",
+     "explicitness": "implied",
+     "words_used": [
+      "sorrig og glæde de vandrer til hobe"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "royal_family",
+   "themes": [
+    "none"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Henrik"
+     ]
+    },
+    {
+     "what": "Prince Joachim",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Joachim"
+     ]
+    },
+    {
+     "what": "Absence of Prince Henrik and Prince Joachim on New Year's Eve (reason not stated)",
+     "when": "1978-12-31",
+     "explicitness": "described",
+     "words_used": [
+      "uden min mand og min yngste søn"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

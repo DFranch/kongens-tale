@@ -1,0 +1,904 @@
+{
+ "year": 2020,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 35,
+ "headline_themes": [
+  "togetherness",
+  "care",
+  "change"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "pandemic"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The COVID-19 pandemic year",
+     "when": "2020",
+     "explicitness": "implied",
+     "words_used": [
+      "Året 2020 bragte os, hvad ingen havde forestillet sig"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "pandemic"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "COVID-19 arriving in Europe",
+     "when": "2020-02",
+     "explicitness": "named",
+     "words_used": [
+      "coronaen",
+      "Pandemien"
+     ]
+    },
+    {
+     "what": "Danish lockdown of large parts of society",
+     "when": "2020-03-11",
+     "explicitness": "described",
+     "words_used": [
+      "få dage inde i marts måtte også store dele af det danske samfund lukke ned"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "care",
+    "change"
+   ],
+   "topics": [
+    "pandemic",
+    "welfare_elderly_health",
+    "loneliness"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "COVID-19 restrictions in spring 2020, isolation of the elderly",
+     "when": "spring 2020",
+     "explicitness": "described",
+     "words_used": [
+      "vidtgående begrænsninger i vores dagligdag"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "pandemic"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Daily COVID-19 figures on infections, hospitalisations and deaths",
+     "when": "2020",
+     "explicitness": "described",
+     "words_used": [
+      "tallene på smittede, på indlagte og på de dødsfald"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "change",
+    "nature_climate"
+   ],
+   "topics": [
+    "pandemic",
+    "technology_social_media_ai"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Working from home and online meetings during lockdown",
+     "when": "spring 2020",
+     "explicitness": "described",
+     "words_used": [
+      "man arbejdede hjemmefra"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "domestic_theme",
+   "themes": [
+    "nature_climate",
+    "heritage_identity"
+   ],
+   "topics": [
+    "pandemic"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danes holidaying at home in summer 2020 due to travel restrictions",
+     "when": "summer 2020",
+     "explicitness": "described",
+     "words_used": [
+      "Vi kunne stadigvæk ikke rejse ud i verden, men så blev vi hjemme"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "climate_green_transition",
+    "pandemic"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Temporary drop in emissions during the pandemic",
+     "when": "2020",
+     "explicitness": "described",
+     "words_used": [
+      "Klimaet har fået det bedre under krisen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "domestic_theme",
+   "themes": [
+    "care",
+    "change"
+   ],
+   "topics": [
+    "pandemic",
+    "economy_jobs"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Second COVID-19 wave in autumn 2020 and new restrictions",
+     "when": "autumn 2020",
+     "explicitness": "described",
+     "words_used": [
+      "Med efteråret kom coronaen tilbage"
+     ]
+    },
+    {
+     "what": "Curfews/lockdowns elsewhere in Europe",
+     "when": "autumn 2020",
+     "explicitness": "described",
+     "words_used": [
+      "andre steder i Europa med udgangsforbud"
+     ]
+    },
+    {
+     "what": "Business closures and job losses due to the pandemic",
+     "when": "2020",
+     "explicitness": "described",
+     "words_used": [
+      "virksomheder måttet dreje nøglen om"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "togetherness"
+   ],
+   "topics": [
+    "pandemic"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "moral_appeal",
+   "themes": [
+    "change",
+    "responsibility"
+   ],
+   "topics": [
+    "pandemic"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope",
+    "responsibility"
+   ],
+   "topics": [
+    "pandemic",
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "COVID-19 restrictions over Christmas 2020",
+     "when": "2020-12",
+     "explicitness": "described",
+     "words_used": [
+      "leve med restriktioner, og det har ikke været morsomt netop i juletiden"
+     ]
+    },
+    {
+     "what": "Start of COVID-19 vaccination in Denmark",
+     "when": "2020-12-27",
+     "explicitness": "described",
+     "words_used": [
+      "vaccinen nu er en realitet, og at vaccinationen er gået i gang"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "care"
+   ],
+   "topics": [
+    "pandemic",
+    "welfare_elderly_health",
+    "science_research"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Hospital staff fighting COVID-19",
+     "when": "2020",
+     "explicitness": "described",
+     "words_used": [
+      "medarbejdere på sygehusene"
+     ]
+    },
+    {
+     "what": "COVID-19 testing and contact-tracing staff",
+     "when": "2020",
+     "explicitness": "described",
+     "words_used": [
+      "arbejdet med at teste os og med at bremse smittespredningen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "services",
+   "themes": [
+    "care",
+    "gratitude"
+   ],
+   "topics": [
+    "pandemic",
+    "welfare_elderly_health",
+    "loneliness"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Care home staff during visiting bans",
+     "when": "2020",
+     "explicitness": "described",
+     "words_used": [
+      "medarbejderne på vore mange plejehjem og væresteder"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "care"
+   ],
+   "topics": [
+    "pandemic",
+    "youth_wellbeing",
+    "loneliness"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "School closures and cancelled festivals (e.g. Roskilde Festival 2020)",
+     "when": "2020",
+     "explicitness": "described",
+     "words_used": [
+      "kunne mødes i skolen",
+      "den ene festival efter den anden ikke blive til noget"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "pandemic",
+    "royal_transition_jubilee"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The Queen's 80th birthday, celebrations curtailed by COVID-19",
+     "when": "2020-04-16",
+     "explicitness": "named",
+     "words_used": [
+      "Min egen 80-års fødselsdag"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "hope"
+   ],
+   "topics": [
+    "history_anniversary",
+    "pandemic"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Centenary of the reunification with Southern Jutland, celebrations postponed",
+     "when": "1920; planned July 2020, postponed to 2021",
+     "explicitness": "named",
+     "words_used": [
+      "100-året for Genforeningen med Sønderjylland"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "danes_abroad",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "pandemic"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Danes in South Schleswig",
+     "when": "2020",
+     "explicitness": "named",
+     "words_used": [
+      "de danske i Sydslesvig"
+     ]
+    },
+    {
+     "what": "Partial closure of the Danish-German border during the pandemic",
+     "when": "2020",
+     "explicitness": "described",
+     "words_used": [
+      "en delvis lukket grænse"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "other",
+   "themes": [],
+   "topics": [
+    "pandemic",
+    "greenland",
+    "faroe_islands"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "COVID-19 in Greenland and the Faroe Islands and the collapse of tourism there",
+     "when": "2020",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland",
+      "Færøerne",
+      "Turistindustrien"
+     ]
+    }
+   ],
+   "note": "passage about both Greenland and the Faroe Islands; no combined slot. Theme is economic loss; no matching theme"
+  },
+  {
+   "i": 20,
+   "slot": "other",
+   "themes": [
+    "realm_unity",
+    "hope"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The Queen's planned visits to the Faroe Islands and Greenland",
+     "when": "summer 2021",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne og Grønland"
+     ]
+    }
+   ],
+   "note": "passage about both Greenland and the Faroe Islands; no combined slot"
+  },
+  {
+   "i": 21,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The Queen's planned visit to the Faroe Islands and her previous visit",
+     "when": "previous 2016; planned 2021",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne",
+      "mit seneste besøg i 2016"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "greenland",
+   "themes": [
+    "heritage_identity",
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland",
+    "history_anniversary",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Centenary of the first royal visit to Greenland by Christian X, Queen Alexandrine, Crown Prince Frederik and Prince Knud",
+     "when": "1921; centenary 2021",
+     "explicitness": "named",
+     "words_used": [
+      "det første kongebesøg i Grønland",
+      "Christian X og Dronning Alexandrine",
+      "Kronprins Frederik og Prins Knud"
+     ]
+    },
+    {
+     "what": "Nuuk (formerly Godthåb)",
+     "when": "1921/2021",
+     "explicitness": "named",
+     "words_used": [
+      "Nuuk",
+      "Godthåb"
+     ]
+    },
+    {
+     "what": "Tercentenary of Hans Egede's arrival in Greenland",
+     "when": "1721; anniversary 2021",
+     "explicitness": "named",
+     "words_used": [
+      "Hans Egedes ankomst"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 23,
+   "slot": "other",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands",
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Faroe Islands and Greenland",
+     "when": "2021",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne og i Grønland"
+     ]
+    }
+   ],
+   "note": "greeting to both Greenland and Faroe Islands; no combined slot"
+  },
+  {
+   "i": 24,
+   "slot": "services",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "pandemic"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish personnel deployed abroad",
+     "when": "2020",
+     "explicitness": "described",
+     "words_used": [
+      "mange danske været udsendt til forskellige steder i verden"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 25,
+   "slot": "services",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services",
+    "pandemic"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish Armed Forces and Emergency Management Agency, incl. new pandemic tasks",
+     "when": "2020",
+     "explicitness": "named",
+     "words_used": [
+      "Forsvaret og Beredskabet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 26,
+   "slot": "services",
+   "themes": [
+    "security",
+    "gratitude"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "pandemic"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish Police and its extra pandemic-related tasks",
+     "when": "2020",
+     "explicitness": "named",
+     "words_used": [
+      "Politiet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 27,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "pandemic"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danes abroad cut off by travel restrictions",
+     "when": "2020",
+     "explicitness": "described",
+     "words_used": [
+      "de danske i udlandet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 28,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_illness_death"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Christmas with Prince Joachim, Princess Marie and their children",
+     "when": "2020-12",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Joachim og Prinsesse Marie"
+     ]
+    },
+    {
+     "what": "Prince Joachim's illness (blood clot in the brain, operated in France)",
+     "when": "2020-07",
+     "explicitness": "described",
+     "words_used": [
+      "sin sygdom i sommer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 29,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "pandemic"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Crown Prince Frederik and Crown Princess Mary and their children",
+     "when": "2020",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprins Frederik og Kronprinsesse Mary"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 30,
+   "slot": "closing",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "pandemic"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The pandemic year 2020",
+     "when": "2020",
+     "explicitness": "implied",
+     "words_used": [
+      "et underligt år",
+      "prøvelsens år"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 31,
+   "slot": "closing",
+   "themes": [
+    "hope",
+    "care"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 32,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 33,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 34,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

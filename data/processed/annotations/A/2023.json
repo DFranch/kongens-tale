@@ -1,0 +1,1224 @@
+{
+ "year": 2023,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 57,
+ "headline_themes": [
+  "royal_continuity",
+  "trust",
+  "nature_climate"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "church_faith_christmas",
+    "new_year_ritual"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "possibly the wars in Ukraine and Gaza",
+     "when": "2023",
+     "explicitness": "implied",
+     "words_used": [
+      "der sker voldsomme ting ude i verden"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Rescue of the Danish Jews, 80th anniversary",
+     "when": "1943-10 / 2023-10",
+     "explicitness": "named",
+     "words_used": [
+      "redningen af de danske jøder",
+      "1943"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "care",
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "care"
+   ],
+   "topics": [
+    "history_anniversary",
+    "other_war_conflict"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Flight of Danish Jews to Sweden",
+     "when": "1943-10",
+     "explicitness": "named",
+     "words_used": [
+      "Sverige"
+     ]
+    },
+    {
+     "what": "The Holocaust",
+     "when": "1941-1945",
+     "explicitness": "described",
+     "words_used": [
+      "nazisternes folkemord"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "trust"
+   ],
+   "topics": [
+    "history_anniversary",
+    "equality_minorities"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "King Christian X, the Queen's grandfather, and his statement on Jews in Denmark",
+     "when": "1940s",
+     "explicitness": "named",
+     "words_used": [
+      "min farfar Christian X"
+     ]
+    },
+    {
+     "what": "German occupation of Denmark",
+     "when": "1940-1945",
+     "explicitness": "described",
+     "words_used": [
+      "Danmark var besat"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "terrorism",
+    "other_war_conflict"
+   ],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Hamas terrorist attack on civilians in Israel",
+     "when": "2023-10-07",
+     "explicitness": "described",
+     "words_used": [
+      "terrorangreb på civile i Israel"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "care"
+   ],
+   "topics": [
+    "other_war_conflict"
+   ],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Israel-Hamas war in Gaza",
+     "when": "since 2023-10",
+     "explicitness": "described",
+     "words_used": [
+      "den krig, der er fulgt efter"
+     ]
+    },
+    {
+     "what": "Middle East",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Mellemøsten"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "trust"
+   ],
+   "topics": [
+    "equality_minorities",
+    "other_war_conflict"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Rise in antisemitism after 7 October",
+     "when": "2023",
+     "explicitness": "named",
+     "words_used": [
+      "antisemitismen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust"
+   ],
+   "topics": [
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "togetherness"
+   ],
+   "topics": [
+    "equality_minorities",
+    "other_war_conflict"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Jews and Palestinians (in Denmark)",
+     "when": "2023",
+     "explicitness": "named",
+     "words_used": [
+      "jøder",
+      "palæstinensere"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "domestic_theme",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "other_war_conflict",
+    "equality_minorities"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Jews and Palestinians in Denmark fearing for family in Israel/Gaza",
+     "when": "2023",
+     "explicitness": "named",
+     "words_used": [
+      "jøder og palæstinensere i Danmark"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "domestic_theme",
+   "themes": [
+    "care",
+    "newcomers"
+   ],
+   "topics": [
+    "refugees_migration",
+    "ukraine_war"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Ukrainian refugees",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "De ukrainske flygtninge"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "ukraine_war"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Russia's invasion of Ukraine and the continuing war",
+     "when": "2022-02 onwards",
+     "explicitness": "named",
+     "words_used": [
+      "overfaldet på Ukraine"
+     ]
+    },
+    {
+     "what": "Middle East war drawing attention",
+     "when": "2023",
+     "explicitness": "named",
+     "words_used": [
+      "Mellemøsten"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "gratitude"
+   ],
+   "topics": [
+    "ukraine_war"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "President Zelenskyy's visit to Denmark (F-16 announcement)",
+     "when": "2023-08",
+     "explicitness": "named",
+     "words_used": [
+      "præsident Zelenskyj"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "world_situation",
+   "themes": [
+    "care",
+    "security"
+   ],
+   "topics": [
+    "ukraine_war",
+    "other_war_conflict",
+    "terrorism"
+   ],
+   "tone": "mourning",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "world_situation",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "world_situation",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "nature_weather_disaster",
+    "climate_green_transition"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "world_situation",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "nature_weather_disaster",
+    "climate_green_transition"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "2023 the wettest year in Danish weather records; cool, rainy July",
+     "when": "2023",
+     "explicitness": "named",
+     "words_used": [
+      "2023 blev det vådeste år i dansk vejrhistorie"
+     ]
+    },
+    {
+     "what": "July and August 2023 the hottest months ever recorded globally",
+     "when": "2023-07/08",
+     "explicitness": "described",
+     "words_used": [
+      "de to varmeste måneder nogensinde"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "world_situation",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "A UN climate report, possibly UNEP's Emissions Gap Report",
+     "when": "2023-11",
+     "explicitness": "named",
+     "words_used": [
+      "FN",
+      "klimarapport"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "moral_appeal",
+   "themes": [
+    "nature_climate",
+    "responsibility"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 21,
+   "slot": "domestic_theme",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope",
+    "nature_climate"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 23,
+   "slot": "world_situation",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "COP28 climate summit in Dubai, attended by the Crown Prince and ministers",
+     "when": "2023-12",
+     "explicitness": "named",
+     "words_used": [
+      "klimatopmøde i Dubai",
+      "Kronprinsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 24,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "climate_green_transition"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 25,
+   "slot": "domestic_theme",
+   "themes": [
+    "nature_climate",
+    "hope"
+   ],
+   "topics": [
+    "climate_green_transition",
+    "science_research",
+    "business_innovation"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 26,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Public debate on artificial intelligence, e.g. after ChatGPT",
+     "when": "2023",
+     "explicitness": "named",
+     "words_used": [
+      "kunstig intelligens"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 27,
+   "slot": "moral_appeal",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 28,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 29,
+   "slot": "moral_appeal",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 30,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 31,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai",
+    "economy_jobs"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 32,
+   "slot": "domestic_theme",
+   "themes": [],
+   "topics": [
+    "culture_arts_language",
+    "pandemic"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The Queen's own needlework",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "et sytøj"
+     ]
+    },
+    {
+     "what": "COVID-19 crisis",
+     "when": "2020-2022",
+     "explicitness": "named",
+     "words_used": [
+      "corona-krisen"
+     ]
+    }
+   ],
+   "note": "No theme fits: hobbies / handicraft."
+  },
+  {
+   "i": 33,
+   "slot": "domestic_theme",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 34,
+   "slot": "domestic_theme",
+   "themes": [
+    "responsibility"
+   ],
+   "topics": [
+    "economy_jobs",
+    "welfare_elderly_health",
+    "climate_green_transition"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 35,
+   "slot": "moral_appeal",
+   "themes": [
+    "trust",
+    "responsibility"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 36,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude",
+    "heritage_identity"
+   ],
+   "topics": [
+    "culture_arts_language",
+    "economy_jobs"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 37,
+   "slot": "royal_family",
+   "themes": [
+    "youth",
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Christian's 18th birthday and his speech",
+     "when": "2023-10-15",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Christian fyldte 18 år"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 38,
+   "slot": "royal_family",
+   "themes": [
+    "youth",
+    "trust"
+   ],
+   "topics": [
+    "youth_wellbeing"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Prince Christian's birthday speech",
+     "when": "2023-10-15",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Christian"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 39,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 40,
+   "slot": "thanks",
+   "themes": [
+    "gratitude",
+    "togetherness"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 41,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 42,
+   "slot": "other",
+   "themes": [
+    "realm_unity",
+    "heritage_identity"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Unity of the Realm (rigsfællesskabet)",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "rigsfællesskabet"
+     ]
+    }
+   ],
+   "note": "Slot missing: passage about the Realm as a whole."
+  },
+  {
+   "i": 43,
+   "slot": "other",
+   "themes": [
+    "gratitude",
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands",
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [],
+   "note": "Slot missing: joint greeting to Greenland and the Faroes."
+  },
+  {
+   "i": 44,
+   "slot": "danes_abroad",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danes in South Schleswig",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "de danske i Sydslesvig"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 45,
+   "slot": "services",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Armed Forces, Police and Emergency Management Agency",
+     "when": "",
+     "explicitness": "named",
+     "words_used": [
+      "Forsvaret, Politiet og Beredskabet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 46,
+   "slot": "thanks",
+   "themes": [
+    "gratitude",
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 47,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_transition_jubilee",
+    "royal_illness_death"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The Queen's 52 years on the throne",
+     "when": "1972-01-14 to 2024-01-14",
+     "explicitness": "described",
+     "words_used": [
+      "Danmarks dronning i 52 år"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 48,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_illness_death"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The Queen's major back surgery",
+     "when": "2023-02",
+     "explicitness": "described",
+     "words_used": [
+      "en omfattende rygoperation"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 49,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Abdication of Queen Margrethe II and accession of Crown Prince Frederik",
+     "when": "2024-01-14",
+     "explicitness": "named",
+     "words_used": [
+      "Den 14. januar 2024",
+      "træde tilbage",
+      "Kronprins Frederik"
+     ]
+    },
+    {
+     "what": "King Frederik IX, the Queen's father",
+     "when": "1972-01-14",
+     "explicitness": "described",
+     "words_used": [
+      "min elskede far"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 50,
+   "slot": "thanks",
+   "themes": [
+    "gratitude",
+    "royal_continuity"
+   ],
+   "topics": [
+    "democracy_elections_politics",
+    "royal_transition_jubilee"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Successive Danish governments and the Folketing",
+     "when": "1972-2023",
+     "explicitness": "named",
+     "words_used": [
+      "de skiftende regeringer",
+      "Folketinget"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 51,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 52,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity",
+    "trust"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The new royal couple, Frederik and Mary",
+     "when": "2024",
+     "explicitness": "described",
+     "words_used": [
+      "det nye kongepar"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 53,
+   "slot": "royal_family",
+   "themes": [
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "celebratory",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 54,
+   "slot": "closing",
+   "themes": [
+    "royal_continuity"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "royal_transition_jubilee"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Queen Margrethe's last New Year's speech",
+     "when": "2023-12-31",
+     "explicitness": "described",
+     "words_used": [
+      "min sidste nytårstale"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 55,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 56,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

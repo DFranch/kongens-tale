@@ -1,0 +1,532 @@
+{
+ "year": 1984,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 19,
+ "headline_themes": [
+  "newcomers",
+  "freedom_democracy",
+  "hope"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "domestic_theme",
+   "themes": [
+    "freedom_democracy",
+    "heritage_identity"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "New Year's Eve 1944, the last New Year under German occupation",
+     "when": "1944-12-31",
+     "explicitness": "named",
+     "words_used": [
+      "nytårsaften 1944",
+      "Det sidste krigsnytår"
+     ]
+    },
+    {
+     "what": "Liberation of Denmark",
+     "when": "1945-05",
+     "explicitness": "named",
+     "words_used": [
+      "befrielsens år 1945"
+     ]
+    },
+    {
+     "what": "Upcoming 40th anniversary of the liberation",
+     "when": "1985",
+     "explicitness": "implied",
+     "words_used": [
+      "befrielsens år 1945"
+     ]
+    }
+   ],
+   "note": "Looks back 40 years rather than at the past year"
+  },
+  {
+   "i": 2,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "welfare_elderly_health",
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Post-war period of Danish self-rule and growing welfare",
+     "when": "1945-1984",
+     "explicitness": "described",
+     "words_used": [
+      "De 39 år, som fulgte efter"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "world_situation",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "nature_weather_disaster",
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Possibly the Ethiopian famine",
+     "when": "1984",
+     "explicitness": "implied",
+     "words_used": [
+      "hvor sulten hærger"
+     ]
+    },
+    {
+     "what": "Natural disasters abroad (unspecified)",
+     "when": "1984",
+     "explicitness": "implied",
+     "words_used": [
+      "naturkatastrofer lægger liv og værdier øde"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "trust"
+   ],
+   "topics": [
+    "refugees_migration",
+    "integration"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Refugees arriving in Denmark (rising numbers of asylum seekers)",
+     "when": "mid-1980s",
+     "explicitness": "described",
+     "words_used": [
+      "flygtninge"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "newcomers",
+    "trust"
+   ],
+   "topics": [
+    "integration",
+    "economy_jobs"
+   ],
+   "tone": "admonishing",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Guest workers and their families in Denmark",
+     "when": "since the late 1960s",
+     "explicitness": "named",
+     "words_used": [
+      "gæstearbejderne"
+     ]
+    },
+    {
+     "what": "Harassment of immigrants",
+     "when": "1984",
+     "explicitness": "described",
+     "words_used": [
+      "chikane og grovere metoder"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "newcomers",
+    "responsibility"
+   ],
+   "topics": [
+    "integration"
+   ],
+   "tone": "admonishing",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth"
+   ],
+   "topics": [
+    "youth_wellbeing",
+    "children_school",
+    "economy_jobs"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Youth unemployment and shortage of education places",
+     "when": "early 1980s",
+     "explicitness": "described",
+     "words_used": [
+      "usikkerheden om der vil være arbejde til en"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "youth",
+    "hope"
+   ],
+   "topics": [
+    "youth_wellbeing",
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Economic crisis years",
+     "when": "since c. 1974",
+     "explicitness": "described",
+     "words_used": [
+      "krisetider"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "worried",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "New information technology (computers etc.)",
+     "when": "1980s",
+     "explicitness": "described",
+     "words_used": [
+      "den nye teknologi"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "moral_appeal",
+   "themes": [
+    "change",
+    "heritage_identity"
+   ],
+   "topics": [
+    "technology_social_media_ai"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "hope"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity",
+    "gratitude"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal visit to the Faroe Islands",
+     "when": "1984",
+     "explicitness": "named",
+     "words_used": [
+      "på Færøerne"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen og Jeg"
+     ]
+    },
+    {
+     "what": "The Faroese people",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "det færøske folk"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "greenland",
+    "royal_travel_state_visits"
+   ],
+   "tone": "neutral",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "A brief visit by the Queen to Greenland (possibly a stopover)",
+     "when": "late 1984",
+     "explicitness": "described",
+     "words_used": [
+      "som jeg nåede at gæste et kort øjeblik"
+     ]
+    },
+    {
+     "what": "Greenland",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen"
+     ]
+    },
+    {
+     "what": "Crown Prince Frederik",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "kronprins Frederik"
+     ]
+    },
+    {
+     "what": "Prince Joachim",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "prins Joachim"
+     ]
+    },
+    {
+     "what": "The year 1984",
+     "when": "1984",
+     "explicitness": "named",
+     "words_used": [
+      "1984"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "seafarers_fishing_farming"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de mange syd for grænsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "services",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "defence_nato_conscription",
+    "welfare_elderly_health"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Armed forces, civil defence, police, fire service, hospitals",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "forsvar, civilforsvar, politi og brandvæsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "closing",
+   "themes": [
+    "hope",
+    "heritage_identity"
+   ],
+   "topics": [
+    "history_anniversary",
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Liberation of Denmark, 4-5 May 1945",
+     "when": "1945-05-04/05",
+     "explicitness": "named",
+     "words_used": [
+      "den 4.-5. maj 1945"
+     ]
+    },
+    {
+     "what": "The coming year 1985",
+     "when": "1985",
+     "explicitness": "named",
+     "words_used": [
+      "1985"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

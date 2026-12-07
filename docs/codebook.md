@@ -88,4 +88,31 @@ The unit is the paragraph. Paragraphs are numbered from 0 in the order they appe
 
 ## Process
 
-Two annotators label every speech independently. Agreement is measured per field; disagreements on single-value fields go to a third annotator. Anything that does not fit goes under `other` with a note, and the lists are revised only between versions.
+Two annotators label every speech independently, without seeing each other's labels. Agreement is measured per field with `python scripts/annotation_agreement.py`. No third opinion is used: where the annotators differ, each label counts half in the merged tables (`python scripts/merge_annotations.py`). Anything that does not fit goes under `other` with a note, and the lists are revised only between versions.
+
+## Agreement on version 1 (53 speeches, 1,318 paragraphs)
+
+| Field | Agreement | Kappa |
+|---|---|---|
+| `slot` | 0.95 | 0.94 |
+| `tone` | 0.88 | 0.85 |
+| `time_direction` | 0.91 | 0.87 |
+| `voice` | 0.89 | 0.79 |
+| `themes` | mean overlap 0.87 (identical in 80% of paragraphs) | |
+| `topics` | mean overlap 0.86 (identical in 80% of paragraphs) | |
+| `headline_themes` | share at least one in every speech; same first theme in 83% | |
+
+Both annotators are the same language model given the same codebook, so these numbers show that the codebook can be applied consistently. They do not show that the labels are right.
+
+Most common disagreements: `domestic_theme` against `moral_appeal` (30 of 69 slot differences); `hopeful` against `neutral` (47 of 154 tone differences); `mixed` against `timeless`; `mixed` against either other voice.
+
+## Known gaps in version 1
+
+Reported by the annotators; candidates for a version 2.
+
+- **Slot:** no value for a greeting to Greenland and the Faroe Islands together (annotators picked `greenland`, `faroe_islands` or `other`), for greetings to the bereaved, sick or lonely, for greetings to immigrants, or for turn-of-year reflection in the middle of a speech.
+- **Topic:** crime and violence; foreign policy, the UN and human rights; hybrid threats; ageing and generations; family life; bullying; traffic safety; disputes within the royal family; enjoying nature.
+- **Theme:** leisure and creativity; self-acceptance.
+- **Tone:** compassion; seriousness.
+- **Time direction:** look-backs at history.
+- Lines of verse split over several paragraphs carry little meaning one at a time.

@@ -1,0 +1,595 @@
+{
+ "year": 1974,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 23,
+ "headline_themes": [
+  "change",
+  "togetherness",
+  "care"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "The Queen's 1973 New Year speech",
+     "when": "1973-12-31",
+     "explicitness": "described",
+     "words_used": [
+      "Da jeg nytårsaften for et år siden talte herfra"
+     ]
+    },
+    {
+     "what": "Turning point for the West, i.e. the oil crisis",
+     "when": "1973-74",
+     "explicitness": "implied",
+     "words_used": [
+      "vendepunkt i historien"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Energy shortage after the 1973 oil crisis",
+     "when": "1973-1974",
+     "explicitness": "described",
+     "words_used": [
+      "energi kan være en mangelvare"
+     ]
+    },
+    {
+     "what": "International recession",
+     "when": "1974",
+     "explicitness": "described",
+     "words_used": [
+      "svingninger i den internationale konjunkturudvikling"
+     ]
+    },
+    {
+     "what": "Rising unemployment in Denmark",
+     "when": "1974",
+     "explicitness": "described",
+     "words_used": [
+      "arbejdsløshed"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "world_situation",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Famines shown on TV, possibly the 1974 Bangladesh famine and Sahel/Ethiopia droughts",
+     "when": "1973-1974",
+     "explicitness": "implied",
+     "words_used": [
+      "hungersnødens frygtelige ansigt"
+     ]
+    },
+    {
+     "what": "Possibly the inadequate international response, e.g. the World Food Conference in Rome",
+     "when": "1974-11",
+     "explicitness": "implied",
+     "words_used": [
+      "hvor lidt alverdens lande har formået at stille op"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "terrorism"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Wave of terrorism in 1974, possibly IRA bombings and Palestinian attacks",
+     "when": "1974",
+     "explicitness": "implied",
+     "words_used": [
+      "vold og blind terror"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "world_situation",
+   "themes": [
+    "security",
+    "change"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Strain on the international economic and monetary system after the oil price shock",
+     "when": "1974",
+     "explicitness": "described",
+     "words_used": [
+      "det internationale økonomiske system"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "responsibility",
+    "change"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "world_situation",
+   "themes": [
+    "togetherness",
+    "change"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Second World War and post-war optimism",
+     "when": "1939-1945 and after",
+     "explicitness": "named",
+     "words_used": [
+      "Anden Verdenskrig"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "world_situation",
+   "themes": [
+    "togetherness",
+    "responsibility"
+   ],
+   "topics": [
+    "eu_europe",
+    "defence_nato_conscription",
+    "nordic_neighbours"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "United Nations",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "De Forenede Nationer"
+     ]
+    },
+    {
+     "what": "European Communities",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "De Europæiske Fællesskaber"
+     ]
+    },
+    {
+     "what": "NATO",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "NATO"
+     ]
+    },
+    {
+     "what": "Nordic Council",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Nordisk Råd"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "freedom_democracy",
+    "responsibility"
+   ],
+   "topics": [
+    "equality_minorities"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "United Nations",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "FN"
+     ]
+    },
+    {
+     "what": "UN International Women's Year",
+     "when": "1975",
+     "explicitness": "named",
+     "words_used": [
+      "Det Internationale Kvindeår"
+     ]
+    }
+   ],
+   "note": "Women's position in society (international initiative, but about women everywhere incl. home); no gender-equality theme, freedom_democracy used for rights"
+  },
+  {
+   "i": 9,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude",
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_travel_state_visits"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik, the Queen's husband",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "prins Henriks"
+     ]
+    },
+    {
+     "what": "Royal tours in Denmark",
+     "when": "1974",
+     "explicitness": "described",
+     "words_used": [
+      "rejser rundt i Danmark"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "gratitude"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Faroe Islands",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    },
+    {
+     "what": "Prince Henrik, the Queen's husband",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "prins Henrik"
+     ]
+    },
+    {
+     "what": "Planned royal visit to Greenland",
+     "when": "summer 1975",
+     "explicitness": "described",
+     "words_used": [
+      "gense Grønland til sommer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "services",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "defence_nato_conscription",
+    "police_emergency_services",
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish armed forces and police",
+     "when": "1974",
+     "explicitness": "named",
+     "words_used": [
+      "vort forsvar og til politiet"
+     ]
+    },
+    {
+     "what": "Possibly Danish UN peacekeepers abroad (e.g. Cyprus, UNFICYP)",
+     "when": "ongoing since 1964",
+     "explicitness": "implied",
+     "words_used": [
+      "i udlandet"
+     ]
+    },
+    {
+     "what": "Danes living abroad",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "danske der har deres liv og gerning i det fremmede"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "domestic_theme",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "economy_jobs",
+    "church_faith_christmas"
+   ],
+   "tone": "worried",
+   "time_direction": "mixed",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Economic crisis and unemployment in Denmark",
+     "when": "1974",
+     "explicitness": "described",
+     "words_used": [
+      "arbejdsløshedens tryk"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The economic crisis of 1974",
+     "when": "1974",
+     "explicitness": "implied",
+     "words_used": [
+      "Tiderne er vanskelige"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "moral_appeal",
+   "themes": [
+    "hope",
+    "trust"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "church_faith_christmas",
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Hymn attributed in the speech to Thomas Kingo",
+     "when": "17th century",
+     "explicitness": "named",
+     "words_used": [
+      "Kingos salme"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Line of quoted hymn/song begun in [16]"
+  },
+  {
+   "i": 18,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Line of quoted hymn/song begun in [16]"
+  },
+  {
+   "i": 19,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Line of quoted hymn/song begun in [16]"
+  },
+  {
+   "i": 20,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Line of quoted hymn/song begun in [16]"
+  },
+  {
+   "i": 21,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "church_faith_christmas"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

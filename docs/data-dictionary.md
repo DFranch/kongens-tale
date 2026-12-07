@@ -136,7 +136,7 @@ Only use a value in a backtest if its publication date is before the cutoff for 
 
 ## `data/processed/` (Phase 2)
 
-Built by `python scripts/build_tables.py` from the speech texts and the bookmaker files.
+Word tables are built by `python scripts/build_tables.py` from the speech texts and the bookmaker files. Label tables are built by `python scripts/merge_annotations.py`.
 
 ### `word_counts_by_year.csv`
 
@@ -165,3 +165,41 @@ One row per bookmaker and "will it be said" selection for the 2026 speech, with 
 | `last_year_said`, `years_said_last10` | When it last paid out |
 
 The settlement matcher assumes that upper and lower case do not matter; no bookmaker's rules confirm this.
+
+### `annotations/A/<year>.json`, `annotations/B/<year>.json`
+
+Two independent labellings of every speech 1972–2025 (1979 missing), following `docs/codebook.md`. Labels are stored by paragraph number; the only speech text in them is the few words that carry a reference (`words_used`).
+
+| Field | Meaning |
+|---|---|
+| `year`, `annotator`, `codebook_version`, `n_paragraphs` | Which speech, which pass |
+| `headline_themes` | One to three themes for the speech as a whole, most important first |
+| `paragraphs[].i` | Paragraph number, from 0 |
+| `paragraphs[].slot`, `themes`, `topics`, `tone`, `time_direction`, `voice` | Codebook labels |
+| `paragraphs[].referents` | Real-world events, people or things referred to: `what`, `when`, `explicitness`, `words_used` |
+| `paragraphs[].note` | Annotator's remark, mostly on doubtful cases |
+
+Identifications marked "possibly" in `what` are the annotator's guess at a hint, not a fact.
+
+### `paragraph_labels.csv`
+
+One row per paragraph with both annotators' labels side by side.
+
+| Column | Meaning |
+|---|---|
+| `year`, `i` | Speech and paragraph number |
+| `n_tokens` | Words in the paragraph |
+| `<field>_a`, `<field>_b` | Each annotator's label; `themes` and `topics` are joined with a vertical bar |
+
+### `speech_labels.csv`
+
+One row per speech, field and value: how much of the speech carries each label.
+
+| Column | Meaning |
+|---|---|
+| `year`, `field`, `value` | For example 2022, `themes`, `togetherness` |
+| `share_paragraphs` | Share of paragraphs with that label, each annotator counting half |
+| `share_tokens` | The same, weighted by paragraph length |
+
+For `field` = `headline_theme`, `share_paragraphs` is the share of annotators (0.5 or 1.0) who named the theme, and `share_tokens` is empty. A paragraph can carry up to two themes and three topics, so those shares can add to more than 1.
+

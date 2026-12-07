@@ -1,0 +1,550 @@
+{
+ "year": 1989,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 23,
+ "headline_themes": [
+  "freedom_democracy",
+  "change",
+  "responsibility"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The coming year 1990",
+     "when": "1990",
+     "explicitness": "named",
+     "words_used": [
+      "1990"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "world_situation",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Rapid world changes of 1989 (fall of communism in Eastern Europe; possibly also Tiananmen)",
+     "when": "1989",
+     "explicitness": "implied",
+     "words_used": [
+      "udviklingen har forandret verden omkring os med rivende hast"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "world_situation",
+   "themes": [
+    "change",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "eu_europe",
+    "history_anniversary"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The revolutions and collapse of communist regimes in Eastern Europe",
+     "when": "1989",
+     "explicitness": "named",
+     "words_used": [
+      "opbruddet i Østeuropa"
+     ]
+    },
+    {
+     "what": "Division of Europe / Iron Curtain since the end of WWII",
+     "when": "1945-1989",
+     "explicitness": "described",
+     "words_used": [
+      "i niere end en menneskealder har været afskåret fra vor virkelighed"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "world_situation",
+   "themes": [
+    "freedom_democracy",
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Newly freed peoples of Eastern Europe",
+     "when": "1989",
+     "explicitness": "described",
+     "words_used": [
+      "mange flere nu går ind i det nye år med samme følelser"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "world_situation",
+   "themes": [
+    "change",
+    "security"
+   ],
+   "topics": [
+    "eu_europe"
+   ],
+   "tone": "worried",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Uncertain future of post-communist Europe",
+     "when": "1990 onward",
+     "explicitness": "described",
+     "words_used": [
+      "denne del af verden"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "world_situation",
+   "themes": [
+    "change",
+    "trust"
+   ],
+   "topics": [
+    "eu_europe"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Europe opening up after the end of the Cold War division",
+     "when": "1989-1990",
+     "explicitness": "described",
+     "words_used": [
+      "det Europa, som igen er ved at åbne sig"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "domestic_theme",
+   "themes": [
+    "gratitude",
+    "freedom_democracy"
+   ],
+   "topics": [
+    "history_anniversary"
+   ],
+   "tone": "grateful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "50th anniversary of the German invasion of Denmark on 9 April 1940",
+     "when": "1940-04-09 / 1990-04-09",
+     "explicitness": "named",
+     "words_used": [
+      "50-året for den 9. april"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "world_situation",
+   "themes": [
+    "freedom_democracy",
+    "security"
+   ],
+   "topics": [
+    "other_war_conflict",
+    "culture_arts_language"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Bloodshed in the Romanian revolution",
+     "when": "1989-12 (late December)",
+     "explicitness": "implied",
+     "words_used": [
+      "hvor høj har vi oplevet i de seneste dage"
+     ]
+    },
+    {
+     "what": "Holger Drachmann's Midsummer song ('Vi elsker vort land')",
+     "when": "1885",
+     "explicitness": "named",
+     "words_used": [
+      "Drachmanns",
+      "Midsommervise"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "moral_appeal",
+   "themes": [
+    "freedom_democracy"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "moral_appeal",
+   "themes": [
+    "freedom_democracy",
+    "trust"
+   ],
+   "topics": [
+    "democracy_elections_politics",
+    "public_debate_tone"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "moral_appeal",
+   "themes": [
+    "freedom_democracy",
+    "trust"
+   ],
+   "topics": [
+    "democracy_elections_politics",
+    "equality_minorities"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "A constitution, by implication the Danish Constitution (Grundloven)",
+     "when": "1849/1953",
+     "explicitness": "implied",
+     "words_used": [
+      "nogle ord i en grundlov"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "moral_appeal",
+   "themes": [
+    "freedom_democracy",
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "danes_abroad",
+   "themes": [
+    "responsibility",
+    "gratitude"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "development_aid_poverty_abroad",
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Danes posted abroad or volunteering where peace and freedom are threatened (e.g. UN peacekeepers, aid workers)",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "udsendt eller på eget initiativ"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "greenland",
+   "themes": [
+    "realm_unity",
+    "royal_continuity"
+   ],
+   "topics": [
+    "greenland",
+    "royal_travel_state_visits",
+    "history_anniversary"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Royal visit to Greenland for the 10th anniversary of Home Rule",
+     "when": "summer 1989",
+     "explicitness": "named",
+     "words_used": [
+      "hjemmestyrets 10 års jubilæum"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen"
+     ]
+    },
+    {
+     "what": "Greenland and the Greenlandic people",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland og det grønlandske folk"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Planned royal visit to the Faroe Islands",
+     "when": "summer 1990",
+     "explicitness": "described",
+     "words_used": [
+      "Til sommer vil vi sætte kursen mod nordvest"
+     ]
+    },
+    {
+     "what": "The Faroe Islands and the Faroese",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne",
+      "færingerne"
+     ]
+    },
+    {
+     "what": "Prince Henrik",
+     "when": "n/a",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "services",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "defence_nato_conscription"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "Reflection on the turn of the year placed late in the speech"
+  },
+  {
+   "i": 19,
+   "slot": "world_situation",
+   "themes": [
+    "hope",
+    "change"
+   ],
+   "topics": [],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The autumn 1989 revolutions in Eastern Europe (fall of the Berlin Wall etc.)",
+     "when": "autumn 1989",
+     "explicitness": "implied",
+     "words_used": [
+      "i efterårsmånederne, at 1989 satte sine grønneste skud"
+     ]
+    },
+    {
+     "what": "Atrocities and tragedies of the year (unspecified)",
+     "when": "1989",
+     "explicitness": "implied",
+     "words_used": [
+      "de ugerninger og tragedier"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The coming year 1990",
+     "when": "1990",
+     "explicitness": "named",
+     "words_used": [
+      "1990"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 21,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 22,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

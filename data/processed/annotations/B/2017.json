@@ -1,0 +1,1151 @@
+{
+ "year": 2017,
+ "annotator": "B",
+ "codebook_version": 1,
+ "n_paragraphs": 57,
+ "headline_themes": [
+  "togetherness",
+  "newcomers",
+  "heritage_identity"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 1,
+   "slot": "opening",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual",
+    "church_faith_christmas"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Copenhagen City Hall bells ringing in the New Year",
+     "when": "annual, midnight 31 December",
+     "explicitness": "described",
+     "words_used": [
+      "rådhusklokkerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "opening",
+   "themes": [
+    "gratitude",
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "trust"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "trust"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness",
+    "responsibility"
+   ],
+   "topics": [
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Denmark's recovery from the economic crisis following the 2008 financial crisis",
+     "when": "2008-2017",
+     "explicitness": "described",
+     "words_used": [
+      "den økonomiske krise"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers"
+   ],
+   "topics": [
+    "refugees_migration",
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Labour immigration to Denmark, historical and current",
+     "when": "historical and ongoing in 2017",
+     "explicitness": "described",
+     "words_used": [
+      "Mange mennesker er kommet til Danmark for at arbejde her"
+     ]
+    }
+   ],
+   "note": "labour migration rather than refugees"
+  },
+  {
+   "i": 8,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "change"
+   ],
+   "topics": [
+    "business_innovation",
+    "science_research"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "other"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": "topic: Denmark's reputation/national character; no matching topic"
+  },
+  {
+   "i": 10,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity",
+    "change"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "domestic_theme",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 12,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "care"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "domestic_theme",
+   "themes": [
+    "change",
+    "trust"
+   ],
+   "topics": [
+    "equality_minorities"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Changing family forms and greater acceptance of non-traditional families",
+     "when": "ongoing over the last generation",
+     "explicitness": "described",
+     "words_used": [
+      "ikke alle familier er far-og-mor-og-børn"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 16,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 17,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [
+    "children_school"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 18,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 19,
+   "slot": "domestic_theme",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 20,
+   "slot": "moral_appeal",
+   "themes": [
+    "change"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 21,
+   "slot": "moral_appeal",
+   "themes": [],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": "theme is leisure/doing something 'useless' for its own sake; no matching theme"
+  },
+  {
+   "i": 22,
+   "slot": "moral_appeal",
+   "themes": [],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": "theme is leisure/doing something 'useless'; no matching theme"
+  },
+  {
+   "i": 23,
+   "slot": "moral_appeal",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": "monarch's own hobbies (sewing, sketching)"
+  },
+  {
+   "i": 24,
+   "slot": "moral_appeal",
+   "themes": [],
+   "topics": [
+    "culture_arts_language"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": "theme: sensory/creative experience; no matching theme"
+  },
+  {
+   "i": 25,
+   "slot": "moral_appeal",
+   "themes": [],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": "concluding line of the 'useless' appeal; no matching theme"
+  },
+  {
+   "i": 26,
+   "slot": "other",
+   "themes": [
+    "realm_unity",
+    "nature_climate"
+   ],
+   "topics": [
+    "greenland",
+    "faroe_islands"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Danish Realm: Denmark, the Faroe Islands and Greenland",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Det danske rige",
+      "Færøerne",
+      "Grønland"
+     ]
+    }
+   ],
+   "note": "bridge paragraph about the realm as a whole; no realm slot"
+  },
+  {
+   "i": 27,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity"
+   ],
+   "topics": [
+    "faroe_islands",
+    "royal_travel_state_visits"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Planned visit of the Crown Prince couple and their children to the Faroe Islands",
+     "when": "summer 2018",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsparret",
+      "Færøerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 28,
+   "slot": "faroe_islands",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "faroe_islands",
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Economic growth and population growth in the Faroe Islands",
+     "when": "mid-2010s, ongoing 2017",
+     "explicitness": "described",
+     "words_used": [
+      "virkelysten er stor, og befolkningen vokser"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 29,
+   "slot": "faroe_islands",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "faroe_islands",
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Faroe Islands",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Færøerne"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 30,
+   "slot": "greenland",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "greenland"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Greenland",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 31,
+   "slot": "greenland",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "greenland",
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik's poem 'Ode til Grønland' (quoted)",
+     "when": "written earlier, quoted 2017",
+     "explicitness": "implied",
+     "words_used": [
+      "Hvor frydefuldt at høre"
+     ]
+    }
+   ],
+   "note": "first line of quoted poem"
+  },
+  {
+   "i": 32,
+   "slot": "greenland",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "greenland",
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik's poem 'Ode til Grønland' (quoted)",
+     "when": "written earlier, quoted 2017",
+     "explicitness": "implied",
+     "words_used": [
+      "isens klage"
+     ]
+    }
+   ],
+   "note": "poem line"
+  },
+  {
+   "i": 33,
+   "slot": "greenland",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "greenland",
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik's poem 'Ode til Grønland' (quoted)",
+     "when": "written earlier, quoted 2017",
+     "explicitness": "implied",
+     "words_used": [
+      "når den begynder at knække"
+     ]
+    }
+   ],
+   "note": "poem line"
+  },
+  {
+   "i": 34,
+   "slot": "greenland",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "greenland",
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik's poem 'Ode til Grønland' (quoted)",
+     "when": "written earlier, quoted 2017",
+     "explicitness": "implied",
+     "words_used": [
+      "det strålende panser begynder at sprække"
+     ]
+    }
+   ],
+   "note": "poem line"
+  },
+  {
+   "i": 35,
+   "slot": "greenland",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "greenland",
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik's poem 'Ode til Grønland' (quoted)",
+     "when": "written earlier, quoted 2017",
+     "explicitness": "implied",
+     "words_used": [
+      "de første forårsdage"
+     ]
+    }
+   ],
+   "note": "poem line"
+  },
+  {
+   "i": 36,
+   "slot": "greenland",
+   "themes": [
+    "nature_climate"
+   ],
+   "topics": [
+    "greenland",
+    "culture_arts_language"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik, the Queen's husband",
+     "when": "ongoing (died February 2018)",
+     "explicitness": "described",
+     "words_used": [
+      "min mand"
+     ]
+    },
+    {
+     "what": "Prince Henrik's poem 'Ode til Grønland'",
+     "when": "written earlier",
+     "explicitness": "named",
+     "words_used": [
+      "Ode til Grønland"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 37,
+   "slot": "greenland",
+   "themes": [
+    "care",
+    "togetherness"
+   ],
+   "topics": [
+    "greenland",
+    "nature_weather_disaster"
+   ],
+   "tone": "mourning",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Landslide and tsunami in Karrat Fjord hitting the settlements Nuugaatsiaq and Illorsuit, four dead",
+     "when": "2017-06-17",
+     "explicitness": "named",
+     "words_used": [
+      "naturkatastrofe",
+      "Nuugaatsiaq",
+      "Illorsuit"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 38,
+   "slot": "greenland",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "greenland",
+    "nature_weather_disaster",
+    "new_year_ritual"
+   ],
+   "tone": "mourning",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "People affected by the 2017 Karrat Fjord tsunami",
+     "when": "2017-06",
+     "explicitness": "described",
+     "words_used": [
+      "dem, der er blevet ramt"
+     ]
+    },
+    {
+     "what": "Greenland",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 39,
+   "slot": "services",
+   "themes": [
+    "care",
+    "responsibility"
+   ],
+   "topics": [
+    "welfare_elderly_health",
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 40,
+   "slot": "services",
+   "themes": [
+    "security",
+    "responsibility"
+   ],
+   "topics": [
+    "police_emergency_services",
+    "defence_nato_conscription"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 41,
+   "slot": "services",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 42,
+   "slot": "services",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Danish soldiers, police and specialists deployed abroad",
+     "when": "2017",
+     "explicitness": "described",
+     "words_used": [
+      "danske soldater, politifolk og specialister"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 43,
+   "slot": "services",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "other_war_conflict"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Crown Princess Mary's visit to Danish troops in Mali (UN mission MINUSMA)",
+     "when": "2017",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsessen",
+      "Mali"
+     ]
+    },
+    {
+     "what": "Prince Joachim's visit to Danish troops in Iraq (coalition against Islamic State)",
+     "when": "2017",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Joachim",
+      "Irak"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 44,
+   "slot": "services",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "defence_nato_conscription",
+    "other_war_conflict"
+   ],
+   "tone": "neutral",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "Continued Danish military contribution in Iraq (anti-IS coalition)",
+     "when": "2018",
+     "explicitness": "named",
+     "words_used": [
+      "Irak"
+     ]
+    },
+    {
+     "what": "Continued Danish military contribution in Afghanistan (NATO Resolute Support)",
+     "when": "2018",
+     "explicitness": "named",
+     "words_used": [
+      "Afghanistan"
+     ]
+    },
+    {
+     "what": "Danish contribution to NATO's reinforced presence in the Baltic region (Enhanced Forward Presence, Estonia)",
+     "when": "from 2018",
+     "explicitness": "described",
+     "words_used": [
+      "forstærket indsats i Østersø-regionen"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 45,
+   "slot": "services",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "deployed_personnel"
+   ],
+   "tone": "grateful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 46,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 47,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "The Danish minority in South Schleswig",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "det danske mindretal i Sydslesvig"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 48,
+   "slot": "danes_abroad",
+   "themes": [
+    "trust",
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Danish-German friendship and good neighbourliness across the border",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "godt naboskab mellem danskere og tyskere"
+     ]
+    },
+    {
+     "what": "Danish associations and institutions in the border region",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de mange foreninger og institutioner"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 49,
+   "slot": "danes_abroad",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 50,
+   "slot": "thanks",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 51,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude",
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_births_weddings_children"
+   ],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Crown Prince couple, Prince Joachim, Princess Marie and their children",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Kronprinsparret",
+      "Prins Joachim",
+      "Prinsesse Marie"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 52,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude"
+   ],
+   "topics": [
+    "royal_illness_death"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Prince Henrik",
+     "when": "2017",
+     "explicitness": "named",
+     "words_used": [
+      "Prins Henrik"
+     ]
+    },
+    {
+     "what": "Prince Henrik's dementia diagnosis (announced September 2017) and his public statements in August 2017 about not wishing to be buried beside the Queen",
+     "when": "2017-08 to 2017-09",
+     "explicitness": "implied",
+     "words_used": [
+      "noget nemt år for mig og min familie"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 53,
+   "slot": "moral_appeal",
+   "themes": [
+    "togetherness",
+    "care"
+   ],
+   "topics": [],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 54,
+   "slot": "closing",
+   "themes": [
+    "care"
+   ],
+   "topics": [
+    "loneliness",
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 55,
+   "slot": "closing",
+   "themes": [
+    "hope"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 56,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}

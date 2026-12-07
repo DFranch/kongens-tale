@@ -1,0 +1,452 @@
+{
+ "year": 1992,
+ "annotator": "A",
+ "codebook_version": 1,
+ "n_paragraphs": 16,
+ "headline_themes": [
+  "newcomers",
+  "heritage_identity",
+  "togetherness"
+ ],
+ "paragraphs": [
+  {
+   "i": 0,
+   "slot": "opening",
+   "themes": [
+    "freedom_democracy",
+    "change"
+   ],
+   "topics": [
+    "eu_europe",
+    "new_year_ritual",
+    "other"
+   ],
+   "tone": "celebratory",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "collapse of communist regimes and opening of borders in Europe",
+     "when": "1989-1991",
+     "explicitness": "described",
+     "words_used": [
+      "Dybfrosne systemer, stivnede grænser tøede op og smuldrede"
+     ]
+    },
+    {
+     "what": "re-emergence of independent nations (e.g. the Baltic states)",
+     "when": "1990-1991",
+     "explicitness": "implied",
+     "words_used": [
+      "næsten glemte folkeslag og nationer"
+     ]
+    }
+   ],
+   "note": "Topic 'end of Cold War' missing; used other"
+  },
+  {
+   "i": 1,
+   "slot": "world_situation",
+   "themes": [
+    "security"
+   ],
+   "topics": [
+    "other_war_conflict",
+    "refugees_migration",
+    "equality_minorities"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "institutional",
+   "referents": [
+    {
+     "what": "war in the former Yugoslavia",
+     "when": "1991 onward",
+     "explicitness": "named",
+     "words_used": [
+      "det tidligere Jugoslavien"
+     ]
+    },
+    {
+     "what": "possibly famine in Somalia",
+     "when": "1992",
+     "explicitness": "implied",
+     "words_used": [
+      "sultende"
+     ]
+    },
+    {
+     "what": "attacks on minorities, possibly xenophobic violence in Germany (e.g. Rostock)",
+     "when": "1992",
+     "explicitness": "implied",
+     "words_used": [
+      "overgreb over for mindretal"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 2,
+   "slot": "moral_appeal",
+   "themes": [
+    "newcomers",
+    "heritage_identity"
+   ],
+   "topics": [
+    "other_war_conflict",
+    "sport",
+    "integration"
+   ],
+   "tone": "worried",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "war in Europe (former Yugoslavia)",
+     "when": "1991 onward",
+     "explicitness": "described",
+     "words_used": [
+      "der er krig, også i Europa"
+     ]
+    },
+    {
+     "what": "Denmark winning the European Football Championship",
+     "when": "1992-06-26",
+     "explicitness": "described",
+     "words_used": [
+      "en fodboldsejr"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 3,
+   "slot": "moral_appeal",
+   "themes": [
+    "heritage_identity",
+    "newcomers"
+   ],
+   "topics": [
+    "sport"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "celebrations of Danish football (Euro 92 victory)",
+     "when": "1992-06",
+     "explicitness": "described",
+     "words_used": [
+      "dansk fodbold"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 4,
+   "slot": "moral_appeal",
+   "themes": [
+    "newcomers",
+    "heritage_identity"
+   ],
+   "topics": [
+    "integration",
+    "equality_minorities"
+   ],
+   "tone": "admonishing",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 5,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness",
+    "heritage_identity"
+   ],
+   "topics": [],
+   "tone": "grateful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 6,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness",
+    "care"
+   ],
+   "topics": [
+    "economy_jobs",
+    "welfare_elderly_health"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "economic downturn and high unemployment in Denmark",
+     "when": "1992",
+     "explicitness": "described",
+     "words_used": [
+      "krise eller arbejdsløshed"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 7,
+   "slot": "domestic_theme",
+   "themes": [
+    "togetherness",
+    "responsibility"
+   ],
+   "topics": [],
+   "tone": "hopeful",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 8,
+   "slot": "services",
+   "themes": [
+    "gratitude",
+    "responsibility"
+   ],
+   "topics": [
+    "deployed_personnel",
+    "development_aid_poverty_abroad"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "Red Cross",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Røde Kors"
+     ]
+    },
+    {
+     "what": "United Nations",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "De Forenede Nationer"
+     ]
+    },
+    {
+     "what": "European Community",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "EF"
+     ]
+    },
+    {
+     "what": "private Danish aid organisations",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "private hjælpeorganisationer"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 9,
+   "slot": "danes_abroad",
+   "themes": [
+    "heritage_identity"
+   ],
+   "topics": [
+    "south_schleswig_danes_abroad",
+    "seafarers_fishing_farming"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Danish minority in South Schleswig (Germany)",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "de danske syd for grænsen"
+     ]
+    },
+    {
+     "what": "Danish seafarers",
+     "when": "ongoing",
+     "explicitness": "described",
+     "words_used": [
+      "til søs"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 10,
+   "slot": "domestic_theme",
+   "themes": [
+    "newcomers",
+    "care"
+   ],
+   "topics": [
+    "refugees_migration"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "mixed",
+   "referents": [
+    {
+     "what": "refugees in Denmark, possibly incl. those from the war in Bosnia",
+     "when": "1992",
+     "explicitness": "implied",
+     "words_used": [
+      "en nytårsaften i udlændighed"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 11,
+   "slot": "faroe_islands",
+   "themes": [
+    "realm_unity",
+    "hope"
+   ],
+   "topics": [
+    "faroe_islands",
+    "greenland",
+    "economy_jobs"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "Faroese economic and banking crisis",
+     "when": "1992",
+     "explicitness": "described",
+     "words_used": [
+      "krisetider",
+      "På Færøerne"
+     ]
+    },
+    {
+     "what": "Greenland",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Grønland"
+     ]
+    }
+   ],
+   "note": "Also greets Greenland"
+  },
+  {
+   "i": 12,
+   "slot": "royal_family",
+   "themes": [
+    "gratitude",
+    "royal_continuity"
+   ],
+   "topics": [
+    "royal_transition_jubilee"
+   ],
+   "tone": "grateful",
+   "time_direction": "past_year",
+   "voice": "personal",
+   "referents": [
+    {
+     "what": "silver wedding of Queen Margrethe and Prince Henrik",
+     "when": "1992-06-10",
+     "explicitness": "named",
+     "words_used": [
+      "sølvbrvlluppets"
+     ]
+    },
+    {
+     "what": "Prince Henrik, the Prince Consort",
+     "when": "ongoing",
+     "explicitness": "named",
+     "words_used": [
+      "Prinsen"
+     ]
+    },
+    {
+     "what": "silver wedding celebrations in Copenhagen and around the country",
+     "when": "summer 1992",
+     "explicitness": "described",
+     "words_used": [
+      "hovedstaden"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "i": 13,
+   "slot": "closing",
+   "themes": [
+    "hope",
+    "togetherness"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "mixed",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 14,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "hopeful",
+   "time_direction": "next_year",
+   "voice": "personal",
+   "referents": [],
+   "note": ""
+  },
+  {
+   "i": 15,
+   "slot": "closing",
+   "themes": [
+    "none"
+   ],
+   "topics": [
+    "new_year_ritual"
+   ],
+   "tone": "neutral",
+   "time_direction": "timeless",
+   "voice": "institutional",
+   "referents": [],
+   "note": ""
+  }
+ ]
+}
