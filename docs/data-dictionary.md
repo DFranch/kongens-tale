@@ -101,6 +101,18 @@ What was publicly known about the year before the speech. For past years the cut
 
 `notes.md` lists thin areas and where hindsight may still have crept in.
 
+## `data/raw/wikipedia_asof/<year>/` (Phase 1)
+
+Wikipedia year pages as they stood on 20 December of each year, fetched with `scripts/fetch_wikipedia_asof.py`. They are the dated starting point for year dossiers, so that event selection does not depend on hindsight.
+
+| File | Contents |
+|---|---|
+| `da.wikitext` | Danish Wikipedia page "<year>" at the last revision on or before the cutoff |
+| `en.wikitext` | English Wikipedia page "<year> in Denmark" at the same cutoff |
+| `../index.json` | Per year and language: page title, revision id, revision timestamp, length |
+
+Text from Wikipedia, licensed CC BY-SA 4.0; the revision ids in `index.json` identify the exact versions and their authors.
+
 ## `data/raw/mood/` (Phase 1)
 
 Measurements of national mood that are public before the speech.
