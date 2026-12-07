@@ -1,0 +1,2292 @@
+[
+{
+"id": "2016-001",
+"topics": [
+"new_year_ritual"
+],
+"themes_evoked": [],
+"danish_terms": [
+"nytårstaffel",
+"nytårskur",
+"Amalienborg",
+"guldkaret",
+"dronning"
+]
+},
+{
+"id": "2016-002",
+"topics": [
+"science_research"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Naur",
+"datalog",
+"dødsfald",
+"Turing",
+"datalogi"
+]
+},
+{
+"id": "2016-003",
+"topics": [
+"refugees_migration",
+"nordic_neighbours"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"grænsekontrol",
+"Padborg",
+"Sverige",
+"Løkke",
+"grænse"
+]
+},
+{
+"id": "2016-004",
+"topics": [
+"refugees_migration",
+"children_school"
+],
+"themes_evoked": [
+"care",
+"newcomers"
+],
+"danish_terms": [
+"uledsagede",
+"flygtningebørn",
+"asylbørn",
+"Støjberg",
+"Syrien"
+]
+},
+{
+"id": "2016-005",
+"topics": [
+"other_war_conflict",
+"defence_nato_conscription"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"specialstyrker",
+"Syrien",
+"Islamisk",
+"Stat",
+"koalition"
+]
+},
+{
+"id": "2016-006",
+"topics": [
+"royal_initiatives",
+"children_school"
+],
+"themes_evoked": [
+"care",
+"youth"
+],
+"danish_terms": [
+"Mary",
+"Fonden",
+"mobning",
+"kronprinsesse",
+"Hjerteforeningen"
+]
+},
+{
+"id": "2016-007",
+"topics": [
+"terrorism"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"Kundby",
+"pige",
+"sprængstof",
+"anholdt",
+"terror"
+]
+},
+{
+"id": "2016-008",
+"topics": [
+"terrorism",
+"royal_travel_state_visits"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"Ouagadougou",
+"Burkina",
+"Faso",
+"kronprinsesse",
+"terrorangreb"
+]
+},
+{
+"id": "2016-009",
+"topics": [
+"refugees_migration"
+],
+"themes_evoked": [
+"care",
+"freedom_democracy"
+],
+"danish_terms": [
+"menneskesmugling",
+"flygtninge",
+"bøde",
+"dom",
+"grænse"
+]
+},
+{
+"id": "2016-010",
+"topics": [
+"culture_arts_language"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Pade",
+"komponist",
+"elektronisk",
+"modstandskvinde",
+"dødsfald"
+]
+},
+{
+"id": "2016-011",
+"topics": [
+"royal_travel_state_visits",
+"nordic_neighbours"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Joachim",
+"Marie",
+"Reykjavik",
+"Island",
+"jubilæum"
+]
+},
+{
+"id": "2016-012",
+"topics": [
+"nordic_neighbours",
+"economy_jobs"
+],
+"themes_evoked": [],
+"danish_terms": [
+"ID-kontrol",
+"Øresund",
+"pendlere",
+"Kastrup",
+"Sverige"
+]
+},
+{
+"id": "2016-013",
+"topics": [
+"refugees_migration",
+"democracy_elections_politics"
+],
+"themes_evoked": [
+"newcomers",
+"freedom_democracy"
+],
+"danish_terms": [
+"smykkelov",
+"asylansøgere",
+"Folketinget",
+"familiesammenføring",
+"Støjberg"
+]
+},
+{
+"id": "2016-014",
+"topics": [
+"welfare_elderly_health"
+],
+"themes_evoked": [],
+"danish_terms": [
+"zika",
+"virus",
+"smitte",
+"Brasilien",
+"epidemi"
+]
+},
+{
+"id": "2016-015",
+"topics": [
+"royal_travel_state_visits"
+],
+"themes_evoked": [
+"realm_unity"
+],
+"danish_terms": [
+"Dannebrog",
+"kongeskib",
+"sommertogt",
+"Lolland",
+"Færøerne"
+]
+},
+{
+"id": "2016-016",
+"topics": [
+"royal_initiatives",
+"equality_minorities"
+],
+"themes_evoked": [
+"care"
+],
+"danish_terms": [
+"kronprinsesse",
+"konference",
+"kvinder",
+"rettigheder",
+"København"
+]
+},
+{
+"id": "2016-017",
+"topics": [
+"royal_births_weddings_children"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Marie",
+"prinsesse",
+"fødselsdag"
+]
+},
+{
+"id": "2016-018",
+"topics": [
+"volunteering_civil_society",
+"development_aid_poverty_abroad"
+],
+"themes_evoked": [
+"care",
+"togetherness"
+],
+"danish_terms": [
+"Danmarks",
+"Indsamling",
+"indsamling",
+"velgørenhed",
+"DR"
+]
+},
+{
+"id": "2016-019",
+"topics": [
+"culture_arts_language"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Rivad",
+"fotograf",
+"dødsfald",
+"dokumentarfotograf"
+]
+},
+{
+"id": "2016-020",
+"topics": [
+"terrorism",
+"history_anniversary"
+],
+"themes_evoked": [
+"security",
+"togetherness"
+],
+"danish_terms": [
+"Krudttønden",
+"synagoge",
+"terrorangreb",
+"årsdag",
+"København"
+]
+},
+{
+"id": "2016-021",
+"topics": [
+"other_war_conflict",
+"defence_nato_conscription"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"Islamisk",
+"Stat",
+"forsvarsminister",
+"F-16",
+"koalition"
+]
+},
+{
+"id": "2016-022",
+"topics": [
+"culture_arts_language"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Dyrholm",
+"Vinterberg",
+"Kollektivet",
+"Berlinalen",
+"sølvbjørn"
+]
+},
+{
+"id": "2016-023",
+"topics": [
+"culture_arts_language"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Hansen",
+"skuespiller",
+"operasanger",
+"dødsfald"
+]
+},
+{
+"id": "2016-024",
+"topics": [
+"royal_initiatives",
+"volunteering_civil_society"
+],
+"themes_evoked": [
+"responsibility",
+"nature_climate"
+],
+"danish_terms": [
+"WeFood",
+"madspild",
+"Folkekirkens",
+"Nødhjælp",
+"prinsesse"
+]
+},
+{
+"id": "2016-025",
+"topics": [
+"royal_travel_state_visits",
+"business_innovation"
+],
+"themes_evoked": [],
+"danish_terms": [
+"kronprinsparret",
+"Saudi-Arabien",
+"Qatar",
+"erhvervsfremstød",
+"eksport"
+]
+},
+{
+"id": "2016-026",
+"topics": [
+"democracy_elections_politics",
+"seafarers_fishing_farming"
+],
+"themes_evoked": [],
+"danish_terms": [
+"landbrugspakke",
+"Kjer",
+"minister",
+"Lunde",
+"ministerrokade"
+]
+},
+{
+"id": "2016-027",
+"topics": [
+"faroe_islands",
+"disability_vulnerable_groups"
+],
+"themes_evoked": [
+"realm_unity",
+"care"
+],
+"danish_terms": [
+"Færøerne",
+"Marie",
+"autisme",
+"Landsforeningen",
+"jubilæum"
+]
+},
+{
+"id": "2016-028",
+"topics": [
+"refugees_migration"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"grænsekontrol",
+"forlængelse",
+"Støjberg",
+"grænse"
+]
+},
+{
+"id": "2016-029",
+"topics": [
+"greenland",
+"sport"
+],
+"themes_evoked": [
+"realm_unity",
+"youth"
+],
+"danish_terms": [
+"Arctic",
+"Nuuk",
+"Grønland",
+"kronprins",
+"Winter"
+]
+},
+{
+"id": "2016-030",
+"topics": [
+"other_war_conflict",
+"usa_great_powers"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"Kerry",
+"Islamisk",
+"Stat",
+"USA",
+"Danmark"
+]
+},
+{
+"id": "2016-031",
+"topics": [
+"integration",
+"church_faith_christmas"
+],
+"themes_evoked": [
+"trust",
+"freedom_democracy"
+],
+"danish_terms": [
+"imamer",
+"moskeer",
+"TV2",
+"hadprædikanter",
+"dokumentar"
+]
+},
+{
+"id": "2016-032",
+"topics": [
+"culture_arts_language"
+],
+"themes_evoked": [],
+"danish_terms": [
+"dronning",
+"kunstnere",
+"Christiansborg",
+"aftenselskab",
+"kultur"
+]
+},
+{
+"id": "2016-033",
+"topics": [
+"democracy_elections_politics"
+],
+"themes_evoked": [
+"freedom_democracy",
+"heritage_identity"
+],
+"danish_terms": [
+"Anker",
+"Jørgensen",
+"statsminister",
+"Socialdemokratiet",
+"dødsfald"
+]
+},
+{
+"id": "2016-034",
+"topics": [
+"terrorism",
+"eu_europe"
+],
+"themes_evoked": [
+"security",
+"togetherness"
+],
+"danish_terms": [
+"Bruxelles",
+"terror",
+"lufthavn",
+"metro",
+"Belgien"
+]
+},
+{
+"id": "2016-035",
+"topics": [
+"economy_jobs"
+],
+"themes_evoked": [
+"responsibility",
+"trust"
+],
+"danish_terms": [
+"Panama",
+"Nordea",
+"Jyske",
+"skattely",
+"SKAT"
+]
+},
+{
+"id": "2016-036",
+"topics": [
+"refugees_migration",
+"eu_europe"
+],
+"themes_evoked": [],
+"danish_terms": [
+"EU-Domstolen",
+"familiesammenføring",
+"tyrkere",
+"dom",
+"Luxembourg"
+]
+},
+{
+"id": "2016-037",
+"topics": [
+"royal_travel_state_visits"
+],
+"themes_evoked": [],
+"danish_terms": [
+"statsbesøg",
+"Mexico",
+"Fredensborg",
+"gallataffel",
+"Kronborg"
+]
+},
+{
+"id": "2016-038",
+"topics": [
+"royal_transition_jubilee"
+],
+"themes_evoked": [
+"gratitude",
+"royal_continuity"
+],
+"danish_terms": [
+"dronning",
+"fødselsdag",
+"Amalienborg",
+"balkon",
+"hjemmeside"
+]
+},
+{
+"id": "2016-039",
+"topics": [
+"nature_weather_disaster"
+],
+"themes_evoked": [
+"care"
+],
+"danish_terms": [
+"jordskælv",
+"Ecuador",
+"dræbte",
+"katastrofe"
+]
+},
+{
+"id": "2016-040",
+"topics": [
+"science_research"
+],
+"themes_evoked": [],
+"danish_terms": [
+"videnskabspris",
+"Svenning",
+"Aarhus",
+"Universitet",
+"dronning"
+]
+},
+{
+"id": "2016-041",
+"topics": [
+"deployed_personnel",
+"other_war_conflict"
+],
+"themes_evoked": [
+"security",
+"gratitude"
+],
+"danish_terms": [
+"kronprins",
+"Irak",
+"soldater",
+"Al",
+"Asad"
+]
+},
+{
+"id": "2016-042",
+"topics": [
+"royal_travel_state_visits",
+"development_aid_poverty_abroad"
+],
+"themes_evoked": [
+"care",
+"freedom_democracy"
+],
+"danish_terms": [
+"Burkina",
+"Faso",
+"kronprinsesse",
+"kvinder",
+"udviklingsbistand"
+]
+},
+{
+"id": "2016-043",
+"topics": [
+"defence_nato_conscription"
+],
+"themes_evoked": [],
+"danish_terms": [
+"kampfly",
+"milliarder",
+"forsvar",
+"indkøb",
+"måling"
+]
+},
+{
+"id": "2016-044",
+"topics": [
+"nordic_neighbours",
+"royal_travel_state_visits"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Carl",
+"Gustaf",
+"Stockholm",
+"fødselsdag",
+"Sverige"
+]
+},
+{
+"id": "2016-045",
+"topics": [
+"economy_jobs",
+"seafarers_fishing_farming"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Mærsk",
+"overskud",
+"fragtrater",
+"olie",
+"regnskab"
+]
+},
+{
+"id": "2016-046",
+"topics": [
+"refugees_migration"
+],
+"themes_evoked": [
+"newcomers"
+],
+"danish_terms": [
+"asylansøgere",
+"stramninger",
+"asylansøgninger",
+"flygtninge"
+]
+},
+{
+"id": "2016-047",
+"topics": [
+"eu_europe",
+"refugees_migration"
+],
+"themes_evoked": [],
+"danish_terms": [
+"retsforbehold",
+"EU-Kommissionen",
+"fordeling",
+"flygtninge",
+"Bruxelles"
+]
+},
+{
+"id": "2016-048",
+"topics": [
+"defence_nato_conscription"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"F-35",
+"kampfly",
+"Løkke",
+"forsvarsforlig",
+"Christensen"
+]
+},
+{
+"id": "2016-049",
+"topics": [
+"culture_arts_language",
+"climate_green_transition"
+],
+"themes_evoked": [
+"nature_climate"
+],
+"danish_terms": [
+"kronprinsesse",
+"mode",
+"bæredygtighed",
+"Fashion",
+"Summit"
+]
+},
+{
+"id": "2016-050",
+"topics": [
+"equality_minorities",
+"welfare_elderly_health"
+],
+"themes_evoked": [
+"care",
+"freedom_democracy"
+],
+"danish_terms": [
+"Women",
+"Deliver",
+"kvinder",
+"piger",
+"sundhed"
+]
+},
+{
+"id": "2016-051",
+"topics": [
+"eu_europe"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Europol",
+"retsforbehold",
+"folkeafstemning",
+"EU",
+"politisamarbejde"
+]
+},
+{
+"id": "2016-052",
+"topics": [
+"nordic_neighbours",
+"royal_births_weddings_children"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Oscar",
+"dåb",
+"Stockholm",
+"kronprinsparret",
+"Sverige"
+]
+},
+{
+"id": "2016-053",
+"topics": [
+"history_anniversary",
+"culture_arts_language"
+],
+"themes_evoked": [
+"heritage_identity"
+],
+"danish_terms": [
+"Borgring",
+"vikingeborg",
+"Køge",
+"ringborg",
+"dronning"
+]
+},
+{
+"id": "2016-054",
+"topics": [
+"technology_social_media_ai"
+],
+"themes_evoked": [
+"royal_continuity"
+],
+"danish_terms": [
+"Kongehuset",
+"Facebook",
+"Instagram",
+"sociale",
+"medier"
+]
+},
+{
+"id": "2016-055",
+"topics": [
+"royal_travel_state_visits"
+],
+"themes_evoked": [
+"togetherness"
+],
+"danish_terms": [
+"Dannebrog",
+"sommertogt",
+"Lolland",
+"Nakskov",
+"Varde"
+]
+},
+{
+"id": "2016-056",
+"topics": [
+"nature_weather_disaster"
+],
+"themes_evoked": [],
+"danish_terms": [
+"hedebølge",
+"DMI",
+"varme",
+"sommer"
+]
+},
+{
+"id": "2016-057",
+"topics": [
+"refugees_migration"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"grænsekontrol",
+"forlængelse",
+"november",
+"grænse"
+]
+},
+{
+"id": "2016-058",
+"topics": [
+"defence_nato_conscription",
+"volunteering_civil_society"
+],
+"themes_evoked": [
+"security",
+"responsibility"
+],
+"danish_terms": [
+"Hjemmeværnet",
+"kronprins",
+"Seahawk",
+"helikoptere",
+"parade"
+]
+},
+{
+"id": "2016-059",
+"topics": [
+"economy_jobs",
+"business_innovation"
+],
+"themes_evoked": [],
+"danish_terms": [
+"DONG",
+"børsnotering",
+"Nasdaq",
+"aktier",
+"staten"
+]
+},
+{
+"id": "2016-060",
+"topics": [
+"royal_travel_state_visits"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Duda",
+"Polen",
+"præsident",
+"Amalienborg",
+"dronning"
+]
+},
+{
+"id": "2016-061",
+"topics": [
+"sport"
+],
+"themes_evoked": [],
+"danish_terms": [
+"EM",
+"fodbold",
+"Frankrig",
+"landshold",
+"Portugal"
+]
+},
+{
+"id": "2016-062",
+"topics": [
+"terrorism",
+"equality_minorities"
+],
+"themes_evoked": [
+"security",
+"trust"
+],
+"danish_terms": [
+"Orlando",
+"skyderi",
+"natklub",
+"homoseksuelle",
+"kondolence"
+]
+},
+{
+"id": "2016-063",
+"topics": [
+"faroe_islands",
+"royal_travel_state_visits"
+],
+"themes_evoked": [
+"realm_unity",
+"heritage_identity"
+],
+"danish_terms": [
+"Færøerne",
+"Tórshavn",
+"Dannebrog",
+"Johannesen",
+"kædedans"
+]
+},
+{
+"id": "2016-064",
+"topics": [
+"culture_arts_language",
+"royal_travel_state_visits"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Benedikte",
+"Beijing",
+"Kina",
+"ballet",
+"Kongelige"
+]
+},
+{
+"id": "2016-065",
+"topics": [
+"usa_great_powers"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Kerry",
+"udenrigsminister",
+"USA",
+"dronning",
+"København"
+]
+},
+{
+"id": "2016-066",
+"topics": [
+"eu_europe"
+],
+"themes_evoked": [
+"change",
+"togetherness"
+],
+"danish_terms": [
+"Brexit",
+"Storbritannien",
+"EU",
+"folkeafstemning",
+"Løkke"
+]
+},
+{
+"id": "2016-067",
+"topics": [
+"culture_arts_language"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Askepot",
+"ballet",
+"Tivoli",
+"Pantomimeteatret",
+"dronning"
+]
+},
+{
+"id": "2016-068",
+"topics": [
+"police_emergency_services"
+],
+"themes_evoked": [
+"responsibility"
+],
+"danish_terms": [
+"Marie",
+"Beredskabsstyrelsen",
+"prinsesse",
+"Birkerød"
+]
+},
+{
+"id": "2016-069",
+"topics": [
+"terrorism"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"Istanbul",
+"Atatürk",
+"lufthavn",
+"terrorangreb",
+"Tyrkiet"
+]
+},
+{
+"id": "2016-070",
+"topics": [
+"royal_travel_state_visits"
+],
+"themes_evoked": [],
+"danish_terms": [
+"statsbesøg",
+"Tyrkiet",
+"Erdoğan",
+"dronning",
+"Ankara"
+]
+},
+{
+"id": "2016-071",
+"topics": [
+"eu_europe"
+],
+"themes_evoked": [],
+"danish_terms": [
+"EU",
+"måling",
+"Brexit",
+"folkeafstemning",
+"opbakning"
+]
+},
+{
+"id": "2016-072",
+"topics": [
+"climate_green_transition",
+"business_innovation"
+],
+"themes_evoked": [
+"nature_climate"
+],
+"danish_terms": [
+"DONG",
+"havvind",
+"Borssele",
+"Holland",
+"udbud"
+]
+},
+{
+"id": "2016-073",
+"topics": [
+"youth_wellbeing",
+"volunteering_civil_society"
+],
+"themes_evoked": [
+"youth",
+"togetherness"
+],
+"danish_terms": [
+"FDF",
+"landslejr",
+"dronning",
+"spejdere"
+]
+},
+{
+"id": "2016-074",
+"topics": [
+"terrorism"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"Nice",
+"lastbil",
+"terror",
+"Frankrig",
+"Hollande"
+]
+},
+{
+"id": "2016-075",
+"topics": [
+"south_schleswig_danes_abroad",
+"royal_travel_state_visits"
+],
+"themes_evoked": [
+"heritage_identity"
+],
+"danish_terms": [
+"Gråsten",
+"Sønderborg",
+"ringridning",
+"dronning",
+"sommerophold"
+]
+},
+{
+"id": "2016-076",
+"topics": [
+"terrorism",
+"refugees_migration"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"Würzburg",
+"økseangreb",
+"tog",
+"Tyskland",
+"asylansøger"
+]
+},
+{
+"id": "2016-077",
+"topics": [
+"terrorism"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"München",
+"skyderi",
+"indkøbscenter",
+"Tyskland"
+]
+},
+{
+"id": "2016-078",
+"topics": [
+"sport",
+"royal_travel_state_visits"
+],
+"themes_evoked": [],
+"danish_terms": [
+"OL",
+"Rio",
+"kronprins",
+"IOC",
+"Brasilien"
+]
+},
+{
+"id": "2016-079",
+"topics": [
+"sport"
+],
+"themes_evoked": [
+"gratitude",
+"togetherness"
+],
+"danish_terms": [
+"OL",
+"Rio",
+"medaljer",
+"Fuglsang",
+"Slott"
+]
+},
+{
+"id": "2016-080",
+"topics": [
+"royal_travel_state_visits",
+"democracy_elections_politics"
+],
+"themes_evoked": [
+"freedom_democracy"
+],
+"danish_terms": [
+"statsbesøg",
+"Tyrkiet",
+"kupforsøg",
+"udsat",
+"dronning"
+]
+},
+{
+"id": "2016-081",
+"topics": [
+"economy_jobs",
+"business_innovation"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Mærsk",
+"Skou",
+"overskud",
+"opsplitning",
+"koncern"
+]
+},
+{
+"id": "2016-082",
+"topics": [
+"terrorism",
+"royal_travel_state_visits"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"Cayx",
+"Cahors",
+"koncerter",
+"aflyst",
+"sikkerhed"
+]
+},
+{
+"id": "2016-083",
+"topics": [
+"sport"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Blume",
+"OL",
+"guld",
+"svømning",
+"Rio"
+]
+},
+{
+"id": "2016-084",
+"topics": [
+"climate_green_transition",
+"business_innovation"
+],
+"themes_evoked": [
+"nature_climate"
+],
+"danish_terms": [
+"DONG",
+"Hornsea",
+"havvindmøllepark",
+"England",
+"vindmøller"
+]
+},
+{
+"id": "2016-085",
+"topics": [
+"sport"
+],
+"themes_evoked": [
+"togetherness",
+"gratitude"
+],
+"danish_terms": [
+"håndbold",
+"OL",
+"guld",
+"Landin",
+"Hansen"
+]
+},
+{
+"id": "2016-086",
+"topics": [
+"greenland",
+"royal_initiatives"
+],
+"themes_evoked": [
+"care",
+"realm_unity"
+],
+"danish_terms": [
+"Grønland",
+"Nuuk",
+"vold",
+"kronprinsesse",
+"Mary"
+]
+},
+{
+"id": "2016-087",
+"topics": [
+"royal_births_weddings_children"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Anne-Marie",
+"dronning",
+"Grækenland",
+"fødselsdag"
+]
+},
+{
+"id": "2016-088",
+"topics": [
+"economy_jobs",
+"democracy_elections_politics"
+],
+"themes_evoked": [],
+"danish_terms": [
+"2025-plan",
+"pensionsalder",
+"topskat",
+"Liberal",
+"Alliance"
+]
+},
+{
+"id": "2016-089",
+"topics": [
+"police_emergency_services",
+"terrorism"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"Christiania",
+"politibetjente",
+"skud",
+"Pusher",
+"Islamisk"
+]
+},
+{
+"id": "2016-090",
+"topics": [
+"police_emergency_services",
+"volunteering_civil_society"
+],
+"themes_evoked": [
+"security",
+"togetherness"
+],
+"danish_terms": [
+"Christiania",
+"Pusher",
+"hash",
+"boder",
+"beboere"
+]
+},
+{
+"id": "2016-091",
+"topics": [
+"royal_travel_state_visits",
+"deployed_personnel"
+],
+"themes_evoked": [
+"gratitude"
+],
+"danish_terms": [
+"Dannebrog",
+"Odsherred",
+"Favrskov",
+"Langeland",
+"flagdag"
+]
+},
+{
+"id": "2016-092",
+"topics": [
+"history_anniversary",
+"business_innovation"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Nordsøen",
+"olie",
+"Esbjerg",
+"jubilæum",
+"kronprins"
+]
+},
+{
+"id": "2016-093",
+"topics": [
+"other"
+],
+"themes_evoked": [],
+"danish_terms": [
+"motorvej",
+"Silkeborg",
+"kronprins",
+"Herning",
+"indvielse"
+]
+},
+{
+"id": "2016-094",
+"topics": [
+"welfare_elderly_health"
+],
+"themes_evoked": [],
+"danish_terms": [
+"WHO",
+"Europa",
+"kronprinsesse",
+"regionalkomité",
+"sundhed"
+]
+},
+{
+"id": "2016-095",
+"topics": [
+"royal_travel_state_visits"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Grybauskaitė",
+"Litauen",
+"præsident",
+"dronning",
+"Amalienborg"
+]
+},
+{
+"id": "2016-096",
+"topics": [
+"economy_jobs",
+"democracy_elections_politics"
+],
+"themes_evoked": [
+"trust"
+],
+"danish_terms": [
+"DONG",
+"Goldman",
+"Sachs",
+"Rigsrevisionen",
+"Statsrevisorerne"
+]
+},
+{
+"id": "2016-097",
+"topics": [
+"equality_minorities",
+"development_aid_poverty_abroad"
+],
+"themes_evoked": [
+"care"
+],
+"danish_terms": [
+"kronprinsesse",
+"FN",
+"New",
+"York",
+"mødresundhed"
+]
+},
+{
+"id": "2016-098",
+"topics": [
+"deployed_personnel",
+"other_war_conflict"
+],
+"themes_evoked": [
+"security",
+"gratitude"
+],
+"danish_terms": [
+"kronprins",
+"Mali",
+"soldater",
+"FN",
+"MINUSMA"
+]
+},
+{
+"id": "2016-099",
+"topics": [
+"nature_weather_disaster"
+],
+"themes_evoked": [
+"heritage_identity"
+],
+"danish_terms": [
+"Svinkløv",
+"Badehotel",
+"brand",
+"Jammerbugt"
+]
+},
+{
+"id": "2016-100",
+"topics": [
+"business_innovation",
+"usa_great_powers"
+],
+"themes_evoked": [],
+"danish_terms": [
+"kronprinsparret",
+"USA",
+"Washington",
+"Boston",
+"erhvervsfremstød"
+]
+},
+{
+"id": "2016-101",
+"topics": [
+"other_war_conflict"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Peres",
+"Israel",
+"dødsfald",
+"fredsprismodtager",
+"kondolence"
+]
+},
+{
+"id": "2016-102",
+"topics": [
+"economy_jobs"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Novo",
+"Nordisk",
+"fyringer",
+"Bagsværd",
+"job"
+]
+},
+{
+"id": "2016-103",
+"topics": [
+"economy_jobs"
+],
+"themes_evoked": [
+"responsibility"
+],
+"danish_terms": [
+"SKAT",
+"Panama",
+"papirer",
+"skattely",
+"Lauritzen"
+]
+},
+{
+"id": "2016-104",
+"topics": [
+"nature_weather_disaster",
+"climate_green_transition"
+],
+"themes_evoked": [],
+"danish_terms": [
+"september",
+"DMI",
+"varmerekord",
+"solskin",
+"vejr"
+]
+},
+{
+"id": "2016-105",
+"topics": [
+"church_faith_christmas",
+"history_anniversary"
+],
+"themes_evoked": [
+"heritage_identity"
+],
+"danish_terms": [
+"Wittenberg",
+"reformationen",
+"slotskirke",
+"dronning",
+"Luther"
+]
+},
+{
+"id": "2016-106",
+"topics": [
+"democracy_elections_politics"
+],
+"themes_evoked": [
+"freedom_democracy"
+],
+"danish_terms": [
+"Folketinget",
+"åbning",
+"Løkke",
+"åbningstale",
+"2025-plan"
+]
+},
+{
+"id": "2016-107",
+"topics": [
+"nature_weather_disaster"
+],
+"themes_evoked": [
+"care"
+],
+"danish_terms": [
+"orkan",
+"Matthew",
+"Haiti",
+"ofre"
+]
+},
+{
+"id": "2016-108",
+"topics": [
+"culture_arts_language",
+"volunteering_civil_society"
+],
+"themes_evoked": [
+"gratitude"
+],
+"danish_terms": [
+"Kronprinsparrets",
+"Priser",
+"Stjernedrys",
+"kronprinsparret",
+"kultur"
+]
+},
+{
+"id": "2016-109",
+"topics": [
+"culture_arts_language"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Dylan",
+"Nobelpris",
+"litteratur",
+"Svenska",
+"Akademien"
+]
+},
+{
+"id": "2016-110",
+"topics": [
+"royal_illness_death"
+],
+"themes_evoked": [],
+"danish_terms": [
+"kronprins",
+"trampolin",
+"nakke",
+"brud",
+"halskrave"
+]
+},
+{
+"id": "2016-111",
+"topics": [
+"other"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Bhumibol",
+"Thailand",
+"konge",
+"dødsfald",
+"kondolence"
+]
+},
+{
+"id": "2016-112",
+"topics": [
+"sport"
+],
+"themes_evoked": [
+"gratitude"
+],
+"danish_terms": [
+"OL",
+"Paralympics",
+"reception",
+"Christiansborg",
+"dronning"
+]
+},
+{
+"id": "2016-113",
+"topics": [
+"royal_illness_death"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Marie",
+"prinsesse",
+"farmor",
+"dødsfald",
+"Paris"
+]
+},
+{
+"id": "2016-114",
+"topics": [
+"police_emergency_services"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"Christiania",
+"skud",
+"skudepisode",
+"politi"
+]
+},
+{
+"id": "2016-115",
+"topics": [
+"welfare_elderly_health"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Randers",
+"sygehus",
+"akutmodtagelse",
+"kronprinsesse"
+]
+},
+{
+"id": "2016-116",
+"topics": [
+"history_anniversary",
+"science_research"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Syddansk",
+"Universitet",
+"SDU",
+"Odense",
+"jubilæum"
+]
+},
+{
+"id": "2016-117",
+"topics": [
+"nordic_neighbours"
+],
+"themes_evoked": [
+"togetherness"
+],
+"danish_terms": [
+"Nordisk",
+"Råd",
+"session",
+"København",
+"dronning"
+]
+},
+{
+"id": "2016-118",
+"topics": [
+"democracy_elections_politics"
+],
+"themes_evoked": [],
+"danish_terms": [
+"regeringskrise",
+"Løkke",
+"Samuelsen",
+"Pape",
+"valg"
+]
+},
+{
+"id": "2016-119",
+"topics": [
+"nordic_neighbours"
+],
+"themes_evoked": [],
+"danish_terms": [
+"ID-kontrol",
+"Sverige",
+"Øresund",
+"pendlere"
+]
+},
+{
+"id": "2016-120",
+"topics": [
+"development_aid_poverty_abroad",
+"royal_travel_state_visits"
+],
+"themes_evoked": [
+"care"
+],
+"danish_terms": [
+"Marie",
+"Myanmar",
+"Folkekirkens",
+"Nødhjælp",
+"fattigdom"
+]
+},
+{
+"id": "2016-121",
+"topics": [
+"usa_great_powers",
+"democracy_elections_politics"
+],
+"themes_evoked": [
+"change",
+"freedom_democracy"
+],
+"danish_terms": [
+"Trump",
+"præsidentvalg",
+"USA",
+"valg"
+]
+},
+{
+"id": "2016-122",
+"topics": [
+"royal_travel_state_visits",
+"youth_wellbeing"
+],
+"themes_evoked": [
+"youth"
+],
+"danish_terms": [
+"Benedikte",
+"Indien",
+"Pune",
+"spejdere",
+"pigespejdere"
+]
+},
+{
+"id": "2016-123",
+"topics": [
+"royal_births_weddings_children"
+],
+"themes_evoked": [],
+"danish_terms": [
+"kobberbryllup",
+"kronprinsparret",
+"Amalienborg",
+"morgensang"
+]
+},
+{
+"id": "2016-124",
+"topics": [
+"refugees_migration"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"grænsekontrol",
+"forlængelse",
+"grænse"
+]
+},
+{
+"id": "2016-125",
+"topics": [
+"democracy_elections_politics",
+"integration"
+],
+"themes_evoked": [
+"newcomers"
+],
+"danish_terms": [
+"finanslov",
+"Dansk",
+"Folkeparti",
+"permanent",
+"opholdstilladelse"
+]
+},
+{
+"id": "2016-126",
+"topics": [
+"welfare_elderly_health",
+"development_aid_poverty_abroad"
+],
+"themes_evoked": [
+"care"
+],
+"danish_terms": [
+"Moldova",
+"WHO",
+"kronprinsesse",
+"vaccination",
+"mødresundhed"
+]
+},
+{
+"id": "2016-127",
+"topics": [
+"welfare_elderly_health"
+],
+"themes_evoked": [
+"care"
+],
+"danish_terms": [
+"Kolding",
+"sygehus",
+"kronprins",
+"indvielse"
+]
+},
+{
+"id": "2016-128",
+"topics": [
+"democracy_elections_politics"
+],
+"themes_evoked": [
+"change"
+],
+"danish_terms": [
+"VLAK",
+"regering",
+"Løkke",
+"Samuelsen",
+"Pape"
+]
+},
+{
+"id": "2016-129",
+"topics": [
+"culture_arts_language"
+],
+"themes_evoked": [
+"freedom_democracy"
+],
+"danish_terms": [
+"News",
+"Xchange",
+"kronprins",
+"Koncerthuset",
+"metro"
+]
+},
+{
+"id": "2016-130",
+"topics": [
+"business_innovation",
+"seafarers_fishing_farming"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Mærsk",
+"Hamburg",
+"Süd",
+"rederi",
+"opkøb"
+]
+},
+{
+"id": "2016-131",
+"topics": [
+"culture_arts_language",
+"church_faith_christmas"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Nøddebidderen",
+"Tivoli",
+"dronning",
+"ballet",
+"julekalender"
+]
+},
+{
+"id": "2016-132",
+"topics": [
+"defence_nato_conscription",
+"other_war_conflict"
+],
+"themes_evoked": [
+"security"
+],
+"danish_terms": [
+"F-16",
+"Irak",
+"Syrien",
+"kampfly",
+"hjemtagning"
+]
+},
+{
+"id": "2016-133",
+"topics": [
+"sport"
+],
+"themes_evoked": [],
+"danish_terms": [
+"håndbold",
+"EM",
+"kvindelandshold",
+"Rumænien",
+"Holland"
+]
+},
+{
+"id": "2016-134",
+"topics": [
+"deployed_personnel",
+"disability_vulnerable_groups"
+],
+"themes_evoked": [
+"gratitude",
+"care"
+],
+"danish_terms": [
+"kronprins",
+"veteraner",
+"sårede",
+"Norge"
+]
+},
+{
+"id": "2016-135",
+"topics": [
+"defence_nato_conscription",
+"usa_great_powers"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Trump",
+"F-35",
+"kampfly",
+"omkostninger"
+]
+},
+{
+"id": "2016-136",
+"topics": [
+"other_war_conflict",
+"refugees_migration"
+],
+"themes_evoked": [
+"care",
+"security"
+],
+"danish_terms": [
+"Aleppo",
+"Syrien",
+"belejring",
+"evakuering",
+"borgerkrig"
+]
+},
+{
+"id": "2016-137",
+"topics": [
+"science_research",
+"history_anniversary"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Galathea",
+"ekspedition",
+"dronning",
+"kronprins",
+"havforskning"
+]
+},
+{
+"id": "2016-138",
+"topics": [
+"business_innovation"
+],
+"themes_evoked": [],
+"danish_terms": [
+"DONG",
+"Mærsk",
+"olie",
+"fusion",
+"Nordsøen"
+]
+},
+{
+"id": "2016-139",
+"topics": [
+"terrorism",
+"church_faith_christmas"
+],
+"themes_evoked": [
+"security",
+"togetherness"
+],
+"danish_terms": [
+"Berlin",
+"julemarked",
+"lastbil",
+"terror",
+"Gauck"
+]
+},
+{
+"id": "2016-L01",
+"topics": [
+"disability_vulnerable_groups",
+"volunteering_civil_society"
+],
+"themes_evoked": [
+"care"
+],
+"danish_terms": [
+"hjemløse",
+"morgencafé",
+"København",
+"kongehuset"
+]
+},
+{
+"id": "2016-L02",
+"topics": [
+"nordic_neighbours",
+"economy_jobs"
+],
+"themes_evoked": [],
+"danish_terms": [
+"Øresundsbroen",
+"trafik",
+"rekord",
+"ID-kontrol"
+]
+},
+{
+"id": "2016-L03",
+"topics": [
+"church_faith_christmas"
+],
+"themes_evoked": [],
+"danish_terms": [
+"jul",
+"Marselisborg",
+"Aarhus",
+"dronning",
+"prinsgemalen"
+]
+},
+{
+"id": "2016-L04",
+"topics": [
+"police_emergency_services"
+],
+"themes_evoked": [
+"care",
+"youth"
+],
+"danish_terms": [
+"Emilie",
+"Meng",
+"Korsør",
+"Borup",
+"drab"
+]
+},
+{
+"id": "2016-L05",
+"topics": [
+"nature_weather_disaster"
+],
+"themes_evoked": [
+"togetherness",
+"care"
+],
+"danish_terms": [
+"storm",
+"Urd",
+"oversvømmelse",
+"Jyllinge",
+"sommerhuse"
+]
+},
+{
+"id": "2016-L06",
+"topics": [
+"other"
+],
+"themes_evoked": [],
+"danish_terms": [
+"hofdame",
+"hofdamer",
+"dronning",
+"Amalienborg"
+]
+},
+{
+"id": "2016-L07",
+"topics": [
+"technology_social_media_ai",
+"economy_jobs"
+],
+"themes_evoked": [
+"change"
+],
+"danish_terms": [
+"check",
+"betaling",
+"digital",
+"nationalbank"
+]
+}
+]
