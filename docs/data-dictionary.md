@@ -35,3 +35,12 @@ How the speech is drafted, edited and approved.
 | `process.md` | Short summary: best-supported account, timetable, late changes, conflicts between sources, unknowns |
 
 Question numbers: 1 who drafts, edits and approves; 2 timetable; 3 late changes; 4 fixed elements; 5 constraints; 6 people involved; 7 how the theme is chosen.
+
+## `data/raw/commentary_post_hoc/` (Phase 1)
+
+What the press said about each speech afterwards, 2015–2025. **Written after the speeches, so it must never be used as a model input.** It is for interpreting results and cross-checking theme labels, and it covers the locked test years.
+
+| File | Contents |
+|---|---|
+| `commentary.json` | One item each: `year`, `kind` (`headline_theme`, `surprise`, `expected_but_absent`, `singled_out_word`, `betting_outcome`, `spoken_vs_manuscript`), `content`, short `quote_da`, `source_url`, `publisher`, `published_date`, `post_hoc` (always true), `confidence` |
+| `summary.md` | One row per year, plus a short note on patterns |
