@@ -184,3 +184,24 @@ What this shows:
 
 The King's-own-voice features are zero for every year before 2024, so E4 gives exactly the same predictions as E1T on the development years (checked: largest difference 3e-15). Its extra weights can only be learned from 2024 and 2025. It is written down now so that the locked run tests a model fixed in advance, not one adjusted after seeing those years.
 
+## Run 7 (7 December 2026): "how many times" markets
+
+Danske Spil also offers over/under bets on how many times a word is said (Danmark, Grønland, Færøerne, tak, familie, nytårshilsen). Unlike the word markets these have two sides, and the bookmaker's margin is about 8% instead of the 50–80% built into the yes-only lists. That makes them worth a model even though counts are noisy.
+
+Test: 15 frequently said selections, test years 1990–2019 (450 observations). Each model gives a distribution for the count from earlier speeches only; it is scored on whether the count lands over the median of the last ten years.
+
+| Model | Log likelihood of the actual count | Brier score, over/under the median line |
+|---|---|---|
+| Always the base rate (41% over) | | 0.242 |
+| Counts of the last ten speeches, as they are | −2.00 | 0.229 |
+| Poisson, mean of the last ten | −1.57 | 0.231 |
+| Poisson, recency-weighted rate per word × expected speech length | −1.57 | 0.229 |
+| Negative binomial, same mean, more spread | −1.57 to −1.61 | 0.229 |
+
+What this shows:
+
+- Counts are close to a coin flip around their own recent median: the best models improve on the base rate by about 5%. No model is clearly better than another.
+- The models are overconfident at the extremes: when they say 80% or more "over", it happens about half the time.
+- An 8% margin is larger than this skill. A count bet is only worth it where the bookmaker's line sits visibly away from the King's own recent counts, and even then probabilities should be pulled toward 50%.
+- The count model kept for the forecast is the recency-weighted Poisson rate with the spread of a negative binomial (size 6), with the present King's own speeches weighted three times as heavily as Margrethe II's. That weighting is a judgement made in advance, not a tested result.
+
