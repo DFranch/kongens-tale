@@ -277,6 +277,7 @@ Each folder also holds `run.json`, the run record described in `docs/reproducibi
 | `experiments/<id>.csv` | Scores of one experiment made after the locked run (`experiments/<id>.json`): one row per period and segment with observations, how many were said, log loss and Brier score of base and candidate, the candidate's skill over the base with its 95% interval, and both calibration slopes |
 | `experiments/summary.csv` | The rows of every experiment's main period in one file |
 | `combinations.csv` | How often three selections were all said, against the product and the smallest of their probabilities, and the fitted weight between the two (`scripts/combination_backtest.py`) |
+| `monarch_change_words.csv` | The same question on every word of the speeches: by predecessor use and own use so far, how many words were said in the next speech (1973–1976, and 2025 for comparison), and the relation fitted for the third speech that the edge table uses |
 | `monarch_change.csv` | Margrethe II's speeches 1973–1981 predicted from her predecessor's record, her own, and blends (`scripts/monarch_change.py`) |
 
 Every result file has a run record next to it (`<name>.run.json`).

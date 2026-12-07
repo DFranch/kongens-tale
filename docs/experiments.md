@@ -46,6 +46,7 @@ Log-loss skill of the candidate over v1, in percent, with 95% interval. Test yea
 | X07b | … also counting other endings and compounds of a related word | +0.0 (−0.3 to 0.3) | +0.1 (−0.3 to 0.5) | +1.0 (−0.5 to 2.3) | No |
 | X10a | Calibration step on top of X06 (against X06) | +0.4 (−0.1 to 0.8); slope 0.90 → 0.94 | +0.5 (−0.3 to 1.2) | −0.2 (−0.7 to 0.3) | **Yes** |
 | X10b | X02's earlier use, on top of X06 (against X06) | −0.1 (−0.3 to 0.1) | −0.2 (−0.5 to 0.1) | −0.6 (−1.8 to 0.6) | No |
+| X12 | Curved terms for the history rates (against v2) | −0.1 (−0.2 to 0.0) | −0.1 (−0.3 to 0.0) | +0.0 (−0.2 to 0.2) | No |
 | X11 | **v2 = v1 + word properties + calibration step** | **+2.2 (1.5 to 2.8)** | **+3.0 (2.2 to 3.8)** | **+8.0 (5.9 to 10.2)** | v2 |
 
 
@@ -88,6 +89,26 @@ Log-loss skill of the candidate over v1, in percent, with 95% interval. Test yea
 
 - At the third speech, which is where Frederik X is in 2026, two own speeches deserved a weight of about a third to a half: more than their share of the last ten speeches (two in ten), but the predecessor's record still carried most of the information. From the fifth or sixth speech the monarch's own record weighs more.
 - This is one change of monarch and eight speeches, so it is a description and not a tested rule. It supports the judgement already in the count model (the King's own speeches count three times) and does not justify more. The features that tried to put it into the word model (X05b) did nothing.
+
+### Every word, not only bookmaker words
+
+The 2026 lists hold only about ten words that were regular for Frederik IX, too few to see anything. `results/monarch_change_words.csv` therefore counts every word of the speeches: of the words the predecessor said in so-and-so many of the last ten speeches, and the new monarch in so-and-so many of the first ones, how many were said in the next speech?
+
+| Predecessor said it in | New monarch so far | Second speech 1973: said | Second speech 2025: said | Third speech 1974: said |
+|---|---|---|---|---|
+| 7–10 of 10 | none | 6 of 13 (46%) | 18 of 38 (47%) | 2 of 7 (29%) |
+| 7–10 of 10 | all | 64 of 75 (85%) | 117 of 140 (84%) | 59 of 64 (92%) |
+| 4–6 of 10 | none | 20 of 65 (31%) | 54 of 173 (31%) | 10 of 45 (22%) |
+| 4–6 of 10 | all | 26 of 51 (51%) | 47 of 89 (53%) | 15 of 26 (58%) |
+| 1–3 of 10 | none | 75 of 874 (9%) | 120 of 1,967 (6%) | 77 of 799 (10%) |
+| 1–3 of 10 | all | 30 of 109 (28%) | 44 of 165 (27%) | 8 of 30 (27%) |
+
+(Third speech, said in one of the first two: 59%, 33% and 22% for the three rows of predecessor use.)
+
+- **The two changes of monarch look alike.** At the second speech the shares of 1973 and 2025 agree within a few points in every row, 52 years apart. (2025 is a year already seen in the locked run; it is shown as a comparison and nothing is fitted on it.)
+- **A new monarch's own habits take over quickly.** A word the predecessor said almost every year and the new monarch has used in both own speeches is close to certain (92%). The same word unused in both own speeches came back in 2 of 7 cases. Without a change of monarch (1990–2019), a regular word that skipped two years came back 56% of the time.
+- **A reference for 2026.** A relation fitted on the 1974 row of this table (predecessor's count, own count, nothing else) gives a probability for every selection the predecessor said at least once in the last ten speeches. It knows nothing about topics or the kind of word. It is put in the edge table as a fourth view next to v1, v2 and the panel.
+- **What it shows on 7 December.** Of the 127 listed selections that Margrethe II said in her last ten speeches and Frederik X in neither of his: v1 expects 19 to be said, v2 21, the reference 17, the panel 10. So the models are not out of line with 1974 on the level; the panel is the low one. The difference is in which words: the models' favourites in this group (København 0.45, Samarbejde 0.54, Minder 0.51) get 0.08 to 0.20 from the reference.
 
 ## Version 2
 
@@ -143,7 +164,25 @@ By year, v2 over v1: 2020 −0.5%, 2021 −1.7%, 2022 +3.4%, 2023 +3.0%, 2024 +2
 
 `scripts/edge_table.py` → `data/forecasts/2026/edge/edge_<date>.csv`: for every selection with a collected price, the best price across bookmakers next to each version, and whether the fixed rule would bet. **It is not a bet list.** Prices and lists change until the speech, bet365's 2026 list was not yet collected, and the last refresh is planned for about 27 December.
 
-At the prices collected on 7 December 2026 (594 priced selections, the same word in two spellings counted once): the rule passes for 23 selections with v1 and 26 with v2; 20 are the same. With the language-model panel mixed in, which is untested, 9 pass under both versions. The panel is much lower than both models on most of the 20, so they are not agreed bets; the table shows all three views side by side.
+At the prices collected on 7 December 2026 (594 priced selections, the same word in two spellings counted once):
+
+| View | Selections where the rule passes |
+|---|---|
+| v1 | 23 |
+| v2 | 26 (20 shared with v1) |
+| v1, at the low end of its range when refitted on resampled past years | 7 |
+| v2, at the low end of its range | 12 |
+| v1 and v2, each with the panel mixed in (untested) | 9 |
+| v1, v2 and the change-of-monarch reference | 3: Økonomiske (10.0), Nytårsønsker (3.5), Jord/-en (2.5); these also pass with the panel mixed in |
+
+- **Most of what the rule picks are words the King has not used.** Of v1's 23, 14 were said in neither of his two New Year's speeches, 7 in one, 2 in both. The models rate them on Margrethe II's long record and on this year's government texts; the bookmakers and the panel rate them on his own style. Which is right is the main open question of this forecast, and the post-mortem scores it separately.
+- **The numbers behind several picks are not firm.** Refitting on resampled past years moves many of them by 0.2 or more (the table has the range per selection). The King's-own-speeches features rest on two years.
+- A selection that passes on every view is the strongest case and there are three. One that passes on a single view is weak.
+
+## Round two
+
+- **X12, curved history terms on top of v2: no effect** (−0.1%, interval −0.2 to 0.0). The straight-line model is not what limits calibration.
+- The range of each forecast under resampled training years, and the two counts of own and predecessor use, are now columns of the edge table.
 
 ## Still open
 

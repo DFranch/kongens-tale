@@ -34,7 +34,9 @@ PROPERTY_FEATURES = ("prop_register", "prop_specificity", "prop_polarity", "prop
                      "never_x_register", "never_x_everyday")
 NEIGHBOUR_FEATURES = ("nb_rate_10", "nb_last", "nb_gov", "nb_news", "never_x_nb_rate_10", "never_x_nb_gov")
 NEIGHBOUR_STEM_FEATURES = tuple(f"{name}_stem" for name in NEIGHBOUR_FEATURES)
+CURVE_FEATURES = ("sq_rate_all", "sq_rate_10", "sq_rate_recency", "last1_x_rate_10", "sq_gap")
 EXTRA_GROUPS = {
+    "curves": CURVE_FEATURES,
     "proximity": ("never_x_proximity",),
     "neighbours": NEIGHBOUR_FEATURES, "neighbours_stem": NEIGHBOUR_STEM_FEATURES,
     "register": REGISTER_FEATURES, "register_never": REGISTER_NEVER_FEATURES, "regime": REGIME_FEATURES,
@@ -114,6 +116,10 @@ class Extra:
         # closeness to the year the list was made: a list holds that year's subjects, so a word on it that has
         # never been said is likelier to be said for the first time near that year than long before it
         out["never_x_proximity"] = feats["never_said"] * math.exp(-(self.vocabulary_year - year) / PROXIMITY_YEARS)
+        # curved terms: lets the effect of the history rates bend instead of being a straight line in log-odds
+        out.update(sq_rate_all=feats["logit_rate_all"] ** 2, sq_rate_10=feats["logit_rate_10"] ** 2,
+                   sq_rate_recency=feats["logit_rate_recency"] ** 2,
+                   last1_x_rate_10=feats["last1"] * feats["logit_rate_10"], sq_gap=feats["gap"] ** 2)
         # new monarch: how far the present monarch's own speeches depart from the recent record
         start = max(s for s in MONARCH_FROM if s <= year)
         past = [y for y in h.corpus.years if y < year]
@@ -223,13 +229,23 @@ def _walk_forward(rows: list[bt.Row], cols: list[str], l2: float, wanted: list[i
     return raw
 
 
-def _calibrated(earlier: list[tuple[float, bt.Row]], now: list[tuple[float, bt.Row]]) -> list[float]:
-    """Refit a + b * logit(p) + c * never_said on earlier out-of-sample predictions and apply it to `now`."""
+def _calibration(earlier: list[tuple[float, bt.Row]]):
+    """a + b * logit(p) + c * never_said, fitted on earlier out-of-sample predictions; None if there are too few years."""
     if len({r.year for _, r in earlier}) < CALIBRATION_MIN_YEARS:
+        return None
+    return bt.fit_logistic(_calibration_design(earlier), np.array([r.label for _, r in earlier], dtype=float), 1.0)
+
+
+def _calibration_design(pairs: list[tuple[float, bt.Row]]) -> np.ndarray:
+    return np.array([[bt.logit(p), r.feats["never_said"]] for p, r in pairs])
+
+
+def _calibrated(earlier: list[tuple[float, bt.Row]], now: list[tuple[float, bt.Row]]) -> list[float]:
+    """Refit the calibration on earlier out-of-sample predictions and apply it to `now`."""
+    model = _calibration(earlier)
+    if model is None:
         return [p for p, _ in now]
-    design = lambda pairs: np.array([[bt.logit(p), r.feats["never_said"]] for p, r in pairs])
-    model = bt.fit_logistic(design(earlier), np.array([r.label for _, r in earlier], dtype=float), 1.0)
-    return [float(p) for p in bt.predict_logistic(model, design(now))]
+    return [float(p) for p in bt.predict_logistic(model, _calibration_design(now))]
 
 
 def predict(spec: dict, test_years: list[int]) -> dict[tuple[int, str], float]:
@@ -250,11 +266,8 @@ def predict(spec: dict, test_years: list[int]) -> dict[tuple[int, str], float]:
     return out
 
 
-def forecast(spec: dict, year: int, selections: list[str]) -> list[bt.Row]:
-    """Probabilities for a speech that has not been given yet, from one model specification.
-
-    Mirrors backtest.forecast: trained on every earlier speech, the selections read as that year's list.
-    Returns one Row per selection with label -1 and preds["raw"] and preds["p"] (after calibration, if asked)."""
+def _forecast_rows(spec: dict, year: int, selections: list[str]) -> tuple[list[bt.Row], list[bt.Row]]:
+    """Training rows (every earlier speech) and the rows to predict, with all features, as backtest.forecast builds them."""
     corpus = bt.load_corpus(year, spec.get("first_year", bt.FIRST_YEAR))
     if year in corpus.years:
         raise ValueError(f"The {year} speech already exists.")
@@ -265,15 +278,45 @@ def forecast(spec: dict, year: int, selections: list[str]) -> list[bt.Row]:
     extra = Extra(history, year)
     for r in train + rows:
         r.feats.update(extra.features(r.selection, r.year, r.feats))
-    cols, l2 = columns(spec), float(spec.get("l2", 10.0))
-    for r, p in zip(rows, _fit_predict(train, rows, cols, l2, spec.get("half_life"))):
-        r.preds["raw"] = r.preds["p"] = p
+    return train, rows
+
+
+def forecast(spec: dict, year: int, selections: list[str], resamples: int = 0, seed: int = 0) -> list[bt.Row]:
+    """Probabilities for a speech that has not been given yet, from one model specification.
+
+    Mirrors backtest.forecast: trained on every earlier speech, the selections read as that year's list.
+    Returns one Row per selection with label -1 and preds["raw"] and preds["p"] (after calibration, if asked).
+    With `resamples`, the model is also refitted that many times on training years drawn with replacement
+    (the calibration step is kept as fitted on all years); each row then has preds["resampled"], a list."""
+    train, rows = _forecast_rows(spec, year, selections)
+    cols, l2, half_life = columns(spec), float(spec.get("l2", 10.0)), spec.get("half_life")
+    calibration = None
     if spec.get("calibrate"):
-        raw = _walk_forward(train, cols, l2, sorted({r.year for r in train}), spec.get("half_life"))
+        raw = _walk_forward(train, cols, l2, sorted({r.year for r in train}), half_life)
         lookup = {(r.year, r.selection): r for r in train}
-        fitted = _calibrated([(p, lookup[k]) for k, p in raw.items()], [(r.preds["raw"], r) for r in rows])
-        for r, p in zip(rows, fitted):
-            r.preds["p"] = p
+        calibration = _calibration([(p, lookup[k]) for k, p in raw.items()])
+
+    def final(raw_ps: list[float]) -> list[float]:
+        if calibration is None:
+            return raw_ps
+        return [float(p) for p in bt.predict_logistic(calibration, _calibration_design(list(zip(raw_ps, rows))))]
+
+    raw_ps = _fit_predict(train, rows, cols, l2, half_life)
+    for r, raw_p, p in zip(rows, raw_ps, final(raw_ps)):
+        r.preds["raw"], r.preds["p"] = raw_p, p
+    if resamples:
+        by_year: dict[int, list[bt.Row]] = {}
+        for r in train:
+            by_year.setdefault(r.year, []).append(r)
+        years = sorted(by_year)
+        rng = np.random.default_rng(seed)
+        draws = [[] for _ in rows]
+        for _ in range(resamples):
+            sample = [r for y in rng.choice(years, size=len(years), replace=True) for r in by_year[int(y)]]
+            for d, p in zip(draws, final(_fit_predict(sample, rows, cols, l2, half_life))):
+                d.append(p)
+        for r, d in zip(rows, draws):
+            r.preds["resampled"] = d
     return rows
 
 
@@ -342,3 +385,30 @@ def write(config: dict, table: list[list]) -> Path:
         w.writerow(HEADER)
         w.writerows(table)
     return out
+
+
+# ---------------------------------------------------------------- change of monarch, all words
+
+def change_words(change: int, own_speeches: int, last_year: int | None = None) -> list[tuple[str, int, int, int]]:
+    """Every word of the predecessor's last ten speeches before `change`: (word, in how many of those ten,
+    in how many of the new monarch's first `own_speeches` speeches, said in the speech after those: 1/0, or -1
+    if that speech is not in the collection)."""
+    corpus = bt.load_corpus(last_year or change + own_speeches + 2, 1947)
+    said = {y: set(corpus.tokens(y)) for y in corpus.years}
+    before = [y for y in corpus.years if y < change][-10:]
+    own = [y for y in corpus.years if y >= change]
+    first, target = own[:own_speeches], (own[own_speeches] if len(own) > own_speeches else None)
+    vocabulary = sorted(set().union(*[said[y] for y in before]))
+    return [(w, sum(w in said[y] for y in before), sum(w in said[y] for y in first),
+             int(w in said[target]) if target else -1) for w in vocabulary]
+
+
+def change_of_monarch_relation(change: int = 1972, own_speeches: int = 2):
+    """How likely a word is in the speech after a new monarch's first `own_speeches` speeches, from how often the
+    predecessor said it (of ten) and how often the new monarch has. Fitted on every word of the one earlier change
+    in the collection (1972). Returns a function (predecessor count, own count) -> probability."""
+    data = change_words(change, own_speeches)
+    design = lambda c, o: [c / 10] + [float(o == k) for k in range(1, own_speeches + 1)]
+    model = bt.fit_logistic(np.array([design(c, o) for _, c, o, _ in data]),
+                            np.array([y for *_, y in data], dtype=float), 1.0)
+    return lambda c, o: float(bt.predict_logistic(model, np.array([design(c, o)]))[0])

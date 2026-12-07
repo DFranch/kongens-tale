@@ -1,0 +1,7 @@
+experiment,test_years,segment,observations,said,log_loss_base,log_loss_candidate,log_loss_skill,log_loss_skill_low,log_loss_skill_high,brier_base,brier_candidate,brier_skill,brier_skill_low,brier_skill_high,slope_base,slope_candidate
+X12-curved-history,1990-2019,all,17820,1413,0.16134,0.16151,-0.0010,-0.0023,0.0001,0.04780,0.04785,-0.0009,-0.0022,0.0002,0.940,0.939
+X12-curved-history,1990-2019,base rate under 20%,16005,563,0.10981,0.10996,-0.0013,-0.0030,0.0001,0.02898,0.02901,-0.0012,-0.0028,0.0002,0.974,0.975
+X12-curved-history,1990-2019,never said before,12066,92,0.03841,0.03841,0.0001,-0.0021,0.0021,0.00743,0.00744,-0.0003,-0.0012,0.0004,1.176,1.170
+X12-curved-history,2008-2019,all,7128,720,0.19218,0.19236,-0.0009,-0.0024,0.0004,0.05849,0.05854,-0.0008,-0.0023,0.0005,0.914,0.913
+X12-curved-history,2008-2019,base rate under 20%,6324,308,0.13560,0.13577,-0.0012,-0.0034,0.0005,0.03743,0.03747,-0.0013,-0.0035,0.0005,0.974,0.974
+X12-curved-history,2008-2019,never said before,4556,39,0.04361,0.04358,0.0007,-0.0021,0.0030,0.00837,0.00837,0.0001,-0.0005,0.0006,1.039,1.038
