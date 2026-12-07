@@ -1,0 +1,3 @@
+<!-- Event tags 2013 (the short message that started the agent; it points to the brief). Model family: Opus. Paths: <staging> is a folder outside the repo. -->
+
+Read the brief at <staging>/phase2/eventtags/PROMPT.md and carry it out exactly, with these substitutions: {YEARS} = 2013 (one year only), {DOSSIER_DIR} = <staging>/phase1/dossiers2 . The output file is <staging>/phase2/eventtags/2013.json . Other years' files already exist in that folder; do not open or change them. Follow the brief's rules: no speech texts, no web, no edits inside <repo>, no git. Finish with the short final message the brief asks for.

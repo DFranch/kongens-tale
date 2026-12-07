@@ -247,3 +247,13 @@ The tagger saw the dossier and the codebook only, no speech text.
 | `<year>/` | The forecast for a speech not yet given, written by `scripts/forecast.py`: `word_probabilities.csv`, `count_markets.csv`, `combinations.csv` |
 
 Columns of `predictions.csv`: `vocabulary` (`stand-in` = the 2026 selections at realistic synthetic prices; `real` = selections with a published pre-speech price that year), `year`, `selection`, `said`, `never_said`, `odds`, `bet`, and `p_<model>`.
+
+Each folder also holds `run.json`, the run record described in `docs/reproducibility.md`; `dry-run/` and `locked/` hold `report.txt`, the printed report of that run.
+
+## `results/`
+
+| File | Content |
+|---|---|
+| `backtest_development.csv` | Every score of the development backtest (test years 1990–2019): one row per segment and model with observations, how many were said, Brier score, log loss, calibration slope, skill over B3 in both scores with its 95% interval, and log-loss skill over the previous rung |
+| `backtest_development.run.json` | Its run record |
+

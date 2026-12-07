@@ -22,6 +22,7 @@ from pathlib import Path
 
 from kongens_tale import backtest as bt
 from kongens_tale import counts as ct
+from kongens_tale import provenance
 
 ROOT = Path(__file__).resolve().parent.parent
 MODELS = ("B3", "E1T", "E4")
@@ -122,6 +123,10 @@ def main() -> int:
                 product *= p
             w.writerow([c["bookmaker"], c["selection"], " ".join(f"{p:.3f}" for p in ps),
                         f"{product:.4f}", f"{min(ps):.4f}"])
+    if out.is_relative_to(ROOT):
+        provenance.write_run_record(out / "run.json", f"scripts/forecast.py {year}",
+                                    [out / name for name in ("word_probabilities.csv", "count_markets.csv",
+                                                             "combinations.csv")])
     print(f"Wrote {out}: {len(listed)} selections, {len(count_markets)} count lines, {len(combos)} combinations")
     return 0
 
