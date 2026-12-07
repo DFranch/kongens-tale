@@ -16,6 +16,7 @@ For test year Y, the model sees the speeches before Y and nothing later. One obs
 | E1U | E1 plus the government's own texts from the same year: whether the selection is in the Prime Minister's opening speech to the Folketing (October) and in the Prime Minister's New Year speech of 1 January, and how habitual it is in those texts |
 | E1N | E1U plus dated Danish news signals: whether the selection occurs on Danish Wikipedia's page for the year as it stood on 20 December (from 2004), and in the titles of what the royal house published that year up to 20 December (from 2011) |
 | E1T | E1N plus the kind of word (value, event, name, personal, ritual, everyday, joke), with a separate first-time rate for each kind |
+| E4 | E1T plus the present King's own voice: whether the selection occurs in his other Danish speeches of the same year (up to 20 December), in his earlier speeches, and in his own earlier New Year's speeches. Active from 2024 only |
 | E1 | B3 plus: the rate in the last ten speeches, a recency-weighted rate, years since last said, how many times it is said when it is said, the share of its uses that fall in ritual parts of the speech, and a never-said flag |
 
 B3, E1, E1U, E1N and E1T are regularised logistic models pooled over all selections and refitted for every test year.
@@ -178,4 +179,8 @@ What this shows:
 - E3 in this form does not help and is **dropped from the ladder**.
 - A theme's weight in the speech is partly habit (0.43), but year-to-year swings are not explained by the government's opening speech, at least not as measured by word clusters. There is also no sign that a theme prominent last year is avoided the next year.
 - This does not show that the "vibe" cannot be read, only that word-cluster counts in the opening speech do not read it. The remaining tests of the idea are the kind of year (from the year dossiers, 2011 onward) and the language-model panel, which can only be judged on the 2026 speech itself.
+
+## Note (7 December 2026): E4 is fixed before it can be tested
+
+The King's-own-voice features are zero for every year before 2024, so E4 gives exactly the same predictions as E1T on the development years (checked: largest difference 3e-15). Its extra weights can only be learned from 2024 and 2025. It is written down now so that the locked run tests a model fixed in advance, not one adjusted after seeing those years.
 

@@ -33,6 +33,9 @@ TYPES = ("value", "event", "name", "personal", "ritual", "function", "other")   
 NEVER_TYPES = ("value", "event", "name", "function", "other")
 TYPE_FEATURES = tuple(f"type_{t}" for t in TYPES) + tuple(f"never_{t}" for t in NEVER_TYPES)
 THEME_FEATURES = ("theme_hist", "theme_last", "theme_up", "has_theme", "topic_hist", "topic_last", "has_topic")
+OWN_FEATURES = ("own_said", "own_log_count", "own_before", "own_ny_rate", "has_own")
+FIRST_FREDERIK_YEAR = 2024   # Frederik X gave the speech from 2024; Margrethe II before that
+KING = ROOT / "data/raw/kings-voice"
 GOV = ROOT / "data/raw/government-voice"
 WIKI = ROOT / "data/raw/wikipedia_asof"
 ROYAL = ROOT / "data/raw/royal_news"
@@ -85,6 +88,15 @@ def load_upstream(last_year: int) -> dict[tuple[str, int], list[str]]:
         path = GOV / (item.get("text_file") or "")
         if kind and year <= last_year and item.get("text_file") and path.exists():
             out[kind, year] = tokenize(path.read_text(encoding="utf-8"))
+    # the present King's other speeches in Danish (as King or Crown Prince), up to 20 December of each year
+    manifest = KING / "manifest.json"
+    if manifest.exists():
+        for item in json.loads(manifest.read_text(encoding="utf-8")):
+            year = int(item["date"][:4])
+            path = KING / (item.get("text_file") or "")
+            if (item["speaker"] in ("Frederik X", "Kronprins Frederik") and item["language"] == "da"
+                    and year <= last_year and item["date"] <= f"{year}-12-20" and path.is_file()):
+                out.setdefault(("own", year), []).extend(tokenize(path.read_text(encoding="utf-8")) + ["."])
     for year in range(FIRST_YEAR, last_year + 1):
         # Danish Wikipedia's page for the year as it stood on 20 December of that year
         page = WIKI / str(year) / "da.wikitext"
@@ -220,6 +232,13 @@ class History:
         pm, pm_prev = upstream("pm")
         wiki, _ = upstream("wiki")
         royal, royal_prev = upstream("royal")
+        own = {name: 0.0 for name in OWN_FEATURES}
+        if year >= FIRST_FREDERIK_YEAR:
+            now = self.up.get((sel, ("own", year)), 0)
+            before = sum(self.up.get((sel, ("own", y)), 0) for y in range(2000, year))
+            own_ny = [self.count[sel, y] > 0 for y in past if y >= FIRST_FREDERIK_YEAR]
+            own = {"own_said": float(now > 0), "own_log_count": math.log1p(now), "own_before": float(before > 0),
+                   "own_ny_rate": sum(own_ny) / len(own_ny) if own_ny else 0.0, "has_own": 1.0}
         types = self.types.get(sel, {})
         typed = {f"type_{t}": types.get(t, 0.0) for t in TYPES}
         typed.update({f"never_{t}": types.get(t, 0.0) * float(last is None) for t in NEVER_TYPES})
@@ -237,7 +256,7 @@ class History:
                     if kind == "themes":
                         subject["theme_up"] = sum(w * ctx[v]["up_z"] for v, w in weights.items()) / total
         return {
-            **typed, **subject,
+            **typed, **subject, **own,
             "opening_said": float(opening > 0), "opening_log_count": math.log1p(opening),
             "opening_prev_rate": opening_prev, "pm_said": float(pm > 0), "pm_prev_rate": pm_prev,
             "wiki_said": float(wiki > 0), "wiki_log_count": math.log1p(wiki),
@@ -326,7 +345,8 @@ def walk_forward(test_years: list[int], selections: list[str] | None = None,
         for name, cols in (("B3", BASELINE_FEATURES), ("E1", FEATURES), ("E1U", FEATURES + UPSTREAM_FEATURES),
                            ("E1N", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES),
                            ("E1T", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES),
-                           ("E3", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES + THEME_FEATURES)):
+                           ("E3", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES + THEME_FEATURES),
+                           ("E4", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES + OWN_FEATURES)):
             model = fit_logistic(np.array([[r.feats[c] for c in cols] for r in train]), y, l2)
             p = predict_logistic(model, np.array([[r.feats[c] for c in cols] for r in test]))
             for r, v in zip(test, p):
