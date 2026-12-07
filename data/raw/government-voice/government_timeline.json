@@ -1,0 +1,1206 @@
+[
+ {
+  "year": 1972,
+  "pm_on_oct_1": "Jens Otto Krag",
+  "pm_on_dec_31": "Anker Jørgensen",
+  "parties": [
+   "Socialdemokratiet"
+  ],
+  "election_date": null,
+  "pm_change_date": "1972-10-05",
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Jens_Otto_Krag_III ; https://da.wikipedia.org/wiki/Regeringen_Anker_Jørgensen_I",
+  "parties_on_oct_1": [
+   "Socialdemokratiet"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 1972-10-05 Anker Jørgensen I (Socialdemokratiet) Krag announced his resignation in the opening speech of 3 Oct 1972, the day after the EC referendum."
+ },
+ {
+  "year": 1973,
+  "pm_on_oct_1": "Anker Jørgensen",
+  "pm_on_dec_31": "Poul Hartling",
+  "parties": [
+   "Venstre"
+  ],
+  "election_date": "1973-12-04",
+  "pm_change_date": "1973-12-19",
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Anker_Jørgensen_I ; https://da.wikipedia.org/wiki/Regeringen_Poul_Hartling ; https://da.wikipedia.org/wiki/Folketingsvalget_1973",
+  "parties_on_oct_1": [
+   "Socialdemokratiet"
+  ],
+  "parties_on_dec_31": [
+   "Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). Parties on 1 Oct: Socialdemokratiet; on 31 Dec: Venstre. New government(s) formed: 1973-12-19 Poul Hartling (Venstre)"
+ },
+ {
+  "year": 1974,
+  "pm_on_oct_1": "Poul Hartling",
+  "pm_on_dec_31": "Poul Hartling",
+  "parties": [
+   "Venstre"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Hartling",
+  "parties_on_oct_1": [
+   "Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 1975,
+  "pm_on_oct_1": "Anker Jørgensen",
+  "pm_on_dec_31": "Anker Jørgensen",
+  "parties": [
+   "Socialdemokratiet"
+  ],
+  "election_date": "1975-01-09",
+  "pm_change_date": "1975-02-13",
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Anker_Jørgensen_II ; https://da.wikipedia.org/wiki/Folketingsvalget_1975",
+  "parties_on_oct_1": [
+   "Socialdemokratiet"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 1975-02-13 Anker Jørgensen II (Socialdemokratiet)"
+ },
+ {
+  "year": 1976,
+  "pm_on_oct_1": "Anker Jørgensen",
+  "pm_on_dec_31": "Anker Jørgensen",
+  "parties": [
+   "Socialdemokratiet"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Anker_Jørgensen_II",
+  "parties_on_oct_1": [
+   "Socialdemokratiet"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 1977,
+  "pm_on_oct_1": "Anker Jørgensen",
+  "pm_on_dec_31": "Anker Jørgensen",
+  "parties": [
+   "Socialdemokratiet"
+  ],
+  "election_date": "1977-02-15",
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Anker_Jørgensen_II ; https://da.wikipedia.org/wiki/Folketingsvalget_1977",
+  "parties_on_oct_1": [
+   "Socialdemokratiet"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 1978,
+  "pm_on_oct_1": "Anker Jørgensen",
+  "pm_on_dec_31": "Anker Jørgensen",
+  "parties": [
+   "Socialdemokratiet",
+   "Venstre"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Anker_Jørgensen_III",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 1978-08-30 Anker Jørgensen III (Socialdemokratiet-Venstre)"
+ },
+ {
+  "year": 1979,
+  "pm_on_oct_1": "Anker Jørgensen",
+  "pm_on_dec_31": "Anker Jørgensen",
+  "parties": [
+   "Socialdemokratiet"
+  ],
+  "election_date": "1979-10-23",
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Anker_Jørgensen_III ; https://da.wikipedia.org/wiki/Regeringen_Anker_Jørgensen_IV ; https://da.wikipedia.org/wiki/Folketingsvalget_1979",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). Parties on 1 Oct: Socialdemokratiet, Venstre; on 31 Dec: Socialdemokratiet. New government(s) formed: 1979-10-26 Anker Jørgensen IV (Socialdemokratiet)"
+ },
+ {
+  "year": 1980,
+  "pm_on_oct_1": "Anker Jørgensen",
+  "pm_on_dec_31": "Anker Jørgensen",
+  "parties": [
+   "Socialdemokratiet"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Anker_Jørgensen_IV",
+  "parties_on_oct_1": [
+   "Socialdemokratiet"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 1981,
+  "pm_on_oct_1": "Anker Jørgensen",
+  "pm_on_dec_31": "Anker Jørgensen",
+  "parties": [
+   "Socialdemokratiet"
+  ],
+  "election_date": "1981-12-08",
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Anker_Jørgensen_IV ; https://da.wikipedia.org/wiki/Regeringen_Anker_Jørgensen_V ; https://da.wikipedia.org/wiki/Folketingsvalget_1981",
+  "parties_on_oct_1": [
+   "Socialdemokratiet"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 1981-12-30 Anker Jørgensen V (Socialdemokratiet)"
+ },
+ {
+  "year": 1982,
+  "pm_on_oct_1": "Poul Schlüter",
+  "pm_on_dec_31": "Poul Schlüter",
+  "parties": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": "1982-09-10",
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Schlüter_I",
+  "parties_on_oct_1": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 1982-09-10 Poul Schlüter I (Det Konservative Folkeparti-Venstre-Centrum-Demokraterne-Kristeligt Folkeparti)"
+ },
+ {
+  "year": 1983,
+  "pm_on_oct_1": "Poul Schlüter",
+  "pm_on_dec_31": "Poul Schlüter",
+  "parties": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Schlüter_I",
+  "parties_on_oct_1": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 1984,
+  "pm_on_oct_1": "Poul Schlüter",
+  "pm_on_dec_31": "Poul Schlüter",
+  "parties": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "election_date": "1984-01-10",
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Schlüter_I ; https://da.wikipedia.org/wiki/Folketingsvalget_1984",
+  "parties_on_oct_1": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 1985,
+  "pm_on_oct_1": "Poul Schlüter",
+  "pm_on_dec_31": "Poul Schlüter",
+  "parties": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Schlüter_I",
+  "parties_on_oct_1": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 1986,
+  "pm_on_oct_1": "Poul Schlüter",
+  "pm_on_dec_31": "Poul Schlüter",
+  "parties": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Schlüter_I",
+  "parties_on_oct_1": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 1987,
+  "pm_on_oct_1": "Poul Schlüter",
+  "pm_on_dec_31": "Poul Schlüter",
+  "parties": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "election_date": "1987-09-08",
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Schlüter_II ; https://da.wikipedia.org/wiki/Folketingsvalget_1987",
+  "parties_on_oct_1": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Centrum-Demokraterne",
+   "Kristeligt Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 1987-09-10 Poul Schlüter II (Det Konservative Folkeparti-Venstre-Centrum-Demokraterne-Kristeligt Folkeparti)"
+ },
+ {
+  "year": 1988,
+  "pm_on_oct_1": "Poul Schlüter",
+  "pm_on_dec_31": "Poul Schlüter",
+  "parties": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Det Radikale Venstre"
+  ],
+  "election_date": "1988-05-10",
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Schlüter_III ; https://da.wikipedia.org/wiki/Folketingsvalget_1988",
+  "parties_on_oct_1": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Det Radikale Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Det Radikale Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 1988-06-03 Poul Schlüter III (Det Konservative Folkeparti-Venstre-Det Radikale Venstre)"
+ },
+ {
+  "year": 1989,
+  "pm_on_oct_1": "Poul Schlüter",
+  "pm_on_dec_31": "Poul Schlüter",
+  "parties": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Det Radikale Venstre"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Schlüter_III",
+  "parties_on_oct_1": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Det Radikale Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Det Radikale Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 1990,
+  "pm_on_oct_1": "Poul Schlüter",
+  "pm_on_dec_31": "Poul Schlüter",
+  "parties": [
+   "Det Konservative Folkeparti",
+   "Venstre"
+  ],
+  "election_date": "1990-12-12",
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Schlüter_III ; https://da.wikipedia.org/wiki/Regeringen_Poul_Schlüter_IV ; https://da.wikipedia.org/wiki/Folketingsvalget_1990",
+  "parties_on_oct_1": [
+   "Det Konservative Folkeparti",
+   "Venstre",
+   "Det Radikale Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Det Konservative Folkeparti",
+   "Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). Parties on 1 Oct: Det Konservative Folkeparti, Venstre, Det Radikale Venstre; on 31 Dec: Det Konservative Folkeparti, Venstre. New government(s) formed: 1990-12-18 Poul Schlüter IV (Det Konservative Folkeparti-Venstre)"
+ },
+ {
+  "year": 1991,
+  "pm_on_oct_1": "Poul Schlüter",
+  "pm_on_dec_31": "Poul Schlüter",
+  "parties": [
+   "Det Konservative Folkeparti",
+   "Venstre"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Schlüter_IV",
+  "parties_on_oct_1": [
+   "Det Konservative Folkeparti",
+   "Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Det Konservative Folkeparti",
+   "Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 1992,
+  "pm_on_oct_1": "Poul Schlüter",
+  "pm_on_dec_31": "Poul Schlüter",
+  "parties": [
+   "Det Konservative Folkeparti",
+   "Venstre"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Schlüter_IV",
+  "parties_on_oct_1": [
+   "Det Konservative Folkeparti",
+   "Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Det Konservative Folkeparti",
+   "Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 1993,
+  "pm_on_oct_1": "Poul Nyrup Rasmussen",
+  "pm_on_dec_31": "Poul Nyrup Rasmussen",
+  "parties": [
+   "Socialdemokratiet",
+   "Centrum-Demokraterne",
+   "Det Radikale Venstre",
+   "Kristeligt Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": "1993-01-25",
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Nyrup_Rasmussen_I",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Centrum-Demokraterne",
+   "Det Radikale Venstre",
+   "Kristeligt Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Centrum-Demokraterne",
+   "Det Radikale Venstre",
+   "Kristeligt Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 1993-01-25 Poul Nyrup Rasmussen I (Socialdemokratiet-Centrum-Demokraterne-Det Radikale Venstre-Kristeligt Folkeparti)"
+ },
+ {
+  "year": 1994,
+  "pm_on_oct_1": "Poul Nyrup Rasmussen",
+  "pm_on_dec_31": "Poul Nyrup Rasmussen",
+  "parties": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Centrum-Demokraterne"
+  ],
+  "election_date": "1994-09-21",
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Nyrup_Rasmussen_II ; https://da.wikipedia.org/wiki/Folketingsvalget_1994",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Centrum-Demokraterne"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Centrum-Demokraterne"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 1994-09-27 Poul Nyrup Rasmussen II (Socialdemokratiet-Det Radikale Venstre-Centrum-Demokraterne)"
+ },
+ {
+  "year": 1995,
+  "pm_on_oct_1": "Poul Nyrup Rasmussen",
+  "pm_on_dec_31": "Poul Nyrup Rasmussen",
+  "parties": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Centrum-Demokraterne"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Nyrup_Rasmussen_II",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Centrum-Demokraterne"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Centrum-Demokraterne"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 1996,
+  "pm_on_oct_1": "Poul Nyrup Rasmussen",
+  "pm_on_dec_31": "Poul Nyrup Rasmussen",
+  "parties": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Nyrup_Rasmussen_II ; https://da.wikipedia.org/wiki/Regeringen_Poul_Nyrup_Rasmussen_III",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Centrum-Demokraterne"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). Parties on 1 Oct: Socialdemokratiet, Det Radikale Venstre, Centrum-Demokraterne; on 31 Dec: Socialdemokratiet, Det Radikale Venstre. New government(s) formed: 1996-12-30 Poul Nyrup Rasmussen III (Socialdemokratiet-Det Radikale Venstre)"
+ },
+ {
+  "year": 1997,
+  "pm_on_oct_1": "Poul Nyrup Rasmussen",
+  "pm_on_dec_31": "Poul Nyrup Rasmussen",
+  "parties": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Nyrup_Rasmussen_III",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 1998,
+  "pm_on_oct_1": "Poul Nyrup Rasmussen",
+  "pm_on_dec_31": "Poul Nyrup Rasmussen",
+  "parties": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "election_date": "1998-03-11",
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Nyrup_Rasmussen_IV ; https://da.wikipedia.org/wiki/Folketingsvalget_1998",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 1998-03-23 Poul Nyrup Rasmussen IV (Socialdemokratiet-Det Radikale Venstre)"
+ },
+ {
+  "year": 1999,
+  "pm_on_oct_1": "Poul Nyrup Rasmussen",
+  "pm_on_dec_31": "Poul Nyrup Rasmussen",
+  "parties": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Nyrup_Rasmussen_IV",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2000,
+  "pm_on_oct_1": "Poul Nyrup Rasmussen",
+  "pm_on_dec_31": "Poul Nyrup Rasmussen",
+  "parties": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Nyrup_Rasmussen_IV",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2001,
+  "pm_on_oct_1": "Poul Nyrup Rasmussen",
+  "pm_on_dec_31": "Anders Fogh Rasmussen",
+  "parties": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "election_date": "2001-11-20",
+  "pm_change_date": "2001-11-27",
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Poul_Nyrup_Rasmussen_IV ; https://da.wikipedia.org/wiki/Regeringen_Anders_Fogh_Rasmussen_I ; https://da.wikipedia.org/wiki/Folketingsvalget_2001",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). Parties on 1 Oct: Socialdemokratiet, Det Radikale Venstre; on 31 Dec: Venstre, Det Konservative Folkeparti. New government(s) formed: 2001-11-27 Anders Fogh Rasmussen I (Venstre-Det Konservative Folkeparti)"
+ },
+ {
+  "year": 2002,
+  "pm_on_oct_1": "Anders Fogh Rasmussen",
+  "pm_on_dec_31": "Anders Fogh Rasmussen",
+  "parties": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Anders_Fogh_Rasmussen_I",
+  "parties_on_oct_1": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2003,
+  "pm_on_oct_1": "Anders Fogh Rasmussen",
+  "pm_on_dec_31": "Anders Fogh Rasmussen",
+  "parties": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Anders_Fogh_Rasmussen_I",
+  "parties_on_oct_1": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2004,
+  "pm_on_oct_1": "Anders Fogh Rasmussen",
+  "pm_on_dec_31": "Anders Fogh Rasmussen",
+  "parties": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Anders_Fogh_Rasmussen_I",
+  "parties_on_oct_1": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2005,
+  "pm_on_oct_1": "Anders Fogh Rasmussen",
+  "pm_on_dec_31": "Anders Fogh Rasmussen",
+  "parties": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "election_date": "2005-02-08",
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Anders_Fogh_Rasmussen_II ; https://da.wikipedia.org/wiki/Folketingsvalget_2005",
+  "parties_on_oct_1": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 2005-02-18 Anders Fogh Rasmussen II (Venstre-Det Konservative Folkeparti)"
+ },
+ {
+  "year": 2006,
+  "pm_on_oct_1": "Anders Fogh Rasmussen",
+  "pm_on_dec_31": "Anders Fogh Rasmussen",
+  "parties": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Anders_Fogh_Rasmussen_II",
+  "parties_on_oct_1": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2007,
+  "pm_on_oct_1": "Anders Fogh Rasmussen",
+  "pm_on_dec_31": "Anders Fogh Rasmussen",
+  "parties": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "election_date": "2007-11-13",
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Anders_Fogh_Rasmussen_II ; https://da.wikipedia.org/wiki/Regeringen_Anders_Fogh_Rasmussen_III ; https://da.wikipedia.org/wiki/Folketingsvalget_2007",
+  "parties_on_oct_1": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 2007-11-23 Anders Fogh Rasmussen III (Venstre-Det Konservative Folkeparti)"
+ },
+ {
+  "year": 2008,
+  "pm_on_oct_1": "Anders Fogh Rasmussen",
+  "pm_on_dec_31": "Anders Fogh Rasmussen",
+  "parties": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Anders_Fogh_Rasmussen_III",
+  "parties_on_oct_1": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2009,
+  "pm_on_oct_1": "Lars Løkke Rasmussen",
+  "pm_on_dec_31": "Lars Løkke Rasmussen",
+  "parties": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": "2009-04-05",
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Lars_Løkke_Rasmussen_I",
+  "parties_on_oct_1": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 2009-04-05 Lars Løkke Rasmussen I (Venstre-Det Konservative Folkeparti)"
+ },
+ {
+  "year": 2010,
+  "pm_on_oct_1": "Lars Løkke Rasmussen",
+  "pm_on_dec_31": "Lars Løkke Rasmussen",
+  "parties": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Lars_Løkke_Rasmussen_I",
+  "parties_on_oct_1": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2011,
+  "pm_on_oct_1": "Lars Løkke Rasmussen",
+  "pm_on_dec_31": "Helle Thorning-Schmidt",
+  "parties": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Socialistisk Folkeparti"
+  ],
+  "election_date": "2011-09-15",
+  "pm_change_date": "2011-10-03",
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Lars_Løkke_Rasmussen_I ; https://da.wikipedia.org/wiki/Regeringen_Helle_Thorning-Schmidt_I ; https://da.wikipedia.org/wiki/Folketingsvalget_2011",
+  "parties_on_oct_1": [
+   "Venstre",
+   "Det Konservative Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Socialistisk Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). Parties on 1 Oct: Venstre, Det Konservative Folkeparti; on 31 Dec: Socialdemokratiet, Det Radikale Venstre, Socialistisk Folkeparti. New government(s) formed: 2011-10-03 Helle Thorning-Schmidt I (Socialdemokratiet-Det Radikale Venstre-Socialistisk Folkeparti)"
+ },
+ {
+  "year": 2012,
+  "pm_on_oct_1": "Helle Thorning-Schmidt",
+  "pm_on_dec_31": "Helle Thorning-Schmidt",
+  "parties": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Socialistisk Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Helle_Thorning-Schmidt_I",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Socialistisk Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Socialistisk Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2013,
+  "pm_on_oct_1": "Helle Thorning-Schmidt",
+  "pm_on_dec_31": "Helle Thorning-Schmidt",
+  "parties": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Socialistisk Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Helle_Thorning-Schmidt_I",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Socialistisk Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Socialistisk Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2014,
+  "pm_on_oct_1": "Helle Thorning-Schmidt",
+  "pm_on_dec_31": "Helle Thorning-Schmidt",
+  "parties": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Helle_Thorning-Schmidt_II",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 2014-02-03 Helle Thorning-Schmidt II (Socialdemokratiet-Det Radikale Venstre)"
+ },
+ {
+  "year": 2015,
+  "pm_on_oct_1": "Lars Løkke Rasmussen",
+  "pm_on_dec_31": "Lars Løkke Rasmussen",
+  "parties": [
+   "Venstre"
+  ],
+  "election_date": "2015-06-18",
+  "pm_change_date": "2015-06-28",
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Lars_Løkke_Rasmussen_II ; https://da.wikipedia.org/wiki/Folketingsvalget_2015",
+  "parties_on_oct_1": [
+   "Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 2015-06-28 Lars Løkke Rasmussen II (Venstre)"
+ },
+ {
+  "year": 2016,
+  "pm_on_oct_1": "Lars Løkke Rasmussen",
+  "pm_on_dec_31": "Lars Løkke Rasmussen",
+  "parties": [
+   "Venstre",
+   "Liberal Alliance",
+   "Det Konservative Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Lars_Løkke_Rasmussen_II ; https://da.wikipedia.org/wiki/Regeringen_Lars_Løkke_Rasmussen_III",
+  "parties_on_oct_1": [
+   "Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Venstre",
+   "Liberal Alliance",
+   "Det Konservative Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). Parties on 1 Oct: Venstre; on 31 Dec: Venstre, Liberal Alliance, Det Konservative Folkeparti. New government(s) formed: 2016-11-28 Lars Løkke Rasmussen III (Venstre-Liberal Alliance-Det Konservative Folkeparti)"
+ },
+ {
+  "year": 2017,
+  "pm_on_oct_1": "Lars Løkke Rasmussen",
+  "pm_on_dec_31": "Lars Løkke Rasmussen",
+  "parties": [
+   "Venstre",
+   "Liberal Alliance",
+   "Det Konservative Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Lars_Løkke_Rasmussen_III",
+  "parties_on_oct_1": [
+   "Venstre",
+   "Liberal Alliance",
+   "Det Konservative Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Venstre",
+   "Liberal Alliance",
+   "Det Konservative Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2018,
+  "pm_on_oct_1": "Lars Løkke Rasmussen",
+  "pm_on_dec_31": "Lars Løkke Rasmussen",
+  "parties": [
+   "Venstre",
+   "Liberal Alliance",
+   "Det Konservative Folkeparti"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Lars_Løkke_Rasmussen_III",
+  "parties_on_oct_1": [
+   "Venstre",
+   "Liberal Alliance",
+   "Det Konservative Folkeparti"
+  ],
+  "parties_on_dec_31": [
+   "Venstre",
+   "Liberal Alliance",
+   "Det Konservative Folkeparti"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2019,
+  "pm_on_oct_1": "Mette Frederiksen",
+  "pm_on_dec_31": "Mette Frederiksen",
+  "parties": [
+   "Socialdemokratiet"
+  ],
+  "election_date": "2019-06-05",
+  "pm_change_date": "2019-06-27",
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Mette_Frederiksen_I ; https://da.wikipedia.org/wiki/Folketingsvalget_2019",
+  "parties_on_oct_1": [
+   "Socialdemokratiet"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 2019-06-27 Mette Frederiksen I (Socialdemokratiet)"
+ },
+ {
+  "year": 2020,
+  "pm_on_oct_1": "Mette Frederiksen",
+  "pm_on_dec_31": "Mette Frederiksen",
+  "parties": [
+   "Socialdemokratiet"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Mette_Frederiksen_I",
+  "parties_on_oct_1": [
+   "Socialdemokratiet"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2021,
+  "pm_on_oct_1": "Mette Frederiksen",
+  "pm_on_dec_31": "Mette Frederiksen",
+  "parties": [
+   "Socialdemokratiet"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Mette_Frederiksen_I",
+  "parties_on_oct_1": [
+   "Socialdemokratiet"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2022,
+  "pm_on_oct_1": "Mette Frederiksen",
+  "pm_on_dec_31": "Mette Frederiksen",
+  "parties": [
+   "Socialdemokratiet",
+   "Venstre",
+   "Moderaterne"
+  ],
+  "election_date": "2022-11-01",
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Mette_Frederiksen_I ; https://da.wikipedia.org/wiki/Regeringen_Mette_Frederiksen_II ; https://da.wikipedia.org/wiki/Folketingsvalget_2022",
+  "parties_on_oct_1": [
+   "Socialdemokratiet"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Venstre",
+   "Moderaterne"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). Parties on 1 Oct: Socialdemokratiet; on 31 Dec: Socialdemokratiet, Venstre, Moderaterne. New government(s) formed: 2022-12-15 Mette Frederiksen II (Socialdemokratiet-Venstre-Moderaterne)"
+ },
+ {
+  "year": 2023,
+  "pm_on_oct_1": "Mette Frederiksen",
+  "pm_on_dec_31": "Mette Frederiksen",
+  "parties": [
+   "Socialdemokratiet",
+   "Venstre",
+   "Moderaterne"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Mette_Frederiksen_II",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Venstre",
+   "Moderaterne"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Venstre",
+   "Moderaterne"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2024,
+  "pm_on_oct_1": "Mette Frederiksen",
+  "pm_on_dec_31": "Mette Frederiksen",
+  "parties": [
+   "Socialdemokratiet",
+   "Venstre",
+   "Moderaterne"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Mette_Frederiksen_II",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Venstre",
+   "Moderaterne"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Venstre",
+   "Moderaterne"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2025,
+  "pm_on_oct_1": "Mette Frederiksen",
+  "pm_on_dec_31": "Mette Frederiksen",
+  "parties": [
+   "Socialdemokratiet",
+   "Venstre",
+   "Moderaterne"
+  ],
+  "election_date": null,
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Mette_Frederiksen_II",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Venstre",
+   "Moderaterne"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Venstre",
+   "Moderaterne"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded)."
+ },
+ {
+  "year": 2026,
+  "pm_on_oct_1": "Mette Frederiksen",
+  "pm_on_dec_31": "Mette Frederiksen",
+  "parties": [
+   "Socialdemokratiet",
+   "Socialistisk Folkeparti",
+   "Moderaterne",
+   "Radikale Venstre"
+  ],
+  "election_date": "2026-03-24",
+  "pm_change_date": null,
+  "source_url": "https://da.wikipedia.org/wiki/Danmarks_regeringer ; https://da.wikipedia.org/wiki/Regeringen_Mette_Frederiksen_III ; https://da.wikipedia.org/wiki/Folketingsvalget_2026",
+  "parties_on_oct_1": [
+   "Socialdemokratiet",
+   "Socialistisk Folkeparti",
+   "Moderaterne",
+   "Radikale Venstre"
+  ],
+  "parties_on_dec_31": [
+   "Socialdemokratiet",
+   "Socialistisk Folkeparti",
+   "Moderaterne",
+   "Radikale Venstre"
+  ],
+  "notes": "`parties` = governing parties on 31 Dec (support parties excluded). New government(s) formed: 2026-06-03 Mette Frederiksen III (Socialdemokratiet-Socialistisk Folkeparti-Moderaterne-Radikale Venstre) Election 24 Mar 2026; Frederiksen II (S-V-M) resigned 25 Mar and continued as caretaker; three rounds of royal consultations (kongerunder); Frederiksen III (S-SF-M-RV, \"Firkløverregeringen\", 82/179 seats, minority, supported by Enhedslisten and Alternativet) appointed 3 Jun 2026. PM unchanged throughout."
+ }
+]

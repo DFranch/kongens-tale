@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+# never commit private notes (stakes, bankroll, accounts)
+private/
+*.private.*
+
+# speech texts are rebuilt with the fetch scripts, not committed (reuse terms unclear)
+data/raw/*/text/
+data/raw/*/cache/

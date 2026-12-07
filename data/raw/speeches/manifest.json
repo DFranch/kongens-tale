@@ -1,0 +1,1859 @@
+[
+  {
+    "year": 1947,
+    "date": "1948-01-01",
+    "speaker": "Frederik IX",
+    "text_file": "text/1947.txt",
+    "sha256": "15e90693d90c35b3037a077b484daa9a8708c79b2c5b28164ef16b77ebee0bf3",
+    "n_words": 291,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1948",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "Delivered 1 January 1948 (New Year's Day radio address; the move to 31 December came in 1958). Filed under year 1947 = the year that had just ended. dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1948,
+    "date": "1949-01-01",
+    "speaker": "Frederik IX",
+    "text_file": "text/1948.txt",
+    "sha256": "ef7cfaf0bade0e63646d629bff289b5c87330ae1c2ab6ec8acd3fba386823433",
+    "n_words": 385,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1949",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "Delivered 1 January 1949 (New Year's Day radio address; the move to 31 December came in 1958). Filed under year 1948 = the year that had just ended. dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1949,
+    "date": "1950-01-01",
+    "speaker": "Frederik IX",
+    "text_file": "text/1949.txt",
+    "sha256": "ed8354980a381df45418a13f6fedba980dc3404bad7884a641c6e502d3558c3d",
+    "n_words": 372,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1950",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "Delivered 1 January 1950 (New Year's Day radio address; the move to 31 December came in 1958). Filed under year 1949 = the year that had just ended. dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1950,
+    "date": "1951-01-01",
+    "speaker": "Frederik IX",
+    "text_file": "text/1950.txt",
+    "sha256": "4ff63c389176f820711dc886a11ae74696abaff3fa564ca7036a0353e7173057",
+    "n_words": 424,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1951",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "Delivered 1 January 1951 (New Year's Day radio address; the move to 31 December came in 1958). Filed under year 1950 = the year that had just ended. dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1951,
+    "date": "1952-01-01",
+    "speaker": "Frederik IX",
+    "text_file": "text/1951.txt",
+    "sha256": "5d580859e558cede81b2aa206fabfc99d61012203ec8caf980e9379279db763f",
+    "n_words": 394,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1952",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "Delivered 1 January 1952 (New Year's Day radio address; the move to 31 December came in 1958). Filed under year 1951 = the year that had just ended. dansketaler source field: 'Kilde DR-arkivet / Det Kgl. Bibliotek'. No second source checked."
+  },
+  {
+    "year": 1952,
+    "date": "1953-01-01",
+    "speaker": "Frederik IX",
+    "text_file": "text/1952.txt",
+    "sha256": "59c16dafb9159ac067822d8b86fcf960bdd316ca9da70793d09379c3249aaf6f",
+    "n_words": 520,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1953",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "Delivered 1 January 1953 (New Year's Day radio address; the move to 31 December came in 1958). Filed under year 1952 = the year that had just ended. dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1953,
+    "date": "1954-01-01",
+    "speaker": "Frederik IX",
+    "text_file": "text/1953.txt",
+    "sha256": "193df11ca0610bc44ca91d8ff7edb9500f367f4b5db1c22964990aa5850043e6",
+    "n_words": 256,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1954",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "Delivered 1 January 1954 (New Year's Day radio address; the move to 31 December came in 1958). Filed under year 1953 = the year that had just ended. dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1954,
+    "date": "1955-01-01",
+    "speaker": "Frederik IX",
+    "text_file": "text/1954.txt",
+    "sha256": "192e441c81691aa83c56ccbe3d7fb08fb6b5f7a7987414581e390bd7d5e14d97",
+    "n_words": 576,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1955",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "Delivered 1 January 1955 (New Year's Day radio address; the move to 31 December came in 1958). Filed under year 1954 = the year that had just ended. dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1955,
+    "date": "1956-01-01",
+    "speaker": "Frederik IX",
+    "text_file": "text/1955.txt",
+    "sha256": "e23a6b864537443c2c7779b7aeb9c496a0c1af412e53507ace3aa232f86c13f8",
+    "n_words": 758,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1956",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "Delivered 1 January 1956 (New Year's Day radio address; the move to 31 December came in 1958). Filed under year 1955 = the year that had just ended. dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1956,
+    "date": "1957-01-01",
+    "speaker": "Frederik IX",
+    "text_file": "text/1956.txt",
+    "sha256": "538db70d6cdb53ee25145f8f3aba789496b8da6a24b51700abb62d57b9e55cd2",
+    "n_words": 590,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1957",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "Delivered 1 January 1957 (New Year's Day radio address; the move to 31 December came in 1958). Filed under year 1956 = the year that had just ended. dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1957,
+    "date": "1958-01-01",
+    "speaker": "Frederik IX",
+    "text_file": "text/1957.txt",
+    "sha256": "4d18c99b691fa2ac8643926cbeabaaff89e738601805cab737bd23832e5008f3",
+    "n_words": 557,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1958",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "Delivered 1 January 1958 (New Year's Day radio address; the move to 31 December came in 1958). Filed under year 1957 = the year that had just ended. dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1958,
+    "date": "1958-12-31",
+    "speaker": "Frederik IX",
+    "text_file": "text/1958.txt",
+    "sha256": "6c788071d898e470d96fb052cd5afb99af6ac38d2a95a36e093277ff6efe1952",
+    "n_words": 577,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/h-m-kong-frederik-ixs-nytaarstale-1958",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "transcript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "First speech on 31 December (first televised, per kongehuset.dk). dansketaler lists the source as 'Transskription'. dansketaler source field: 'Transskription'. No second source checked."
+  },
+  {
+    "year": 1959,
+    "date": "1959-12-31",
+    "speaker": "Frederik IX",
+    "text_file": "text/1959.txt",
+    "sha256": "8ec7660ba3b1c592fd14cba8987fd1be759b69436844c12437e63017bf878369",
+    "n_words": 579,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1959",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1960,
+    "date": "1960-12-31",
+    "speaker": "Frederik IX",
+    "text_file": "text/1960.txt",
+    "sha256": "0075c36dfda94f8e1515bf9349e8463f01ae69c23799b99cf2a4b10590fbe1c2",
+    "n_words": 549,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1960",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1961,
+    "date": "1961-12-31",
+    "speaker": "Frederik IX",
+    "text_file": "text/1961.txt",
+    "sha256": "40a751d67e7aef3058230915e25d730995d79bcdd815c2baa3aedeab19105d67",
+    "n_words": 490,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1961",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1962,
+    "date": "1962-12-31",
+    "speaker": "Frederik IX",
+    "text_file": "text/1962.txt",
+    "sha256": "861183a9e3de7198b8c09e63eb585d8b43ecf6452a5546bfceb6ff7c9adcb353",
+    "n_words": 382,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1962",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1963,
+    "date": "1963-12-31",
+    "speaker": "Frederik IX",
+    "text_file": "text/1963.txt",
+    "sha256": "e2ced9ba0023da39ee36e3c3dcbd040046b2d416a9cae57f1549bcb7a46dd908",
+    "n_words": 544,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1963",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1964,
+    "date": "1964-12-31",
+    "speaker": "Frederik IX",
+    "text_file": "text/1964.txt",
+    "sha256": "f1fac6a6742e877b034db2e7d9700342233cf7d635d2254dfd4e55e7f152bb7e",
+    "n_words": 632,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1964",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1965,
+    "date": "1965-12-31",
+    "speaker": "Frederik IX",
+    "text_file": "text/1965.txt",
+    "sha256": "820b8f4ba719e7c9ff1fcb1960d6c8231a7994eb41c8cc6c48ac0acfdc80d96d",
+    "n_words": 621,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1965",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1966,
+    "date": "1966-12-31",
+    "speaker": "Frederik IX",
+    "text_file": "text/1966.txt",
+    "sha256": "810fb4d835061a5ac722acf930b82fe125cddcf0ab52c87ceb19b659fa475ee6",
+    "n_words": 676,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1966",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1967,
+    "date": "1967-12-31",
+    "speaker": "Frederik IX",
+    "text_file": "text/1967.txt",
+    "sha256": "6fecb2d24013b10459742af776ad54257a8676ac70d5daf8d1f04774242a89ec",
+    "n_words": 570,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1967",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1968,
+    "date": "1968-12-31",
+    "speaker": "Frederik IX",
+    "text_file": "text/1968.txt",
+    "sha256": "fadb435995dfc402d68ccf2340dc0d9fa2e497f81bc41e166feae4d3e2f0c4ee",
+    "n_words": 489,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1968",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1969,
+    "date": "1969-12-31",
+    "speaker": "Frederik IX",
+    "text_file": "text/1969.txt",
+    "sha256": "b07ab132d5e20e2163c0ac753af8d60029ce0a1bcfd412446f5e9bb923e712f0",
+    "n_words": 643,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1969",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1970,
+    "date": "1970-12-31",
+    "speaker": "Frederik IX",
+    "text_file": "text/1970.txt",
+    "sha256": "052afffc564d7c86cf686d68ea2720c54432b0f591e278a37a3daca146412b89",
+    "n_words": 607,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1970",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1971,
+    "date": "1971-12-31",
+    "speaker": "Frederik IX",
+    "text_file": "text/1971.txt",
+    "sha256": "d9288605e24a7557ff082ce7fe190a6caf30e017f2b5f6d2994603cc8cb16bba",
+    "n_words": 454,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/kongens-nytaarstale-1971",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: None. No second source checked."
+  },
+  {
+    "year": 1972,
+    "date": "1972-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1972.txt",
+    "sha256": "17415179965795b49c0a515b753d74a5c196267de7334638f6fc0aa436e986c1",
+    "n_words": 807,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1972",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'danmarkshistorien.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1973,
+    "date": "1973-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1973.txt",
+    "sha256": "f2b3c7ebf80622aef42eb0f54806cdd76985bb2f340c979c04d89bacd0ab7fec",
+    "n_words": 724,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1973",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'danmarkshistorien.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1974,
+    "date": "1974-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1974.txt",
+    "sha256": "6c5485f87de3f31ca83bd2c087b0f50f77e11f5a3922977ae8db1484dfedc147",
+    "n_words": 772,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1974",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'danmarkshistorien.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1975,
+    "date": "1975-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1975.txt",
+    "sha256": "8c853c9f3a6b193a9ee59ff436dcbd1d1412a3101ea5ec1d8a6dce747043221b",
+    "n_words": 990,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1975",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'danmarkshistorien.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1976,
+    "date": "1976-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1976.txt",
+    "sha256": "5ad67496862d995667d61e5fcebf1bd6f32d57968ba1e1329e1669d08f4a4a51",
+    "n_words": 937,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/h-m-dronning-margrethe-iis-nytaarstale-1976",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'billedbladet.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410). dansketaler.dk page gives the date as '31. januar 1976' (site error); text opens 'Den 31. december er en underlig dato' and is the 31 Dec 1976 speech. dansketaler's own source for this year is billedbladet.dk."
+  },
+  {
+    "year": 1977,
+    "date": "1977-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1977.txt",
+    "sha256": "e7059e42ee6a0e2087f8909a7efd85a3a3f7ab34915bb97fce39d0686dc9dfeb",
+    "n_words": 909,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1977",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'danmarkshistorien.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1978,
+    "date": "1978-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1978.txt",
+    "sha256": "fa6e3ea28201128dfde5b21a05c3ddc1ddf06a44134e32b45a57199cd68d016d",
+    "n_words": 1082,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1978",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'danmarkshistorien.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1979,
+    "date": "1979-12-31",
+    "speaker": "Margrethe II",
+    "text_file": null,
+    "sha256": null,
+    "n_words": null,
+    "sources": [],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "n/a"
+    },
+    "notes": "Missing: not on dansketaler.dk (guessed URL patterns 404; absent from the Nytårstale tag and the speaker page) and kongehuset.dk only publishes 2001 onward. danmarkshistorien.dk (dansketaler's source for 1972-1989) returned HTTP 410. Web search found no other full text. Altinget reports the 1979 and 1980 speeches were given at Fredensborg Slot."
+  },
+  {
+    "year": 1980,
+    "date": "1980-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1980.txt",
+    "sha256": "505958211a11d4c45a78e4b423ef77167634dc5696ce6f987356f1d5cac4dfa1",
+    "n_words": 1047,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1980",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'danmarkshistorien.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1981,
+    "date": "1981-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1981.txt",
+    "sha256": "9a721d755fc18af063e0f6b62a2130535ff49b91dea56875439060ca98da2139",
+    "n_words": 852,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1981",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'danmarkshistorien.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1982,
+    "date": "1982-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1982.txt",
+    "sha256": "d7468d3f2dc3e7df5882d3278e21f5d059024aa9c95743fde36524b7ce3120ec",
+    "n_words": 1066,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1982",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'danmarkshistorien.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1983,
+    "date": "1983-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1983.txt",
+    "sha256": "7456ef81c1ec271bcf3d7c8429721f22fd0367216326f3e7aea30ffb8b6a58b9",
+    "n_words": 958,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1983",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'danmarkshistorien.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1984,
+    "date": "1984-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1984.txt",
+    "sha256": "4296f4afb4eab2dafac78f372f6b808151e0c381c4c4c35aae09b6f347aed463",
+    "n_words": 1128,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1984",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'DR-arkivet / Det Kgl. Bibliotek'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1985,
+    "date": "1985-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1985.txt",
+    "sha256": "db60117b1db6a6e58482a0292d92432375a05c9134e492bdc4ff17f78143d49c",
+    "n_words": 1110,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1985",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'danmarkshistorien.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1986,
+    "date": "1986-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1986.txt",
+    "sha256": "404762b9cc693c4c0506eba8dd978a432a23f673cdaac2c874a24fa484065ded",
+    "n_words": 1217,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1986",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'danmarkshistorien.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1987,
+    "date": "1987-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1987.txt",
+    "sha256": "597467b7119bd8b6e2afbaa25d27ac46770d1714e89fd48309b928cd52d9fe66",
+    "n_words": 1008,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1987",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'danmarkshistorien.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1988,
+    "date": "1988-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1988.txt",
+    "sha256": "bf7b31d5a592f8db44319cf127e8724aab630daab23119d677ff4904ea3ba279",
+    "n_words": 1008,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1988",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'danmarkshistorien.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1989,
+    "date": "1989-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1989.txt",
+    "sha256": "0952092626da9ad1a62dcf2fb53431efc3773c9d20b9ce414580b309d4870e7c",
+    "n_words": 1143,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1989",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'danmarkshistorien.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1990,
+    "date": "1990-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1990.txt",
+    "sha256": "0a71f8a1eb78cef9da55d3ed789696a698cae50bc37871749c76b108caeaa958",
+    "n_words": 1149,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1990",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'kongehuset.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1991,
+    "date": "1991-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1991.txt",
+    "sha256": "e73258e094cf261565c1923b8897ae6deb5f256baf1a1a37f21d2cf3650fe097",
+    "n_words": 1256,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1991",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'kongehuset.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1992,
+    "date": "1992-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1992.txt",
+    "sha256": "9ed581c2ce3f78d07cfab86aac0b028e654cadf62fd41af0da94b0b1a5de8aaf",
+    "n_words": 1157,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1992",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'kongehuset.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1993,
+    "date": "1993-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1993.txt",
+    "sha256": "d95259d755d592f42d5b2d2565c59c44dabb9dee85520b18f6032d791142503d",
+    "n_words": 1328,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1993",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'kongehuset.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1994,
+    "date": "1994-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1994.txt",
+    "sha256": "bd7e2508586f24bd5d0e2127793a9b02f685f31f5484488536232f9d83133cd8",
+    "n_words": 1190,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1994",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'kongehuset.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1995,
+    "date": "1995-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1995.txt",
+    "sha256": "a25553f938f3f30eb6adbd020f885f6d66bd857915ab32a56584473305abc77b",
+    "n_words": 1163,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1995",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'kongehuset.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1996,
+    "date": "1996-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1996.txt",
+    "sha256": "bd3c60da39d7288df8ece98694babc745bc3c5cc125e21ed5f377f8104906a9a",
+    "n_words": 1033,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1996",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'kongehuset.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1997,
+    "date": "1997-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1997.txt",
+    "sha256": "4cb022fa1a11d93d432496eb513e6d686d65f26d1b5806676169401179643672",
+    "n_words": 1214,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1997",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'DR / Det Kgl. Bibliotek'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1998,
+    "date": "1998-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1998.txt",
+    "sha256": "ffd8eade0271855373f4e58e03d0f2545104395d5df385bc0b17f82b21a29b44",
+    "n_words": 986,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1998",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'kongehuset.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 1999,
+    "date": "1999-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/1999.txt",
+    "sha256": "0fa69feaa3c09507d04699b62b93bb45bd1223693ddda8a08b62d4901a783a30",
+    "n_words": 1318,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-1999",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'kongehuset.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 2000,
+    "date": "2000-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2000.txt",
+    "sha256": "e7a72b574209b7389f90466b226cadb918417b1e2a9fca29a8b62b2257ed7811",
+    "n_words": 1174,
+    "sources": [
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2000",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "dansketaler source field: 'kongehuset.dk'. No independent second source found online (kongehuset.dk publishes 2001 onward only; danmarkshistorien.dk returned HTTP 410)."
+  },
+  {
+    "year": 2001,
+    "date": "2001-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2001.txt",
+    "sha256": "913f4bacc79f45335d95d5cd9f6f239b6fba913133212dff10ad87f9e06b0244",
+    "n_words": 1235,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/monarkiet-i-danmark/nytaarstaler/nytaarstale-2001/",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2001",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2001",
+      "n_words": 1234,
+      "differences": "1 token-level differences (word-sequence similarity 0.9988); first (primary vs second): 'sikker ?' vs 'sikker?'"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher)."
+  },
+  {
+    "year": 2002,
+    "date": "2002-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2002.txt",
+    "sha256": "097992f94d8e40e94b11c84ebc2df79b469fd65bb3a60410d5165fcb51729a9d",
+    "n_words": 1396,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/monarkiet-i-danmark/nytaarstaler/nytaarstale-2002/",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2002",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2002",
+      "n_words": 1392,
+      "differences": "20 token-level differences (word-sequence similarity 0.9835); first (primary vs second): 'især,' vs 'især'; 'sig,' vs 'sig'; '10' vs 'ti'; 'indsats' vs 'indsats,'; '' vs 'så'; 'må fejre' vs 'fejrer'"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher). Real wording differences between kongehuset.dk and dansketaler.dk (e.g. 'må fejre' vs 'fejrer', 'samfund.' vs 'folk.', 'begyndes' vs 'begynde', '10' vs 'ti'). dansketaler says its text was taken from kongehuset.dk; unclear which is closer to the spoken words."
+  },
+  {
+    "year": 2003,
+    "date": "2003-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2003.txt",
+    "sha256": "72e5082f797647dd8490318ed5c81f480fed778953a355e69c09f9a0b0e1fd87",
+    "n_words": 1191,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/monarkiet-i-danmark/nytaarstaler/nytaarstale-2003/",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2003",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2003",
+      "n_words": 1191,
+      "differences": "2 token-level differences (word-sequence similarity 0.9983); first (primary vs second): '-' vs '–'; 'jule-' vs 'jule–'"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher)."
+  },
+  {
+    "year": 2004,
+    "date": "2004-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2004.txt",
+    "sha256": "fde4da1e7f862b3938f40ddfe90ab60331f1e0acf2e896b339e120db6fdccd16",
+    "n_words": 1743,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/monarkiet-i-danmark/nytaarstaler/nytaarstale-2004/",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2004",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2004",
+      "n_words": 1743,
+      "differences": "none"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher)."
+  },
+  {
+    "year": 2005,
+    "date": "2005-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2005.txt",
+    "sha256": "460ebb4797ebb39b0fac169a312ad9c2f6936ca5c30165a408a2595d8ed83e96",
+    "n_words": 1418,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/monarkiet-i-danmark/nytaarstaler/nytaarstale-2005/",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher). Only source found; not on dansketaler.dk."
+  },
+  {
+    "year": 2006,
+    "date": "2006-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2006.txt",
+    "sha256": "95a2821a3c600d8203b94fa8a6ff74a7169f9de0d0740818c4f80736196d7ba5",
+    "n_words": 1201,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/monarkiet-i-danmark/nytaarstaler/nytaarstale-2006/",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher). Only source found; not on dansketaler.dk."
+  },
+  {
+    "year": 2007,
+    "date": "2007-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2007.txt",
+    "sha256": "3ab50fd317cd61f6c61f7872b1b9d9a4f86e29fbfc2b8b86767bfb12ca5ca09e",
+    "n_words": 1568,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/monarkiet-i-danmark/nytaarstaler/nytaarstale-2007/",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher). Only source found; not on dansketaler.dk."
+  },
+  {
+    "year": 2008,
+    "date": "2008-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2008.txt",
+    "sha256": "e1a2056b454be3c5fd0fac7d3aab80160eb692c8615bc67522501e4c50992fc3",
+    "n_words": 1379,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/monarkiet-i-danmark/nytaarstaler/nytaarstale-2008/",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "no second source found"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher). Only source found; not on dansketaler.dk."
+  },
+  {
+    "year": 2009,
+    "date": "2009-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2009.txt",
+    "sha256": "59e40f8e9e65eff25d52373ea81402a5f1594988f2f5baba58d069d499093a2a",
+    "n_words": 1645,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/monarkiet-i-danmark/nytaarstaler/nytaarstale-2009/",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2009",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2009",
+      "n_words": 1645,
+      "differences": "none"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher)."
+  },
+  {
+    "year": 2010,
+    "date": "2010-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2010.txt",
+    "sha256": "fd8f1e125559103f7e86a88d20dfc27f132a843ebb275ef4183b532c69409d45",
+    "n_words": 1388,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/monarkiet-i-danmark/nytaarstaler/nytaarstale-2010/",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2010",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2010",
+      "n_words": 1388,
+      "differences": "none"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher)."
+  },
+  {
+    "year": 2011,
+    "date": "2011-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2011.txt",
+    "sha256": "115421dff01922c05fdb26d9b43853334badb7fc5860f072574127b37ec6db75",
+    "n_words": 1521,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/nyheder/hendes-majestaet-dronningens-nytaarstale-2011",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2011",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2011",
+      "n_words": 1521,
+      "differences": "none"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher)."
+  },
+  {
+    "year": 2012,
+    "date": "2012-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2012.txt",
+    "sha256": "aa804fbe196eb508d069199f768270b05800e7f8f0185c8cc4bffb9f9c0e122c",
+    "n_words": 1299,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/menu/nyheder/hm-dronningens-nytarstale-2012",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytarstale-2012",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/dronningens-nytarstale-2012",
+      "n_words": 1299,
+      "differences": "none"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher)."
+  },
+  {
+    "year": 2013,
+    "date": "2013-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2013.txt",
+    "sha256": "3eeac1ad321b4735705c10dd5ddec685b92855538a54b0769299232a4c1f9398",
+    "n_words": 1460,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/menu/nyheder/las-nytarstalen-2013",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2013",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2013",
+      "n_words": 1460,
+      "differences": "none"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher)."
+  },
+  {
+    "year": 2014,
+    "date": "2014-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2014.txt",
+    "sha256": "64888f0dcf79b2f941de6082c880454635f777b946ce7d676942de7ba078a899",
+    "n_words": 1663,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/menu/nyheder/las-nytarstalen-2014",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2014",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2014",
+      "n_words": 1663,
+      "differences": "none"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher)."
+  },
+  {
+    "year": 2015,
+    "date": "2015-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2015.txt",
+    "sha256": "bd0aaa4a971314f9541421fa4c6c1fbb8cda9316965b38bce6669ac0bedc8f7a",
+    "n_words": 1494,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/menu/nyheder/laes-nytaarstalen-2015",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2015",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/dronningens-nytaarstale-2015",
+      "n_words": 1494,
+      "differences": "none"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher)."
+  },
+  {
+    "year": 2016,
+    "date": "2016-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2016.txt",
+    "sha256": "8577a31237af08b0a954e48ede3a115d6878b8fafba82669c34caec49ebc0b01",
+    "n_words": 1769,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/nyheder/laes-nytaarstalen-2016",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/dronningens-nytaartale-2016",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/dronningens-nytaartale-2016",
+      "n_words": 1734,
+      "differences": "41 token-level differences (word-sequence similarity 0.9666); first (primary vs second): 'årstal. Vi' vs 'årstal.Vi'; 'oppe. Her' vs 'oppe.Her'; 'slippe. Krig' vs 'slippe.Krig'; 'rødder. Det' vs 'rødder.Det'; 'sind. Det' vs 'sind.Det'; 'fællesskab. Netop' vs 'fællesskab.Netop'"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher). dansketaler.dk copy has lost spaces at many paragraph/sentence joins (e.g. 'årstal.Vi') and uses straight quotes; wording otherwise identical. kongehuset.dk used as primary."
+  },
+  {
+    "year": 2017,
+    "date": "2017-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2017.txt",
+    "sha256": "0fab08d49d45cbb16a8d04237b9df40a6b44d1941e000f62378b7a7bab64b216",
+    "n_words": 1540,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/nyheder/laes-hm-dronningens-nytaarstale-2017",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/h-m-dronningens-nytaarstale-2017",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/h-m-dronningens-nytaarstale-2017",
+      "n_words": 1535,
+      "differences": "8 token-level differences (word-sequence similarity 0.9932); first (primary vs second): '-' vs '–'; 'alle. Hver' vs 'alle.Hver'; 'land. Den' vs 'land.Den'; '-' vs '–'; 'knække det' vs 'knækkedet'; 'sprække de' vs 'sprækkede'"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher). dansketaler.dk copy glues lines of a quoted poem ('knækkedet', 'sprækkede'); kongehuset.dk prints the poem with line breaks, which appear here as separate one-line paragraphs."
+  },
+  {
+    "year": 2018,
+    "date": "2018-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2018.txt",
+    "sha256": "9dcf11b4ac387874900b17b6f6b52061aa9ff95141d8e528b03aa6b2fddf030e",
+    "n_words": 1488,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/nyheder/laes-hm-dronningens-nytaarstale-2018",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/hendes-majestaet-dronningens-nytaarstale-2018",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/hendes-majestaet-dronningens-nytaarstale-2018",
+      "n_words": 1488,
+      "differences": "none"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher)."
+  },
+  {
+    "year": 2019,
+    "date": "2019-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2019.txt",
+    "sha256": "9dd33d79e86de1b61acab6522ec795d10569e056d0b43629f9e36c8d206b945e",
+    "n_words": 1245,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/nyheder/laes-hm-dronningens-nytaarstale-2019",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/h-m-dronning-margrethe-iis-nytaarstale-2019",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/h-m-dronning-margrethe-iis-nytaarstale-2019",
+      "n_words": 1244,
+      "differences": "4 token-level differences (word-sequence similarity 0.9956); first (primary vs second): '- minder' vs 'minder,'; 'triste, -' vs 'triste –'; 'månen' vs 'månen,'; 'lever' vs 'lever,'"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher). Minor punctuation differences only (comma/dash placement)."
+  },
+  {
+    "year": 2020,
+    "date": "2020-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2020.txt",
+    "sha256": "8892f9cc2f54771160f2bff75755a346170872e41004b505d0f479ab50ae2af8",
+    "n_words": 1601,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/nyheder/laes-hm-dronningens-nytaarstale-2020",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/h-m-dronning-margrethe-iis-nytaarstale-2020",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/h-m-dronning-margrethe-iis-nytaarstale-2020",
+      "n_words": 1601,
+      "differences": "8 token-level differences (word-sequence similarity 0.9950); first (primary vs second): 'frem' vs 'frem,'; 'den' vs 'Den'; 'måder' vs 'måder,'; 'tid' vs 'tid,'; 'mistet,' vs 'mistet'; 'Genforeningen' vs 'genforeningen'"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher). Minor punctuation and capitalisation differences only ('den'/'Den', 'Genforeningen'/'genforeningen')."
+  },
+  {
+    "year": 2021,
+    "date": "2021-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2021.txt",
+    "sha256": "05c460256ea03735ff0587fba21cae8a98ffcec7adddf5e2f6745ff8b3719fb4",
+    "n_words": 1545,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/nyheder/laes-h-m-dronningens-nytaarstale-2021",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/h-m-dronning-margrethe-iis-nytaarstale-2021-2",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/h-m-dronning-margrethe-iis-nytaarstale-2021-2",
+      "n_words": 1545,
+      "differences": "none"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher)."
+  },
+  {
+    "year": 2022,
+    "date": "2022-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2022.txt",
+    "sha256": "6f36dbd0b359c6c65f06cf0f9db0be8009b61f783c16cbb48a23e6e034f120dc",
+    "n_words": 1554,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/nyheder/laes-h-m-dronningens-nytaarstale-2022",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/h-m-dronning-margrethe-iis-nytaarstale-2022",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/h-m-dronning-margrethe-iis-nytaarstale-2022",
+      "n_words": 1554,
+      "differences": "none"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher)."
+  },
+  {
+    "year": 2023,
+    "date": "2023-12-31",
+    "speaker": "Margrethe II",
+    "text_file": "text/2023.txt",
+    "sha256": "e4522168cbf3a872439a9c242bfb4cf2a05fefa15e0d4c2b7521d7411a55bea6",
+    "n_words": 1584,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/nyheder/laes-h-m-dronningens-nytaarstale-2023",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/h-m-dronning-margrethe-ii-s-nytarstale",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "unknown"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/h-m-dronning-margrethe-ii-s-nytarstale",
+      "n_words": 1584,
+      "differences": "none"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher). Margrethe II's last speech; announced her abdication. Ends with 'GUD BEVARE DANMARK' followed by 'GUD BEVARE JER ALLESAMMEN'."
+  },
+  {
+    "year": 2024,
+    "date": "2024-12-31",
+    "speaker": "Frederik X",
+    "text_file": "text/2024.txt",
+    "sha256": "21e336b2ffec5db5f47d527caf7d6e54102cee32a7cb00e488dfd7716cbf1244",
+    "n_words": 1549,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/nyheder/laes-h-m-kongens-nytaarstale-2024",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/h-m-kong-frederik-x-s-nytarstale_2024",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/h-m-kong-frederik-x-s-nytarstale_2024",
+      "n_words": 1549,
+      "differences": "none"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher). Frederik X's first speech. Published text is the advance manuscript released by Kongehuset (dansketaler: 'Manuskript taget fra kongehuset.dk med tilladelse fra udgiver'). Not verified against the broadcast."
+  },
+  {
+    "year": 2025,
+    "date": "2025-12-31",
+    "speaker": "Frederik X",
+    "text_file": "text/2025.txt",
+    "sha256": "a1bbd9841dde2dc85d2e2972a4e3b2cc92ff8d0bda844ab46882a06bf7ce7704",
+    "n_words": 1593,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/nyheder/laes-h-m-kongens-nytaarstale-2025",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      },
+      {
+        "url": "https://www.dansketaler.dk/tale/h-m-kong-frederik-x-s-nytarstale-2025",
+        "publisher": "Danske Taler (dansketaler.dk)",
+        "retrieved_at": "2026-12-07",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": "https://www.dansketaler.dk/tale/h-m-kong-frederik-x-s-nytarstale-2025",
+      "n_words": 1593,
+      "differences": "none"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher). Published text is the advance manuscript released by Kongehuset. Also checked against Altinget's copy (https://www.altinget.dk/kultur/artikel/kong-frederiks-nytaarstale, headed 'Det talte ord gælder'): identical apart from inserted pull quotes and 'Nato' vs 'NATO' house style. Not verified against the broadcast."
+  }
+]

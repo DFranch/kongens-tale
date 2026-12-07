@@ -1,0 +1,200 @@
+[
+  {
+    "indicator": "TrygFonden Tryghedsmåling: tryghedsscore (average everyday security, 0-100)",
+    "wave_or_year": "2004",
+    "value": 88,
+    "unit": "index 0-100",
+    "published_date": null,
+    "source_url": "https://tryghed.dk/-/media/files/pdf/publikationer/tryghedsmaaling/tryghedsmaaling-2025.pdf",
+    "notes": "Stated in the 2025 report (the 2017 report gives 87.8). The publication date of the 2004 report is unknown."
+  },
+  {
+    "indicator": "TrygFonden Tryghedsmåling: share feeling insecure in everyday life (answers 5-7 on a 1-7 scale, 18-65 year olds)",
+    "wave_or_year": "2005",
+    "value": 8.4,
+    "unit": "percent",
+    "published_date": null,
+    "source_url": "https://tryghed.dk/-/media/files/pdf/publikationer/tryghedsmaaling/tryghedsmlingen-2017.pdf",
+    "notes": "Value as stated in the 2017 report. The 2019-20 report gives 8.5 and notes a data-collection change between 2004 and 2005. The 2004 value (about 2.4-2.6%) is not comparable. Publication date unknown."
+  },
+  {
+    "indicator": "TrygFonden Tryghedsmåling: tryghedsscore (average everyday security, 0-100)",
+    "wave_or_year": "2005",
+    "value": 81.5,
+    "unit": "index 0-100",
+    "published_date": null,
+    "source_url": "https://tryghed.dk/-/media/files/pdf/publikationer/tryghedsmaaling/tryghedsmlingen-2019_20.pdf",
+    "notes": "Stated in the 2019-20 report. Publication date unknown."
+  },
+  {
+    "indicator": "TrygFonden Tryghedsmåling: share feeling insecure in everyday life (answers 5-7 on a 1-7 scale, 18-65 year olds)",
+    "wave_or_year": "2011",
+    "value": 12,
+    "unit": "percent",
+    "published_date": null,
+    "source_url": "https://tryghed.dk/-/media/files/pdf/publikationer/tryghedsmaaling/tryghedsmaaling-2024_v2.pdf",
+    "notes": "Stated in the 2024 report ('I 2011 var 12 pct. utrygge'). Publication date of the 2011 report unknown."
+  },
+  {
+    "indicator": "TrygFonden Tryghedsmåling: share feeling insecure in everyday life (answers 5-7 on a 1-7 scale, 18-65 year olds)",
+    "wave_or_year": "2015",
+    "value": 17.7,
+    "unit": "percent",
+    "published_date": null,
+    "source_url": "https://tryghed.dk/-/media/files/pdf/publikationer/tryghedsmaaling/tryghedsmlingen-2017.pdf",
+    "notes": "Stated in the 2017 report. Fieldwork 10 June to 6 July 2015. Publication date unknown."
+  },
+  {
+    "indicator": "TrygFonden Tryghedsmåling: share feeling insecure in everyday life (answers 5-7 on a 1-7 scale, 18-65 year olds)",
+    "wave_or_year": "2017",
+    "value": null,
+    "unit": "percent",
+    "published_date": null,
+    "source_url": "https://tryghed.dk/-/media/files/pdf/publikationer/tryghedsmaaling/tryghedsmlingen-2017.pdf",
+    "notes": "The 2017 report says the share fell 'a few per mille' from 17.7% (the chart suggests 17.3). Value left null because the chart text cannot be parsed reliably. Publication date unknown."
+  },
+  {
+    "indicator": "TrygFonden Tryghedsmåling: share feeling insecure in everyday life (answers 5-7 on a 1-7 scale, 18-65 year olds)",
+    "wave_or_year": "2019",
+    "value": 19.9,
+    "unit": "percent",
+    "published_date": null,
+    "source_url": "https://tryghed.dk/-/media/files/pdf/publikationer/tryghedsmaaling/tryghedsmlingen-2019_20.pdf",
+    "notes": "Stated in the 2019-20 report. PDF metadata dates it to June 2020, so it was published in 2020 (exact date unknown)."
+  },
+  {
+    "indicator": "TrygFonden Tryghedsmåling: tryghedsscore (average everyday security, 0-100)",
+    "wave_or_year": "2019",
+    "value": 70.5,
+    "unit": "index 0-100",
+    "published_date": null,
+    "source_url": "https://tryghed.dk/-/media/files/pdf/publikationer/tryghedsmaaling/tryghedsmlingen-2019_20.pdf",
+    "notes": "Stated in the 2019-20 report."
+  },
+  {
+    "indicator": "TrygFonden Tryghedsmåling: share feeling insecure in everyday life (answers 5-7 on a 1-7 scale, 18-65 year olds)",
+    "wave_or_year": "2021",
+    "value": null,
+    "unit": "percent",
+    "published_date": "2021-12-18",
+    "source_url": "https://www.tryghed.dk/viden/nyheder/2021/trygheden-i-danmark-er-under-pres",
+    "notes": "Only 'more than one in five (>20%)' is stated, the highest ever measured. 18-24 year olds: 28%. Data collected in summer 2021. Value left null because no exact figure is given."
+  },
+  {
+    "indicator": "TrygFonden Tryghedsmåling: share economically insecure",
+    "wave_or_year": "2021",
+    "value": 12.5,
+    "unit": "percent",
+    "published_date": null,
+    "source_url": "https://tryghed.dk/-/media/tryghed-dk-2026/filer/tryghedsmaaling-2026/tryghedsmaaling-2026-danmark-ruster-sig.pdf",
+    "notes": "From the 2026 report. Economic insecurity rose to 21.5% after the 2022 invasion of Ukraine."
+  },
+  {
+    "indicator": "TrygFonden Tryghedsmåling: share economically insecure",
+    "wave_or_year": "2022 (after the invasion of Ukraine)",
+    "value": 21.5,
+    "unit": "percent",
+    "published_date": null,
+    "source_url": "https://tryghed.dk/-/media/tryghed-dk-2026/filer/tryghedsmaaling-2026/tryghedsmaaling-2026-danmark-ruster-sig.pdf",
+    "notes": "From the 2026 report. Publication date of the 2022 wave unknown."
+  },
+  {
+    "indicator": "TrygFonden Tryghedsmåling: share economically insecure",
+    "wave_or_year": "2023 (June)",
+    "value": 22.3,
+    "unit": "percent",
+    "published_date": "2023-10-29",
+    "source_url": "https://tryghed.dk/-/media/files/pdf/publikationer/tryghedsmaaling/tryghedsmlingen-2023.pdf",
+    "notes": "Economically insecure 18-65 year olds. Date is the TrygFonden news item of 29 Oct 2023 (https://tryghed.dk/viden/nyheder/2023/ny-maaling---de-unges-utryghed-straekker-sig-langt-op-i-voksenlivet). PDF metadata: Oct 2023."
+  },
+  {
+    "indicator": "TrygFonden Tryghedsmåling: share feeling insecure in everyday life (answers 5-7 on a 1-7 scale, 18-65 year olds)",
+    "wave_or_year": "2024 (spring)",
+    "value": 22,
+    "unit": "percent",
+    "published_date": "2024-06-13",
+    "source_url": "https://tryghed.dk/-/media/files/pdf/publikationer/tryghedsmaaling/tryghedsmaaling-2024_v2.pdf",
+    "notes": "Stated in the 2024 report ('22 pct. i 2024'). News item dated 13 June 2024 (https://tryghed.dk/viden/nyheder/2024/tilliden-og-trygheden-er-nede-i-en-boelgedal)."
+  },
+  {
+    "indicator": "TrygFonden Tryghedsmåling: tryghedsscore (average everyday security, 0-100)",
+    "wave_or_year": "2024 (spring)",
+    "value": 68,
+    "unit": "index 0-100",
+    "published_date": "2024-06-13",
+    "source_url": "https://tryghed.dk/-/media/files/pdf/publikationer/tryghedsmaaling/tryghedsmaaling-2024_v2.pdf",
+    "notes": "Stated in the 2024 report."
+  },
+  {
+    "indicator": "TrygFonden Tryghedsmåling: share feeling insecure in everyday life (answers 5-7 on a 1-7 scale, 18-65 year olds)",
+    "wave_or_year": "2025 (summer, fieldwork 23 May - 9 Jul)",
+    "value": null,
+    "unit": "percent",
+    "published_date": "2025-12-18",
+    "source_url": "https://tryghed.dk/viden/nyheder/2025/1218-ny-maaling---oekonomien-tynger-vores-tryghed",
+    "notes": "Only 'about one in five' is stated. The share of 'top-secure' fell from about a third to about a quarter, and 4 in 10 fear running out of money after an unexpected expense. Value left null because no exact figure is given. Report PDF: https://tryghed.dk/-/media/files/pdf/publikationer/tryghedsmaaling/tryghedsmaaling-2025.pdf"
+  },
+  {
+    "indicator": "Standard Eurobarometer: trust in the national government, Denmark ('tend to trust')",
+    "wave_or_year": "EB102 autumn 2024 (fieldwork 10 Oct - 3 Nov 2024)",
+    "value": 58,
+    "unit": "percent",
+    "published_date": null,
+    "source_url": "https://legacy.altinget.dk/misc/eurobarometerstandardstd102autumn2024factsheetdken-2.pdf",
+    "notes": "EU27: 33%. The same factsheet gives trust in the Folketing at 69% and in the EU at 68%. Publication date not established; the factsheet PDF metadata says created 18 Nov 2024. Other waves were not collected."
+  },
+  {
+    "indicator": "Standard Eurobarometer: trust in the national government, Denmark",
+    "wave_or_year": "EB104 autumn 2025 (fieldwork 9 Oct - 5 Nov 2025)",
+    "value": null,
+    "unit": "percent",
+    "published_date": null,
+    "source_url": "https://telex.hu/english/2025/12/12/eurobarometer-trust-in-the-eu-has-improved-more-in-hungary-than-in-any-other-member-state",
+    "notes": "Danish value not collected. First EU-wide results were reported by 12 Dec 2025, and Commission national pages are dated 17 Dec 2025, so publication was before 31 Dec in 2025."
+  },
+  {
+    "indicator": "Ipsos What Worries Denmark: share naming climate change as the biggest worry",
+    "wave_or_year": "November 2024",
+    "value": 22.8,
+    "unit": "percent",
+    "published_date": "2024-12-03",
+    "source_url": "https://www.ipsos.com/en-dk/what-worries-denmark-november-2024",
+    "notes": "Monthly, n=500. The full top-3 lists are in year_lists.json."
+  },
+  {
+    "indicator": "Ipsos What Worries Denmark: share naming inflation as the biggest worry",
+    "wave_or_year": "November 2025",
+    "value": 11.7,
+    "unit": "percent",
+    "published_date": "2025-12-01",
+    "source_url": "https://www.ipsos.com/en-dk/what-worries-denmark-november-2025",
+    "notes": "Up from 8.2% in October 2025."
+  },
+  {
+    "indicator": "Ipsos What Worries Denmark: share naming immigration as the biggest worry",
+    "wave_or_year": "October 2026",
+    "value": 12.2,
+    "unit": "percent",
+    "published_date": "2026-10-30",
+    "source_url": "https://www.ipsos.com/en-dk/what-worries-denmark-october-2026",
+    "notes": "Latest wave online as of 2026-12-07. The November 2026 page did not exist yet."
+  },
+  {
+    "indicator": "Statistics Denmark consumer confidence (FORV1, F1): December value",
+    "wave_or_year": "December 2025",
+    "value": -17.3,
+    "unit": "net balance",
+    "published_date": "2025-12-19",
+    "source_url": "https://www.dst.dk/nyt/51621",
+    "notes": "The December value is published before 31 Dec (19 Dec in 2025). The 2025 annual average was -16.7, against -7.8 in 2024. The full monthly series is in consumer_confidence.csv."
+  },
+  {
+    "indicator": "Statistics Denmark consumer confidence (FORV1, F1): latest value",
+    "wave_or_year": "November 2026",
+    "value": -19.3,
+    "unit": "net balance",
+    "published_date": "2026-11-20",
+    "source_url": "https://www.dst.dk/nyt/53359",
+    "notes": "The December 2026 figure was not yet released on 2026-12-07."
+  }
+]

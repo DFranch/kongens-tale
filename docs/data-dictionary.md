@@ -1,0 +1,123 @@
+# Data dictionary
+
+Every table and file the project produces is described here. Add an entry in the same pull request that adds the data.
+
+## `data/markets/` (Phase 0)
+
+One JSON file per bookmaker (`danske-spil.json`, `bet25.json`), plus `other-bookmakers.json` which holds a list under `bookmakers`. Check them with `python scripts/validate_markets.py`.
+
+| Field | Meaning |
+|---|---|
+| `bookmaker` | Name of the bookmaker |
+| `collected_at` | Date the file was researched |
+| `offers_market` | Per speech year: `true`, `false`, or `null` when not established |
+| `market_types[]` | Kinds of bet offered. `type` is `word_said`, `count`, `either_or` or `other`; `sides` is `yes_only`, `yes_no` or `unknown` |
+| `settlement_rules[]` | One rule each: plain summary, verbatim quote where seen, source link and date, and `confidence` |
+| `word_form_rules` | Whether inflected forms and compounds count, and whether the spoken word or the manuscript decides. `null` means not established |
+| `limits` | Stake or payout limits where stated |
+| `timing` | When the market opens and closes |
+| `odds[]` | One row per selection and observation: `speech_year`, `selection`, decimal `odds`, `observed_date`, `result` (`won`, `lost` or `null`), `source_url`, and where known `market` (`word_said`, `count` or `combination`) |
+| `open_questions[]` | What could not be established |
+
+Rules for these files:
+
+- Every rule and every price carries a source link.
+- `null` means "not established". A gap is never filled with a guess.
+- No stakes, bankroll or account details, and no long copied text.
+
+## `data/raw/production-process/` (Phase 1)
+
+How the speech is drafted, edited and approved.
+
+| File | Contents |
+|---|---|
+| `process.json` | One sourced claim per entry: `claim`, `question` (1–7, see below), `applies_to`, `period`, short `quote`, `source_url`, `source_date`, `source_type`, `confidence` |
+| `process.md` | Short summary: best-supported account, timetable, late changes, conflicts between sources, unknowns |
+
+Question numbers: 1 who drafts, edits and approves; 2 timetable; 3 late changes; 4 fixed elements; 5 constraints; 6 people involved; 7 how the theme is chosen.
+
+## `data/raw/commentary_post_hoc/` (Phase 1)
+
+What the press said about each speech afterwards, 2015–2025. **Written after the speeches, so it must never be used as a model input.** It is for interpreting results and cross-checking theme labels, and it covers the locked test years.
+
+| File | Contents |
+|---|---|
+| `commentary.json` | One item each: `year`, `kind` (`headline_theme`, `surprise`, `expected_but_absent`, `singled_out_word`, `betting_outcome`, `spoken_vs_manuscript`), `content`, short `quote_da`, `source_url`, `publisher`, `published_date`, `post_hoc` (always true), `confidence` |
+| `summary.md` | One row per year, plus a short note on patterns |
+
+## `data/raw/speeches/` (Phase 1)
+
+The monarch's New Year's speeches: 1972–2025 (1979 missing), plus Frederik IX 1947–1971 as an optional extra. `year` is the calendar year that was ending.
+
+| File | Contents |
+|---|---|
+| `manifest.json` | One entry per speech: `year`, `date`, `speaker`, `text_file`, `sha256`, `n_words`, `sources[]` (link, publisher, date retrieved, `kind`), `second_source_check`, `notes` |
+| `fetch_speeches.py` | Rebuilds `text/<year>.txt` from the links in the manifest; `--check` confirms the checksums |
+| `text/` | The speech texts. **Not committed**; rebuilt with the script |
+| `reuse_terms.md` | What each source says about reuse of the texts |
+| `quality_report.md` | Per year: present or missing, word count, agreement between sources |
+
+From 2001 the text is the one published by the royal house, which is the text bookmakers settle on.
+
+## `data/raw/kings-voice/` (Phase 1)
+
+Other public speeches by Frederik X (as King since January 2024, and as Crown Prince 2018–2023) and by Queen Mary. Used to learn the King's vocabulary and the subjects he returns to. His New Year's speeches are not in this folder.
+
+| File | Contents |
+|---|---|
+| `manifest.json` | One entry per speech: `id`, `date`, `speaker`, `occasion`, `type`, `place`, `language`, link, `text_file`, `sha256`, `n_words`, `notes` |
+| `fetch_kings_voice.py` | Rebuilds `text/` from the manifest |
+| `text/` | **Not committed**; rebuilt with the script |
+| `coverage_report.md` | Counts, completeness check, gaps, and recurring 2026 subjects |
+
+## `data/raw/government-voice/` (Phase 1)
+
+Speeches from the Prime Minister's Office, which writes the first draft of the monarch's speech.
+
+| File | Contents |
+|---|---|
+| `manifest.json` | One entry per speech: `id`, `kind` (`opening_speech`, `pm_new_year`, `other_2026`), `delivered_date`, `follows_royal_speech_year`, `speaker`, link, `text_file`, `sha256`, `n_words`, `notes` |
+| `government_timeline.json` | Per year 1972–2026: Prime Minister on 1 October and 31 December, governing parties, election date, change of Prime Minister |
+| `fetch_government_voice.py` | Rebuilds `text/` from the manifest |
+| `text/` | **Not committed**; rebuilt with the script |
+| `coverage_report.md` | Coverage and gaps |
+
+The Prime Minister's New Year's speech is given the day **after** the monarch's, so it is never an input for the same year (`follows_royal_speech_year` says which royal speech it follows). The 2026 opening speech appears twice (two wordings); count it once.
+
+## `data/raw/dossiers/<year>/` (Phase 1)
+
+What was publicly known about the year before the speech. For past years the cutoff is 20 December and nothing dated later may appear; for the current year the cutoff is the collection date. Check with `python scripts/validate_dossiers.py`.
+
+| Field in `dossier.json` | Meaning |
+|---|---|
+| `year`, `cutoff`, `collected_at` | The year covered, the last date an event or source may carry, and when it was collected |
+| `wikipedia_asof` | Revision ids of the Wikipedia pages as they stood at the cutoff |
+| `events[]` | `id`, `date`, `end_date`, `type`, `title`, `description`, `people`, `places`, `royal_involved`, `danish_relevance`, `salience` (1–5, judged from coverage at the time), `valence`, `sources[]` (link and publication date) |
+| `late_events[]` | Same structure, for 21–30 December |
+| `lookahead[]` | Events and anniversaries in the following year that were already known |
+| `government` | Prime Minister, parties, election date, changes at the Prime Minister's Office or the court |
+| `tone` | `crisis_level` 0–4, `dominant_kinds`, `valence` −2 to +2, short rationale |
+| `open_questions[]` | What could not be established |
+
+`notes.md` lists thin areas and where hindsight may still have crept in.
+
+## `data/raw/mood/` (Phase 1)
+
+Measurements of national mood that are public before the speech.
+
+| File | Contents |
+|---|---|
+| `consumer_confidence.csv` | Monthly consumer confidence from Statistics Denmark (`month`, `value`), 1974-10 onward; `fetch_consumer_confidence.py` re-downloads it |
+| `word_of_year.json` | Per year: winner, shortlist, announcement date, and whether it was out before 31 December |
+| `year_lists.json` | December lists such as Google's Year in Search for Denmark, with publication dates |
+| `surveys.json` | Headline numbers from trust and security surveys, with publication dates |
+| `indicators.md` | Coverage, timing and caveats per indicator |
+
+Only use a value in a backtest if its publication date is before the cutoff for that year.
+
+## `docs/literature/`
+
+| File | Contents |
+|---|---|
+| `literature.json` | Papers, datasets and tools: `area`, `title`, `authors`, `year`, `venue`, `url`, `type`, `verified`, `summary`, `relevance`, `implication_for_project` |
+| `review.md` | The findings that matter most, with recommendations |

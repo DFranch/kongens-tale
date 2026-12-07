@@ -1,0 +1,3504 @@
+{
+ "year": 2024,
+ "cutoff": "2024-12-20",
+ "collected_at": "2026-12-07",
+ "wikipedia_asof": {
+  "da_revision_id": 11928278,
+  "da_revision_timestamp": "2024-12-19T20:07 (as displayed in page history; local time, likely CET = 19:07Z)",
+  "en_page": "2024 in Denmark",
+  "en_revision_id": 1263589705,
+  "en_revision_timestamp": "2024-12-17T14:42:00Z"
+ },
+ "events": [
+  {
+   "id": "2024-001",
+   "date": "2024-01-01",
+   "end_date": "2024-01-04",
+   "type": "royal_duty",
+   "title": "Queen Margrethe hosts her last New Year levee and banquet as monarch",
+   "description": "Traditional New Year banquet and levees at Amalienborg and Christiansborg, the last under Queen Margrethe II, who had announced her abdication on 31 December 2023.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Amalienborg",
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/gaesteliste-ved-nytaarskur--og-taffel-den-1-januar-2024",
+     "published": "2024-01-01"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/nytaarskur-paa-christiansborg-slot-2024",
+     "published": "2024-01-04"
+    }
+   ]
+  },
+  {
+   "id": "2024-002",
+   "date": "2024-01-02",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Royal house announces new titles after the coming throne change",
+   "description": "From 14 January Crown Prince Frederik becomes King Frederik X, Crown Princess Mary becomes Queen Mary, Prince Christian becomes Crown Prince Christian, and Margrethe keeps the title Queen Margrethe.",
+   "people": [
+    "Frederik X",
+    "Mary",
+    "Christian",
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/ændringer-i-den-kongelige-families-titler",
+     "published": "2024-01-02"
+    }
+   ]
+  },
+  {
+   "id": "2024-003",
+   "date": "2024-01-02",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Changes in the leadership of the royal court",
+   "description": "Christian Schønau becomes Lord Chamberlain (hofmarskal) from 14 January; Kim Kristensen heads the new court of Queen Margrethe; cabinet secretary Henning Fode steps down.",
+   "people": [
+    "Christian Schønau",
+    "Kim Kristensen",
+    "Henning Fode"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/ændringer-i-kongehusets-ledelse",
+     "published": "2024-01-02"
+    }
+   ]
+  },
+  {
+   "id": "2024-004",
+   "date": "2024-01-03",
+   "end_date": "2024-01-04",
+   "type": "climate_weather",
+   "title": "Snow chaos on East Jutland roads",
+   "description": "Heavy snow and drifting snow 2-4 January stranded hundreds of motorists on the E45 near Randers and Aarhus, some for up to 22 hours; January was cold and snowy.",
+   "people": [],
+   "places": [
+    "E45",
+    "Randers",
+    "Aarhus",
+    "East Jutland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://eaglenews.ph/?p=410975",
+     "published": "2024-01-04"
+    },
+    {
+     "url": "https://www.dmi.dk/fileadmin/user_upload/Afrapportering/Maanedssammendrag/Sammendrag_2024_januar.pdf",
+     "published": "2024-02-01"
+    }
+   ]
+  },
+  {
+   "id": "2024-005",
+   "date": "2024-01-08",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen Margrethe holds her last public audience",
+   "description": "Margrethe II received citizens at her final public audience as reigning monarch.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronningens-sidste-offentlige-audiens",
+     "published": "2024-01-08"
+    }
+   ]
+  },
+  {
+   "id": "2024-006",
+   "date": "2024-01-10",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Vermund recommends dissolving Nye Borgerlige",
+   "description": "Party leader Pernille Vermund announced she and the party's MPs would leave Nye Borgerlige and recommended dissolving the party; an extraordinary congress later chose to continue under Martin Henriksen.",
+   "people": [
+    "Pernille Vermund",
+    "Martin Henriksen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/artikel/nye-borgerlige-nedlaegges",
+     "published": "2024-01-10"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1263589705",
+     "published": "2024-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2024-007",
+   "date": "2024-01-14",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Abdication of Margrethe II and accession of King Frederik X",
+   "description": "At a Council of State Margrethe II signed her abdication after 52 years; PM Mette Frederiksen proclaimed Frederik X king from the Christiansborg balcony before huge crowds; the King gave his proclamation speech.",
+   "people": [
+    "Margrethe II",
+    "Frederik X",
+    "Mary",
+    "Christian",
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Christiansborg",
+    "Amalienborg",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/en-regeringsperiode-er-naaet-til-ende-og-en-ny-kan-begynde",
+     "published": "2024-01-14"
+    },
+    {
+     "url": "https://www.kongehuset.dk/taler/h-m-kongens-proklamationstale",
+     "published": "2024-01-14"
+    },
+    {
+     "url": "https://www.dr.dk/nyheder/indland/dronning-margrethe-abdicerer-traeder-tilbage-14-januar",
+     "published": "2023-12-31"
+    }
+   ]
+  },
+  {
+   "id": "2024-008",
+   "date": "2024-01-14",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "New monogram, uniforms and honours at the throne change",
+   "description": "The King's monogram was published, he was appointed admiral and general, and the three youngest royal children (Isabella, Vincent, Josephine) became Knights of the Order of the Elephant.",
+   "people": [
+    "Frederik X",
+    "Isabella",
+    "Vincent",
+    "Josephine"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-kongens-navnetraek",
+     "published": "2024-01-14"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kongeparrets-tre-yngste-boern-bliver-elefantriddere",
+     "published": "2024-01-14"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-kongen-udnaevnt-til-admiral-og-general",
+     "published": "2024-01-14"
+    }
+   ]
+  },
+  {
+   "id": "2024-009",
+   "date": "2024-01-15",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Folketing marks the throne change",
+   "description": "The royal family attended the Folketing's ceremony marking the accession of King Frederik X.",
+   "people": [
+    "Frederik X",
+    "Mary",
+    "Margrethe II"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/den-kongelige-familie-deltog-i-folketingets-markering-af-tronskiftet",
+     "published": "2024-01-15"
+    }
+   ]
+  },
+  {
+   "id": "2024-010",
+   "date": "2024-01-17",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Singer Rebecca Brüel dies",
+   "description": "Danish singer Rebecca Brüel died aged 71.",
+   "people": [
+    "Rebecca Brüel"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/nyheder/seneste/sangeren-rebecca-bruel-er-doed",
+     "published": "2024-01-18"
+    }
+   ]
+  },
+  {
+   "id": "2024-011",
+   "date": "2024-01-21",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Thanksgiving service for the new King in Aarhus Cathedral",
+   "description": "King Frederik X and Queen Mary attended a festive service in Aarhus Cathedral after the accession, cheered by large crowds.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [
+    "Aarhus",
+    "Aarhus Domkirke"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/festgudstjeneste-i-aarhus-domkirke",
+     "published": "2024-01-21"
+    }
+   ]
+  },
+  {
+   "id": "2024-012",
+   "date": "2024-01-24",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Historian Søren Mørch dies",
+   "description": "Historian Søren Mørch died aged 90.",
+   "people": [
+    "Søren Mørch"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/samfund/2024-01-31-historiker-soeren-moerch-er-doed",
+     "published": "2024-01-31"
+    }
+   ]
+  },
+  {
+   "id": "2024-013",
+   "date": "2024-01-28",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark wins silver at men's handball EURO",
+   "description": "Denmark lost the European Championship final to France 31-33 after extra time in Cologne.",
+   "people": [],
+   "places": [
+    "Cologne",
+    "Germany"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://olympics.com/en/news/mens-ehf-euro-2024-final-sweden-clinch-paris-2024-quota",
+     "published": "2024-01-28"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=11928278",
+     "published": "2024-12-19"
+    }
+   ]
+  },
+  {
+   "id": "2024-014",
+   "date": "2024-01-31",
+   "end_date": "2024-02-02",
+   "type": "royal_duty",
+   "title": "King Frederik's first official trip abroad: business promotion in Poland",
+   "description": "The King led a business delegation with three ministers to Warsaw and Szczecin, focusing on energy efficiency, climate-friendly farming and biogas, and visited NATO's regional headquarters.",
+   "people": [
+    "Frederik X",
+    "Lars Løkke Rasmussen",
+    "Lars Aagaard",
+    "Jacob Jensen"
+   ],
+   "places": [
+    "Warsaw",
+    "Szczecin",
+    "Poland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-kongen-paa-officielt-erhvervsfremstoed-i-polen",
+     "published": "2024-01-22"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-kongens-besoeg-i-polen---dag-3",
+     "published": "2024-02-02"
+    }
+   ]
+  },
+  {
+   "id": "2024-015",
+   "date": "2024-01",
+   "end_date": "2024-12",
+   "type": "war_security",
+   "title": "Ongoing war in Ukraine and Danish rearmament",
+   "description": "Throughout 2024 the war in Ukraine dominated security policy: record Danish military aid, F-16 deliveries, defence acceleration, cable sabotage concerns.",
+   "people": [
+    "Mette Frederiksen",
+    "Troels Lund Poulsen"
+   ],
+   "places": [
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.pravda.com.ua/eng/news/2024/11/19/7485345",
+     "published": "2024-11-19"
+    }
+   ]
+  },
+  {
+   "id": "2024-016",
+   "date": "2024-02-05",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen Mary's first birthday as queen",
+   "description": "Queen Mary turned 52 on 5 February.",
+   "people": [
+    "Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dkhttps://www.instagram.com/p/C29FvwLtoQh/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+     "published": "2024-02-05"
+    }
+   ]
+  },
+  {
+   "id": "2024-017",
+   "date": "2024-02-07",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Prince Henrik School inaugurated",
+   "description": "Official inauguration of the Prince Henrik School (Lycée Français) in Copenhagen, named after the late Prince Henrik.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/officiel-indvielse-af-prins-henrik-skole",
+     "published": "2024-02-07"
+    }
+   ]
+  },
+  {
+   "id": "2024-018",
+   "date": "2024-02-09",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal couple announce first state visits and realm tour",
+   "description": "The royal house announced state visits to Sweden and Norway in May, followed by visits to the Faroe Islands and Greenland in June-July aboard the royal yacht Dannebrog.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [
+    "Sweden",
+    "Norway",
+    "Faroe Islands",
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kongeparret-besoeger-sverige-norge-faeroeerne-og-groenland",
+     "published": "2024-02-09"
+    }
+   ]
+  },
+  {
+   "id": "2024-019",
+   "date": "2024-02-16",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Alexei Navalny dies in Russian prison",
+   "description": "Russian opposition leader Alexei Navalny died in an Arctic prison camp, according to Russian prison authorities.",
+   "people": [
+    "Alexei Navalny"
+   ],
+   "places": [
+    "Russia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://novayagazeta.eu/articles/2024/02/16/alexey-navalny-dies-in-prison-russias-federal-penitentiary-service-says-en-news",
+     "published": "2024-02-16"
+    }
+   ]
+  },
+  {
+   "id": "2024-020",
+   "date": "2024-02-18",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Denmark donates its entire artillery to Ukraine",
+   "description": "PM Mette Frederiksen announced Denmark would give all its artillery ammunition and guns to Ukraine, urging other European countries to do more.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.telegraph.co.uk/world-news/2024/02/18/denmark-gives-all-weapons-artillery-ukraine-support-eu/",
+     "published": "2024-02-18"
+    }
+   ]
+  },
+  {
+   "id": "2024-021",
+   "date": "2024-02-23",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Denmark signs 10-year security agreement with Ukraine",
+   "description": "Mette Frederiksen and Volodymyr Zelensky signed a security and long-term support agreement in Lviv; Denmark the first non-G7 country to do so.",
+   "people": [
+    "Mette Frederiksen",
+    "Volodymyr Zelensky"
+   ],
+   "places": [
+    "Lviv",
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.pravda.com.ua/eng/news/2024/02/23/7443337/",
+     "published": "2024-02-23"
+    }
+   ]
+  },
+  {
+   "id": "2024-022",
+   "date": "2024-02-23",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Peace service on second anniversary of Russia's invasion of Ukraine",
+   "description": "The royal couple attended a service for peace marking two years since Russia's full-scale invasion of Ukraine.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/fredsgudstjeneste-i-anledning-af-to-aarsdagen-for-invasionen-i-ukraine-1",
+     "published": "2024-02-23"
+    }
+   ]
+  },
+  {
+   "id": "2024-023",
+   "date": "2024-02-24",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Footballer Ulrik le Fevre dies",
+   "description": "Former national team footballer Ulrik le Fevre died aged 77.",
+   "people": [
+    "Ulrik le Fevre"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dr.dk/sporten/seneste-sport/den-tidligere-fodboldlandsholdsspiller-ulrik-le-fevre-er-doed",
+     "published": "2024-02-24"
+    }
+   ]
+  },
+  {
+   "id": "2024-024",
+   "date": "2024-03-02",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Conservative leader Søren Pape Poulsen dies suddenly",
+   "description": "The Conservative People's Party leader and former justice minister collapsed with a brain haemorrhage at a party meeting and died aged 52; broad national shock and tributes.",
+   "people": [
+    "Søren Pape Poulsen"
+   ],
+   "places": [
+    "Vejen",
+    "Odense"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nyheder.tv2.dk/politik/2024-03-02-soeren-pape-poulsen-er-doed",
+     "published": "2024-03-02"
+    },
+    {
+     "url": "https://www.thelocal.dk/20240302/danish-conservative-leader-soren-pape-poulsen-dies-aged-52",
+     "published": "2024-03-02"
+    }
+   ]
+  },
+  {
+   "id": "2024-025",
+   "date": "2024-03-07",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Sweden joins NATO",
+   "description": "Sweden formally became NATO's 32nd member, completing Nordic membership of the alliance.",
+   "people": [
+    "Ulf Kristersson"
+   ],
+   "places": [
+    "Sweden",
+    "Washington"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.semafor.com/article/03/07/2024/sweden-officially-joins-nato",
+     "published": "2024-03-07"
+    },
+    {
+     "url": "https://www.altinget.dk/forsvar/artikel/sverige-er-nu-fuldgyldigt-medlem-af-nato",
+     "published": "2024-03-07"
+    }
+   ]
+  },
+  {
+   "id": "2024-026",
+   "date": "2024-03-09",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Frigate Iver Huitfeldt fights Houthi drones amid weapon failures",
+   "description": "The Danish frigate shot down Houthi drones in the Red Sea, but air-defence systems and ammunition malfunctioned; the mission was cut short.",
+   "people": [
+    "Sune Lund"
+   ],
+   "places": [
+    "Red Sea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ing.dk/artikel/radar-paa-dansk-fregat-fejler-under-angreb",
+     "published": "2024-04-02"
+    }
+   ]
+  },
+  {
+   "id": "2024-027",
+   "date": "2024-03-13",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Conscription extended to women and service lengthened",
+   "description": "The government announced plans to conscript women on equal terms with men and to extend military service to 11 months as part of rearmament.",
+   "people": [
+    "Mette Frederiksen",
+    "Troels Lund Poulsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.bbc.com/news/world-europe-68557038",
+     "published": "2024-03-13"
+    }
+   ]
+  },
+  {
+   "id": "2024-028",
+   "date": "2024-03-19",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "King launches Danish Centre for AI Innovation",
+   "description": "King Frederik spoke at the launch of the Danish Centre for AI Innovation, backed by the Novo Nordisk Foundation and EIFO, which will run a national AI supercomputer.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/lancering-af-danish-centre-for-ai-innovation",
+     "published": "2024-03-19"
+    }
+   ]
+  },
+  {
+   "id": "2024-029",
+   "date": "2024-03-21",
+   "end_date": null,
+   "type": "culture",
+   "title": "Exhibition \"Frederik 10. – Konge af i morgen\" opens",
+   "description": "A portrait exhibition about the new King opened.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/åbning-af-udstillingen-”frederik-10-–-konge-af-i-morgen”",
+     "published": "2024-03-21"
+    }
+   ]
+  },
+  {
+   "id": "2024-030",
+   "date": "2024-03-26",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal house publishes annual report 2023",
+   "description": "The royal house published its annual report and accounts for 2023.",
+   "people": [],
+   "places": [],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kongehusets-aarsrapport-2023",
+     "published": "2024-03-26"
+    }
+   ]
+  },
+  {
+   "id": "2024-031",
+   "date": "2024-04-03",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Home Guard 75th anniversary",
+   "description": "Queen Mary spoke at the marking of 75 years since the founding of the Danish Home Guard.",
+   "people": [
+    "Mary"
+   ],
+   "places": [],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hjemmevaernets-75-aars-jubilaeum",
+     "published": "2024-04-03"
+    }
+   ]
+  },
+  {
+   "id": "2024-032",
+   "date": "2024-04-04",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Defence chief Flemming Lentfer dismissed",
+   "description": "Defence Minister Troels Lund Poulsen fired the Chief of Defence for failing to report the frigate Iver Huitfeldt's weapon failures in the Red Sea.",
+   "people": [
+    "Flemming Lentfer",
+    "Troels Lund Poulsen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.politico.eu/article/danish-defense-chief-dismissed-after-warship-malfunctions-in-red-sea-battle/",
+     "published": "2024-04-04"
+    }
+   ]
+  },
+  {
+   "id": "2024-033",
+   "date": "2024-04-04",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Missile malfunction on HDMS Niels Juel closes Great Belt",
+   "description": "Shipping and airspace near Korsør were closed for hours after a missile booster on the frigate Niels Juel could not be switched off during a test.",
+   "people": [],
+   "places": [
+    "Korsør",
+    "Great Belt"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nos.nl/artikel/2515458-belangrijke-deense-zeestraat-weer-open-na-problemen-met-raket-op-marineschip",
+     "published": "2024-04-04"
+    }
+   ]
+  },
+  {
+   "id": "2024-034",
+   "date": "2024-04-04",
+   "end_date": null,
+   "type": "sport",
+   "title": "Jonas Vingegaard badly injured in Basque crash",
+   "description": "The two-time Tour de France winner suffered a broken collarbone, ribs and a collapsed lung in a crash at Itzulia Basque Country, putting his Tour defence in doubt.",
+   "people": [
+    "Jonas Vingegaard"
+   ],
+   "places": [
+    "Basque Country",
+    "Spain"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.bloomberg.com/en/news/thp/2024-04-05/vingegaard-has-collapsed-lung-after-crash-in-basque-country-race-tour-de-france-defense-is-in-doubt",
+     "published": "2024-04-05"
+    }
+   ]
+  },
+  {
+   "id": "2024-035",
+   "date": "2024-04-06",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Pusher Street dug up to end Christiania hash market",
+   "description": "Residents and authorities tore up the cobblestones of Pusher Street in Christiania to end the organised cannabis trade; the street is to close permanently in 2024.",
+   "people": [
+    "Peter Hummelgaard",
+    "Sophie Hæstorp Andersen"
+   ],
+   "places": [
+    "Christiania",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.click2houston.com/news/world/2024/04/06/christiania-copenhagens-hippie-oasis-wants-to-rebuild-without-its-illegal-hashish-market/",
+     "published": "2024-04-06"
+    },
+    {
+     "url": "https://www.euronews.com/2024/04/07/copenhagen-residents-dismantle-christianias-drug-market",
+     "published": "2024-04-07"
+    }
+   ]
+  },
+  {
+   "id": "2024-036",
+   "date": "2024-04-07",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen Mary inaugurates untouched forest in Jægersborg Hegn",
+   "description": "Queen Mary marked the inclusion of the southern part of Jægersborg Hegn as untouched forest.",
+   "people": [
+    "Mary"
+   ],
+   "places": [
+    "Dyrehaven",
+    "Jægersborg Hegn"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-indviede-indlemmelsen-af-den-sydlige-del-af-jaegersborg-hegn-som-uroert-skov",
+     "published": "2024-04-07"
+    }
+   ]
+  },
+  {
+   "id": "2024-037",
+   "date": "2024-04-16",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Fire destroys much of Børsen and its dragon spire",
+   "description": "Fire broke out in the 17th-century Stock Exchange during renovation; the iconic dragon spire collapsed. Citizens, soldiers and staff carried paintings to safety. Rebuilding pledged.",
+   "people": [
+    "Brian Mikkelsen"
+   ],
+   "places": [
+    "Børsen",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ing.dk/artikel/video-dragespir-paa-boersen-kollapser-under-brand",
+     "published": "2024-04-16"
+    },
+    {
+     "url": "https://www.bbc.com/news/world-europe-68824189",
+     "published": "2024-04-16"
+    }
+   ]
+  },
+  {
+   "id": "2024-038",
+   "date": "2024-04-16",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen Margrethe turns 84",
+   "description": "Queen Margrethe celebrated her 84th birthday, her first since abdicating.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/markering-af-h-m-dronning-margrethes-84-aars-foedselsdag",
+     "published": "2024-04-16"
+    }
+   ]
+  },
+  {
+   "id": "2024-039",
+   "date": "2024-04-16",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Denmark sells 24 F-16s to Argentina",
+   "description": "Denmark and Argentina signed a deal to sell 24 used Royal Danish Air Force F-16 fighters.",
+   "people": [],
+   "places": [
+    "Argentina"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://apnews.com/article/denmark-argentina-f16-jets-a47a12400a3d3e69d4ae3f2e95fd0b89",
+     "published": "2024-04-16"
+    }
+   ]
+  },
+  {
+   "id": "2024-040",
+   "date": "2024-04-21",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Mona Juul elected Conservative leader",
+   "description": "At an extraordinary congress in Herning Mona Juul was formally elected leader of the Conservative People's Party, succeeding Søren Pape Poulsen.",
+   "people": [
+    "Mona Juul"
+   ],
+   "places": [
+    "Herning"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/christiansborg/artikel/konservative-vaelger-mona-juul-som-ny-formand",
+     "published": "2024-04-21"
+    }
+   ]
+  },
+  {
+   "id": "2024-041",
+   "date": "2024-04-25",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Official gala portrait of King and Queen released",
+   "description": "The first official gala portrait of King Frederik X and Queen Mary was published.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/officielt-gallaportraet-af-deres-majestaeter-kongen-og-dronningen",
+     "published": "2024-04-25"
+    }
+   ]
+  },
+  {
+   "id": "2024-042",
+   "date": "2024-04",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Wettest April on record",
+   "description": "April 2024 was the wettest April since records began in 1874, with about 104 mm of rain.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dmi.dk/fileadmin/user_upload/Afrapportering/Maanedssammendrag/Sammendrag_2024_april.pdf",
+     "published": "2024-05-02"
+    }
+   ]
+  },
+  {
+   "id": "2024-043",
+   "date": "2024-05-02",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Jubilee gift unveiled; royal couple board Kongeskibet Dannebrog",
+   "description": "The government and Folketing's jubilee gift was inaugurated at Nordatlantens Brygge, and the King and Queen took up residence on the royal yacht for the season.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [
+    "Nordatlantens Brygge",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/indvielse-af-jubilaeumsgave-fra-regeringen-og-folketinget-paa-nordatlantens-brygge",
+     "published": "2024-05-02"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/officiel-ombordstigning-paa-kongeskibet-dannebrog-7-6990890",
+     "published": "2024-05-02"
+    }
+   ]
+  },
+  {
+   "id": "2024-044",
+   "date": "2024-05-06",
+   "end_date": "2024-05-07",
+   "type": "royal_duty",
+   "title": "First state visit: Sweden",
+   "description": "King Frederik and Queen Mary made their first state visit, to Sweden, hosted by King Carl XVI Gustaf; the King spoke at the gala dinner at Stockholm Palace.",
+   "people": [
+    "Frederik X",
+    "Mary",
+    "Carl XVI Gustaf"
+   ],
+   "places": [
+    "Stockholm",
+    "Sweden"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/statsbesoeg-til-sverige---dag-1",
+     "published": "2024-05-06"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/video-h-m-kongens-tale-ved-gallamiddag-paa-kungliga-slottet-den-6-maj-2024",
+     "published": "2024-05-06"
+    }
+   ]
+  },
+  {
+   "id": "2024-045",
+   "date": "2024-05-09",
+   "end_date": null,
+   "type": "culture",
+   "title": "Denmark eliminated in Eurovision semi-final",
+   "description": "Saba's \"Sand\" failed to qualify from the second semi-final in Malmö.",
+   "people": [
+    "Saba"
+   ],
+   "places": [
+    "Malmö"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.dagbladet.no/kultur/vi-anmelder-lat-for-lat/81380389",
+     "published": "2024-05-09"
+    }
+   ]
+  },
+  {
+   "id": "2024-046",
+   "date": "2024-05-14",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "King and Queen's 20th wedding anniversary",
+   "description": "Frederik and Mary marked 20 years of marriage on the first day of their state visit to Norway.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [
+    "Oslo"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dkhttps://www.instagram.com/p/C67425cCDt4/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+     "published": "2024-05-14"
+    }
+   ]
+  },
+  {
+   "id": "2024-047",
+   "date": "2024-05-14",
+   "end_date": "2024-05-15",
+   "type": "royal_duty",
+   "title": "State visit to Norway",
+   "description": "King Frederik and Queen Mary made a state visit to Norway, received by King Harald V at the Royal Palace in Oslo.",
+   "people": [
+    "Frederik X",
+    "Mary",
+    "Harald V"
+   ],
+   "places": [
+    "Oslo",
+    "Norway"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/statsbesoeg-til-norge---dag-1",
+     "published": "2024-05-14"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/statsbesoeg-til-norge---dag-2",
+     "published": "2024-05-15"
+    }
+   ]
+  },
+  {
+   "id": "2024-048",
+   "date": "2024-05-14",
+   "end_date": "2024-06-09",
+   "type": "realm_faroe",
+   "title": "General strike in the Faroe Islands",
+   "description": "A major labour dispute paralysed the Faroes for nearly four weeks, causing fuel shortages; mediated agreement signed 9 June.",
+   "people": [
+    "Aksel V. Johannesen"
+   ],
+   "places": [
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://nyidanmark.dk/en-GB/News-Front-Page/2024/06/Arbejdskonflikt-afsluttet",
+     "published": "2024-06-12"
+    }
+   ]
+  },
+  {
+   "id": "2024-049",
+   "date": "2024-05-20",
+   "end_date": null,
+   "type": "sport",
+   "title": "Royal Run 2024",
+   "description": "The King ran Royal Run in Fredericia and Aarhus; Queen Mary in Kalundborg; also Copenhagen/Frederiksberg. Tens of thousands took part.",
+   "people": [
+    "Frederik X",
+    "Mary",
+    "Christian"
+   ],
+   "places": [
+    "Fredericia",
+    "Aarhus",
+    "Kalundborg",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/royal-run-i-fredericia-2024",
+     "published": "2024-05-20"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/royal-run-i-kalundborg-2024",
+     "published": "2024-05-20"
+    }
+   ]
+  },
+  {
+   "id": "2024-050",
+   "date": "2024-05-22",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Bandidos temporarily banned",
+   "description": "Police temporarily banned the Bandidos motorcycle club in Denmark over violence and threats to public safety, pending a court case.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://apnews.com/article/denmark-bandidos-ban-violence-cd8289debfe4a7fecfc08c2be326569b",
+     "published": "2024-05-22"
+    }
+   ]
+  },
+  {
+   "id": "2024-051",
+   "date": "2024-05-26",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "King Frederik's first birthday as monarch",
+   "description": "The King turned 56; balcony celebration at Amalienborg with the Royal Life Guards in red gala uniform.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/fejring-af-h-m-kongens-foedselsdag",
+     "published": "2024-05-26"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-kongens-foedselsdag6789",
+     "published": "2024-05-26"
+    }
+   ]
+  },
+  {
+   "id": "2024-052",
+   "date": "2024-05-28",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Folketing rejects recognising Palestine",
+   "description": "A proposal to recognise the State of Palestine was voted down in the Folketing amid the Gaza war.",
+   "people": [],
+   "places": [
+    "Christiansborg",
+    "Gaza"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.i24news.tv/en/news/international/europe/artc-denmark-s-parliament-rejects-proposal-to-recognize-palestinian-state",
+     "published": "2024-05-28"
+    }
+   ]
+  },
+  {
+   "id": "2024-053",
+   "date": "2024-05-29",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Fire at Legoland Billund",
+   "description": "A fire destroyed part of Miniland at Legoland Billund; no injuries.",
+   "people": [],
+   "places": [
+    "Billund"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://apnews.com/article/denmark-legoland-fire-miniland-2cfa2b9f6b6d37f4f53182f2b8738e9e",
+     "published": "2024-05-29"
+    }
+   ]
+  },
+  {
+   "id": "2024-054",
+   "date": "2024-05-30",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal patronages redistributed after throne change",
+   "description": "The royal family decided which patronages continue, how they are divided and added new ones; patronages of Prince Joachim, Princess Marie and Princess Benedikte were also reviewed.",
+   "people": [
+    "Frederik X",
+    "Mary",
+    "Margrethe II",
+    "Joachim",
+    "Marie",
+    "Benedikte"
+   ],
+   "places": [],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/ændringer-i-de-kongelige-protektioner",
+     "published": "2024-05-30"
+    }
+   ]
+  },
+  {
+   "id": "2024-055",
+   "date": "2024-06-04",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Queen Mary receives Greenland's Nersornaat in gold",
+   "description": "Greenland's self-government awarded Queen Mary its merit medal in gold.",
+   "people": [
+    "Mary"
+   ],
+   "places": [
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronningen-modtog-groenlands-selvstyres-fortjenstmedalje-nersornaat-i-guld",
+     "published": "2024-06-04"
+    }
+   ]
+  },
+  {
+   "id": "2024-056",
+   "date": "2024-06-05",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "175 years of the Constitution marked",
+   "description": "The Folketing marked the 175th anniversary of the Constitution of 1849 with the royal family present.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/folketingets-markering-af-175-aaret-for-grundloven",
+     "published": "2024-06-05"
+    }
+   ]
+  },
+  {
+   "id": "2024-057",
+   "date": "2024-06-05",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "Royal visit to the Faroe Islands postponed",
+   "description": "Because of the strike, the royal couple's 12-14 June visit to the Faroes was postponed at Prime Minister Aksel V. Johannesen's request; no new date set.",
+   "people": [
+    "Frederik X",
+    "Mary",
+    "Aksel V. Johannesen"
+   ],
+   "places": [
+    "Faroe Islands"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kongeparrets-besoeg-paa-faeroeerne-den-12---14-juni-2024-udsaettes",
+     "published": "2024-06-05"
+    }
+   ]
+  },
+  {
+   "id": "2024-058",
+   "date": "2024-06-06",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "King attends 80th anniversary of D-Day",
+   "description": "King Frederik took part in commemorations of the Normandy landings and spoke at Utah Beach Museum.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [
+    "Normandy",
+    "France"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/80-aaret-for-landgangen-i-normandiet",
+     "published": "2024-06-06"
+    }
+   ]
+  },
+  {
+   "id": "2024-059",
+   "date": "2024-06-07",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "PM Mette Frederiksen assaulted in Copenhagen",
+   "description": "A man struck the Prime Minister at Kultorvet two days before the EU election; she suffered minor whiplash. A Polish man was arrested.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Kultorvet",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.euronews.com/2024/06/07/danish-prime-minister-frederiksen-assaulted-in-copenhagen",
+     "published": "2024-06-07"
+    },
+    {
+     "url": "https://apnews.com/article/denmark-prime-minister-mette-frederiksen-attacked-7dd9f7f54fe15d2f708ba453d9e5e300",
+     "published": "2024-06-08"
+    }
+   ]
+  },
+  {
+   "id": "2024-060",
+   "date": "2024-06-09",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "European Parliament election: SF becomes largest party",
+   "description": "SF won 17.4% and beat the Social Democrats in a national election for the first time; the Social Democrats fell to 15.6%.",
+   "people": [
+    "Mette Frederiksen",
+    "Pia Olsen Dyhr"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/eu/artikel/stemmerne-er-talt-op-saadan-endte-eu-valget-2024",
+     "published": "2024-06-10"
+    },
+    {
+     "url": "https://dst.dk/valg/Valg2546524/valgopgmid/valgopgHL.htm",
+     "published": "2024-06-09"
+    }
+   ]
+  },
+  {
+   "id": "2024-061",
+   "date": "2024-06-11",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Suspected Russian spy arrested",
+   "description": "A Russian national was arrested south of Copenhagen on suspicion of espionage.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.themoscowtimes.com/2024/06/11/denmark-arrests-suspected-russian-spy-a85372",
+     "published": "2024-06-11"
+    }
+   ]
+  },
+  {
+   "id": "2024-062",
+   "date": "2024-06-17",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "King inaugurates first Fehmarn Belt tunnel element",
+   "description": "King Frederik inaugurated the first element of the road-and-rail tunnel linking Lolland and Germany.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [
+    "Rødby",
+    "Lolland",
+    "Fehmarn Belt"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-kongen-indviede-det-foerste-tunnelelement-af-femern-baelt-tunnelen",
+     "published": "2024-06-17"
+    },
+    {
+     "url": "https://apnews.com/article/denmark-germany-tunnel-fehmarnlink-king-2762ffc3f0f99ab2a4db89801301ecf4",
+     "published": "2024-06-18"
+    }
+   ]
+  },
+  {
+   "id": "2024-063",
+   "date": "2024-06-22",
+   "end_date": null,
+   "type": "other",
+   "title": "Metro line M4 to Sydhavn opens",
+   "description": "King Frederik opened the southern extension of Copenhagen Metro line M4.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [
+    "Copenhagen",
+    "Sydhavn"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-kongen-aabnede-metrolinie-m4-i-koebenhavn",
+     "published": "2024-06-22"
+    }
+   ]
+  },
+  {
+   "id": "2024-064",
+   "date": "2024-06-22",
+   "end_date": null,
+   "type": "culture",
+   "title": "Queen Margrethe's \"Klods-Hans\" premieres at Tivoli",
+   "description": "Queen Margrethe designed scenography and costumes for the Pantomime Theatre's \"Klods-Hans\" and its new peacock curtain for the theatre's 150th anniversary.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Tivoli",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dkhttps://www.instagram.com/reel/C8jE0F0CxDy/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+     "published": "2024-06-22"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/pantomimeteatrets-150-aars-jubilaeum-og-afsloering-af-nyt-paafugle-fortaeppe",
+     "published": "2024-05-08"
+    }
+   ]
+  },
+  {
+   "id": "2024-065",
+   "date": "2024-06-24",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Green Tripartite agreement on agriculture and land use",
+   "description": "Government, farmers, industry, unions and nature groups agreed a CO2e levy on livestock from 2030, a 40 billion kr. land fund and 250,000 ha new forest.",
+   "people": [
+    "Jeppe Bruus",
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/13927192/regeringen-og-parterne-i-gron-trepart-indgar-historisk-aftale-om-et-gront-danmark",
+     "published": "2024-06-24"
+    },
+    {
+     "url": "https://ing.dk/artikel/oekonomer-om-landbrugs-aftale-gode-takter-men-lang-udsigt-nye-groenne-teknologier",
+     "published": "2024-06-25"
+    }
+   ]
+  },
+  {
+   "id": "2024-066",
+   "date": "2024-06-24",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "King of Lesotho received",
+   "description": "King Frederik received King Letsie III of Lesotho.",
+   "people": [
+    "Frederik X",
+    "Letsie III"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/modtagelse-af-h-m-kongen-af-lesotho",
+     "published": "2024-06-24"
+    }
+   ]
+  },
+  {
+   "id": "2024-067",
+   "date": "2024-06-29",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark knocked out of EURO 2024 by Germany",
+   "description": "After three group draws, including vs England (attended by the King and Princess Josephine), Denmark lost 0-2 to hosts Germany in the round of 16 in Dortmund.",
+   "people": [
+    "Kasper Hjulmand",
+    "Frederik X",
+    "Josephine"
+   ],
+   "places": [
+    "Dortmund",
+    "Germany"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/sports/liveblog/2024/6/29/live-germany-vs-denmark-uefa-euro-2024-round-of-16",
+     "published": "2024-06-29"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-kongen-og-h-k-h-prinsesse-josephine-til-em-kampen-danmark-og-england",
+     "published": "2024-06-20"
+    }
+   ]
+  },
+  {
+   "id": "2024-068",
+   "date": "2024-06-29",
+   "end_date": "2024-07-06",
+   "type": "realm_greenland",
+   "title": "Royal couple's first visit to Greenland as monarchs",
+   "description": "The King and Queen sailed Dannebrog to Nuuk, Attu, Sisimiut and Evighedsfjorden; the King spoke at Naalakkersuisut's dinner in Nuuk on 4 July.",
+   "people": [
+    "Frederik X",
+    "Mary",
+    "Múte B. Egede"
+   ],
+   "places": [
+    "Nuuk",
+    "Attu",
+    "Sisimiut",
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-kongeparrets-besoeg-i-groenland-den-29-juni-–-6-juli",
+     "published": "2024-06-27"
+    },
+    {
+     "url": "https://www.kongehuset.dk/taler/h-m-kongens-tale-ved-naalakkersuisuts-gallamiddag-i-nuuk-den-4-juli-2024",
+     "published": "2024-07-04"
+    }
+   ]
+  },
+  {
+   "id": "2024-069",
+   "date": "2024-07-06",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "175th anniversary of the Fredericia sortie",
+   "description": "The royal family marked 175 years since the 1849 battle at Fredericia.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [
+    "Fredericia"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/175-aaret-for-udfaldet-fra-fredericia",
+     "published": "2024-07-06"
+    }
+   ]
+  },
+  {
+   "id": "2024-070",
+   "date": "2024-07-09",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Summer residence at Graasten Palace",
+   "description": "The royal family took up summer residence at Graasten; ring-riders' parade 21 July.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [
+    "Gråsten"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kongeparrets-residensforlaeggelse-til-graasten-slot",
+     "published": "2024-07-09"
+    }
+   ]
+  },
+  {
+   "id": "2024-071",
+   "date": "2024-07-21",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Anti-whaling activist Paul Watson arrested in Nuuk",
+   "description": "Sea Shepherd founder Paul Watson was arrested in Nuuk on a Japanese Interpol notice; Denmark must decide on extradition, prompting debate.",
+   "people": [
+    "Paul Watson"
+   ],
+   "places": [
+    "Nuuk",
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.france24.com/en/live-news/20240724-denmark-awaits-japan-s-extradition-request-for-anti-whaling-activist",
+     "published": "2024-07-24"
+    }
+   ]
+  },
+  {
+   "id": "2024-072",
+   "date": "2024-07-21",
+   "end_date": null,
+   "type": "sport",
+   "title": "Vingegaard second in Tour de France after comeback",
+   "description": "Three months after his near-fatal crash, Jonas Vingegaard finished second behind Tadej Pogačar.",
+   "people": [
+    "Jonas Vingegaard",
+    "Tadej Pogačar"
+   ],
+   "places": [
+    "France"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://iol.co.za/sport/cycling/2024-07-21-tadej-pogacar-wins-tour-de-france-at-a-canter-as-legend-mark-cavendish-says-goodbye/",
+     "published": "2024-07-21"
+    }
+   ]
+  },
+  {
+   "id": "2024-073",
+   "date": "2024-07-26",
+   "end_date": "2024-07-26",
+   "type": "royal_duty",
+   "title": "Royal couple at Paris Olympics opening",
+   "description": "The King and Queen opened the Danish pavilion, visited the Olympic village and attended the opening ceremony.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [
+    "Paris"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dkhttps://www.instagram.com/p/C95PvuBAcyE/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+     "published": "2024-07-26"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/åbning-af-den-danske-pavillon-i-paris",
+     "published": "2024-07-25"
+    }
+   ]
+  },
+  {
+   "id": "2024-074",
+   "date": "2024-08-05",
+   "end_date": null,
+   "type": "sport",
+   "title": "Viktor Axelsen wins second Olympic gold",
+   "description": "Axelsen retained the Olympic men's singles badminton title in Paris; the King congratulated him.",
+   "people": [
+    "Viktor Axelsen",
+    "Frederik X"
+   ],
+   "places": [
+    "Paris"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dkhttps://www.instagram.com/p/C-St7_bCh-t/?igsh=MWJuMjJqcW9kc2JnZQ==",
+     "published": "2024-08-05"
+    }
+   ]
+  },
+  {
+   "id": "2024-075",
+   "date": "2024-08-07",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "PM's attacker sentenced",
+   "description": "The Polish man who struck Mette Frederiksen was sentenced to four months and expulsion.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://apnews.com/article/denmark-prime-minister-assault-polish-man-d70425ce156a71a5ae5ebf5fa8fc2ed0",
+     "published": "2024-08-07"
+    }
+   ]
+  },
+  {
+   "id": "2024-076",
+   "date": "2024-08-11",
+   "end_date": null,
+   "type": "sport",
+   "title": "Men's handball team wins Olympic gold",
+   "description": "Denmark beat Germany 39-26 in the final, watched by the King and Crown Prince; Mikkel Hansen retired. Denmark won 9 Paris medals, 2 gold.",
+   "people": [
+    "Mikkel Hansen",
+    "Nikolaj Jacobsen",
+    "Frederik X",
+    "Christian"
+   ],
+   "places": [
+    "Paris",
+    "Lille"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://olympics.com/en/news/denmark-win-mens-handball-gold-with-comfortable-victory-over-germanyhandball-",
+     "published": "2024-08-11"
+    }
+   ]
+  },
+  {
+   "id": "2024-077",
+   "date": "2024-08-19",
+   "end_date": "2024-08-22",
+   "type": "royal_duty",
+   "title": "Royal summer cruise: Bornholm, Ærø, Assens, Vejle",
+   "description": "The King and Queen visited four municipalities aboard Dannebrog, the first summer cruise of the new reign.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [
+    "Bornholm",
+    "Ærø",
+    "Assens",
+    "Vejle"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-kongeparrets-sommertogt-2024",
+     "published": "2024-08-12"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/sommertogt-i-vejle-kommune",
+     "published": "2024-08-22"
+    }
+   ]
+  },
+  {
+   "id": "2024-078",
+   "date": "2024-08-25",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Two German boys die in dune collapse at Vorupør",
+   "description": "Two German boys died after being buried in sand on a beach in Thy.",
+   "people": [],
+   "places": [
+    "Vorupør",
+    "Thy"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://apnews.com/article/denmark-german-boys-sandslide-2cfcf1d0595a1c5df38ec9c430843de7",
+     "published": "2024-08-28"
+    }
+   ]
+  },
+  {
+   "id": "2024-079",
+   "date": "2024-08-29",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Government reshuffle creates three new ministries",
+   "description": "The SVM government added ministries for the Green Tripartite (Jeppe Bruus), civil protection and emergency (Torsten Schack Pedersen) and a European affairs minister (Marie Bjerre).",
+   "people": [
+    "Mette Frederiksen",
+    "Jeppe Bruus",
+    "Torsten Schack Pedersen",
+    "Marie Bjerre"
+   ],
+   "places": [
+    "Amalienborg",
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://apnews.com/article/denmark-government-shuffle-ministries-1227b4b0ca8f72bd0179c9992328319b",
+     "published": "2024-08-28"
+    },
+    {
+     "url": "https://www.altinget.dk/miljoe/artikel/kabalen-er-lagt-her-er-svm-regeringens-nye-ministre",
+     "published": "2024-08-29"
+    }
+   ]
+  },
+  {
+   "id": "2024-080",
+   "date": "2024-08-29",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Court refuses to extradite Niels Holck to India",
+   "description": "A Hillerød court rejected India's request to extradite Niels Holck over the 1995 Purulia arms drop.",
+   "people": [
+    "Niels Holck"
+   ],
+   "places": [
+    "Hillerød"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://apnews.com/article/denmark-india-extradition-holck-dropping-arms-3f68f7d504bea21ec11b1e22ebabfc20",
+     "published": "2024-08-29"
+    }
+   ]
+  },
+  {
+   "id": "2024-081",
+   "date": "2024-08-30",
+   "end_date": null,
+   "type": "culture",
+   "title": "King opens Aarhus Festuge",
+   "description": "The royal couple attended the gala opening of Aarhus Festival.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/gallaaabning-af-aarhus-festuge-2024",
+     "published": "2024-08-30"
+    }
+   ]
+  },
+  {
+   "id": "2024-082",
+   "date": "2024-08-31",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Danish F-16s in action in Ukraine",
+   "description": "Mette Frederiksen confirmed Danish-donated F-16s were operating in Ukraine.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://kyivindependent.com/danish-f-16s-working-in-ukraine-pm-mette-frederiksen-confirms/",
+     "published": "2024-08-31"
+    }
+   ]
+  },
+  {
+   "id": "2024-083",
+   "date": "2024-09-05",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Flag Day for Denmark's deployed personnel",
+   "description": "The King took part in the national flag day honouring soldiers and personnel deployed abroad.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/flagdag-for-danmarks-udsendte-2024",
+     "published": "2024-09-05"
+    }
+   ]
+  },
+  {
+   "id": "2024-084",
+   "date": "2024-09-06",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Completed monument area at Kongernes Jelling inaugurated",
+   "description": "The royal couple inaugurated the completed monument area at the Jelling stones and mounds.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [
+    "Jelling"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/indvielse-af-det-fuldendte-monumentomraade-i-kongernes-jelling",
+     "published": "2024-09-06"
+    }
+   ]
+  },
+  {
+   "id": "2024-085",
+   "date": "2024-09-10",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Terror charge over arson at Jewish woman's home",
+   "description": "A 21-year-old was preliminarily charged with terrorism after arson at a Jewish woman's home in Copenhagen.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://apnews.com/article/denmark-arson-suspect-jewish-terrorism-copenhagen-4964380bc1100e2c42f960571132b9a4",
+     "published": "2024-09-10"
+    }
+   ]
+  },
+  {
+   "id": "2024-086",
+   "date": "2024-09-12",
+   "end_date": null,
+   "type": "sport",
+   "title": "Royal reception for Olympic and Paralympic athletes",
+   "description": "The King and Queen hosted Danish participants from the Paris Olympics and Paralympics at Fredensborg.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/reception-for-deltagere-ved-de-olympiske-lege-og-de-paralympiske-lege",
+     "published": "2024-09-12"
+    }
+   ]
+  },
+  {
+   "id": "2024-087",
+   "date": "2024-09-18",
+   "end_date": "2024-09-20",
+   "type": "royal_family",
+   "title": "Queen Margrethe hospitalised after fall at Fredensborg",
+   "description": "Queen Margrethe, 84, fell at Fredensborg Palace, injuring neck vertebrae and breaking her left hand; discharged 20 September but on extended sick leave.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Fredensborg",
+    "Rigshospitalet"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://m.washingtontimes.com/news/2024/sep/19/denmarks-queen-margrethe-ii-who-abdicated-earlier-/",
+     "published": "2024-09-19"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronning-margrethe-udskrevet-fra-rigshospitalet",
+     "published": "2024-09-20"
+    }
+   ]
+  },
+  {
+   "id": "2024-088",
+   "date": "2024-09-24",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "King receives the throne-change coin",
+   "description": "A commemorative coin for the accession was presented to the King.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-kongen-modtog-ny-tronskiftemoent",
+     "published": "2024-09-24"
+    }
+   ]
+  },
+  {
+   "id": "2024-089",
+   "date": "2024-09-26",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Børsen 400 years; foundation stone for rebuilding",
+   "description": "On the 400th anniversary of Børsen the King laid a foundation stone for reconstruction after the April fire.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [
+    "Børsen",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/grundstensindsaettelse-paa-boersen",
+     "published": "2024-09-26"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/boersens-400-aars-jubilaeum",
+     "published": "2024-09-26"
+    }
+   ]
+  },
+  {
+   "id": "2024-090",
+   "date": "2024-10-01",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Opening of the Folketing – the King's first",
+   "description": "The new parliamentary year opened with the royal family present, King Frederik's first as monarch; PM opening speech.",
+   "people": [
+    "Frederik X",
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/folketingets-aabning-2024",
+     "published": "2024-10-01"
+    }
+   ]
+  },
+  {
+   "id": "2024-091",
+   "date": "2024-10-02",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Grenade explosions near Israeli embassy in Hellerup",
+   "description": "Two hand grenades exploded near the Israeli embassy; three young Swedes were arrested, linked to gang crime; a shooting hit Israel's Stockholm embassy the same night.",
+   "people": [],
+   "places": [
+    "Hellerup",
+    "Copenhagen",
+    "Stockholm"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.se/20241002/suspected-attacks-on-israeli-embassies-in-stockholm-and-copenhagen",
+     "published": "2024-10-02"
+    },
+    {
+     "url": "https://www.france24.com/en/live-news/20241002-blasts-shooting-around-israeli-embassies-in-nordic-capitals",
+     "published": "2024-10-02"
+    }
+   ]
+  },
+  {
+   "id": "2024-092",
+   "date": "2024-10-02",
+   "end_date": "2024-10-05",
+   "type": "royal_duty",
+   "title": "Queen Mary's official visit to Brazil",
+   "description": "Queen Mary visited Manaus, the Amazon and Brasília with minister Lars Aagaard, focusing on biodiversity, health and violence against women.",
+   "people": [
+    "Mary",
+    "Lars Aagaard"
+   ],
+   "places": [
+    "Manaus",
+    "Brasília",
+    "Brazil"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-dronningen-besoeger-brasilien",
+     "published": "2024-09-24"
+    }
+   ]
+  },
+  {
+   "id": "2024-093",
+   "date": "2024-10-08",
+   "end_date": "2024-10-10",
+   "type": "royal_duty",
+   "title": "State visit from Iceland",
+   "description": "Icelandic President Halla Tómasdóttir paid a state visit; gala banquet at Christiansborg; she received the Order of the Elephant.",
+   "people": [
+    "Frederik X",
+    "Mary",
+    "Halla Tómasdóttir"
+   ],
+   "places": [
+    "Christiansborg",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/statsbesoeg-fra-island---dag-1-2",
+     "published": "2024-10-08"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/statsbesoeg-fra-island---dag-2-3",
+     "published": "2024-10-09"
+    }
+   ]
+  },
+  {
+   "id": "2024-094",
+   "date": "2024-10-10",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen Mary presents the 2024 Christmas seal",
+   "description": "Queen Mary presented this year's Julemærke.",
+   "people": [
+    "Mary"
+   ],
+   "places": [],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/praesentation-af-aarets-julemaerke-2024",
+     "published": "2024-10-10"
+    }
+   ]
+  },
+  {
+   "id": "2024-095",
+   "date": "2024-10-11",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "50 Viking-age skeletons found at Åsum",
+   "description": "Archaeologists announced around 50 well-preserved Viking-age skeletons near Odense.",
+   "people": [],
+   "places": [
+    "Åsum",
+    "Odense"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://apnews.com/article/denmark-viking-burial-archeology-skeleton-aasum-dna-b8c29620bb78fd618c1d0f345d4dddfb",
+     "published": "2024-10-14"
+    }
+   ]
+  },
+  {
+   "id": "2024-096",
+   "date": "2024-10-11",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Holstebro 750 years",
+   "description": "The royal couple visited Holstebro for its 750th anniversary.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [
+    "Holstebro"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/holstebros-750-aars-jubilaeum",
+     "published": "2024-10-11"
+    }
+   ]
+  },
+  {
+   "id": "2024-097",
+   "date": "2024-10-21",
+   "end_date": "2024-10-22",
+   "type": "royal_duty",
+   "title": "Accession visit to Germany",
+   "description": "The King and Queen visited Berlin (President Steinmeier, Bundestag) and the Danish minority in Schleswig-Holstein; the King spoke at Schloss Bellevue and an energy conference in Kiel.",
+   "people": [
+    "Frederik X",
+    "Mary",
+    "Frank-Walter Steinmeier"
+   ],
+   "places": [
+    "Berlin",
+    "Kiel",
+    "Schleswig-Holstein"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/d-m-kongen-og-dronningen-paa-tiltraedelsesbesoeg-i-tyskland",
+     "published": "2024-09-16"
+    },
+    {
+     "url": "https://www.kongehuset.dk/taler/h-m-kongens-tale-ved-den-officielle-middag-paa-schloss-bellevue-den-21-oktober-2024",
+     "published": "2024-10-21"
+    }
+   ]
+  },
+  {
+   "id": "2024-098",
+   "date": "2024-10-23",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "King and Nvidia's Jensen Huang switch on supercomputer Gefion",
+   "description": "Denmark's AI supercomputer Gefion, funded by Novo Nordisk Foundation and EIFO, was inaugurated; the King quipped he was not the only king in the room.",
+   "people": [
+    "Frederik X",
+    "Jensen Huang",
+    "Nadia Carlsten"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/indvielse-af-supercomputeren-gefion",
+     "published": "2024-10-23"
+    },
+    {
+     "url": "https://ing.dk/artikel/nvidia-topchef-oensker-danmark-tillykke-i-er-kommet-med-om-bord-paa-rumskibet",
+     "published": "2024-10-23"
+    }
+   ]
+  },
+  {
+   "id": "2024-099",
+   "date": "2024-10-28",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Revue star Ulf Pilgaard dies",
+   "description": "Actor Ulf Pilgaard, famed for impersonating Queen Margrethe in Cirkusrevyen for decades, died aged 83.",
+   "people": [
+    "Ulf Pilgaard"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/kultur/artikel/ulf-pilgaard-er-doed",
+     "published": "2024-10-28"
+    }
+   ]
+  },
+  {
+   "id": "2024-100",
+   "date": "2024-10-29",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "Niels Bohr Building opened",
+   "description": "The University of Copenhagen's Niels Bohr Building was opened with the King present.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/åbning-af-niels-bohr-bygningen",
+     "published": "2024-10-29"
+    }
+   ]
+  },
+  {
+   "id": "2024-101",
+   "date": "2024-10-30",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Filmmaker Erik Clausen dies",
+   "description": "Director, actor and artist Erik Clausen died aged 82.",
+   "people": [
+    "Erik Clausen"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/kultur/artikel/erik-clausen-er-doed",
+     "published": "2024-10-30"
+    }
+   ]
+  },
+  {
+   "id": "2024-102",
+   "date": "2024-11-01",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Handball federation chief Morten Stig Christensen dies",
+   "description": "Former national player, TV host and chairman of the Danish Handball Federation died suddenly of cardiac arrest aged 65.",
+   "people": [
+    "Morten Stig Christensen"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://old.eurohandball.com/print/48895",
+     "published": "2024-11-01"
+    }
+   ]
+  },
+  {
+   "id": "2024-103",
+   "date": "2024-11-05",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Donald Trump elected US President",
+   "description": "Trump won the US presidential election; Mette Frederiksen congratulated him, stressing defence cooperation and support for Ukraine.",
+   "people": [
+    "Donald Trump",
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "United States"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ing.dk/artikel/efter-sejr-til-donald-trump-europaeiske-politikere-forventer-forsat-stoette-til-ukraine",
+     "published": "2024-11-06"
+    },
+    {
+     "url": "https://www.stm.dk/presse/pressemeddelelser/statement-from-prime-minister-mette-frederiksen-on-the-results-of-the-us-elections/",
+     "published": "2024-11-06"
+    }
+   ]
+  },
+  {
+   "id": "2024-104",
+   "date": "2024-11-05",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "20 years of the Crown Prince Couple's Awards; renamed",
+   "description": "The royal couple celebrated 20 years of the awards, which were given a new name after the throne change.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kongeparret-deltog-i-fejring-af-20-aar-med-kronprinsparrets-priser",
+     "published": "2024-11-05"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsparrets-priser-skifter-navn",
+     "published": "2024-11-05"
+    }
+   ]
+  },
+  {
+   "id": "2024-105",
+   "date": "2024-11-07",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal warrant system to be phased out",
+   "description": "The royal house announced an end to the Purveyor to the Royal Court system dating from the 1800s, with full phase-out by 2029.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://apnews.com/article/denmark-royal-danist-court-purveyor-e7bae9c904ed405cc61880b2684ea1dc",
+     "published": "2024-11-07"
+    }
+   ]
+  },
+  {
+   "id": "2024-106",
+   "date": "2024-11-12",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Dutch King's working visit",
+   "description": "King Willem-Alexander made a working visit focused on green technology, including Topsoe.",
+   "people": [
+    "Frederik X",
+    "Willem-Alexander"
+   ],
+   "places": [
+    "Copenhagen",
+    "Lyngby"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-kongen-af-nederlandene-paa-arbejdsbesoeg-i-danmark",
+     "published": "2024-11-12"
+    }
+   ]
+  },
+  {
+   "id": "2024-107",
+   "date": "2024-11-16",
+   "end_date": null,
+   "type": "culture",
+   "title": "Victoria Kjær Theilvig crowned Miss Universe",
+   "description": "Victoria Kjær Theilvig became the first Dane to win Miss Universe, in Mexico City.",
+   "people": [
+    "Victoria Kjær Theilvig"
+   ],
+   "places": [
+    "Mexico City"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.hola.com/us/entertainment/20241116730517/miss-denmark-victoria-kjar-theilvig-miss-universe-2024/",
+     "published": "2024-11-16"
+    }
+   ]
+  },
+  {
+   "id": "2024-108",
+   "date": "2024-11-18",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Green Tripartite turned into political deal: 1 billion trees",
+   "description": "Parliament parties agreed to convert about 10% of farmland to forest and nature, with 43 billion kr. compensation, implementing the June tripartite deal.",
+   "people": [
+    "Jeppe Bruus"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://apnews.com/article/denmark-forest-trees-fertilizer-e55416347fcc385a3ea8e2415726f908",
+     "published": "2024-11-17"
+    }
+   ]
+  },
+  {
+   "id": "2024-109",
+   "date": "2024-11-18",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Baltic data cables cut; Chinese ship shadowed in Kattegat",
+   "description": "After two Baltic Sea cables were severed, the Chinese bulk carrier Yi Peng 3 was shadowed by the Danish navy while anchored in the Kattegat for weeks.",
+   "people": [],
+   "places": [
+    "Baltic Sea",
+    "Kattegat"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.theregister.com/2024/11/21/chinese_ship_baltic_cable/",
+     "published": "2024-11-21"
+    },
+    {
+     "url": "https://ing.dk/artikel/kinesisk-fragtskib-i-mistaenkelig-manoevre-paa-vej-gennem-kattegat",
+     "published": "2024-11-28"
+    }
+   ]
+  },
+  {
+   "id": "2024-110",
+   "date": "2024-11-21",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "New official civil portraits of the royal couple",
+   "description": "The royal house released new official civilian portraits of the King and Queen.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/nye-officielle-civilportraetter-af-kongeparret",
+     "published": "2024-11-21"
+    }
+   ]
+  },
+  {
+   "id": "2024-111",
+   "date": "2024-11-22",
+   "end_date": null,
+   "type": "economy",
+   "title": "Finance Act 2025 agreed",
+   "description": "The SVM government agreed the 2025 budget with SF and Radikale Venstre; passed 11 December.",
+   "people": [
+    "Nicolai Wammen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://fm.dk/media/i0efx1fa/aftale-om-finansloven-2025.pdf",
+     "published": "2024-11-22"
+    }
+   ]
+  },
+  {
+   "id": "2024-112",
+   "date": "2024-11-25",
+   "end_date": null,
+   "type": "culture",
+   "title": "Queen Mary unveils monument to Countess Danner",
+   "description": "Queen Mary unveiled a new monument to Countess Danner, wife of Frederik VII.",
+   "people": [
+    "Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/nyt-monument-for-grevinde-danner",
+     "published": "2024-11-25"
+    }
+   ]
+  },
+  {
+   "id": "2024-113",
+   "date": "2024-11-27",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Royal Christmas plans: Marselisborg in Aarhus",
+   "description": "The royal family would celebrate Christmas at Marselisborg Palace with Queen Margrethe.",
+   "people": [
+    "Frederik X",
+    "Mary",
+    "Margrethe II"
+   ],
+   "places": [
+    "Aarhus",
+    "Marselisborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/den-kongelige-families-jul-2024",
+     "published": "2024-11-27"
+    }
+   ]
+  },
+  {
+   "id": "2024-114",
+   "date": "2024-11-28",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "New international runway opens in Nuuk",
+   "description": "Nuuk's new 2,200 m runway opened with the first transatlantic jet arrival from Copenhagen, part of Greenland's push for tourism and greater independence.",
+   "people": [
+    "Múte B. Egede"
+   ],
+   "places": [
+    "Nuuk",
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://bnnbloomberg.ca/business/2024/11/28/greenland-opens-new-airport-in-nuuk-ahead-of-tourist-influx",
+     "published": "2024-11-28"
+    }
+   ]
+  },
+  {
+   "id": "2024-115",
+   "date": "2024-11-28",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Nationwide TDC mobile outage cuts off 112",
+   "description": "A faulty software update knocked out TDC Net's mobile network for hours, blocking emergency calls and disrupting trains.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ing.dk/artikel/tdc-oplever-store-fejl-i-mobilnetvaerket",
+     "published": "2024-11-28"
+    },
+    {
+     "url": "https://apnews.com/article/denmark-phones-outage-trains-emergency-services-security-cdeed74739f1fe91528fa61a5f1df339",
+     "published": "2024-11-29"
+    }
+   ]
+  },
+  {
+   "id": "2024-116",
+   "date": "2024-12-01",
+   "end_date": null,
+   "type": "culture",
+   "title": "King visits the Viking Ship Museum in Roskilde",
+   "description": "The King visited the Viking Ship Museum.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [
+    "Roskilde"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dkhttps://www.instagram.com/reel/DDB3udtM-qv/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+     "published": "2024-12-01"
+    }
+   ]
+  },
+  {
+   "id": "2024-117",
+   "date": "2024-12-02",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen Mary plants accession tree in Fælledparken",
+   "description": "Queen Mary planted a tree marking the throne change.",
+   "people": [
+    "Mary"
+   ],
+   "places": [
+    "Fælledparken",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dkhttps://www.instagram.com/p/DDFfkZysMMK/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+     "published": "2024-12-02"
+    }
+   ]
+  },
+  {
+   "id": "2024-118",
+   "date": "2024-12-06",
+   "end_date": "2024-12-07",
+   "type": "royal_duty",
+   "title": "State visit from Egypt",
+   "description": "President Abdel Fattah al-Sisi paid a state visit under the government's Africa strategy; gala banquet at Christiansborg and Order of the Elephant.",
+   "people": [
+    "Frederik X",
+    "Mary",
+    "Abdel Fattah al-Sisi"
+   ],
+   "places": [
+    "Christiansborg",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/statsbesoeg-fra-den-arabiske-republik-egypten",
+     "published": "2024-12-02"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/gallataffel-paa-christiansborg-slot-i-anledning-af-statsbesoeg-fra-egypten",
+     "published": "2024-12-06"
+    }
+   ]
+  },
+  {
+   "id": "2024-119",
+   "date": "2024-12-08",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Assad regime falls in Syria",
+   "description": "Rebels captured Damascus and Bashar al-Assad fled to Moscow.",
+   "people": [
+    "Bashar al-Assad"
+   ],
+   "places": [
+    "Syria",
+    "Damascus"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.euronews.com/2024/12/08/syrian-rebels-take-the-capital-damascus-say-bashar-al-assad-has-fled-the-country",
+     "published": "2024-12-08"
+    }
+   ]
+  },
+  {
+   "id": "2024-120",
+   "date": "2024-12-13",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Sanjay Shah sentenced to 12 years for tax fraud",
+   "description": "British trader Sanjay Shah got 12 years for the 9 billion kr. dividend-tax fraud, the longest Danish sentence for financial crime.",
+   "people": [
+    "Sanjay Shah"
+   ],
+   "places": [
+    "Glostrup"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://apnews.com/article/denmark-tax-fraud-sanjay-shah-7dc495a331e9ee78c92a191c1fc2059d",
+     "published": "2024-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2024-121",
+   "date": "2024-12-15",
+   "end_date": null,
+   "type": "sport",
+   "title": "Women's handball team wins EURO silver",
+   "description": "Denmark lost the European Championship final 23-31 to Norway in Vienna; the royal couple congratulated the team.",
+   "people": [],
+   "places": [
+    "Vienna"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://old.eurohandball.com/print/49183",
+     "published": "2024-12-15"
+    },
+    {
+     "url": "https://www.kongehuset.dkhttps://www.instagram.com/p/DDm_BKjMkaA/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+     "published": "2024-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2024-122",
+   "date": "2024-12-16",
+   "end_date": null,
+   "type": "culture",
+   "title": "DR programme on Queen Margrethe and the theatre",
+   "description": "DR aired a programme about Queen Margrethe's theatre design work.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dkhttps://www.instagram.com/reel/DDpQu8EsOpZ/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+     "published": "2024-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2024-123",
+   "date": "2024-12-18",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Royal house shows Christmas in the family's Amalienborg home",
+   "description": "Images of Christmas decorations in the royal family's home at Amalienborg were published.",
+   "people": [
+    "Frederik X",
+    "Mary"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dkhttps://www.instagram.com/p/DDuIvJ6s5hX/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+     "published": "2024-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2024-124",
+   "date": "2024-12-20",
+   "end_date": null,
+   "type": "economy",
+   "title": "Novo Nordisk shares plunge on CagriSema data",
+   "description": "Novo Nordisk fell about 20%, its worst day in decades, after obesity drug CagriSema delivered 22.7% weight loss, below the promised 25%.",
+   "people": [],
+   "places": [
+    "Bagsværd"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://fortune.com/europe/2024/12/20/novo-nordisk-faces-stock-market-bloodbath-weight-loss-drug-trial-disappoints/",
+     "published": "2024-12-20"
+    }
+   ]
+  }
+ ],
+ "late_events": [
+  {
+   "id": "2024-L01",
+   "date": "2024-12-22",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Trump says US ownership of Greenland an \"absolute necessity\"",
+   "description": "Naming Ken Howery ambassador to Denmark, Donald Trump called US control of Greenland an absolute necessity; Múte B. Egede replied Greenland is not and will never be for sale.",
+   "people": [
+    "Donald Trump",
+    "Ken Howery",
+    "Múte B. Egede"
+   ],
+   "places": [
+    "Greenland",
+    "United States"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://townhall.com/news/leahbarkoukis/2024/12/24/greenlands-pm-responds-to-trump-n2649529",
+     "published": "2024-12-24"
+    }
+   ]
+  },
+  {
+   "id": "2024-L02",
+   "date": "2024-12-22",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "King visits Den Gamle By in Aarhus",
+   "description": "The King visited the open-air museum Den Gamle By during the royal Christmas stay in Aarhus.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dkhttps://www.instagram.com/reel/DD3yH4fM9SP/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+     "published": "2024-12-22"
+    }
+   ]
+  },
+  {
+   "id": "2024-L03",
+   "date": "2024-12-24",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Denmark announces major Greenland defence boost",
+   "description": "Defence minister Troels Lund Poulsen told Jyllands-Posten of a double-digit billion-kroner package: drones, inspection ships, dog-sled patrols, F-35-ready Kangerlussuaq.",
+   "people": [
+    "Troels Lund Poulsen"
+   ],
+   "places": [
+    "Greenland",
+    "Kangerlussuaq"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.axios.com/2024/12/24/denmark-greenland-defense-spending-trump-us-control-comments",
+     "published": "2024-12-24"
+    }
+   ]
+  },
+  {
+   "id": "2024-L04",
+   "date": "2024-12-24",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Royal Christmas greeting",
+   "description": "The royal family wished Denmark a merry Christmas; Christmas at Marselisborg with Queen Margrethe.",
+   "people": [
+    "Frederik X",
+    "Mary",
+    "Margrethe II"
+   ],
+   "places": [
+    "Marselisborg",
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dkhttps://www.instagram.com/p/DD7b088MwbX/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+     "published": "2024-12-24"
+    }
+   ]
+  },
+  {
+   "id": "2024-L05",
+   "date": "2024-12-27",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "New Year arrangements published",
+   "description": "The royal house published New Year's Eve arrangements for the Royal Life Guards and congratulation lists.",
+   "people": [],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/den-kongelige-livgarde-nytaarsaften",
+     "published": "2024-12-27"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/gratulationslister-i-forbindelse-med-nytaaret-199",
+     "published": "2024-12-27"
+    }
+   ]
+  },
+  {
+   "id": "2024-L06",
+   "date": "2024-12-30",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "King's monogram on Life Guards' uniforms",
+   "description": "The royal house announced the King's monogram on the Royal Life Guards' uniforms.",
+   "people": [
+    "Frederik X"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/h-m-kongens-navnetraek-paa-livgardens-uniformer",
+     "published": "2024-12-30"
+    }
+   ]
+  }
+ ],
+ "lookahead": [
+  {
+   "date": "2025-01-14",
+   "title": "Men's Handball World Championship co-hosted by Denmark, Croatia and Norway (to 2 Feb; group games in Herning)",
+   "why_relevant": "Denmark reigning world champion and Olympic champion; home tournament",
+   "source_url": "https://www.ihf.info/media-center/news/make-environmental-difference-and-view-history-herning-croatiadenmarknorway-2025",
+   "source_published": null
+  },
+  {
+   "date": "2025-01-14",
+   "title": "First anniversary of King Frederik X's accession",
+   "why_relevant": "Royal milestone",
+   "source_url": "https://www.kongehuset.dk/nyheder/en-regeringsperiode-er-naaet-til-ende-og-en-ny-kan-begynde",
+   "source_published": "2024-01-14"
+  },
+  {
+   "date": "2025-04",
+   "title": "Greenland parliamentary (Inatsisartut) election due by spring 2025",
+   "why_relevant": "Independence debate; Nuuk airport; US interest in Greenland",
+   "source_url": "https://lex.dk/Gr%C3%B8nlands_forfatningskommission",
+   "source_published": null
+  },
+  {
+   "date": "2025-04-16",
+   "title": "Queen Margrethe turns 85",
+   "why_relevant": "Round-number royal birthday",
+   "source_url": "https://www.kongehuset.dk/foto-video/markering-af-h-m-dronning-margrethes-84-aars-foedselsdag",
+   "source_published": "2024-04-16"
+  },
+  {
+   "date": "2025-05-05",
+   "title": "80th anniversary of Denmark's liberation (4-5 May 1945)",
+   "why_relevant": "Round-number national anniversary",
+   "source_url": "",
+   "source_published": null
+  },
+  {
+   "date": "2025-06",
+   "title": "Royal Run 2025 in new host cities",
+   "why_relevant": "Recurring royal-led public event; host cities announced",
+   "source_url": "https://www.kongehuset.dk/nyheder/vaertsbyer-royal-run-2025",
+   "source_published": "2024-09-13"
+  },
+  {
+   "date": "2025",
+   "title": "Postponed royal visit to the Faroe Islands to be rescheduled",
+   "why_relevant": "Visit postponed in June 2024 because of the Faroese strike; no new date set",
+   "source_url": "https://www.kongehuset.dk/nyheder/kongeparrets-besoeg-paa-faeroeerne-den-12---14-juni-2024-udsaettes",
+   "source_published": "2024-06-05"
+  },
+  {
+   "date": "2025-07-01",
+   "title": "Denmark holds EU Council presidency (July-December 2025)",
+   "why_relevant": "Major national political/diplomatic task; trio programme with Poland and Cyprus approved 17 Dec 2024",
+   "source_url": "https://lex.dk/Danmarks_EU-formandskab_2025",
+   "source_published": null
+  },
+  {
+   "date": "2025-10-15",
+   "title": "Crown Prince Christian turns 20",
+   "why_relevant": "Round-number birthday of the heir",
+   "source_url": "https://www.kongehuset.dk/den-kongelige-familie/hkh-kronprinsen/",
+   "source_published": null
+  },
+  {
+   "date": "2025-11-18",
+   "title": "Municipal and regional elections (statutory third Tuesday of November)",
+   "why_relevant": "National election event",
+   "source_url": "https://lex.dk/kommunalvalg",
+   "source_published": null
+  },
+  {
+   "date": "2025-01-20",
+   "title": "Donald Trump inaugurated US President",
+   "why_relevant": "Trade, NATO, Ukraine and Greenland implications for Denmark",
+   "source_url": "https://www.stm.dk/presse/pressemeddelelser/statement-from-prime-minister-mette-frederiksen-on-the-results-of-the-us-elections/",
+   "source_published": "2024-11-06"
+  },
+  {
+   "date": "2025",
+   "title": "Børsen reconstruction continues after 2024 fire",
+   "why_relevant": "Foundation stone laid Sept 2024 on 400th anniversary",
+   "source_url": "https://www.kongehuset.dk/foto-video/grundstensindsaettelse-paa-boersen",
+   "source_published": "2024-09-26"
+  }
+ ],
+ "government": {
+  "prime_minister": "Mette Frederiksen",
+  "parties": [
+   "Socialdemokratiet",
+   "Venstre",
+   "Moderaterne"
+  ],
+  "election_date": "2022-11-01",
+  "changes_at_pm_office_or_court": [
+   "14 Jan 2024: Margrethe II abdicates; Frederik X becomes King",
+   "14 Jan 2024: Christian Schønau becomes hofmarskal; Kim Kristensen head of Queen Margrethe's court; cabinet secretary Henning Fode steps down",
+   "4 Apr 2024: Chief of Defence Flemming Lentfer dismissed",
+   "29 Aug 2024: reshuffle; three new ministries (Green Tripartite - Jeppe Bruus; Civil Protection and Emergency Management - Torsten Schack Pedersen; Europe minister Marie Bjerre)",
+   "21 Apr 2024: Mona Juul becomes Conservative leader after Søren Pape Poulsen's death"
+  ],
+  "source_urls": [
+   "https://www.kongehuset.dk/nyheder/ændringer-i-kongehusets-ledelse",
+   "https://stm.dk/media/13452/statsraadsraekkefoelge.pdf",
+   "https://apnews.com/article/denmark-government-shuffle-ministries-1227b4b0ca8f72bd0179c9992328319b",
+   "https://en.wikipedia.org/w/index.php?oldid=1263589705"
+  ]
+ },
+ "tone": {
+  "crisis_level": 1,
+  "dominant_kinds": [
+   "royal_transition",
+   "war",
+   "security_threat",
+   "national_celebration",
+   "uncertainty"
+  ],
+  "valence": 1,
+  "rationale": "Year framed by the first royal succession in 52 years, widely celebrated, plus sporting gold and new reign tours. Background of Ukraine war, rearmament, conscription of women, Red Sea and sabotage worries, Børsen fire, Pape's death, PM assault, Hellerup blasts and late Novo shock. Mildly positive overall."
+ },
+ "open_questions": [
+  "Exact UTC timestamp of da.wikipedia revision 11928278 (API was rate-limited; time read from history page).",
+  "Royal coat of arms changed by resolution of 20 Dec 2024 but published only 1 Jan 2025 - excluded as not public by cutoff.",
+  "No contemporaneous dated source located for Johnny Madsen's death (4 Nov 2024); excluded.",
+  "Whether a rescheduled Faroe royal visit date was known before cutoff - none found.",
+  "Lookahead items lacking pre-cutoff sources are flagged with source_published null."
+ ]
+}
