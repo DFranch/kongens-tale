@@ -1,0 +1,140 @@
+{
+  "bookmaker": "Bet25",
+  "collected_at": "2026-12-07",
+  "offers_market": {
+    "2023": true,
+    "2024": true,
+    "2025": true,
+    "2026": null
+  },
+  "market_types": [
+    {
+      "type": "word_said",
+      "sides": "unknown",
+      "description": "Single word/name/phrase is said in the speech. Seen only through third-party listings that show one price per selection (no 'no' price shown anywhere), so yes/no availability is unverified. Some 2025 selections bundle explicit alternative forms in the selection name (e.g. 'Glæde/Glæder', 'Krig/Krigen'), and names are offered as full titles (e.g. 'Prins Joachim', 'Prinsesse Marie'). A 2021 forum post also reports Bet25 prices on names (Angela Merkel, Christian Eriksen).",
+      "years": [2021, 2023, 2024, 2025],
+      "source_url": "https://web.archive.org/web/20251210231742/https://www.spilxperten.com/underholdning/kongens-nytaarstale/"
+    },
+    {
+      "type": "other",
+      "sides": "unknown",
+      "description": "Colour of the monarch's dress/clothing during the speech. A forum user stated on 31 Dec 2023 that Bet25 offered this market ('Bet25 har den mulighed.'). No prices or rules seen.",
+      "years": [2023],
+      "source_url": "https://www.pokernet.dk/forum/dronningens-nytaarstale-7.html"
+    }
+  ],
+  "settlement_rules": [
+    {
+      "rule": "Any Bet25 bet can be declared void, in which case it is settled at odds 1.00; in an accumulator only the voided leg is set to 1.00.",
+      "quote_da": "Ethvert væddemål hos Bet25 kan blive erklæret ugyldigt og resulteres i så fald til odds 1.00.",
+      "source_url": "https://intercom.help/25syv/da/articles/3493498-spilleregler-for-bet25",
+      "source_date": "2026-10-20",
+      "confidence": "high"
+    },
+    {
+      "rule": "Bet25 may void bets (fully or partly) if a public announcement related to the bet has significantly changed the odds; bets accepted after the event (or a related event) has started, or after such an announcement, can be voided, also retroactively. Relevant because the speech manuscript exists before broadcast and leaks/announcements could move prices.",
+      "quote_da": "Væddemål der accepteres efter at begivenheden er startet, en relateret begivenhed er startet eller er påvirket af en offentlig udmelding, som ville have ændret oddsene markant, kan til hver en tid annulleres, også med tilbagevirkende kraft.",
+      "source_url": "https://intercom.help/25syv/da/articles/3493498-spilleregler-for-bet25",
+      "source_date": "2026-10-20",
+      "confidence": "high"
+    },
+    {
+      "rule": "Results are settled from official sources; if official sources contain obvious errors, other public sources are used. (Bet25 does not name the official source for the speech; inferred, not read: likely the manuscript on kongehuset.dk, as for other Danish bookmakers.)",
+      "quote_da": "Bet25 afgør alle resultater efter officielle kilder. Skulle de officielle kilder indeholde åbenlyse fejl i informationer, resulteres der efter andre offentligt tilgængelige kilder.",
+      "source_url": "https://intercom.help/25syv/da/articles/3493498-spilleregler-for-bet25",
+      "source_date": "2026-10-20",
+      "confidence": "high"
+    },
+    {
+      "rule": "If a result is later changed, Bet25 keeps the first official result.",
+      "quote_da": "Bliver et resultat efterfølgende ændret, fastholder vi det første officielle resultat.",
+      "source_url": "https://intercom.help/25syv/da/articles/3493498-spilleregler-for-bet25",
+      "source_date": "2026-10-20",
+      "confidence": "high"
+    },
+    {
+      "rule": "Bets on events that do not take place are voided (e.g. if no speech were held).",
+      "quote_da": "Alle væddemål som ikke bliver spillet eller finder sted, annulleres.",
+      "source_url": "https://intercom.help/25syv/da/articles/3493498-spilleregler-for-bet25",
+      "source_date": "2026-10-20",
+      "confidence": "high"
+    },
+    {
+      "rule": "No refund if the winning outcome is not listed (e.g. a word said that was not on the list does not affect anything).",
+      "quote_da": "Der gives ingen refundering på væddemål, selv om det vindende udfald af væddemålet ikke er listet.",
+      "source_url": "https://intercom.help/25syv/da/articles/3493498-spilleregler-for-bet25",
+      "source_date": "2026-10-20",
+      "confidence": "high"
+    },
+    {
+      "rule": "Start times are indicative only; Bet25 can close betting on an event early at any time.",
+      "quote_da": "Starttidspunktet for en begivenhed er kun vejledende. Bet25 kan til enhver tid lukke for spil på en begivenhed før tid.",
+      "source_url": "https://intercom.help/25syv/da/articles/3493498-spilleregler-for-bet25",
+      "source_date": "2026-10-20",
+      "confidence": "high"
+    },
+    {
+      "rule": "Bets placed on erroneous odds can be voided; a confirmed bet cannot be cancelled by the customer unless it contains an error such as reversed odds or typos.",
+      "quote_da": "Væddemål, eller odds der er blevet tilbudt, placeret eller accepteret pga. en fejl.",
+      "source_url": "https://intercom.help/25syv/da/articles/3493498-spilleregler-for-bet25",
+      "source_date": "2026-10-20",
+      "confidence": "high"
+    },
+    {
+      "rule": "THIRD-PARTY, GENERIC (not a Bet25 document): an affiliate site states for all bookmakers that the exact word on the bet must appear in the official manuscript published on kongehuset.dk after the speech; inflections/additions do not count unless the selection lists them; slips of the tongue do not count. Not confirmed for Bet25 specifically.",
+      "quote_da": "Alternative bøjninger eller tilføjelser til ordene ikke gør dem gyldige, hvis de ikke står nøjagtigt, som du har spillet på dem.",
+      "source_url": "https://web.archive.org/web/20241224084120/https://www.spilxperten.com/underholdning/kongens-nytaarstale/",
+      "source_date": "2024-12-24",
+      "confidence": "low"
+    },
+    {
+      "rule": "THIRD-PARTY, GENERIC (not a Bet25 document): another affiliate site states that bets are settled on the written speech uploaded to the Royal House website, and that if inflections count this will be shown at the bookmaker when the selection is chosen. Not confirmed for Bet25 specifically.",
+      "quote_da": "Hvis en eller flere bøjninger af ordet tæller, vil det fremgå hos bookmakeren, når du vælger dit odds.",
+      "source_url": "https://www.odds.dk/kongens-nytaarstale-odds/",
+      "source_date": "2025-12-31",
+      "confidence": "low"
+    }
+  ],
+  "word_form_rules": {
+    "inflections_count": null,
+    "compounds_count": null,
+    "decided_by": "unknown",
+    "notes": "No Bet25-specific rule text for the speech market was found: the help-centre has no specials/novelty article, the general rules ('Spilleregler for Bet25', updated 2026-10-20) do not mention speeches, and live market info could not be loaded. Read in a source: Bet25's 2025 selection names list alternative forms explicitly ('Glæde/Glæder', 'Krig/Krigen'), which suggests only the listed forms count. Inferred, not read: settlement is probably on the exact form(s) in the selection name, as checked against the kongehuset.dk manuscript, as two affiliate sites describe for Danish bookmakers in general."
+  },
+  "limits": {
+    "max_stake": null,
+    "max_payout": null,
+    "notes": "No published stake or payout limit for specials. The general rules say Bet25 can change odds, betting limits and payout limits at any time, that different sports/leagues have different payout limits, and that stakes above the automatically accepted amount require contacting support (rules 1.1, 1.3). The terms (20.9) reserve the right to limit stakes per product or per individual; rule 1.5 allows account-level stake restrictions without notice.",
+    "source_url": "https://intercom.help/25syv/da/articles/3493498-spilleregler-for-bet25"
+  },
+  "timing": {
+    "opens": "Not published. Evidence of when prices were already up: 2023 by 10 Dec 2023; 2025 by 8 Dec 2025; 2021 by 29 Dec 2021.",
+    "closes": "Not published. Rule 2.3 says betting can be closed before the start at any time; rule 2.2 says bets accepted after the event starts can be voided. Speech starts 31 Dec 18:00.",
+    "notes": "2026 status unknown as of 2026-12-07: the bet25.dk sportsbook did not load event data for an automated browser (even today's Superliga match showed 'Ingen begivenheder fundet'), so the live specials list could not be checked without logging in or working around the block. Bet25's specials sit under bet25.dk/sport/specials (Wayback shows e.g. /sport/specials/politik/..., /sport/specials/vild-med-dans); no speech-specific URL was archived. An affiliate page updated 4 Dec 2026 lists word counts only for Unibet, Betano and Merkur Bets and does not mention Bet25."
+  },
+  "odds": [
+    {"speech_year": 2025, "selection": "Royal Run", "odds": 1.20, "observed_date": "2025-12-08", "result": null, "source_url": "https://web.archive.org/web/20251210231742/https://www.spilxperten.com/underholdning/kongens-nytaarstale/"},
+    {"speech_year": 2025, "selection": "Glæde/Glæder", "odds": 1.10, "observed_date": "2025-12-08", "result": null, "source_url": "https://web.archive.org/web/20251210231742/https://www.spilxperten.com/underholdning/kongens-nytaarstale/"},
+    {"speech_year": 2025, "selection": "Krig/Krigen", "odds": 1.10, "observed_date": "2025-12-08", "result": null, "source_url": "https://web.archive.org/web/20251210231742/https://www.spilxperten.com/underholdning/kongens-nytaarstale/"},
+    {"speech_year": 2025, "selection": "2025", "odds": 1.15, "observed_date": "2025-12-08", "result": null, "source_url": "https://web.archive.org/web/20251210231742/https://www.spilxperten.com/underholdning/kongens-nytaarstale/"},
+    {"speech_year": 2025, "selection": "Cybersikkerhed", "odds": 10.00, "observed_date": "2025-12-08", "result": null, "source_url": "https://web.archive.org/web/20251210231742/https://www.spilxperten.com/underholdning/kongens-nytaarstale/"},
+    {"speech_year": 2025, "selection": "Selvbestemmelse", "odds": 10.00, "observed_date": "2025-12-08", "result": null, "source_url": "https://web.archive.org/web/20251210231742/https://www.spilxperten.com/underholdning/kongens-nytaarstale/"},
+    {"speech_year": 2025, "selection": "Prins Joachim", "odds": 1.50, "observed_date": "2025-12-08", "result": null, "source_url": "https://web.archive.org/web/20251210231742/https://www.spilxperten.com/underholdning/kongens-nytaarstale/"},
+    {"speech_year": 2025, "selection": "Prinsesse Marie", "odds": 1.75, "observed_date": "2025-12-08", "result": null, "source_url": "https://web.archive.org/web/20251210231742/https://www.spilxperten.com/underholdning/kongens-nytaarstale/"},
+    {"speech_year": 2025, "selection": "Sydslesvig", "odds": 1.20, "observed_date": "2025-12-08", "result": null, "source_url": "https://web.archive.org/web/20251210231742/https://www.spilxperten.com/underholdning/kongens-nytaarstale/"},
+    {"speech_year": 2023, "selection": "Prins Joachim", "odds": 1.40, "observed_date": "2023-12-10", "result": null, "source_url": "https://web.archive.org/web/20231211020310/https://www.betxpert.com/tips/dronningens-nytaarstale-2023-prins-joachim"},
+    {"speech_year": 2021, "selection": "Angela Merkel", "odds": 125, "observed_date": "2021-12-29", "result": null, "source_url": "https://www.pokernet.dk/forum/dronningens-nytaarstale-6.html"},
+    {"speech_year": 2021, "selection": "Christian Eriksen", "odds": 100, "observed_date": "2021-12-29", "result": null, "source_url": "https://www.pokernet.dk/forum/dronningens-nytaarstale-6.html"}
+  ],
+  "open_questions": [
+    "Is a 2026 Bet25 speech market open or announced? The live sportsbook could not be read by an automated browser; a person should check bet25.dk/sport/specials (or search 'nytårstale' in the sportsbook) from a normal Danish browser.",
+    "Bet25's own settlement text for the speech market (market info shown on the event, if any): which source settles it (kongehuset.dk manuscript or the spoken broadcast), whether inflections or compounds count, and how slash selections such as 'Glæde/Glæder' are handled.",
+    "Are 'no' sides offered, and are there count, either/or or other speech markets besides word-said and (2023) dress colour?",
+    "Max stake and max payout on specials/speech markets: not published; only 'contact support' for higher stakes.",
+    "A search-engine summary claimed an affiliate comparison listed 'bet25: 334 ord' (alongside bet365 195, Betano 158, LeoVegas 258, Nordicbet 93). This could not be found in the fetched or archived pages and is unverified.",
+    "2024: Bet25 is listed by an affiliate (snapshot 24 Dec 2024) among bookmakers 'klar med nytårstalen 2024 odds', but no Bet25 prices for 2024 were found.",
+    "Bet25 ran a free prediction competition 'Forudsig nytårstalen og vind 1.000 kr. freebet' (affiliate headline, listed 29 Dec, year probably 2025); its terms were not found. This is a free game, not a betting market.",
+    "Results (won/lost) for the listed selections are deliberately left null: 2020-2025 are locked test years under PLAN.md and should be settled by the settlement matcher, not here.",
+    "Year-level offers_market values rest on affiliate/tipster/forum sources, not on Bet25 itself; 2023 and 2025 have Bet25 prices quoted, 2024 only a listing."
+  ]
+}
