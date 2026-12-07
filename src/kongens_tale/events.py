@@ -43,7 +43,7 @@ class EventContext:
                     self.topic_max[year, topic] = max(self.topic_max[year, topic], sal)
                 for theme in tag["themes_evoked"]:
                     self.theme_mass[year, theme] += sal / len(tag["themes_evoked"])
-                for term in {w for t in tag["danish_terms"] for w in tokenize(t)}:
+                for term in {w for t in tag["danish_terms"] for w in tokenize(t.replace("-", " ")) + tokenize(t)}:
                     self.term_max[year, term] = max(self.term_max[year, term], sal)
                     self.term_count[year, term] += 1
 

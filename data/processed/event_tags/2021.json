@@ -1152,7 +1152,7 @@
   "themes_evoked": [],
   "danish_terms": [
    "Vingegaard",
-   "Tour",
+   "Touren",
    "Pogačar",
    "cykling",
    "Paris"
@@ -1786,7 +1786,8 @@
   "danish_terms": [
    "Touren",
    "København",
-   "kronprinsen"
+   "kronprinsen",
+   "Grand"
   ]
  },
  {
@@ -2000,8 +2001,7 @@
    "change"
   ],
   "danish_terms": [
-   "Frøken",
-   "Klokken",
+   "Frøken-Klokken",
    "telefon",
    "lukning",
    "tidstjeneste"
