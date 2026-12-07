@@ -38,7 +38,7 @@ def main() -> int:
     rows = bt.walk_forward(list(range(first, last + 1)))
     print(f"Test years {first}-{last}; vocabulary: the distinct 2026 selections (a stand-in, see docs/backtest.md)")
     segments = {"": rows, " from 2008": [r for r in rows if r.year >= 2008],
-                " from 2015 (years with event records)": [r for r in rows if r.year >= 2015]}
+                " from 2011 (years with event records)": [r for r in rows if r.year >= 2011]}
     for label, seg in segments.items():
         if not seg:
             continue

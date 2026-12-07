@@ -9,6 +9,7 @@ from __future__ import annotations
 import csv
 import json
 import math
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -23,6 +24,7 @@ TEXT = ROOT / "data/raw/speeches/text"
 PROCESSED = ROOT / "data/processed"
 FIRST_YEAR = 1972
 LOCKED_FROM = 2020
+VOCABULARY_YEAR = 2026   # the year whose bookmaker lists supply the selections
 RITUAL_SLOTS = {"opening", "greenland", "faroe_islands", "danes_abroad", "services",
                 "royal_family", "thanks", "closing"}
 FEATURES = ("logit_rate_all", "logit_rate_10", "logit_rate_recency", "last1", "last3",
@@ -196,6 +198,16 @@ def fast_count(forms: list[tuple[str, ...]], tokens: list[str], index: dict[str,
     return count
 
 
+def forms_in_year(sel: str, year: int) -> list[tuple[str, ...]]:
+    """Accepted forms of a selection when it is applied to the speech of `year`, longest first.
+
+    The selections come from the 2026 lists. "2026" and "2027" there mean "this year" and
+    "next year", so for another speech year they are shifted to that year's numbers."""
+    if re.fullmatch(r"\d{4}", sel) and 0 <= int(sel) - VOCABULARY_YEAR <= 1:
+        return [(str(year + int(sel) - VOCABULARY_YEAR),)]
+    return sorted(accepted_forms(sel), key=len, reverse=True)
+
+
 class History:
     """Per-selection counts in every speech, so features are cheap to compute."""
 
@@ -223,8 +235,8 @@ class History:
         para_index = {y: [index_tokens(p) for p in corpus.paragraphs[y]] for y in corpus.years}
         up_index = {key: index_tokens(tokens) for key, tokens in corpus.upstream.items()}
         for sel in selections:
-            forms = sorted(accepted_forms(sel), key=len, reverse=True)
             for y in corpus.years:
+                forms = forms_in_year(sel, y)
                 total = ritual = 0
                 for tokens, index, slots in zip(corpus.paragraphs[y], para_index[y], corpus.slots[y]):
                     c = fast_count(forms, tokens, index)
@@ -233,7 +245,7 @@ class History:
                         ritual += c
                 self.count[sel, y], self.ritual[sel, y] = total, ritual
             for key, tokens in corpus.upstream.items():
-                self.up[sel, key] = fast_count(forms, tokens, up_index[key])
+                self.up[sel, key] = fast_count(forms_in_year(sel, key[1]), tokens, up_index[key])
 
     def said(self, sel: str, year: int) -> int:
         return int(self.count[sel, year] > 0)

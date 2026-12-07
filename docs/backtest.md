@@ -205,3 +205,51 @@ What this shows:
 - An 8% margin is larger than this skill. A count bet is only worth it where the bookmaker's line sits visibly away from the King's own recent counts, and even then probabilities should be pulled toward 50%.
 - The count model kept for the forecast is the recency-weighted Poisson rate with the spread of a negative binomial (size 6), with the present King's own speeches weighted three times as heavily as Margrethe II's. That weighting is a judgement made in advance, not a tested result.
 
+## Run 8 (7 December 2026): log loss, word families, the topic route, and the final ladder
+
+Four things changed before this run:
+
+1. **Log loss is reported next to the Brier score.** For words that are almost never said, the Brier score barely moves whether a model says 0.5% or 3%; log loss does. Both are now reported, and skill is given for both.
+2. **Year numbers are read relative to the speech.** The 2026 lists offer "2026" and "2027". Applied to an earlier speech these now mean "this year" and "next year" (speeches up to 2019 name the current year in 35 of 47 cases). Before, they counted as never-said words. Observations said rise from 1,370 to 1,413; scores of earlier runs shift in the third decimal.
+3. **Word families (E1F).** Two features: whether a word with the same stem was in the last ten speeches, and whether one is in this year's government texts. Never-said words whose family has been heard are said about 4–6% of the time, against 0.6% otherwise.
+4. **The topic route (E2)** with all year records 2011–2019: whether one of the year's event terms matches the selection, and how much of the year's events fall under the selection's topics.
+
+Skill of each rung over the one before it, in log loss (positive is better; 95% interval from resampling whole years):
+
+| Rung | What it adds | All, 1990–2019 | Base rate under 20% | Never said before | Base rate under 20%, 2008–2019 |
+|---|---|---|---|---|---|
+| E1 over B3 | recency, gaps, counts, ritual share | 0.015 (0.008 to 0.022) | 0.021 (0.011 to 0.028) | −0.001 (−0.002 to 0.001) | 0.038 (0.030 to 0.046) |
+| E1U over E1 | government texts | 0.004 (−0.002 to 0.010) | 0.009 (0.002 to 0.017) | 0.014 (0.003 to 0.025) | 0.015 (0.003 to 0.028) |
+| E1N over E1U | dated news signals | −0.004 (−0.022 to 0.008) | 0.002 (−0.017 to 0.013) | 0.005 (−0.004 to 0.014) | 0.017 (0.005 to 0.027) |
+| E1T over E1N | kind of word | 0.008 (0.001 to 0.015) | 0.015 (0.006 to 0.024) | 0.048 (0.019 to 0.074) | 0.012 (−0.005 to 0.027) |
+| E1F over E1T | word families | 0.002 (0.000 to 0.004) | 0.003 (0.000 to 0.005) | 0.002 (0.000 to 0.004) | 0.005 (0.002 to 0.009) |
+| E3 over E1T | themes (run 6) | −0.002 (−0.007 to 0.002) | 0.000 (−0.005 to 0.005) | 0.000 (−0.007 to 0.007) | −0.004 (−0.010 to 0.002) |
+
+The topic route, on the nine test years that have a year record (2011–2019):
+
+| Segment | Skill of E2 over E1T, log loss | 95% interval |
+|---|---|---|
+| All | −0.006 | −0.022 to 0.008 |
+| Base rate under 20% | −0.010 | −0.023 to 0.004 |
+| Never said before | −0.002 | −0.025 to 0.017 |
+
+The final model (E1T plus word families; identical to E4 on these years) against the baseline blend B3:
+
+| Segment | Brier skill | Log-loss skill | Calibration slope |
+|---|---|---|---|
+| All, 1990–2019 | 0.014 (−0.006 to 0.031) | 0.024 (−0.001 to 0.044) | 0.93 |
+| Base rate under 20%, 1990–2019 | 0.039 (0.018 to 0.056) | 0.048 (0.020 to 0.070) | 1.00 |
+| Never said before, 1990–2019 | 0.007 (0.001 to 0.012) | 0.068 (0.032 to 0.100) | 0.99 |
+| All, 2008–2019 | 0.041 (0.017 to 0.063) | 0.052 (0.028 to 0.078) | 0.89 |
+| Base rate under 20%, 2008–2019 | 0.076 (0.054 to 0.092) | 0.085 (0.060 to 0.109) | 0.99 |
+| Never said before, 2008–2019 | 0.005 (−0.007 to 0.012) | 0.059 (−0.012 to 0.107) | 0.89 |
+
+What this shows:
+
+- Seen through log loss, the gains sit where the plan hoped: words that are rarely or never said. The kind of word and the government texts carry most of it for never-said words; the news signals help rarely said words in the years that have them.
+- Word families add a small, consistent gain and are **kept**.
+- **The topic route (E2) is dropped.** With nine years of event records the event features do not improve on E1T in any segment. The raw lift is real (never-said words matching an event term: 3.3% against 0.5%), but the dated news signals and government texts already carry it, and nine years is little to learn the rest from.
+- The theme route (E3) stays dropped.
+- **The ladder is frozen here.** Final model: E4 = history + government texts + news signals + kind of word + word families + the King's own speeches. The event records are still used, as reading material for the language-model panel (E5) and as one of the "direct signals" in the betting rule, not as model features.
+- What the frozen ladder says about the original idea: the year's mood, as far as these measurements go, reaches the speech through specific words that are already in the air (in government texts, royal news, the year's Wikipedia page), not through a measurable shift in themes. Which unexpected words appear is only weakly predictable: the final model lifts log loss on never-said words by about 7%, from a hit rate under 1%.
+

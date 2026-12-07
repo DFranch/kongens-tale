@@ -1,0 +1,2312 @@
+[
+ {
+  "id": "2013-001",
+  "topics": [
+   "new_year_ritual"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "nytårskur",
+   "nytårstaffel",
+   "Amalienborg",
+   "Christiansborg",
+   "dronningen",
+   "guldkareten"
+  ]
+ },
+ {
+  "id": "2013-002",
+  "topics": [
+   "deployed_personnel",
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "security",
+   "care"
+  ],
+  "danish_terms": [
+   "jægersoldat",
+   "Helmand",
+   "Afghanistan",
+   "Jægerkorpset",
+   "soldat"
+  ]
+ },
+ {
+  "id": "2013-003",
+  "topics": [
+   "democracy_elections_politics",
+   "public_debate_tone"
+  ],
+  "themes_evoked": [
+   "trust"
+  ],
+  "danish_terms": [
+   "DSB",
+   "Waterfront",
+   "spindoktor",
+   "journalist",
+   "skandale"
+  ]
+ },
+ {
+  "id": "2013-004",
+  "topics": [
+   "other_war_conflict",
+   "deployed_personnel"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Mali",
+   "Hercules",
+   "flyvevåbnet",
+   "Frankrig",
+   "oprørere"
+  ]
+ },
+ {
+  "id": "2013-005",
+  "topics": [
+   "economy_jobs"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Danske",
+   "gebyrer",
+   "kunder",
+   "bank",
+   "regeringen"
+  ]
+ },
+ {
+  "id": "2013-006",
+  "topics": [
+   "royal_initiatives",
+   "volunteering_civil_society"
+  ],
+  "themes_evoked": [
+   "care",
+   "togetherness"
+  ],
+  "danish_terms": [
+   "kronprinsen",
+   "Indsamling",
+   "indsamling",
+   "kronprinsesse",
+   "velgørenhed"
+  ]
+ },
+ {
+  "id": "2013-007",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [
+   "togetherness"
+  ],
+  "danish_terms": [
+   "håndbold",
+   "VM",
+   "finale",
+   "Spanien",
+   "Wilbek",
+   "landsholdet"
+  ]
+ },
+ {
+  "id": "2013-008",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [
+   "responsibility"
+  ],
+  "danish_terms": [
+   "doping",
+   "Rasmussen",
+   "cykelrytter",
+   "Touren",
+   "tilståelse"
+  ]
+ },
+ {
+  "id": "2013-009",
+  "topics": [
+   "terrorism",
+   "public_debate_tone"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "security"
+  ],
+  "danish_terms": [
+   "Hedegaard",
+   "attentat",
+   "Frederiksberg",
+   "ytringsfrihed",
+   "islamkritiker"
+  ]
+ },
+ {
+  "id": "2013-010",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Steen",
+   "skuespiller",
+   "død"
+  ]
+ },
+ {
+  "id": "2013-011",
+  "topics": [
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "statsbesøg",
+   "Chile",
+   "dronningen",
+   "aflyst",
+   "prinsgemalen"
+  ]
+ },
+ {
+  "id": "2013-012",
+  "topics": [
+   "church_faith_christmas"
+  ],
+  "themes_evoked": [
+   "change"
+  ],
+  "danish_terms": [
+   "pave",
+   "Benedikt",
+   "Vatikanet",
+   "tilbagetræden",
+   "kirke"
+  ]
+ },
+ {
+  "id": "2013-013",
+  "topics": [
+   "welfare_elderly_health",
+   "business_innovation"
+  ],
+  "themes_evoked": [
+   "trust"
+  ],
+  "danish_terms": [
+   "hestekød",
+   "lasagne",
+   "fødevareminister",
+   "Gjerskov",
+   "fødevareskandale"
+  ]
+ },
+ {
+  "id": "2013-014",
+  "topics": [
+   "children_school",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "youth"
+  ],
+  "danish_terms": [
+   "SU",
+   "studerende",
+   "SU-reform",
+   "Østergaard",
+   "uddannelse"
+  ]
+ },
+ {
+  "id": "2013-015",
+  "topics": [
+   "terrorism",
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "PET",
+   "Syrien",
+   "syrienskrigere",
+   "ekstremister",
+   "Scharf"
+  ]
+ },
+ {
+  "id": "2013-016",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "Oscar",
+   "Arcel",
+   "Struensee",
+   "film",
+   "Mikkelsen"
+  ]
+ },
+ {
+  "id": "2013-017",
+  "topics": [
+   "welfare_elderly_health",
+   "economy_jobs"
+  ],
+  "themes_evoked": [
+   "responsibility",
+   "youth"
+  ],
+  "danish_terms": [
+   "kontanthjælp",
+   "kontanthjælpsreform",
+   "Frederiksen",
+   "uddannelse",
+   "nyttejob"
+  ]
+ },
+ {
+  "id": "2013-018",
+  "topics": [
+   "economy_jobs",
+   "business_innovation"
+  ],
+  "themes_evoked": [
+   "hope"
+  ],
+  "danish_terms": [
+   "vækstplan",
+   "selskabsskat",
+   "arbejdspladser",
+   "Corydon",
+   "regeringen"
+  ]
+ },
+ {
+  "id": "2013-019",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "SF",
+   "Socialdemokraterne",
+   "Vilhelmsen",
+   "Tesfaye",
+   "regeringen",
+   "krise"
+  ]
+ },
+ {
+  "id": "2013-020",
+  "topics": [
+   "usa_great_powers",
+   "other"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Chávez",
+   "Venezuela",
+   "præsident",
+   "død"
+  ]
+ },
+ {
+  "id": "2013-021",
+  "topics": [
+   "police_emergency_services"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "flystyrt",
+   "Roskilde",
+   "lufthavn",
+   "fly",
+   "dræbt"
+  ]
+ },
+ {
+  "id": "2013-022",
+  "topics": [
+   "royal_travel_state_visits",
+   "business_innovation"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsparret",
+   "Chile",
+   "Santiago",
+   "erhvervsdelegation",
+   "besøg"
+  ]
+ },
+ {
+  "id": "2013-023",
+  "topics": [
+   "police_emergency_services"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "bandekonflikt",
+   "skud",
+   "politiet",
+   "København",
+   "bander"
+  ]
+ },
+ {
+  "id": "2013-024",
+  "topics": [
+   "greenland",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "realm_unity",
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Grønland",
+   "Siumut",
+   "Hammond",
+   "valg",
+   "landsstyreformand",
+   "råstoffer"
+  ]
+ },
+ {
+  "id": "2013-025",
+  "topics": [
+   "church_faith_christmas"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "pave",
+   "Frans",
+   "Bergoglio",
+   "Vatikanet",
+   "konklave"
+  ]
+ },
+ {
+  "id": "2013-026",
+  "topics": [
+   "eu_europe",
+   "economy_jobs"
+  ],
+  "themes_evoked": [
+   "change"
+  ],
+  "danish_terms": [
+   "Cypern",
+   "eurozonen",
+   "redningspakke",
+   "banker",
+   "indskydere"
+  ]
+ },
+ {
+  "id": "2013-027",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "Juul",
+   "skuespiller",
+   "Matador",
+   "Riget",
+   "død"
+  ]
+ },
+ {
+  "id": "2013-028",
+  "topics": [
+   "culture_arts_language",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "Blå",
+   "akvarium",
+   "Kastrup",
+   "dronningen"
+  ]
+ },
+ {
+  "id": "2013-029",
+  "topics": [
+   "children_school",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "youth"
+  ],
+  "danish_terms": [
+   "lockout",
+   "lærere",
+   "KL",
+   "folkeskolen",
+   "Bondo",
+   "arbejdstid"
+  ]
+ },
+ {
+  "id": "2013-030",
+  "topics": [
+   "royal_travel_state_visits",
+   "nordic_neighbours"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "statsbesøg",
+   "Finland",
+   "Niinistö",
+   "Fredensborg",
+   "gallataffel"
+  ]
+ },
+ {
+  "id": "2013-031",
+  "topics": [
+   "faroe_islands"
+  ],
+  "themes_evoked": [
+   "realm_unity",
+   "youth"
+  ],
+  "danish_terms": [
+   "Færøerne",
+   "Lagtinget",
+   "fraflytning",
+   "befolkning",
+   "kvinder"
+  ]
+ },
+ {
+  "id": "2013-032",
+  "topics": [
+   "other"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Thatcher",
+   "premierminister",
+   "Storbritannien",
+   "død",
+   "London"
+  ]
+ },
+ {
+  "id": "2013-033",
+  "topics": [
+   "democracy_elections_politics",
+   "public_debate_tone"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "trust"
+  ],
+  "danish_terms": [
+   "offentlighedslov",
+   "åbenhed",
+   "ministre",
+   "medier",
+   "Christiansborg"
+  ]
+ },
+ {
+  "id": "2013-034",
+  "topics": [
+   "terrorism",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Boston",
+   "maraton",
+   "bomber",
+   "terror",
+   "USA"
+  ]
+ },
+ {
+  "id": "2013-035",
+  "topics": [
+   "royal_transition_jubilee",
+   "technology_social_media_ai"
+  ],
+  "themes_evoked": [
+   "gratitude"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "fødselsdag",
+   "Amalienborg",
+   "kongehuset",
+   "app"
+  ]
+ },
+ {
+  "id": "2013-036",
+  "topics": [
+   "welfare_elderly_health",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "responsibility",
+   "youth"
+  ],
+  "danish_terms": [
+   "kontanthjælpsreform",
+   "forlig",
+   "Frederiksen",
+   "uddannelsespålæg",
+   "unge"
+  ]
+ },
+ {
+  "id": "2013-037",
+  "topics": [
+   "refugees_migration",
+   "deployed_personnel"
+  ],
+  "themes_evoked": [
+   "responsibility",
+   "newcomers"
+  ],
+  "danish_terms": [
+   "tolke",
+   "asyl",
+   "Afghanistan",
+   "Taleban",
+   "dødslister"
+  ]
+ },
+ {
+  "id": "2013-038",
+  "topics": [
+   "economy_jobs",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "vækstplan",
+   "selskabsskat",
+   "Venstre",
+   "sodavandsafgift",
+   "Corydon"
+  ]
+ },
+ {
+  "id": "2013-039",
+  "topics": [
+   "development_aid_poverty_abroad",
+   "nature_weather_disaster"
+  ],
+  "themes_evoked": [
+   "responsibility",
+   "care"
+  ],
+  "danish_terms": [
+   "Bangladesh",
+   "Rana",
+   "tekstilfabrik",
+   "Dhaka",
+   "arbejdere"
+  ]
+ },
+ {
+  "id": "2013-040",
+  "topics": [
+   "children_school",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "youth"
+  ],
+  "danish_terms": [
+   "lockout",
+   "lærere",
+   "indgreb",
+   "Folketinget",
+   "Lærerforeningen"
+  ]
+ },
+ {
+  "id": "2013-041",
+  "topics": [
+   "history_anniversary",
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "Frihedsmuseet",
+   "brand",
+   "modstandsbevægelsen",
+   "København",
+   "museum"
+  ]
+ },
+ {
+  "id": "2013-042",
+  "topics": [
+   "royal_transition_jubilee",
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "tronskifte",
+   "Beatrix",
+   "Willem-Alexander",
+   "Amsterdam",
+   "Holland"
+  ]
+ },
+ {
+  "id": "2013-043",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "FCK",
+   "Superligaen",
+   "mesterskab",
+   "Brøndby",
+   "fodbold"
+  ]
+ },
+ {
+  "id": "2013-044",
+  "topics": [
+   "history_anniversary",
+   "church_faith_christmas"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "Kierkegaard",
+   "jubilæum",
+   "filosof",
+   "gudstjeneste",
+   "dronningen"
+  ]
+ },
+ {
+  "id": "2013-045",
+  "topics": [
+   "deployed_personnel"
+  ],
+  "themes_evoked": [
+   "security",
+   "gratitude"
+  ],
+  "danish_terms": [
+   "Joachim",
+   "Kosovo",
+   "Afghanistan",
+   "soldater",
+   "Hjemmeværnet"
+  ]
+ },
+ {
+  "id": "2013-046",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "togetherness",
+   "gratitude"
+  ],
+  "danish_terms": [
+   "Eurovision",
+   "Emmelie",
+   "Malmö",
+   "sejr",
+   "melodigrandprix"
+  ]
+ },
+ {
+  "id": "2013-047",
+  "topics": [
+   "royal_births_weddings_children",
+   "church_faith_christmas"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "Nikolai",
+   "konfirmation",
+   "Fredensborg",
+   "slotskirke",
+   "barnebarn"
+  ]
+ },
+ {
+  "id": "2013-048",
+  "topics": [
+   "business_innovation",
+   "science_research"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Topsøe",
+   "ingeniør",
+   "virksomhed",
+   "død",
+   "katalysatorer"
+  ]
+ },
+ {
+  "id": "2013-049",
+  "topics": [
+   "royal_illness_death"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Christian",
+   "Rosenborg",
+   "dronningen",
+   "fætter",
+   "begravelse"
+  ]
+ },
+ {
+  "id": "2013-050",
+  "topics": [
+   "welfare_elderly_health",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "kronprinsessen",
+   "kvindesundhed",
+   "konference",
+   "sundhed",
+   "København"
+  ]
+ },
+ {
+  "id": "2013-051",
+  "topics": [
+   "climate_green_transition",
+   "economy_jobs"
+  ],
+  "themes_evoked": [
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "solceller",
+   "støtteordning",
+   "Lidegaard",
+   "energipolitik",
+   "PSO"
+  ]
+ },
+ {
+  "id": "2013-052",
+  "topics": [
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "Dannebrog",
+   "sommertogt",
+   "Kerteminde",
+   "Haderslev",
+   "Bogense",
+   "Orø"
+  ]
+ },
+ {
+  "id": "2013-053",
+  "topics": [
+   "welfare_elderly_health",
+   "business_innovation"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "sygehuse",
+   "supersygehuse",
+   "sundhed",
+   "vækstplan",
+   "milliarder"
+  ]
+ },
+ {
+  "id": "2013-054",
+  "topics": [
+   "democracy_elections_politics",
+   "public_debate_tone"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "trust"
+  ],
+  "danish_terms": [
+   "offentlighedslov",
+   "Folketinget",
+   "åbenhed",
+   "protest",
+   "demonstration"
+  ]
+ },
+ {
+  "id": "2013-055",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Bengtsson",
+   "cellist",
+   "musik",
+   "død"
+  ]
+ },
+ {
+  "id": "2013-056",
+  "topics": [
+   "usa_great_powers",
+   "technology_social_media_ai"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "security"
+  ],
+  "danish_terms": [
+   "Snowden",
+   "NSA",
+   "overvågning",
+   "PRISM",
+   "USA"
+  ]
+ },
+ {
+  "id": "2013-057",
+  "topics": [
+   "children_school"
+  ],
+  "themes_evoked": [
+   "youth"
+  ],
+  "danish_terms": [
+   "folkeskolereform",
+   "Antorini",
+   "skoledag",
+   "forlig",
+   "folkeskolen"
+  ]
+ },
+ {
+  "id": "2013-058",
+  "topics": [
+   "terrorism",
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "PET",
+   "Syrien",
+   "fremmedkrigere",
+   "Bødskov",
+   "terror"
+  ]
+ },
+ {
+  "id": "2013-059",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "Simonsen",
+   "Mans",
+   "racerkører",
+   "ulykke",
+   "bilvæddeløb"
+  ]
+ },
+ {
+  "id": "2013-060",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "Larsen",
+   "arkitekt",
+   "Operaen",
+   "Harpa",
+   "død"
+  ]
+ },
+ {
+  "id": "2013-061",
+  "topics": [
+   "greenland",
+   "science_research"
+  ],
+  "themes_evoked": [
+   "nature_climate",
+   "realm_unity"
+  ],
+  "danish_terms": [
+   "kronprinsen",
+   "Zackenberg",
+   "Nord",
+   "Grønland",
+   "forskningsstation"
+  ]
+ },
+ {
+  "id": "2013-062",
+  "topics": [
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Willem-Alexander",
+   "Máxima",
+   "Holland",
+   "Fredensborg",
+   "besøg"
+  ]
+ },
+ {
+  "id": "2013-063",
+  "topics": [
+   "eu_europe"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Kroatien",
+   "EU",
+   "medlemsland",
+   "udvidelse"
+  ]
+ },
+ {
+  "id": "2013-064",
+  "topics": [
+   "usa_great_powers",
+   "eu_europe"
+  ],
+  "themes_evoked": [
+   "trust",
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "NSA",
+   "overvågning",
+   "EU",
+   "Snowden",
+   "handelsaftale"
+  ]
+ },
+ {
+  "id": "2013-065",
+  "topics": [
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Egypten",
+   "kup",
+   "Morsi",
+   "hæren",
+   "Kairo"
+  ]
+ },
+ {
+  "id": "2013-066",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [
+   "responsibility"
+  ],
+  "danish_terms": [
+   "Riis",
+   "doping",
+   "Rasmussen",
+   "cykelsport",
+   "Antidoping"
+  ]
+ },
+ {
+  "id": "2013-067",
+  "topics": [
+   "development_aid_poverty_abroad",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "togetherness"
+  ],
+  "danish_terms": [
+   "FN-byen",
+   "FN",
+   "Nordhavn",
+   "dronningen",
+   "København"
+  ]
+ },
+ {
+  "id": "2013-068",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Fuglsang",
+   "Touren",
+   "cykelrytter"
+  ]
+ },
+ {
+  "id": "2013-069",
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "Albert",
+   "Philippe",
+   "Belgien",
+   "abdikation",
+   "tronskifte"
+  ]
+ },
+ {
+  "id": "2013-070",
+  "topics": [
+   "royal_births_weddings_children"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "George",
+   "Cambridge",
+   "fødsel",
+   "London",
+   "tronfølger"
+  ]
+ },
+ {
+  "id": "2013-071",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kvindelandsholdet",
+   "EM",
+   "semifinale",
+   "Norge",
+   "straffespark"
+  ]
+ },
+ {
+  "id": "2013-072",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [
+   "hope"
+  ],
+  "danish_terms": [
+   "Møller",
+   "verdensrekord",
+   "brystsvømning",
+   "VM",
+   "Barcelona"
+  ]
+ },
+ {
+  "id": "2013-073",
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "themes_evoked": [
+   "gratitude"
+  ],
+  "danish_terms": [
+   "sommer",
+   "juli",
+   "solskin",
+   "varme",
+   "rejsebureauer"
+  ]
+ },
+ {
+  "id": "2013-074",
+  "topics": [
+   "economy_jobs"
+  ],
+  "themes_evoked": [
+   "hope"
+  ],
+  "danish_terms": [
+   "Danske",
+   "krisen",
+   "Kolding",
+   "regnskab",
+   "økonomi"
+  ]
+ },
+ {
+  "id": "2013-075",
+  "topics": [
+   "faroe_islands",
+   "seafarers_fishing_farming"
+  ],
+  "themes_evoked": [
+   "realm_unity"
+  ],
+  "danish_terms": [
+   "Færøerne",
+   "EU",
+   "sild",
+   "makrel",
+   "sanktioner",
+   "fiskeri"
+  ]
+ },
+ {
+  "id": "2013-076",
+  "topics": [
+   "deployed_personnel",
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "security",
+   "gratitude"
+  ],
+  "danish_terms": [
+   "Helmand",
+   "soldater",
+   "tilbagetrækning",
+   "Afghanistan",
+   "tolke"
+  ]
+ },
+ {
+  "id": "2013-077",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "trust",
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Skat",
+   "skattemyndighed",
+   "embedsmænd",
+   "metoder",
+   "skattesnyd"
+  ]
+ },
+ {
+  "id": "2013-078",
+  "topics": [
+   "integration",
+   "public_debate_tone"
+  ],
+  "themes_evoked": [
+   "trust",
+   "newcomers"
+  ],
+  "danish_terms": [
+   "Akkari",
+   "imam",
+   "Muhammedkrisen",
+   "tegninger",
+   "Khader"
+  ]
+ },
+ {
+  "id": "2013-079",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "DF",
+   "meningsmåling",
+   "Thulesen",
+   "mandater"
+  ]
+ },
+ {
+  "id": "2013-080",
+  "topics": [
+   "economy_jobs",
+   "business_innovation"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Sjælsø",
+   "konkurs",
+   "ejendomsudvikler",
+   "gæld",
+   "krisen"
+  ]
+ },
+ {
+  "id": "2013-081",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "change"
+  ],
+  "danish_terms": [
+   "regeringsomdannelse",
+   "Thorning",
+   "ministre",
+   "Sass",
+   "Wammen"
+  ]
+ },
+ {
+  "id": "2013-082",
+  "topics": [
+   "royal_births_weddings_children",
+   "children_school"
+  ],
+  "themes_evoked": [
+   "youth"
+  ],
+  "danish_terms": [
+   "Isabella",
+   "skolestart",
+   "Tranegårdskolen",
+   "Gentofte",
+   "kronprinsparret"
+  ]
+ },
+ {
+  "id": "2013-083",
+  "topics": [
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Egypten",
+   "Broderskab",
+   "Søvndal",
+   "samarbejde",
+   "Kairo"
+  ]
+ },
+ {
+  "id": "2013-084",
+  "topics": [
+   "sport",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsen",
+   "Ironman",
+   "triatlon",
+   "København"
+  ]
+ },
+ {
+  "id": "2013-085",
+  "topics": [
+   "refugees_migration",
+   "development_aid_poverty_abroad"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "kronprinsessen",
+   "flygtninge",
+   "Syrien",
+   "Jordan",
+   "Bach"
+  ]
+ },
+ {
+  "id": "2013-086",
+  "topics": [
+   "business_innovation",
+   "climate_green_transition"
+  ],
+  "themes_evoked": [
+   "change"
+  ],
+  "danish_terms": [
+   "Vestas",
+   "Engel",
+   "Runevad",
+   "topchef",
+   "vindmøller"
+  ]
+ },
+ {
+  "id": "2013-087",
+  "topics": [
+   "economy_jobs"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "finanslov",
+   "vækstprognose",
+   "Corydon",
+   "investeringer",
+   "regeringen"
+  ]
+ },
+ {
+  "id": "2013-088",
+  "topics": [
+   "other_war_conflict",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Syrien",
+   "giftgas",
+   "militæraktion",
+   "Thorning",
+   "Kerry"
+  ]
+ },
+ {
+  "id": "2013-089",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Ernst",
+   "skuespiller",
+   "Olsen-banden",
+   "død"
+  ]
+ },
+ {
+  "id": "2013-090",
+  "topics": [
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "Dannebrog",
+   "Skagen",
+   "Læsø",
+   "Vordingborg",
+   "Møn",
+   "togt"
+  ]
+ },
+ {
+  "id": "2013-091",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Eurovision",
+   "DR",
+   "Refshaleøen",
+   "København",
+   "B&W"
+  ]
+ },
+ {
+  "id": "2013-092",
+  "topics": [
+   "royal_initiatives",
+   "equality_minorities"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "kronprinsessen",
+   "Marokko",
+   "kvinder",
+   "vold",
+   "projekter"
+  ]
+ },
+ {
+  "id": "2013-093",
+  "topics": [
+   "climate_green_transition",
+   "business_innovation"
+  ],
+  "themes_evoked": [
+   "nature_climate",
+   "hope"
+  ],
+  "danish_terms": [
+   "Anholt",
+   "havmøllepark",
+   "vindmøller",
+   "kronprinsen",
+   "Kattegat"
+  ]
+ },
+ {
+  "id": "2013-094",
+  "topics": [
+   "deployed_personnel",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Højesteret",
+   "Kærgaard",
+   "Irak",
+   "video",
+   "fanger"
+  ]
+ },
+ {
+  "id": "2013-095",
+  "topics": [
+   "equality_minorities",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "barsel",
+   "øremærket",
+   "fædre",
+   "regeringen",
+   "løftebrud"
+  ]
+ },
+ {
+  "id": "2013-096",
+  "topics": [
+   "history_anniversary",
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "Jelling",
+   "monumenter",
+   "runesten",
+   "dronningen",
+   "UNESCO"
+  ]
+ },
+ {
+  "id": "2013-097",
+  "topics": [
+   "other_war_conflict",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Syrien",
+   "kemiske",
+   "våben",
+   "Rusland",
+   "USA",
+   "Genève"
+  ]
+ },
+ {
+  "id": "2013-098",
+  "topics": [
+   "economy_jobs",
+   "business_innovation"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Danske",
+   "Kolding",
+   "Borgen",
+   "fyret",
+   "bestyrelse"
+  ]
+ },
+ {
+  "id": "2013-099",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "FCK",
+   "Juventus",
+   "Champions",
+   "Parken",
+   "fodbold"
+  ]
+ },
+ {
+  "id": "2013-100",
+  "topics": [
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "statsbesøg",
+   "Vietnam",
+   "Fredensborg",
+   "Eremitagen",
+   "præsident"
+  ]
+ },
+ {
+  "id": "2013-101",
+  "topics": [
+   "economy_jobs"
+  ],
+  "themes_evoked": [
+   "responsibility"
+  ],
+  "danish_terms": [
+   "finanskrisen",
+   "Rangvid",
+   "bankkrak",
+   "udvalg",
+   "rapport"
+  ]
+ },
+ {
+  "id": "2013-102",
+  "topics": [
+   "eu_europe",
+   "terrorism"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Merkel",
+   "Tyskland",
+   "valg",
+   "Nairobi",
+   "Westgate"
+  ]
+ },
+ {
+  "id": "2013-103",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "trust"
+  ],
+  "danish_terms": [
+   "skattesagen",
+   "kommission",
+   "brev",
+   "Venstre",
+   "Thorning"
+  ]
+ },
+ {
+  "id": "2013-104",
+  "topics": [
+   "business_innovation",
+   "economy_jobs"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "DONG",
+   "Goldman",
+   "kapitalindskud",
+   "staten",
+   "energi"
+  ]
+ },
+ {
+  "id": "2013-105",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [
+   "togetherness"
+  ],
+  "danish_terms": [
+   "volleyball",
+   "EM",
+   "kronprinsen",
+   "København",
+   "Polen"
+  ]
+ },
+ {
+  "id": "2013-106",
+  "topics": [
+   "history_anniversary",
+   "church_faith_christmas"
+  ],
+  "themes_evoked": [
+   "heritage_identity",
+   "togetherness"
+  ],
+  "danish_terms": [
+   "jøder",
+   "redning",
+   "oktober",
+   "synagogen",
+   "dronningen",
+   "Sverige"
+  ]
+ },
+ {
+  "id": "2013-107",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Folketinget",
+   "åbningstale",
+   "Thorning",
+   "statsminister",
+   "Christiansborg"
+  ]
+ },
+ {
+  "id": "2013-108",
+  "topics": [
+   "refugees_migration",
+   "nature_weather_disaster"
+  ],
+  "themes_evoked": [
+   "newcomers",
+   "care"
+  ],
+  "danish_terms": [
+   "Lampedusa",
+   "migranter",
+   "forlis",
+   "flygtninge",
+   "Italien"
+  ]
+ },
+ {
+  "id": "2013-109",
+  "topics": [
+   "culture_arts_language",
+   "integration"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "newcomers"
+  ],
+  "danish_terms": [
+   "Hassan",
+   "digte",
+   "trusler",
+   "digtsamling",
+   "PET"
+  ]
+ },
+ {
+  "id": "2013-110",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "trust"
+  ],
+  "danish_terms": [
+   "Løkke",
+   "GGGI",
+   "rejser",
+   "førsteklasse",
+   "pressemøde"
+  ]
+ },
+ {
+  "id": "2013-111",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "landsholdet",
+   "VM",
+   "Italien",
+   "Olsen",
+   "fodbold"
+  ]
+ },
+ {
+  "id": "2013-112",
+  "topics": [
+   "culture_arts_language",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "ARoS",
+   "udstilling",
+   "dronningen",
+   "prinsgemalen",
+   "Aarhus",
+   "kunst"
+  ]
+ },
+ {
+  "id": "2013-113",
+  "topics": [
+   "greenland",
+   "defence_nato_conscription"
+  ],
+  "themes_evoked": [
+   "realm_unity"
+  ],
+  "danish_terms": [
+   "Grønland",
+   "uran",
+   "nultolerance",
+   "Inatsisartut",
+   "Hammond"
+  ]
+ },
+ {
+  "id": "2013-114",
+  "topics": [
+   "royal_travel_state_visits",
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "kronprinsparret",
+   "Sydney",
+   "Operahuset",
+   "Utzon",
+   "Australien"
+  ]
+ },
+ {
+  "id": "2013-115",
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "themes_evoked": [
+   "nature_climate",
+   "care"
+  ],
+  "danish_terms": [
+   "storm",
+   "orkan",
+   "Allan",
+   "stormskader",
+   "vindstød"
+  ]
+ },
+ {
+  "id": "2013-116",
+  "topics": [
+   "history_anniversary",
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "kronprinsen",
+   "Jerusalem",
+   "Israel",
+   "jøder",
+   "redning"
+  ]
+ },
+ {
+  "id": "2013-117",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Jagten",
+   "Vinterberg",
+   "Mikkelsen",
+   "Oscar",
+   "film"
+  ]
+ },
+ {
+  "id": "2013-118",
+  "topics": [
+   "usa_great_powers",
+   "defence_nato_conscription"
+  ],
+  "themes_evoked": [
+   "security",
+   "trust"
+  ],
+  "danish_terms": [
+   "NSA",
+   "efterretningstjeneste",
+   "Snowden",
+   "USA",
+   "overvågning"
+  ]
+ },
+ {
+  "id": "2013-119",
+  "topics": [
+   "nature_weather_disaster",
+   "development_aid_poverty_abroad"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "tyfon",
+   "Haiyan",
+   "Filippinerne",
+   "nødhjælp",
+   "danskere"
+  ]
+ },
+ {
+  "id": "2013-120",
+  "topics": [
+   "royal_travel_state_visits",
+   "business_innovation"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsparret",
+   "Mexico",
+   "erhvervsfremstød",
+   "besøg",
+   "delegation"
+  ]
+ },
+ {
+  "id": "2013-121",
+  "topics": [
+   "royal_travel_state_visits",
+   "nordic_neighbours"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "dronningen",
+   "Island",
+   "Reykjavík",
+   "besøg"
+  ]
+ },
+ {
+  "id": "2013-122",
+  "topics": [
+   "refugees_migration",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "care",
+   "newcomers"
+  ],
+  "danish_terms": [
+   "Im",
+   "udvisning",
+   "Thailand",
+   "lov",
+   "Folketinget"
+  ]
+ },
+ {
+  "id": "2013-123",
+  "topics": [
+   "history_anniversary",
+   "royal_transition_jubilee"
+  ],
+  "themes_evoked": [
+   "royal_continuity",
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "Glücksborg",
+   "Christian",
+   "jubilæum",
+   "kongehuset",
+   "portræt"
+  ]
+ },
+ {
+  "id": "2013-124",
+  "topics": [
+   "greenland"
+  ],
+  "themes_evoked": [
+   "realm_unity"
+  ],
+  "danish_terms": [
+   "Grønland",
+   "uran",
+   "Hammond",
+   "udenrigspolitik",
+   "rigsfællesskabet"
+  ]
+ },
+ {
+  "id": "2013-125",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "kommunalvalg",
+   "regionsrådsvalg",
+   "borgmestre",
+   "valgdeltagelse",
+   "Socialdemokraterne",
+   "Venstre"
+  ]
+ },
+ {
+  "id": "2013-126",
+  "topics": [
+   "democracy_elections_politics",
+   "development_aid_poverty_abroad"
+  ],
+  "themes_evoked": [
+   "trust",
+   "responsibility"
+  ],
+  "danish_terms": [
+   "Bach",
+   "GGGI",
+   "udviklingsminister",
+   "Folketinget",
+   "afgang"
+  ]
+ },
+ {
+  "id": "2013-127",
+  "topics": [
+   "economy_jobs",
+   "welfare_elderly_health"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "finanslov",
+   "Venstre",
+   "Konservative",
+   "ældrepleje",
+   "Corydon"
+  ]
+ },
+ {
+  "id": "2013-128",
+  "topics": [
+   "terrorism",
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "PET",
+   "Syrien",
+   "syrienskrigere",
+   "terrortrussel",
+   "CTA"
+  ]
+ },
+ {
+  "id": "2013-129",
+  "topics": [
+   "eu_europe",
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Ukraine",
+   "Kyiv",
+   "demonstrationer",
+   "Janukovitj",
+   "EU"
+  ]
+ },
+ {
+  "id": "2013-130",
+  "topics": [
+   "science_research",
+   "history_anniversary"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "Bohr",
+   "atommodel",
+   "konference",
+   "UNESCO",
+   "kronprinsparret"
+  ]
+ },
+ {
+  "id": "2013-131",
+  "topics": [
+   "deployed_personnel"
+  ],
+  "themes_evoked": [
+   "security",
+   "gratitude"
+  ],
+  "danish_terms": [
+   "kronprinsen",
+   "soldater",
+   "Afghanistan",
+   "Helmand",
+   "besøg"
+  ]
+ },
+ {
+  "id": "2013-132",
+  "topics": [
+   "equality_minorities",
+   "other"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "hope"
+  ],
+  "danish_terms": [
+   "Mandela",
+   "Sydafrika",
+   "død",
+   "mindehøjtidelighed",
+   "apartheid"
+  ]
+ },
+ {
+  "id": "2013-133",
+  "topics": [
+   "royal_illness_death"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "Richard",
+   "operation",
+   "Benedikte",
+   "aneurisme",
+   "Tyskland"
+  ]
+ },
+ {
+  "id": "2013-134",
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "themes_evoked": [
+   "care",
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "Bodil",
+   "stormflod",
+   "Jyllinge",
+   "Roskilde",
+   "oversvømmelse"
+  ]
+ },
+ {
+  "id": "2013-135",
+  "topics": [
+   "other_war_conflict",
+   "deployed_personnel"
+  ],
+  "themes_evoked": [
+   "security",
+   "responsibility"
+  ],
+  "danish_terms": [
+   "Syrien",
+   "kemiske",
+   "våben",
+   "Snare",
+   "fregat",
+   "Norge"
+  ]
+ },
+ {
+  "id": "2013-136",
+  "topics": [
+   "other_war_conflict",
+   "deployed_personnel"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Mali",
+   "FN",
+   "fredsbevarende",
+   "mission",
+   "soldater"
+  ]
+ },
+ {
+  "id": "2013-137",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "trust"
+  ],
+  "danish_terms": [
+   "Bødskov",
+   "justitsminister",
+   "Christiania",
+   "PET",
+   "Kjærsgaard"
+  ]
+ },
+ {
+  "id": "2013-138",
+  "topics": [
+   "usa_great_powers",
+   "technology_social_media_ai"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "selfie",
+   "Thorning",
+   "Obama",
+   "Cameron",
+   "Soweto"
+  ]
+ },
+ {
+  "id": "2013-139",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "change"
+  ],
+  "danish_terms": [
+   "Søvndal",
+   "udenrigsminister",
+   "Nielsen",
+   "regeringsomdannelse",
+   "Hækkerup"
+  ]
+ },
+ {
+  "id": "2013-140",
+  "topics": [
+   "usa_great_powers",
+   "defence_nato_conscription"
+  ],
+  "themes_evoked": [
+   "security",
+   "trust"
+  ],
+  "danish_terms": [
+   "Snowden",
+   "NSA",
+   "SVT",
+   "efterretning",
+   "aftale"
+  ]
+ },
+ {
+  "id": "2013-L01",
+  "topics": [
+   "history_anniversary",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "kongehuset",
+   "ruder",
+   "slotte",
+   "inskriptioner"
+  ]
+ },
+ {
+  "id": "2013-L02",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "ARoS",
+   "digtoplæsning",
+   "udstilling",
+   "Aarhus",
+   "dronningen"
+  ]
+ }
+]
