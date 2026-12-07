@@ -7,6 +7,7 @@ is done once, after the experiment ladder is frozen (PLAN.md section 9.2).
 from __future__ import annotations
 
 import csv
+import json
 import math
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -25,6 +26,8 @@ RITUAL_SLOTS = {"opening", "greenland", "faroe_islands", "danes_abroad", "servic
 FEATURES = ("logit_rate_all", "logit_rate_10", "logit_rate_recency", "last1", "last3",
             "gap", "log_mean_count", "ritual_share", "never_said")
 BASELINE_FEATURES = ("logit_rate_all", "last1", "last3")
+UPSTREAM_FEATURES = ("opening_said", "opening_log_count", "opening_prev_rate", "pm_said", "pm_prev_rate")
+GOV = ROOT / "data/raw/government-voice"
 
 
 # ---------------------------------------------------------------- data
@@ -34,6 +37,8 @@ class Corpus:
     years: list[int]                              # years with a speech, ascending
     paragraphs: dict[int, list[list[str]]]        # year -> paragraphs -> tokens
     slots: dict[int, list[set[str]]] = field(default_factory=dict)  # year -> paragraph -> slots (both annotators)
+
+    upstream: dict[tuple[str, int], list[str]] = field(default_factory=dict)  # (kind, year) -> tokens
 
     def tokens(self, year: int) -> list[str]:
         return [t for p in self.paragraphs[year] for t in p]
@@ -55,7 +60,24 @@ def load_corpus(last_year: int) -> Corpus:
                 y = int(row["year"])
                 if y in slots:
                     slots[y][int(row["i"])].update((row["slot_a"], row["slot_b"]))
-    return Corpus(sorted(paragraphs), paragraphs, slots)
+    return Corpus(sorted(paragraphs), paragraphs, slots, load_upstream(last_year))
+
+
+def load_upstream(last_year: int) -> dict[tuple[str, int], list[str]]:
+    """Government texts that exist before the royal speech of each year:
+    the opening speech to the Folketing in October of that year, and the Prime
+    Minister's New Year speech given on 1 January of that year."""
+    out = {}
+    manifest = GOV / "manifest.json"
+    if not manifest.exists():
+        return out
+    for item in json.loads(manifest.read_text(encoding="utf-8")):
+        year = int(item["delivered_date"][:4])
+        kind = {"opening_speech": "opening", "pm_new_year": "pm"}.get(item["kind"])
+        path = GOV / (item.get("text_file") or "")
+        if kind and year <= last_year and item.get("text_file") and path.exists():
+            out[kind, year] = tokenize(path.read_text(encoding="utf-8"))
+    return out
 
 
 def selections_from_2026_lists() -> list[str]:
@@ -83,6 +105,7 @@ class History:
         self.corpus, self.selections = corpus, selections
         self.count = {}    # (selection, year) -> occurrences
         self.ritual = {}   # (selection, year) -> occurrences inside ritual slots
+        self.up = {}       # (selection, (kind, year)) -> occurrences in a government text
         for sel in selections:
             for y in corpus.years:
                 total = ritual = 0
@@ -93,6 +116,8 @@ class History:
                         ritual += c
                 # a phrase can straddle nothing: paragraphs are separate blocks of text
                 self.count[sel, y], self.ritual[sel, y] = total, ritual
+            for key, tokens in corpus.upstream.items():
+                self.up[sel, key] = count_occurrences(sel, tokens)
 
     def said(self, sel: str, year: int) -> int:
         return int(self.count[sel, year] > 0)
@@ -112,7 +137,16 @@ class History:
         last = max((y for y, s in zip(past, said) if s), default=None)
         counts = [self.count[sel, y] for y in past[-10:] if self.count[sel, y]]
         ritual = sum(self.ritual[sel, y] for y in past[-10:])
+        def upstream(kind):
+            now = self.up.get((sel, (kind, year)), 0)
+            prev = [self.up[sel, (kind, y)] > 0 for y in range(year - 5, year) if (sel, (kind, y)) in self.up]
+            return now, (sum(prev) / len(prev) if prev else 0.0)
+
+        opening, opening_prev = upstream("opening")
+        pm, pm_prev = upstream("pm")
         return {
+            "opening_said": float(opening > 0), "opening_log_count": math.log1p(opening),
+            "opening_prev_rate": opening_prev, "pm_said": float(pm > 0), "pm_prev_rate": pm_prev,
             "logit_rate_all": logit(rate(said)),
             "logit_rate_10": logit(rate(said[-10:])),
             "logit_rate_recency": logit(rate(said, decay)),
@@ -192,7 +226,7 @@ def walk_forward(test_years: list[int], selections: list[str] | None = None,
         if not test:
             continue
         y = np.array([r.label for r in train], dtype=float)
-        for name, cols in (("B3", BASELINE_FEATURES), ("E1", FEATURES)):
+        for name, cols in (("B3", BASELINE_FEATURES), ("E1", FEATURES), ("E1U", FEATURES + UPSTREAM_FEATURES)):
             model = fit_logistic(np.array([[r.feats[c] for c in cols] for r in train]), y, l2)
             p = predict_logistic(model, np.array([[r.feats[c] for c in cols] for r in test]))
             for r, v in zip(test, p):

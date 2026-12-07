@@ -13,9 +13,10 @@ For test year Y, the model sees the speeches before Y and nothing later. One obs
 | B0 | How often the selection was said in earlier speeches (smoothed) |
 | B1 | Whether it was said last year, or in the last three years |
 | B3 | A blend of B0 and B1, standing in for a sensible odds compiler. News volume (B2) is not in it yet |
+| E1U | E1 plus the government's own texts from the same year: whether the selection is in the Prime Minister's opening speech to the Folketing (October) and in the Prime Minister's New Year speech of 1 January, and how habitual it is in those texts |
 | E1 | B3 plus: the rate in the last ten speeches, a recency-weighted rate, years since last said, how many times it is said when it is said, the share of its uses that fall in ritual parts of the speech, and a never-said flag |
 
-B3 and E1 are regularised logistic models pooled over all selections and refitted for every test year.
+B3, E1 and E1U are regularised logistic models pooled over all selections and refitted for every test year.
 
 ## Vocabulary: a stand-in
 
@@ -41,3 +42,28 @@ What this shows:
 - E1 beats the baseline blend by about 2%, and the interval excludes zero. The gain is small.
 - Word history alone says nothing about a word that has never been said: every such word gets the same low probability. About three such words are said per year on this vocabulary. Any edge on them has to come from the topic and theme routes (E2, E3).
 - Both models are well calibrated overall (slope close to 1).
+
+## Run 2 (7 December 2026): do the government's texts preview the speech? (H5)
+
+Same test years and vocabulary. E1U adds the exact-word features from the government's texts.
+
+| Segment | Skill of E1U over B3 | 95% interval | Skill of E1U over E1 | 95% interval |
+|---|---|---|---|---|
+| All | 0.016 | 0.004 to 0.026 | 0.000 | −0.007 to 0.006 |
+| Base rate under 20% | 0.026 | 0.013 to 0.037 | 0.005 | −0.002 to 0.011 |
+| Never said before | 0.001 | 0.000 to 0.003 | 0.001 | 0.000 to 0.003 |
+
+Raw hit rates behind this:
+
+| Words | Not in the opening speech | In the opening speech | Not in the PM's New Year speech | In the PM's New Year speech |
+|---|---|---|---|---|
+| Never said before | 0.6% (74 of 11,577) | 3.3% (18 of 549) | 0.7% (79 of 11,938) | 6.9% (13 of 188) |
+| Said before, base rate under 20% | 10.1% | 17.1% | 10.7% | 19.4% |
+
+What this shows:
+
+- A word the government used that year is 5 to 10 times more likely to appear for the first time in the royal speech, and about 1.7 times more likely if it is a rarely said word. The effect is real.
+- It changes few predictions, so the overall score barely moves, and the gain over E1 is not yet distinguishable from zero. E1U stays on the ladder as a candidate, not as a confirmed rung.
+- Even with the lift, a first-time word reaches only 3–7%. A bet on such a word needs odds above roughly 15 to 30 to be worth it.
+- Most first-time words (74 of 92) were in neither government text. Exact-word matching misses them; the topic and theme routes are the next test.
+

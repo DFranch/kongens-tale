@@ -9,7 +9,7 @@ import sys
 
 from kongens_tale import backtest as bt
 
-MODELS = ("B0", "B1", "B3", "E1")
+MODELS = ("B0", "B1", "B3", "E1", "E1U")
 
 
 def report(title: str, rows: list[bt.Row]) -> None:
@@ -21,6 +21,9 @@ def report(title: str, rows: list[bt.Row]) -> None:
         if m != "B3":
             lo, hi = bt.bootstrap_skill(rows, m, "B3")
             line += f" {bt.skill(rows, m, 'B3'):12.3f}   [{lo:6.3f}, {hi:6.3f}]"
+        if m == "E1U":
+            lo, hi = bt.bootstrap_skill(rows, m, "E1")
+            line += f"   vs E1 {bt.skill(rows, m, 'E1'):.3f} [{lo:.3f}, {hi:.3f}]"
         print(line)
 
 
