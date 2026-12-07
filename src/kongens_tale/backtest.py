@@ -34,6 +34,8 @@ TYPES = ("value", "event", "name", "personal", "ritual", "function", "other")   
 NEVER_TYPES = ("value", "event", "name", "function", "other")
 TYPE_FEATURES = tuple(f"type_{t}" for t in TYPES) + tuple(f"never_{t}" for t in NEVER_TYPES)
 THEME_FEATURES = ("theme_hist", "theme_last", "theme_up", "has_theme", "topic_hist", "topic_last", "has_topic")
+FAMILY_FEATURES = ("fam_rate_10", "fam_gov")
+STEM_SUFFIXES = ("erne", "ene", "ede", "hed", "en", "et", "er", "te", "ne", "e", "r", "s", "t")
 EVENT_FEATURES = ("has_dossier", "term_hit", "term_count", "topic_share", "topic_max", "evoked_share")
 OWN_FEATURES = ("own_said", "own_log_count", "own_before", "own_ny_rate", "has_own")
 FIRST_FREDERIK_YEAR = 2024   # Frederik X gave the speech from 2024; Margrethe II before that
@@ -159,6 +161,19 @@ def logit(p: float) -> float:
     return math.log(p / (1 - p))
 
 
+def stem(word: str) -> str | None:
+    """Crude Danish stem: drop one common ending, keep at least four letters."""
+    for suffix in STEM_SUFFIXES:
+        if word.endswith(suffix) and len(word) - len(suffix) >= 4:
+            return word[:-len(suffix)]
+    return word if len(word) >= 4 else None
+
+
+def prefixes(tokens: list[str]) -> set[str]:
+    """Every beginning (four letters or more) of every word in a text."""
+    return {t[:k] for t in set(tokens) for k in range(4, len(t) + 1)}
+
+
 def index_tokens(tokens: list[str]) -> dict[str, list[int]]:
     index: dict[str, list[int]] = {}
     for i, t in enumerate(tokens):
@@ -191,6 +206,17 @@ class History:
         self.themes = ThemeContext(corpus) if (PROCESSED / "paragraph_labels.csv").exists() else None
         self.events = EventContext(corpus.years[-1])
         self.forms = {sel: accepted_forms(sel) for sel in selections}
+        # word family: any word in a text that starts with the stem of a one-word accepted form
+        stems = {sel: {st for f in self.forms[sel] if len(f) == 1 for st in [stem(f[0])] if st} for sel in selections}
+        speech_prefixes = {y: prefixes(corpus.tokens(y)) for y in corpus.years}
+        gov_prefixes: dict[int, set[str]] = {}
+        for (kind, y), tokens in corpus.upstream.items():
+            if kind in ("opening", "pm"):
+                gov_prefixes.setdefault(y, set()).update(prefixes(tokens))
+        self.family = {(sel, y): any(st in speech_prefixes[y] for st in stems[sel])
+                       for sel in selections for y in corpus.years}
+        self.family_gov = {(sel, y): any(st in pre for st in stems[sel])
+                           for sel in selections for y, pre in gov_prefixes.items()}
         self.count = {}    # (selection, year) -> occurrences
         self.ritual = {}   # (selection, year) -> occurrences inside ritual slots
         self.up = {}       # (selection, (kind, year)) -> occurrences in a government text
@@ -236,6 +262,8 @@ class History:
         pm, pm_prev = upstream("pm")
         wiki, _ = upstream("wiki")
         royal, royal_prev = upstream("royal")
+        fam = [self.family[sel, y] for y in past[-10:]]
+        family = {"fam_rate_10": sum(fam) / len(fam), "fam_gov": float(self.family_gov.get((sel, year), False))}
         own = {name: 0.0 for name in OWN_FEATURES}
         if year >= FIRST_FREDERIK_YEAR:
             now = self.up.get((sel, ("own", year)), 0)
@@ -262,7 +290,7 @@ class History:
         event = self.events.features(year, self.forms[sel], (tags or {}).get("topics", {}),
                                      (tags or {}).get("themes", {}))
         return {
-            **typed, **subject, **own, **event,
+            **typed, **subject, **own, **event, **family,
             "opening_said": float(opening > 0), "opening_log_count": math.log1p(opening),
             "opening_prev_rate": opening_prev, "pm_said": float(pm > 0), "pm_prev_rate": pm_prev,
             "wiki_said": float(wiki > 0), "wiki_log_count": math.log1p(wiki),
@@ -308,6 +336,19 @@ def predict_logistic(model, x: np.ndarray) -> np.ndarray:
     return 1 / (1 + np.exp(-z @ w))
 
 
+_E1T = FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES
+MODEL_FEATURES = {
+    "B3": BASELINE_FEATURES,
+    "E1": FEATURES,
+    "E1U": FEATURES + UPSTREAM_FEATURES,
+    "E1N": FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES,
+    "E1T": _E1T,
+    "E1F": _E1T + FAMILY_FEATURES,
+    "E3": _E1T + THEME_FEATURES,                      # dropped (run 6)
+    "E2": _E1T + EVENT_FEATURES,                      # topic route
+    "E4": _E1T + FAMILY_FEATURES + OWN_FEATURES,      # final candidate
+}
+
 # ---------------------------------------------------------------- backtest
 
 @dataclass
@@ -348,12 +389,7 @@ def walk_forward(test_years: list[int], selections: list[str] | None = None,
         if not test:
             continue
         y = np.array([r.label for r in train], dtype=float)
-        for name, cols in (("B3", BASELINE_FEATURES), ("E1", FEATURES), ("E1U", FEATURES + UPSTREAM_FEATURES),
-                           ("E1N", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES),
-                           ("E1T", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES),
-                           ("E3", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES + THEME_FEATURES),
-                           ("E4", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES + OWN_FEATURES),
-                           ("E2", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES + EVENT_FEATURES)):
+        for name, cols in MODEL_FEATURES.items():
             model = fit_logistic(np.array([[r.feats[c] for c in cols] for r in train]), y, l2)
             p = predict_logistic(model, np.array([[r.feats[c] for c in cols] for r in test]))
             for r, v in zip(test, p):
@@ -371,13 +407,6 @@ def walk_forward(test_years: list[int], selections: list[str] | None = None,
     return out
 
 
-MODEL_FEATURES = {
-    "B3": BASELINE_FEATURES,
-    "E1": FEATURES,
-    "E1T": FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES,
-    "E4": FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES + OWN_FEATURES,
-    "E2": FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES + EVENT_FEATURES,
-}
 
 
 def forecast(year: int, selections: list[str], models: tuple[str, ...], l2: float = 10.0) -> list[Row]:
@@ -419,17 +448,25 @@ def calibration_slope(rows: list[Row], name: str) -> float:
     return float(w[1] / scale[0])
 
 
-def skill(rows: list[Row], name: str, base: str) -> float:
-    return 1 - brier(rows, name) / brier(rows, base)
+def _loss(row: Row, name: str, metric: str) -> float:
+    p = row.preds[name]
+    if metric == "brier":
+        return (p - row.label) ** 2
+    return -math.log(max(1e-6, p if row.label else 1 - p))
 
 
-def bootstrap_skill(rows: list[Row], name: str, base: str, n: int = 2000, seed: int = 0) -> tuple[float, float]:
-    """95% interval for Brier skill, resampling whole years."""
+def skill(rows: list[Row], name: str, base: str, metric: str = "brier") -> float:
+    return 1 - sum(_loss(r, name, metric) for r in rows) / sum(_loss(r, base, metric) for r in rows)
+
+
+def bootstrap_skill(rows: list[Row], name: str, base: str, n: int = 2000, seed: int = 0,
+                    metric: str = "brier") -> tuple[float, float]:
+    """95% interval for skill (Brier or log loss), resampling whole years."""
     years = sorted({r.year for r in rows})
     pos = {y: i for i, y in enumerate(years)}
-    sums = np.zeros((len(years), 2))   # per year: squared error of the model, of the baseline
+    sums = np.zeros((len(years), 2))   # per year: loss of the model, of the baseline
     for r in rows:
-        sums[pos[r.year]] += ((r.preds[name] - r.label) ** 2, (r.preds[base] - r.label) ** 2)
+        sums[pos[r.year]] += (_loss(r, name, metric), _loss(r, base, metric))
     rng = np.random.default_rng(seed)
     picks = rng.integers(0, len(years), size=(n, len(years)))
     totals = sums[picks].sum(axis=1)
