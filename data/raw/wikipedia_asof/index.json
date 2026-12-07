@@ -13,5 +13,320 @@
       "chars": 15257
     },
     "cutoff": "2025-12-20"
+  },
+  "2004": {
+    "da": {
+      "title": "2004",
+      "revision_id": 154277,
+      "timestamp": "2004-12-13T14:09:56Z",
+      "chars": 3056
+    },
+    "en": {
+      "title": "2004 in Denmark",
+      "revision_id": null,
+      "timestamp": null,
+      "chars": 0
+    },
+    "cutoff": "2004-12-20"
+  },
+  "2005": {
+    "da": {
+      "title": "2005",
+      "revision_id": 462285,
+      "timestamp": "2005-12-16T18:52:58Z",
+      "chars": 52955
+    },
+    "en": {
+      "title": "2005 in Denmark",
+      "revision_id": 31489387,
+      "timestamp": "2005-12-15T17:24:14Z",
+      "chars": 4767
+    },
+    "cutoff": "2005-12-20"
+  },
+  "2006": {
+    "da": {
+      "title": "2006",
+      "revision_id": 1043708,
+      "timestamp": "2006-12-20T12:13:49Z",
+      "chars": 59758
+    },
+    "en": {
+      "title": "2006 in Denmark",
+      "revision_id": 94489895,
+      "timestamp": "2006-12-15T11:18:50Z",
+      "chars": 1386
+    },
+    "cutoff": "2006-12-20"
+  },
+  "2007": {
+    "da": {
+      "title": "2007",
+      "revision_id": 1800184,
+      "timestamp": "2007-12-19T19:07:34Z",
+      "chars": 38092
+    },
+    "en": {
+      "title": "2007 in Denmark",
+      "revision_id": null,
+      "timestamp": null,
+      "chars": 0
+    },
+    "cutoff": "2007-12-20"
+  },
+  "2008": {
+    "da": {
+      "title": "2008",
+      "revision_id": 2668253,
+      "timestamp": "2008-12-19T18:09:00Z",
+      "chars": 38830
+    },
+    "en": {
+      "title": "2008 in Denmark",
+      "revision_id": null,
+      "timestamp": null,
+      "chars": 0
+    },
+    "cutoff": "2008-12-20"
+  },
+  "2009": {
+    "da": {
+      "title": "2009",
+      "revision_id": 3699882,
+      "timestamp": "2009-12-20T19:47:55Z",
+      "chars": 34886
+    },
+    "en": {
+      "title": "2009 in Denmark",
+      "revision_id": 327008070,
+      "timestamp": "2009-11-20T22:34:57Z",
+      "chars": 3860
+    },
+    "cutoff": "2009-12-20"
+  },
+  "2010": {
+    "da": {
+      "title": "2010",
+      "revision_id": 4653853,
+      "timestamp": "2010-12-18T22:05:03Z",
+      "chars": 38259
+    },
+    "en": {
+      "title": "2010 in Denmark",
+      "revision_id": 399746654,
+      "timestamp": "2010-11-30T16:40:28Z",
+      "chars": 10122
+    },
+    "cutoff": "2010-12-20"
+  },
+  "2011": {
+    "da": {
+      "title": "2011",
+      "revision_id": 5611367,
+      "timestamp": "2011-12-20T00:23:48Z",
+      "chars": 33854
+    },
+    "en": {
+      "title": "2011 in Denmark",
+      "revision_id": 465208085,
+      "timestamp": "2011-12-11T00:53:36Z",
+      "chars": 11806
+    },
+    "cutoff": "2011-12-20"
+  },
+  "2012": {
+    "da": {
+      "title": "2012",
+      "revision_id": 6641387,
+      "timestamp": "2012-12-18T16:14:00Z",
+      "chars": 29916
+    },
+    "en": {
+      "title": "2012 in Denmark",
+      "revision_id": 528022544,
+      "timestamp": "2012-12-14T15:27:59Z",
+      "chars": 8037
+    },
+    "cutoff": "2012-12-20"
+  },
+  "2013": {
+    "da": {
+      "title": "2013",
+      "revision_id": 7406589,
+      "timestamp": "2013-12-16T11:54:01Z",
+      "chars": 22499
+    },
+    "en": {
+      "title": "2013 in Denmark",
+      "revision_id": 576888958,
+      "timestamp": "2013-10-12T18:37:36Z",
+      "chars": 3341
+    },
+    "cutoff": "2013-12-20"
+  },
+  "2014": {
+    "da": {
+      "title": "2014",
+      "revision_id": 7889277,
+      "timestamp": "2014-12-20T17:47:49Z",
+      "chars": 18383
+    },
+    "en": {
+      "title": "2014 in Denmark",
+      "revision_id": 636729867,
+      "timestamp": "2014-12-05T08:15:30Z",
+      "chars": 4458
+    },
+    "cutoff": "2014-12-20"
+  },
+  "2015": {
+    "da": {
+      "title": "2015",
+      "revision_id": 8374034,
+      "timestamp": "2015-12-04T16:02:21Z",
+      "chars": 30106
+    },
+    "en": {
+      "title": "2015 in Denmark",
+      "revision_id": 691671070,
+      "timestamp": "2015-11-21T12:30:10Z",
+      "chars": 2981
+    },
+    "cutoff": "2015-12-20"
+  },
+  "2016": {
+    "da": {
+      "title": "2016",
+      "revision_id": 8806177,
+      "timestamp": "2016-12-05T17:51:46Z",
+      "chars": 8246
+    },
+    "en": {
+      "title": "2016 in Denmark",
+      "revision_id": 721084379,
+      "timestamp": "2016-05-19T17:58:29Z",
+      "chars": 1457
+    },
+    "cutoff": "2016-12-20"
+  },
+  "2017": {
+    "da": {
+      "title": "2017",
+      "revision_id": 9328520,
+      "timestamp": "2017-12-17T20:02:26Z",
+      "chars": 14323
+    },
+    "en": {
+      "title": "2017 in Denmark",
+      "revision_id": 815777658,
+      "timestamp": "2017-12-17T02:22:58Z",
+      "chars": 4239
+    },
+    "cutoff": "2017-12-20"
+  },
+  "2018": {
+    "da": {
+      "title": "2018",
+      "revision_id": 9722816,
+      "timestamp": "2018-11-03T09:40:43Z",
+      "chars": 5144
+    },
+    "en": {
+      "title": "2018 in Denmark",
+      "revision_id": 869745272,
+      "timestamp": "2018-11-20T02:55:26Z",
+      "chars": 2048
+    },
+    "cutoff": "2018-12-20"
+  },
+  "2019": {
+    "da": {
+      "title": "2019",
+      "revision_id": 10092418,
+      "timestamp": "2019-10-14T12:33:31Z",
+      "chars": 5698
+    },
+    "en": {
+      "title": "2019 in Denmark",
+      "revision_id": 931239183,
+      "timestamp": "2019-12-17T20:36:21Z",
+      "chars": 4070
+    },
+    "cutoff": "2019-12-20"
+  },
+  "2020": {
+    "da": {
+      "title": "2020",
+      "revision_id": 10548465,
+      "timestamp": "2020-12-18T08:29:46Z",
+      "chars": 7195
+    },
+    "en": {
+      "title": "2020 in Denmark",
+      "revision_id": 993868105,
+      "timestamp": "2020-12-12T22:34:58Z",
+      "chars": 4329
+    },
+    "cutoff": "2020-12-20"
+  },
+  "2021": {
+    "da": {
+      "title": "2021",
+      "revision_id": 10936125,
+      "timestamp": "2021-12-17T15:04:13Z",
+      "chars": 15493
+    },
+    "en": {
+      "title": "2021 in Denmark",
+      "revision_id": 1060924987,
+      "timestamp": "2021-12-18T15:03:45Z",
+      "chars": 5678
+    },
+    "cutoff": "2021-12-20"
+  },
+  "2022": {
+    "da": {
+      "title": "2022",
+      "revision_id": 11355143,
+      "timestamp": "2022-12-15T06:24:27Z",
+      "chars": 29999
+    },
+    "en": {
+      "title": "2022 in Denmark",
+      "revision_id": 1127187990,
+      "timestamp": "2022-12-13T10:29:11Z",
+      "chars": 40194
+    },
+    "cutoff": "2022-12-20"
+  },
+  "2023": {
+    "da": {
+      "title": "2023",
+      "revision_id": 11625093,
+      "timestamp": "2023-12-12T14:27:42Z",
+      "chars": 13418
+    },
+    "en": {
+      "title": "2023 in Denmark",
+      "revision_id": 1190901812,
+      "timestamp": "2023-12-20T14:26:59Z",
+      "chars": 36431
+    },
+    "cutoff": "2023-12-20"
+  },
+  "2024": {
+    "da": {
+      "title": "2024",
+      "revision_id": 11928278,
+      "timestamp": "2024-12-19T19:07:28Z",
+      "chars": 10297
+    },
+    "en": {
+      "title": "2024 in Denmark",
+      "revision_id": 1263589705,
+      "timestamp": "2024-12-17T14:42:13Z",
+      "chars": 19237
+    },
+    "cutoff": "2024-12-20"
   }
 }

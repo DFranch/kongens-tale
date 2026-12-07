@@ -133,3 +133,35 @@ Only use a value in a backtest if its publication date is before the cutoff for 
 |---|---|
 | `literature.json` | Papers, datasets and tools: `area`, `title`, `authors`, `year`, `venue`, `url`, `type`, `verified`, `summary`, `relevance`, `implication_for_project` |
 | `review.md` | The findings that matter most, with recommendations |
+
+## `data/processed/` (Phase 2)
+
+Built by `python scripts/build_tables.py` from the speech texts and the bookmaker files.
+
+### `word_counts_by_year.csv`
+
+One row per speech and word, 1972–2025 (1979 missing). Words are lower-cased; a hyphenated word is one word.
+
+| Column | Meaning |
+|---|---|
+| `year` | The year that was ending when the speech was given |
+| `speaker` | Margrethe II or Frederik X |
+| `word` | The word exactly as written, lower-cased (no stemming) |
+| `count` | Times it occurs in that speech |
+
+### `selections_2026.csv`
+
+One row per bookmaker and "will it be said" selection for the 2026 speech, with its history.
+
+| Column | Meaning |
+|---|---|
+| `bookmaker`, `selection` | As offered |
+| `accepted_forms` | The exact wordings that would win, as read by `src/kongens_tale/settlement.py` |
+| `odds`, `observed_date` | Latest price seen and when |
+| `implied_prob` | 1 / odds, before removing the bookmaker's margin |
+| `n_speeches`, `n_said`, `rate_all` | How many of the 53 past speeches would have paid out on this selection |
+| `rate_last10` | The same for the last ten speeches |
+| `said_2024`, `said_2025` | Whether Frederik X's two speeches would have paid out |
+| `last_year_said`, `years_said_last10` | When it last paid out |
+
+The settlement matcher assumes that upper and lower case do not matter; no bookmaker's rules confirm this.
