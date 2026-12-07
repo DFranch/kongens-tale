@@ -3,16 +3,27 @@
 Usage: PYTHONPATH=src python scripts/run_locked.py --locked     the real run (once)
        PYTHONPATH=src python scripts/run_locked.py --dry-run    same code on development years 2014-2019
 
-Prints the report and writes every prediction to data/forecasts/<locked|dry-run>/.
+Prints the report and writes to data/forecasts/<locked|dry-run>/:
+  predictions.csv   every prediction, price and bet
+  report.txt        the printed report
+  run.json          what produced them: commit, input fingerprint, versions, output checksums
+
+The locked run is refused when there are uncommitted changes or when a speech text differs from its
+recorded checksum. Once data/forecasts/locked/run.json exists, --locked no longer overwrites anything:
+it recomputes into a temporary folder and reports whether predictions.csv comes out identical.
 """
 from __future__ import annotations
 
+import contextlib
 import csv
+import io
 import sys
+import tempfile
 from pathlib import Path
 
 from kongens_tale import backtest as bt
 from kongens_tale import betting
+from kongens_tale import provenance
 
 ROOT = Path(__file__).resolve().parent.parent
 MODELS = ("B0", "B1", "B3", "E1", "E1T", "E4")
@@ -57,14 +68,54 @@ def bets(title: str, priced: list[tuple[bt.Row, float]]) -> list[tuple[bt.Row, f
     return placed
 
 
+class Tee(io.TextIOBase):
+    """Print and keep a copy, so the report can be saved."""
+
+    def __init__(self, stream):
+        self.stream, self.kept = stream, io.StringIO()
+
+    def write(self, text):
+        self.kept.write(text)
+        return self.stream.write(text)
+
+    def flush(self):
+        self.stream.flush()
+
+
 def main() -> int:
     if len(sys.argv) != 2 or sys.argv[1] not in ("--locked", "--dry-run"):
         print(__doc__)
         return 2
     locked = sys.argv[1] == "--locked"
+    target = ROOT / "data/forecasts" / ("locked" if locked else "dry-run")
+    verify_only = locked and (target / "run.json").exists()
+    if locked and not verify_only:
+        texts = provenance.check_texts()
+        if texts["missing"] or texts["changed"]:
+            print("Refused: local texts differ from their recorded checksums (run scripts/verify_inputs.py).")
+            return 1
+        if provenance.git_state()["uncommitted_changes"]:
+            print("Refused: commit everything first, so the run record names the exact code and data used.")
+            return 1
+    with tempfile.TemporaryDirectory() as tmp:
+        out = Path(tmp) if verify_only else target
+        out.mkdir(parents=True, exist_ok=True)
+        tee = Tee(sys.stdout)
+        with contextlib.redirect_stdout(tee):
+            run(locked, out)
+        if verify_only:
+            same = (out / "predictions.csv").read_bytes() == (target / "predictions.csv").read_bytes()
+            print(f"\nThe locked run was already made. Recomputed predictions are "
+                  f"{'identical to' if same else 'DIFFERENT from'} {target / 'predictions.csv'}.")
+            return 0 if same else 1
+        (out / "report.txt").write_text(tee.kept.getvalue(), encoding="utf-8")
+        provenance.write_run_record(out / "run.json", f"scripts/run_locked.py {sys.argv[1]}",
+                                    [out / "predictions.csv", out / "report.txt"])
+    return 0
+
+
+def run(locked: bool, out: Path) -> None:
     years = list(range(2020, 2026)) if locked else list(range(2014, 2020))
-    out = ROOT / "data/forecasts" / ("locked" if locked else "dry-run")
-    out.mkdir(parents=True, exist_ok=True)
     print(f"Test years {years[0]}-{years[-1]} ({'LOCKED RUN' if locked else 'dry run on development years'})")
 
     # 1. stand-in vocabulary
@@ -122,8 +173,7 @@ def main() -> int:
             for r, o in priced:
                 w.writerow([vocabulary, r.year, r.selection, r.label, int(r.feats["never_said"]), f"{o:.2f}",
                             int(id(r) in bet_ids), *[f"{r.preds[m]:.4f}" for m in MODELS]])
-    print(f"\nWrote {out / 'predictions.csv'}")
-    return 0
+    print(f"\nWrote predictions.csv ({sum(1 for _ in open(out / 'predictions.csv')) - 1} rows)")
 
 
 if __name__ == "__main__":

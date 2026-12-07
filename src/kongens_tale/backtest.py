@@ -335,6 +335,7 @@ class History:
             "log_mean_count": math.log(sum(counts) / len(counts)) if counts else 0.0,
             "ritual_share": ritual / sum(counts) if counts else 0.0,
             "never_said": float(last is None),
+            "said_last10": float(sum(said[-10:])),   # for reports; not a model feature
         }
 
 

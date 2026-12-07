@@ -1,0 +1,2 @@
+# speech texts are compared byte for byte with recorded checksums: never convert line endings
+data/raw/*/text/* -text
