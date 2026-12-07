@@ -90,3 +90,40 @@ What this shows:
 - For words never said before, the gain is still too small to tell from zero.
 - Each step so far is worth one to three percent. Nothing yet suggests a large edge from word-level signals.
 
+## Run 4 (7 December 2026): against real prices, 2016–2019
+
+The only real past prices we have for development years are the fragments in `data/markets/history/`: 88 priced "will it be said" selections for the 2016–2019 speeches that could be matched, taken from press releases and news articles. This sample is small and not random: journalists print favourites and funny long shots. Read it as a sanity check, not as evidence of profit.
+
+| | Brier score on the 88 selections |
+|---|---|
+| Bookmaker price (1 / odds, margin left in) | 0.098 |
+| B3 | 0.088 |
+| E1N | 0.085 |
+
+| Odds | Selections | Price implies | Actually said | E1N says |
+|---|---|---|---|---|
+| under 1.5 | 17 | 82% | 71% | 60% |
+| 1.5 to 3 | 13 | 49% | 62% | 50% |
+| 3 to 10 | 20 | 21% | 15% | 20% |
+| 10 to 50 | 13 | 6% | 0% | 5% |
+| 50 and up | 25 | 1% | 0% | 1.5% |
+
+A flat bet on every one of the 88 would have lost 53%.
+
+Split by whether the word had been said in an earlier speech:
+
+| Group | Selections | Said | Flat-bet return |
+|---|---|---|---|
+| Said before, all | 43 | 23 | −4% |
+| Said before, E1N sees value (probability × odds above 1) | 22 | 11 | +11% |
+| Said before, E1N sees clearly negative value | 14 | 6 | −31% |
+| Never said before (median odds 100) | 45 | 0 | −100% |
+
+What this shows:
+
+- The direction is right: where the model saw value the bets did better than where it did not. With 22 bets this proves nothing yet.
+- **Novelty long shots are a trap.** None of the 45 never-said words came in, at odds of typically 100 to 500. The word model gives every never-said word the same floor of about 1%, which makes odds of 500 look like value when the true chance is close to zero. Two rules follow, fixed now before any locked year is run:
+  1. The floor for never-said words must depend on the kind of word (joke, celebrity and brand names near zero).
+  2. No bet is placed on a word whose probability comes only from that floor.
+- Favourites were overpriced in this sample (82% implied, 71% said), in line with the published finding that "yes" is usually overpriced in mention markets.
+
