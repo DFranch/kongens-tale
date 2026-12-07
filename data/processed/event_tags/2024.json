@@ -1357,7 +1357,8 @@
    "freedom_democracy"
   ],
   "danish_terms": [
-   "Folketingets åbning",
+   "Folketinget",
+   "åbning",
    "kongen",
    "Frederiksen",
    "Christiansborg"
@@ -1388,7 +1389,7 @@
   ],
   "themes_evoked": [
    "nature_climate",
-   "equality_minorities"
+   "care"
   ],
   "danish_terms": [
    "Mary",
@@ -1579,9 +1580,10 @@
   ],
   "themes_evoked": [],
   "danish_terms": [
-   "kongelig hofleverandør",
    "hofleverandør",
-   "kongehuset"
+   "kongehuset",
+   "hofleverandørordningen",
+   "kongen"
   ]
  },
  {

@@ -1,0 +1,2281 @@
+[
+ {
+  "id": "2022-001",
+  "topics": [
+   "royal_transition_jubilee",
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "regentjubilæum",
+   "gallamiddag",
+   "Rosenborg",
+   "aflysning",
+   "omikron"
+  ]
+ },
+ {
+  "id": "2022-002",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Hjort",
+   "folketingsvalg",
+   "genopstilling",
+   "Venstre"
+  ]
+ },
+ {
+  "id": "2022-003",
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "themes_evoked": [
+   "royal_continuity",
+   "gratitude"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "regentjubilæum",
+   "Roskilde-Domkirke",
+   "Folketinget"
+  ]
+ },
+ {
+  "id": "2022-004",
+  "topics": [
+   "defence_nato_conscription",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "security",
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Hjort",
+   "sigtelse",
+   "statshemmeligheder",
+   "landsforræderi"
+  ]
+ },
+ {
+  "id": "2022-005",
+  "topics": [
+   "pandemic",
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "hope"
+  ],
+  "danish_terms": [
+   "genåbning",
+   "biografer",
+   "teatre",
+   "museer",
+   "omikron"
+  ]
+ },
+ {
+  "id": "2022-006",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Messerschmidt",
+   "DF",
+   "formand",
+   "Herning"
+  ]
+ },
+ {
+  "id": "2022-007",
+  "topics": [
+   "deployed_personnel",
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Mali",
+   "specialstyrker",
+   "Takuba",
+   "junta",
+   "tilbagetrækning"
+  ]
+ },
+ {
+  "id": "2022-008",
+  "topics": [
+   "ukraine_war",
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "kronprinsen",
+   "Kuleba",
+   "Ukraine",
+   "udenrigsminister"
+  ]
+ },
+ {
+  "id": "2022-009",
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "storm",
+   "Malik",
+   "orkan",
+   "strømafbrydelser",
+   "træer"
+  ]
+ },
+ {
+  "id": "2022-010",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "håndbold",
+   "EM",
+   "bronze",
+   "Svan",
+   "Budapest"
+  ]
+ },
+ {
+  "id": "2022-011",
+  "topics": [
+   "ukraine_war",
+   "defence_nato_conscription"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Frederiksen",
+   "pressemøde",
+   "Ukraine",
+   "Rusland",
+   "NATO"
+  ]
+ },
+ {
+  "id": "2022-012",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Quist",
+   "tegner",
+   "Cykelmyggen",
+   "Jungledyret",
+   "dødsfald"
+  ]
+ },
+ {
+  "id": "2022-013",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "hope",
+   "gratitude"
+  ],
+  "danish_terms": [
+   "restriktioner",
+   "ophævelse",
+   "COVID-19",
+   "samfundskritisk",
+   "Frederiksen"
+  ]
+ },
+ {
+  "id": "2022-014",
+  "topics": [
+   "welfare_elderly_health",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "kronprinsesse",
+   "Mary",
+   "Rigshospitalet",
+   "børnehospital",
+   "aldring"
+  ]
+ },
+ {
+  "id": "2022-015",
+  "topics": [
+   "democracy_elections_politics",
+   "climate_green_transition"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Engelbrecht",
+   "transportminister",
+   "ministerrokade",
+   "Bramsen",
+   "Bødskov"
+  ]
+ },
+ {
+  "id": "2022-016",
+  "topics": [
+   "sport",
+   "pandemic"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "OL",
+   "vinter",
+   "Beijing",
+   "ishockey",
+   "COVID-19"
+  ]
+ },
+ {
+  "id": "2022-017",
+  "topics": [
+   "royal_births_weddings_children"
+  ],
+  "themes_evoked": [
+   "gratitude"
+  ],
+  "danish_terms": [
+   "kronprinsesse",
+   "Mary",
+   "fødselsdag",
+   "50",
+   "portrætter"
+  ]
+ },
+ {
+  "id": "2022-018",
+  "topics": [
+   "royal_illness_death",
+   "pandemic"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "dronningen",
+   "COVID-19",
+   "smittet",
+   "Amalienborg",
+   "Benedikte"
+  ]
+ },
+ {
+  "id": "2022-019",
+  "topics": [
+   "defence_nato_conscription",
+   "deployed_personnel"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "fregat",
+   "Esbern-Snare",
+   "NATO",
+   "Guineabugten"
+  ]
+ },
+ {
+  "id": "2022-020",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "DF",
+   "Blixt",
+   "Adsbøl",
+   "Krarup"
+  ]
+ },
+ {
+  "id": "2022-021",
+  "topics": [
+   "royal_travel_state_visits",
+   "children_school"
+  ],
+  "themes_evoked": [
+   "youth",
+   "care"
+  ],
+  "danish_terms": [
+   "hertuginde",
+   "Cambridge",
+   "kronprinsesse",
+   "Mary",
+   "Danner"
+  ]
+ },
+ {
+  "id": "2022-022",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Holberg",
+   "Venstre",
+   "minister",
+   "dødsfald"
+  ]
+ },
+ {
+  "id": "2022-023",
+  "topics": [
+   "ukraine_war"
+  ],
+  "themes_evoked": [
+   "security",
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Rusland",
+   "Ukraine",
+   "invasion",
+   "Putin",
+   "Zelenskyj"
+  ]
+ },
+ {
+  "id": "2022-024",
+  "topics": [
+   "ukraine_war",
+   "defence_nato_conscription"
+  ],
+  "themes_evoked": [
+   "security",
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "våben",
+   "Ukraine",
+   "panserværnsvåben",
+   "frivillige",
+   "Frederiksen"
+  ]
+ },
+ {
+  "id": "2022-025",
+  "topics": [
+   "refugees_migration",
+   "ukraine_war"
+  ],
+  "themes_evoked": [
+   "newcomers",
+   "care"
+  ],
+  "danish_terms": [
+   "ukrainere",
+   "flygtninge",
+   "særlov",
+   "opholdstilladelse",
+   "Ukraine"
+  ]
+ },
+ {
+  "id": "2022-026",
+  "topics": [
+   "ukraine_war"
+  ],
+  "themes_evoked": [
+   "care",
+   "togetherness"
+  ],
+  "danish_terms": [
+   "kongehuset",
+   "blomster",
+   "ambassade",
+   "Ukraine",
+   "dronningen"
+  ]
+ },
+ {
+  "id": "2022-027",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Reddi",
+   "Melodi",
+   "Prix",
+   "Eurovision",
+   "Turin"
+  ]
+ },
+ {
+  "id": "2022-028",
+  "topics": [
+   "defence_nato_conscription",
+   "eu_europe"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "forsvarsforbeholdet",
+   "folkeafstemning",
+   "nationalt",
+   "kompromis",
+   "forsvar"
+  ]
+ },
+ {
+  "id": "2022-029",
+  "topics": [
+   "volunteering_civil_society",
+   "ukraine_war"
+  ],
+  "themes_evoked": [
+   "togetherness",
+   "care"
+  ],
+  "danish_terms": [
+   "indsamling",
+   "Ukraine",
+   "krigsofre",
+   "TV2",
+   "millioner"
+  ]
+ },
+ {
+  "id": "2022-030",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Koerstz",
+   "golf",
+   "LPGA",
+   "Thailand"
+  ]
+ },
+ {
+  "id": "2022-031",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Løkke",
+   "Moderaterne",
+   "vælgererklæringer",
+   "folketingsvalg"
+  ]
+ },
+ {
+  "id": "2022-032",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Axelsen",
+   "badminton",
+   "All-England",
+   "Birmingham"
+  ]
+ },
+ {
+  "id": "2022-033",
+  "topics": [
+   "business_innovation",
+   "ukraine_war"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Maersk",
+   "Rusland",
+   "Carlsberg",
+   "exit",
+   "virksomheder"
+  ]
+ },
+ {
+  "id": "2022-034",
+  "topics": [
+   "royal_births_weddings_children",
+   "children_school"
+  ],
+  "themes_evoked": [
+   "youth"
+  ],
+  "danish_terms": [
+   "prinsesse",
+   "Isabella",
+   "Herlufsholm",
+   "kostskole",
+   "kronprinsparret"
+  ]
+ },
+ {
+  "id": "2022-035",
+  "topics": [
+   "ukraine_war",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "gratitude"
+  ],
+  "danish_terms": [
+   "Zelenskyj",
+   "Folketinget",
+   "tale",
+   "Ukraine"
+  ]
+ },
+ {
+  "id": "2022-036",
+  "topics": [
+   "ukraine_war"
+  ],
+  "themes_evoked": [
+   "security",
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Butja",
+   "krigsforbrydelser",
+   "civile",
+   "Ukraine",
+   "Rusland"
+  ]
+ },
+ {
+  "id": "2022-037",
+  "topics": [
+   "development_aid_poverty_abroad",
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "prinsesse",
+   "Marie",
+   "Cambodja",
+   "minerydning",
+   "protektor"
+  ]
+ },
+ {
+  "id": "2022-038",
+  "topics": [
+   "ukraine_war",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Rusland",
+   "diplomater",
+   "udvisning",
+   "ambassade",
+   "Kofod"
+  ]
+ },
+ {
+  "id": "2022-039",
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "themes_evoked": [
+   "gratitude"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "fødselsdag",
+   "Marselisborg",
+   "Aarhus",
+   "kongehuset"
+  ]
+ },
+ {
+  "id": "2022-040",
+  "topics": [
+   "ukraine_war"
+  ],
+  "themes_evoked": [
+   "security",
+   "togetherness"
+  ],
+  "danish_terms": [
+   "Frederiksen",
+   "Kyiv",
+   "Zelenskyj",
+   "Sánchez",
+   "Ukraine"
+  ]
+ },
+ {
+  "id": "2022-041",
+  "topics": [
+   "welfare_elderly_health"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "supersygehus",
+   "Gødstrup",
+   "hospital",
+   "Herning",
+   "indvielse"
+  ]
+ },
+ {
+  "id": "2022-042",
+  "topics": [
+   "refugees_migration",
+   "equality_minorities"
+  ],
+  "themes_evoked": [
+   "care",
+   "newcomers"
+  ],
+  "danish_terms": [
+   "kronprinsesse",
+   "Mary",
+   "Bangladesh",
+   "Rohingya",
+   "flygtningelejre"
+  ]
+ },
+ {
+  "id": "2022-043",
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "regentjubilæum",
+   "dronningen",
+   "festligheder",
+   "september",
+   "kortege"
+  ]
+ },
+ {
+  "id": "2022-044",
+  "topics": [
+   "royal_births_weddings_children",
+   "church_faith_christmas"
+  ],
+  "themes_evoked": [
+   "youth"
+  ],
+  "danish_terms": [
+   "prinsesse",
+   "Isabella",
+   "konfirmation",
+   "Fredensborg",
+   "slotskirke"
+  ]
+ },
+ {
+  "id": "2022-045",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Hækkerup",
+   "justitsminister",
+   "Tesfaye",
+   "Dybvad",
+   "Bek"
+  ]
+ },
+ {
+  "id": "2022-046",
+  "topics": [
+   "royal_travel_state_visits",
+   "climate_green_transition"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Modi",
+   "Indien",
+   "topmøde",
+   "Norden",
+   "Frederiksen"
+  ]
+ },
+ {
+  "id": "2022-047",
+  "topics": [
+   "ukraine_war",
+   "history_anniversary"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "togetherness"
+  ],
+  "danish_terms": [
+   "Zelenskyj",
+   "befrielsen",
+   "lys",
+   "Ukraine"
+  ]
+ },
+ {
+  "id": "2022-048",
+  "topics": [
+   "royal_births_weddings_children",
+   "children_school"
+  ],
+  "themes_evoked": [
+   "youth",
+   "care"
+  ],
+  "danish_terms": [
+   "Herlufsholm",
+   "dokumentar",
+   "vold",
+   "prins",
+   "Christian"
+  ]
+ },
+ {
+  "id": "2022-049",
+  "topics": [
+   "science_research"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Mottelson",
+   "fysiker",
+   "Nobelpris",
+   "Bohr",
+   "dødsfald"
+  ]
+ },
+ {
+  "id": "2022-050",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Lee",
+   "tv-vært",
+   "dødsfald"
+  ]
+ },
+ {
+  "id": "2022-051",
+  "topics": [
+   "history_anniversary",
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "Fredensborg",
+   "slot",
+   "300",
+   "jubilæum",
+   "dronningen"
+  ]
+ },
+ {
+  "id": "2022-052",
+  "topics": [
+   "climate_green_transition",
+   "eu_europe"
+  ],
+  "themes_evoked": [
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "Nordsøen",
+   "topmøde",
+   "Esbjerg",
+   "havvind",
+   "Esbjerg-erklæringen"
+  ]
+ },
+ {
+  "id": "2022-053",
+  "topics": [
+   "royal_transition_jubilee",
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "royal_continuity",
+   "gratitude"
+  ],
+  "danish_terms": [
+   "Tivoli",
+   "regentjubilæum",
+   "ballet",
+   "dronningen"
+  ]
+ },
+ {
+  "id": "2022-054",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "FCK",
+   "Superliga",
+   "mesterskab",
+   "København"
+  ]
+ },
+ {
+  "id": "2022-055",
+  "topics": [
+   "welfare_elderly_health"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "abekopper",
+   "Bavarian-Nordic",
+   "vaccine",
+   "Heunicke"
+  ]
+ },
+ {
+  "id": "2022-056",
+  "topics": [
+   "other"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Odense",
+   "letbane",
+   "passagerer",
+   "åbning"
+  ]
+ },
+ {
+  "id": "2022-057",
+  "topics": [
+   "welfare_elderly_health",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "care",
+   "youth"
+  ],
+  "danish_terms": [
+   "kronprinsesse",
+   "Mary",
+   "Rigshospitalet",
+   "grundsten",
+   "børn"
+  ]
+ },
+ {
+  "id": "2022-058",
+  "topics": [
+   "ukraine_war",
+   "economy_jobs"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Gazprom",
+   "Ørsted",
+   "gas",
+   "rubler",
+   "Rusland"
+  ]
+ },
+ {
+  "id": "2022-059",
+  "topics": [
+   "eu_europe",
+   "defence_nato_conscription"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "security"
+  ],
+  "danish_terms": [
+   "folkeafstemning",
+   "forsvarsforbeholdet",
+   "EU",
+   "forsvar"
+  ]
+ },
+ {
+  "id": "2022-060",
+  "topics": [
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [
+   "togetherness"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "sommertogt",
+   "Dannebrog",
+   "Helsingør",
+   "Anholt"
+  ]
+ },
+ {
+  "id": "2022-061",
+  "topics": [
+   "royal_initiatives",
+   "sport"
+  ],
+  "themes_evoked": [
+   "togetherness"
+  ],
+  "danish_terms": [
+   "Royal-Run",
+   "kronprinsen",
+   "løbere",
+   "Aalborg"
+  ]
+ },
+ {
+  "id": "2022-062",
+  "topics": [
+   "greenland",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "realm_unity"
+  ],
+  "danish_terms": [
+   "Hans-Ø",
+   "Canada",
+   "Grønland",
+   "whiskykrig"
+  ]
+ },
+ {
+  "id": "2022-063",
+  "topics": [
+   "defence_nato_conscription",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Rusland",
+   "krigsskib",
+   "Bornholm",
+   "Folkemødet",
+   "Kofod"
+  ]
+ },
+ {
+  "id": "2022-064",
+  "topics": [
+   "democracy_elections_politics",
+   "history_anniversary"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Ellemann-Jensen",
+   "udenrigsminister",
+   "Venstre",
+   "dødsfald"
+  ]
+ },
+ {
+  "id": "2022-065",
+  "topics": [
+   "business_innovation",
+   "climate_green_transition"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsparret",
+   "erhvervsfremstød",
+   "Holland",
+   "energi"
+  ]
+ },
+ {
+  "id": "2022-066",
+  "topics": [
+   "pandemic",
+   "welfare_elderly_health"
+  ],
+  "themes_evoked": [
+   "responsibility"
+  ],
+  "danish_terms": [
+   "vaccine",
+   "stik",
+   "efterår",
+   "Frederiksen",
+   "vaccination"
+  ]
+ },
+ {
+  "id": "2022-067",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Støjberg",
+   "Danmarksdemokraterne",
+   "parti",
+   "vælgererklæringer"
+  ]
+ },
+ {
+  "id": "2022-068",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Skaarup",
+   "Espersen",
+   "Thulesen-Dahl",
+   "DF"
+  ]
+ },
+ {
+  "id": "2022-069",
+  "topics": [
+   "terrorism",
+   "equality_minorities"
+  ],
+  "themes_evoked": [
+   "care",
+   "trust"
+  ],
+  "danish_terms": [
+   "Oslo",
+   "Pride",
+   "skyderi",
+   "dronningen",
+   "Harald"
+  ]
+ },
+ {
+  "id": "2022-070",
+  "topics": [
+   "refugees_migration",
+   "history_anniversary"
+  ],
+  "themes_evoked": [
+   "newcomers",
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "FLUGT",
+   "flygtningemuseum",
+   "Oksbøl",
+   "dronningen",
+   "Henrik"
+  ]
+ },
+ {
+  "id": "2022-071",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "togetherness"
+  ],
+  "danish_terms": [
+   "Roskildefestival",
+   "musik",
+   "jubilæum"
+  ]
+ },
+ {
+  "id": "2022-072",
+  "topics": [
+   "royal_births_weddings_children",
+   "children_school"
+  ],
+  "themes_evoked": [
+   "youth"
+  ],
+  "danish_terms": [
+   "prins",
+   "Christian",
+   "Herlufsholm",
+   "kronprinsparret",
+   "mobning"
+  ]
+ },
+ {
+  "id": "2022-073",
+  "topics": [
+   "greenland",
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "realm_unity",
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "Christiansen",
+   "flag",
+   "Grønland",
+   "dødsfald"
+  ]
+ },
+ {
+  "id": "2022-074",
+  "topics": [
+   "democracy_elections_politics",
+   "seafarers_fishing_farming"
+  ],
+  "themes_evoked": [
+   "trust"
+  ],
+  "danish_terms": [
+   "Minkkommissionen",
+   "Frederiksen",
+   "kritik",
+   "mink",
+   "beretning"
+  ]
+ },
+ {
+  "id": "2022-075",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [
+   "togetherness"
+  ],
+  "danish_terms": [
+   "Touren",
+   "København",
+   "Roskilde",
+   "Vejle"
+  ]
+ },
+ {
+  "id": "2022-076",
+  "topics": [
+   "police_emergency_services"
+  ],
+  "themes_evoked": [
+   "care",
+   "security"
+  ],
+  "danish_terms": [
+   "Field's",
+   "skyderi",
+   "Amager",
+   "drab",
+   "politiet"
+  ]
+ },
+ {
+  "id": "2022-077",
+  "topics": [
+   "police_emergency_services",
+   "church_faith_christmas"
+  ],
+  "themes_evoked": [
+   "care",
+   "togetherness"
+  ],
+  "danish_terms": [
+   "Field's",
+   "mindegudstjeneste",
+   "dronningen",
+   "kronprinsparret",
+   "sorg"
+  ]
+ },
+ {
+  "id": "2022-078",
+  "topics": [
+   "democracy_elections_politics",
+   "seafarers_fishing_farming"
+  ],
+  "themes_evoked": [
+   "trust",
+   "responsibility"
+  ],
+  "danish_terms": [
+   "Folketinget",
+   "næse",
+   "Frederiksen",
+   "minksagen",
+   "rigsret"
+  ]
+ },
+ {
+  "id": "2022-079",
+  "topics": [
+   "terrorism",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Abe",
+   "Japan",
+   "attentat",
+   "dronningen",
+   "kondolence"
+  ]
+ },
+ {
+  "id": "2022-080",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "dronningen",
+   "udstilling",
+   "Frankrig",
+   "kunst",
+   "prinsesse"
+  ]
+ },
+ {
+  "id": "2022-081",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Dissing",
+   "sanger",
+   "Michelangelo",
+   "dødsfald"
+  ]
+ },
+ {
+  "id": "2022-082",
+  "topics": [
+   "nature_weather_disaster",
+   "climate_green_transition"
+  ],
+  "themes_evoked": [
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "hedebølge",
+   "varmerekord",
+   "Lolland",
+   "Abed",
+   "juli"
+  ]
+ },
+ {
+  "id": "2022-083",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [
+   "gratitude"
+  ],
+  "danish_terms": [
+   "Vingegaard",
+   "Tour",
+   "trøje",
+   "Paris"
+  ]
+ },
+ {
+  "id": "2022-084",
+  "topics": [
+   "royal_births_weddings_children",
+   "children_school"
+  ],
+  "themes_evoked": [
+   "youth"
+  ],
+  "danish_terms": [
+   "prins",
+   "Christian",
+   "prinsesse",
+   "Isabella",
+   "Ordrup",
+   "gymnasium"
+  ]
+ },
+ {
+  "id": "2022-085",
+  "topics": [
+   "defence_nato_conscription",
+   "nordic_neighbours"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "forsvarsministre",
+   "Norge",
+   "Sverige",
+   "samarbejde",
+   "Bødskov"
+  ]
+ },
+ {
+  "id": "2022-086",
+  "topics": [
+   "greenland",
+   "welfare_elderly_health"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "abekopper",
+   "Grønland",
+   "Thule",
+   "smitte"
+  ]
+ },
+ {
+  "id": "2022-087",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Pape",
+   "statsministerkandidat",
+   "Konservative",
+   "Venstre"
+  ]
+ },
+ {
+  "id": "2022-088",
+  "topics": [
+   "greenland",
+   "children_school"
+  ],
+  "themes_evoked": [
+   "realm_unity",
+   "care"
+  ],
+  "danish_terms": [
+   "kronprinsesse",
+   "Mary",
+   "Nuuk",
+   "børn",
+   "sorg"
+  ]
+ },
+ {
+  "id": "2022-089",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Axelsen",
+   "verdensmester",
+   "badminton",
+   "Tokyo"
+  ]
+ },
+ {
+  "id": "2022-090",
+  "topics": [
+   "defence_nato_conscription",
+   "royal_transition_jubilee"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "forsvaret",
+   "jubilæumsgave",
+   "dronningen",
+   "sommertogt",
+   "Lolland"
+  ]
+ },
+ {
+  "id": "2022-091",
+  "topics": [
+   "usa_great_powers",
+   "history_anniversary"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Gorbatjov",
+   "Sovjetunionen",
+   "Den-Kolde-Krig",
+   "dødsfald"
+  ]
+ },
+ {
+  "id": "2022-092",
+  "topics": [
+   "economy_jobs",
+   "ukraine_war"
+  ],
+  "themes_evoked": [
+   "care",
+   "change"
+  ],
+  "danish_terms": [
+   "energipriser",
+   "inflation",
+   "gaspriser",
+   "elpriser",
+   "hjælpepakker"
+  ]
+ },
+ {
+  "id": "2022-093",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Simonsen",
+   "indenrigsminister",
+   "borgmester",
+   "Aarhus",
+   "dødsfald"
+  ]
+ },
+ {
+  "id": "2022-094",
+  "topics": [
+   "deployed_personnel"
+  ],
+  "themes_evoked": [
+   "gratitude"
+  ],
+  "danish_terms": [
+   "flagdag",
+   "udsendte",
+   "soldater",
+   "Christiansborg",
+   "kronprinsen"
+  ]
+ },
+ {
+  "id": "2022-095",
+  "topics": [
+   "ukraine_war"
+  ],
+  "themes_evoked": [
+   "hope",
+   "security"
+  ],
+  "danish_terms": [
+   "Kharkiv",
+   "modoffensiv",
+   "Ukraine",
+   "Rusland"
+  ]
+ },
+ {
+  "id": "2022-096",
+  "topics": [
+   "royal_illness_death"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "Elizabeth",
+   "dødsfald",
+   "Balmoral",
+   "kondolence"
+  ]
+ },
+ {
+  "id": "2022-097",
+  "topics": [
+   "royal_transition_jubilee",
+   "royal_illness_death"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "regentjubilæum",
+   "karetkørsel",
+   "aflysning",
+   "dronningen",
+   "Elizabeth"
+  ]
+ },
+ {
+  "id": "2022-098",
+  "topics": [
+   "royal_transition_jubilee",
+   "nordic_neighbours"
+  ],
+  "themes_evoked": [
+   "royal_continuity",
+   "gratitude"
+  ],
+  "danish_terms": [
+   "regentjubilæum",
+   "gallaforestilling",
+   "Domkirken",
+   "Dannebrog"
+  ]
+ },
+ {
+  "id": "2022-099",
+  "topics": [
+   "nordic_neighbours",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Sverige",
+   "valg",
+   "Sverigedemokraterne",
+   "Kristersson",
+   "Andersson"
+  ]
+ },
+ {
+  "id": "2022-100",
+  "topics": [
+   "royal_illness_death",
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "dronningen",
+   "bisættelse",
+   "Elizabeth",
+   "Westminster",
+   "London"
+  ]
+ },
+ {
+  "id": "2022-101",
+  "topics": [
+   "royal_travel_state_visits",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsparret",
+   "FN",
+   "Sikkerhedsrådet",
+   "New-York"
+  ]
+ },
+ {
+  "id": "2022-102",
+  "topics": [
+   "ukraine_war",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Putin",
+   "mobilisering",
+   "Rusland",
+   "atomvåben"
+  ]
+ },
+ {
+  "id": "2022-103",
+  "topics": [
+   "royal_illness_death",
+   "pandemic"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "dronningen",
+   "COVID-19",
+   "smittet",
+   "London",
+   "aflysning"
+  ]
+ },
+ {
+  "id": "2022-104",
+  "topics": [
+   "royal_transition_jubilee",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "Christiansborg",
+   "Folketinget",
+   "jubilæum",
+   "Lanciers"
+  ]
+ },
+ {
+  "id": "2022-105",
+  "topics": [
+   "ukraine_war",
+   "defence_nato_conscription"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Nord",
+   "Stream",
+   "sabotage",
+   "Bornholm",
+   "Østersøen"
+  ]
+ },
+ {
+  "id": "2022-106",
+  "topics": [
+   "climate_green_transition",
+   "economy_jobs"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Baltic",
+   "Pipe",
+   "gasledning",
+   "Polen",
+   "Norge"
+  ]
+ },
+ {
+  "id": "2022-107",
+  "topics": [
+   "royal_births_weddings_children"
+  ],
+  "themes_evoked": [
+   "royal_continuity",
+   "change"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "titler",
+   "prins",
+   "Joachim",
+   "grever",
+   "Monpezat"
+  ]
+ },
+ {
+  "id": "2022-108",
+  "topics": [
+   "royal_births_weddings_children"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "prins",
+   "Joachim",
+   "børn",
+   "titler",
+   "prinsesse",
+   "Marie"
+  ]
+ },
+ {
+  "id": "2022-109",
+  "topics": [
+   "ukraine_war"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Frederiksen",
+   "folkeafstemninger",
+   "annektering",
+   "Ukraine",
+   "Putin"
+  ]
+ },
+ {
+  "id": "2022-110",
+  "topics": [
+   "royal_births_weddings_children",
+   "royal_transition_jubilee"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "titler",
+   "prins",
+   "Joachim",
+   "erklæring"
+  ]
+ },
+ {
+  "id": "2022-111",
+  "topics": [
+   "defence_nato_conscription",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "security",
+   "change"
+  ],
+  "danish_terms": [
+   "forsvaret",
+   "fremtidsanalyse",
+   "jerntæppe",
+   "Rusland"
+  ]
+ },
+ {
+  "id": "2022-112",
+  "topics": [
+   "democracy_elections_politics",
+   "economy_jobs"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "folketingsåbning",
+   "energikrise",
+   "Frederiksen",
+   "dronningen"
+  ]
+ },
+ {
+  "id": "2022-113",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "folketingsvalg",
+   "valg",
+   "Frederiksen",
+   "Radikale",
+   "minksagen"
+  ]
+ },
+ {
+  "id": "2022-114",
+  "topics": [
+   "science_research"
+  ],
+  "themes_evoked": [
+   "gratitude"
+  ],
+  "danish_terms": [
+   "Meldal",
+   "Nobelpris",
+   "kemi",
+   "København"
+  ]
+ },
+ {
+  "id": "2022-115",
+  "topics": [
+   "police_emergency_services",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Iran",
+   "ambassade",
+   "København",
+   "politiet"
+  ]
+ },
+ {
+  "id": "2022-116",
+  "topics": [
+   "ukraine_war"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Krim",
+   "bro",
+   "missilangreb",
+   "Ukraine",
+   "Rusland"
+  ]
+ },
+ {
+  "id": "2022-117",
+  "topics": [
+   "other"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Truss",
+   "Sunak",
+   "Storbritannien",
+   "premierminister",
+   "London"
+  ]
+ },
+ {
+  "id": "2022-118",
+  "topics": [
+   "nature_weather_disaster",
+   "climate_green_transition"
+  ],
+  "themes_evoked": [
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "varmerekord",
+   "oktober",
+   "temperatur",
+   "DMI"
+  ]
+ },
+ {
+  "id": "2022-119",
+  "topics": [
+   "faroe_islands",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "realm_unity"
+  ],
+  "danish_terms": [
+   "Færøerne",
+   "folketingsvalg",
+   "Falkenberg",
+   "Skaale"
+  ]
+ },
+ {
+  "id": "2022-120",
+  "topics": [
+   "business_innovation",
+   "climate_green_transition"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsparret",
+   "Vietnam",
+   "Hanoi",
+   "erhvervsfremstød",
+   "vind"
+  ]
+ },
+ {
+  "id": "2022-121",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "folketingsvalg",
+   "Socialdemokratiet",
+   "Moderaterne",
+   "Danmarksdemokraterne",
+   "rød"
+  ]
+ },
+ {
+  "id": "2022-122",
+  "topics": [
+   "greenland",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "realm_unity"
+  ],
+  "danish_terms": [
+   "Grønland",
+   "Chemnitz",
+   "Høegh-Dam",
+   "mandater",
+   "flertal"
+  ]
+ },
+ {
+  "id": "2022-123",
+  "topics": [
+   "democracy_elections_politics",
+   "royal_transition_jubilee"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "dronningerunde",
+   "Amalienborg",
+   "Frederiksen",
+   "regeringsforhandlinger",
+   "dronningen"
+  ]
+ },
+ {
+  "id": "2022-124",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Carsten-Nielsen",
+   "Radikale",
+   "formand",
+   "afgang"
+  ]
+ },
+ {
+  "id": "2022-125",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [
+   "youth"
+  ],
+  "danish_terms": [
+   "Rune",
+   "tennis",
+   "Paris",
+   "Djokovic"
+  ]
+ },
+ {
+  "id": "2022-126",
+  "topics": [
+   "ukraine_war"
+  ],
+  "themes_evoked": [
+   "hope"
+  ],
+  "danish_terms": [
+   "Kherson",
+   "Ukraine",
+   "Rusland",
+   "befrielse"
+  ]
+ },
+ {
+  "id": "2022-127",
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "themes_evoked": [
+   "royal_continuity",
+   "gratitude"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "Rådhuset",
+   "guldkaret",
+   "jubilæum",
+   "balkon"
+  ]
+ },
+ {
+  "id": "2022-128",
+  "topics": [
+   "history_anniversary",
+   "equality_minorities"
+  ],
+  "themes_evoked": [
+   "heritage_identity",
+   "trust"
+  ],
+  "danish_terms": [
+   "jøder",
+   "Christian",
+   "IV",
+   "synagoge",
+   "museum"
+  ]
+ },
+ {
+  "id": "2022-129",
+  "topics": [
+   "ukraine_war",
+   "defence_nato_conscription"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "missil",
+   "Polen",
+   "Przewodów",
+   "NATO"
+  ]
+ },
+ {
+  "id": "2022-130",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Gade",
+   "formand",
+   "Folketinget",
+   "Venstre"
+  ]
+ },
+ {
+  "id": "2022-131",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "håndbold",
+   "kvinder",
+   "EM",
+   "sølv",
+   "Norge"
+  ]
+ },
+ {
+  "id": "2022-132",
+  "topics": [
+   "sport",
+   "equality_minorities"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "OneLove",
+   "anførerbind",
+   "FIFA",
+   "Qatar",
+   "DBU"
+  ]
+ },
+ {
+  "id": "2022-133",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "landsholdet",
+   "VM",
+   "Qatar",
+   "Tunesien",
+   "Hjulmand"
+  ]
+ },
+ {
+  "id": "2022-134",
+  "topics": [
+   "culture_arts_language",
+   "youth_wellbeing"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Helmig",
+   "sanger",
+   "dødsfald",
+   "popsanger"
+  ]
+ },
+ {
+  "id": "2022-135",
+  "topics": [
+   "south_schleswig_danes_abroad",
+   "church_faith_christmas"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "Danske-Kirke",
+   "London",
+   "gudstjeneste"
+  ]
+ },
+ {
+  "id": "2022-136",
+  "topics": [
+   "eu_europe"
+  ],
+  "themes_evoked": [
+   "trust"
+  ],
+  "danish_terms": [
+   "Qatargate",
+   "Europa-Parlamentet",
+   "Kaili",
+   "korruption"
+  ]
+ },
+ {
+  "id": "2022-137",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "change"
+  ],
+  "danish_terms": [
+   "SVM-regering",
+   "Frederiksen",
+   "Ellemann-Jensen",
+   "Løkke",
+   "midten"
+  ]
+ },
+ {
+  "id": "2022-138",
+  "topics": [
+   "royal_initiatives",
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Amalienborgprisen",
+   "dronningen",
+   "Amalienborg",
+   "pris"
+  ]
+ },
+ {
+  "id": "2022-139",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Argentina",
+   "VM",
+   "Messi",
+   "Frankrig"
+  ]
+ },
+ {
+  "id": "2022-140",
+  "topics": [
+   "eu_europe",
+   "economy_jobs"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "EU",
+   "gaspris",
+   "prisloft",
+   "energiministre"
+  ]
+ },
+ {
+  "id": "2022-L01",
+  "topics": [
+   "church_faith_christmas"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "dronningen",
+   "jul",
+   "Marselisborg",
+   "Aarhus"
+  ]
+ },
+ {
+  "id": "2022-L02",
+  "topics": [
+   "ukraine_war",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Zelenskyj",
+   "Washington",
+   "Biden",
+   "Kongressen"
+  ]
+ },
+ {
+  "id": "2022-L03",
+  "topics": [
+   "terrorism",
+   "equality_minorities"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Paris",
+   "kurdisk",
+   "kulturcenter",
+   "skyderi"
+  ]
+ },
+ {
+  "id": "2022-L04",
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "themes_evoked": [
+   "royal_continuity"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "gallaportrætter",
+   "regentjubilæum",
+   "Amalienborg"
+  ]
+ },
+ {
+  "id": "2022-L05",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Pelé",
+   "fodbold",
+   "Brasilien",
+   "dødsfald"
+  ]
+ }
+]

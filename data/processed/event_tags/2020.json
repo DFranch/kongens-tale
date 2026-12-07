@@ -1,0 +1,2573 @@
+[
+ {
+  "id": "2020-001",
+  "topics": [
+   "new_year_ritual"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "nytårskur",
+   "nytårstaffel",
+   "dronningen",
+   "Amalienborg",
+   "Christiansborg"
+  ]
+ },
+ {
+  "id": "2020-002",
+  "topics": [
+   "democracy_elections_politics",
+   "welfare_elderly_health"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "nytårstale",
+   "statsminister",
+   "Frederiksen",
+   "velfærd",
+   "klima"
+  ]
+ },
+ {
+  "id": "2020-003",
+  "topics": [
+   "other_war_conflict",
+   "deployed_personnel"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Soleimani",
+   "Iran",
+   "Irak",
+   "soldater",
+   "Kuwait"
+  ]
+ },
+ {
+  "id": "2020-004",
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "kronprinsesse",
+   "Mary",
+   "Australien",
+   "skovbrande",
+   "brandmænd"
+  ]
+ },
+ {
+  "id": "2020-005",
+  "topics": [
+   "royal_births_weddings_children",
+   "children_school"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsparret",
+   "børn",
+   "Schweiz",
+   "skole",
+   "kostskole"
+  ]
+ },
+ {
+  "id": "2020-006",
+  "topics": [
+   "other_war_conflict",
+   "nature_weather_disaster"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "flystyrt",
+   "Teheran",
+   "Iran",
+   "passagerfly",
+   "Ukraine"
+  ]
+ },
+ {
+  "id": "2020-007",
+  "topics": [
+   "history_anniversary",
+   "south_schleswig_danes_abroad"
+  ],
+  "themes_evoked": [
+   "heritage_identity",
+   "togetherness"
+  ],
+  "danish_terms": [
+   "genforeningen",
+   "Sønderjylland",
+   "jubilæum",
+   "dronningen",
+   "Operaen"
+  ]
+ },
+ {
+  "id": "2020-008",
+  "topics": [
+   "welfare_elderly_health"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "sygeplejersker",
+   "sundhedsvæsenet",
+   "regeringen",
+   "aftale",
+   "hospitaler"
+  ]
+ },
+ {
+  "id": "2020-009",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "håndbold",
+   "landshold",
+   "EM",
+   "Island",
+   "Hansen"
+  ]
+ },
+ {
+  "id": "2020-010",
+  "topics": [
+   "terrorism"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "ekstremisme",
+   "islamister",
+   "regeringen",
+   "ransagning",
+   "tvangsfjernelse"
+  ]
+ },
+ {
+  "id": "2020-011",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Wozniacki",
+   "tennis",
+   "karriere",
+   "Melbourne",
+   "afsked"
+  ]
+ },
+ {
+  "id": "2020-012",
+  "topics": [
+   "usa_great_powers",
+   "public_debate_tone"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Kina",
+   "ambassade",
+   "Jyllands-Posten",
+   "tegning",
+   "ytringsfrihed"
+  ]
+ },
+ {
+  "id": "2020-013",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "coronavirus",
+   "Wuhan",
+   "Kina",
+   "WHO",
+   "epidemi"
+  ]
+ },
+ {
+  "id": "2020-014",
+  "topics": [
+   "eu_europe"
+  ],
+  "themes_evoked": [
+   "change"
+  ],
+  "danish_terms": [
+   "Brexit",
+   "Storbritannien",
+   "EU",
+   "udmeldelse",
+   "Bruxelles"
+  ]
+ },
+ {
+  "id": "2020-015",
+  "topics": [
+   "science_research",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "kronprinsen",
+   "Ørsted",
+   "elektromagnetisme",
+   "jubilæum",
+   "protektor"
+  ]
+ },
+ {
+  "id": "2020-016",
+  "topics": [
+   "other"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "PET",
+   "spionage",
+   "Saudi-Arabien",
+   "iranere",
+   "sigtelse"
+  ]
+ },
+ {
+  "id": "2020-017",
+  "topics": [
+   "culture_arts_language",
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "museum",
+   "indvielse",
+   "Fabergé"
+  ]
+ },
+ {
+  "id": "2020-018",
+  "topics": [
+   "nature_weather_disaster",
+   "climate_green_transition"
+  ],
+  "themes_evoked": [
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "storm",
+   "regn",
+   "februar",
+   "oversvømmelse",
+   "broer"
+  ]
+ },
+ {
+  "id": "2020-019",
+  "topics": [
+   "royal_illness_death"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsen",
+   "skulder",
+   "skade",
+   "behandling",
+   "Schweiz"
+  ]
+ },
+ {
+  "id": "2020-020",
+  "topics": [
+   "terrorism",
+   "equality_minorities"
+  ],
+  "themes_evoked": [
+   "trust",
+   "care"
+  ],
+  "danish_terms": [
+   "Hanau",
+   "Tyskland",
+   "skyderi",
+   "racisme",
+   "kondolence"
+  ]
+ },
+ {
+  "id": "2020-021",
+  "topics": [
+   "culture_arts_language",
+   "business_innovation"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "LEGO",
+   "minifigur",
+   "Knudsen",
+   "Billund",
+   "dødsfald"
+  ]
+ },
+ {
+  "id": "2020-022",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "trust"
+  ],
+  "danish_terms": [
+   "statsminister",
+   "mail",
+   "forhandlinger",
+   "undskyldning",
+   "Christiansborg"
+  ]
+ },
+ {
+  "id": "2020-023",
+  "topics": [
+   "royal_travel_state_visits",
+   "development_aid_poverty_abroad"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "prinsesse",
+   "Marie",
+   "Uganda",
+   "besøg",
+   "sundhed"
+  ]
+ },
+ {
+  "id": "2020-024",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "banecykling",
+   "VM",
+   "Berlin",
+   "Mørkøv",
+   "Hansen"
+  ]
+ },
+ {
+  "id": "2020-025",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "coronavirus",
+   "smittet",
+   "Italien",
+   "skiferie",
+   "COVID-19"
+  ]
+ },
+ {
+  "id": "2020-026",
+  "topics": [
+   "royal_travel_state_visits",
+   "refugees_migration"
+  ],
+  "themes_evoked": [
+   "care",
+   "newcomers"
+  ],
+  "danish_terms": [
+   "kronprinsen",
+   "Za'atari",
+   "flygtningelejr",
+   "Jordan",
+   "Redbarnet"
+  ]
+ },
+ {
+  "id": "2020-027",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "togetherness"
+  ],
+  "danish_terms": [
+   "arrangementer",
+   "forsamlinger",
+   "smitte",
+   "coronavirus",
+   "Sundhedsstyrelsen"
+  ]
+ },
+ {
+  "id": "2020-028",
+  "topics": [
+   "pandemic",
+   "children_school"
+  ],
+  "themes_evoked": [
+   "togetherness",
+   "responsibility"
+  ],
+  "danish_terms": [
+   "nedlukning",
+   "pressemøde",
+   "skoler",
+   "Frederiksen",
+   "coronavirus"
+  ]
+ },
+ {
+  "id": "2020-029",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "WHO",
+   "pandemi",
+   "coronavirus",
+   "COVID-19",
+   "verden"
+  ]
+ },
+ {
+  "id": "2020-030",
+  "topics": [
+   "royal_transition_jubilee",
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "royal_continuity",
+   "responsibility"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "fødselsdag",
+   "aflysning",
+   "epidemi",
+   "kronprinsen"
+  ]
+ },
+ {
+  "id": "2020-031",
+  "topics": [
+   "pandemic",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "epidemilov",
+   "Folketinget",
+   "nødlov",
+   "sundhedsmyndigheder",
+   "Christiansborg"
+  ]
+ },
+ {
+  "id": "2020-032",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "grænsen",
+   "lukning",
+   "udlændinge",
+   "Tyskland",
+   "coronavirus"
+  ]
+ },
+ {
+  "id": "2020-033",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "dødsfald",
+   "coronavirus",
+   "patient",
+   "COVID-19",
+   "Danmark"
+  ]
+ },
+ {
+  "id": "2020-034",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Axelsen",
+   "badminton",
+   "All-England",
+   "Birmingham",
+   "sejr"
+  ]
+ },
+ {
+  "id": "2020-035",
+  "topics": [
+   "greenland",
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "realm_unity"
+  ],
+  "danish_terms": [
+   "Grønland",
+   "smitte",
+   "Nuuk",
+   "flytrafik",
+   "Kielsen"
+  ]
+ },
+ {
+  "id": "2020-036",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "togetherness",
+   "responsibility"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "tale",
+   "nation",
+   "coronavirus",
+   "samfundssind"
+  ]
+ },
+ {
+  "id": "2020-037",
+  "topics": [
+   "pandemic",
+   "economy_jobs"
+  ],
+  "themes_evoked": [
+   "togetherness",
+   "responsibility"
+  ],
+  "danish_terms": [
+   "forsamlingsforbud",
+   "restauranter",
+   "butikker",
+   "nedlukning",
+   "coronavirus"
+  ]
+ },
+ {
+  "id": "2020-038",
+  "topics": [
+   "economy_jobs",
+   "pandemic"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "hjælpepakker",
+   "lønkompensation",
+   "faste-udgifter",
+   "SAS",
+   "arbejdspladser"
+  ]
+ },
+ {
+  "id": "2020-039",
+  "topics": [
+   "volunteering_civil_society",
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "care",
+   "togetherness"
+  ],
+  "danish_terms": [
+   "Røde-Kors",
+   "donation",
+   "kongehuset",
+   "kronprinsen",
+   "Joachim"
+  ]
+ },
+ {
+  "id": "2020-040",
+  "topics": [
+   "sport",
+   "pandemic"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "OL",
+   "Tokyo",
+   "EM",
+   "udsættelse",
+   "coronavirus"
+  ]
+ },
+ {
+  "id": "2020-041",
+  "topics": [
+   "economy_jobs",
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "ledighed",
+   "arbejdsløse",
+   "nedlukning",
+   "coronavirus",
+   "jobcentre"
+  ]
+ },
+ {
+  "id": "2020-042",
+  "topics": [
+   "pandemic",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "hope"
+  ],
+  "danish_terms": [
+   "genåbning",
+   "påske",
+   "Frederiksen",
+   "Socialdemokratiet",
+   "målinger"
+  ]
+ },
+ {
+  "id": "2020-043",
+  "topics": [
+   "culture_arts_language",
+   "pandemic"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Roskilde",
+   "festivaler",
+   "aflysning",
+   "sommer",
+   "coronavirus"
+  ]
+ },
+ {
+  "id": "2020-044",
+  "topics": [
+   "pandemic",
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "dronningen",
+   "sommertogt",
+   "genforening",
+   "udsættelse",
+   "Dannebrog"
+  ]
+ },
+ {
+  "id": "2020-045",
+  "topics": [
+   "economy_jobs",
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "change"
+  ],
+  "danish_terms": [
+   "finansminister",
+   "Wammen",
+   "recession",
+   "økonomi",
+   "krise"
+  ]
+ },
+ {
+  "id": "2020-046",
+  "topics": [
+   "history_anniversary"
+  ],
+  "themes_evoked": [
+   "heritage_identity",
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "besættelsen",
+   "flag",
+   "Tyskland",
+   "1940"
+  ]
+ },
+ {
+  "id": "2020-047",
+  "topics": [
+   "pandemic",
+   "children_school"
+  ],
+  "themes_evoked": [
+   "youth",
+   "hope"
+  ],
+  "danish_terms": [
+   "genåbning",
+   "skoler",
+   "daginstitutioner",
+   "frisører",
+   "coronavirus"
+  ]
+ },
+ {
+  "id": "2020-048",
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "themes_evoked": [
+   "royal_continuity",
+   "gratitude"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "fødselsdag",
+   "80",
+   "Fredensborg",
+   "fællessang"
+  ]
+ },
+ {
+  "id": "2020-049",
+  "topics": [
+   "economy_jobs",
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "change"
+  ],
+  "danish_terms": [
+   "Norwegian",
+   "SAS",
+   "konkurs",
+   "fyringer",
+   "luftfart"
+  ]
+ },
+ {
+  "id": "2020-050",
+  "topics": [
+   "greenland",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "realm_unity",
+   "security"
+  ],
+  "danish_terms": [
+   "Grønland",
+   "USA",
+   "støttepakke",
+   "Rusland",
+   "Arktis"
+  ]
+ },
+ {
+  "id": "2020-051",
+  "topics": [
+   "economy_jobs",
+   "eu_europe"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Femern",
+   "tunnel",
+   "Femern-Bælt",
+   "Lolland",
+   "Tyskland"
+  ]
+ },
+ {
+  "id": "2020-052",
+  "topics": [
+   "royal_births_weddings_children",
+   "pandemic"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsparret",
+   "Kancellihuset",
+   "Fredensborg",
+   "flytning",
+   "epidemi"
+  ]
+ },
+ {
+  "id": "2020-053",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Borgen",
+   "DR",
+   "Netflix",
+   "serie",
+   "sæson"
+  ]
+ },
+ {
+  "id": "2020-054",
+  "topics": [
+   "faroe_islands",
+   "sport"
+  ],
+  "themes_evoked": [
+   "realm_unity"
+  ],
+  "danish_terms": [
+   "Færøerne",
+   "fodbold",
+   "liga",
+   "genstart",
+   "coronavirus"
+  ]
+ },
+ {
+  "id": "2020-055",
+  "topics": [
+   "culture_arts_language",
+   "integration"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Hassan",
+   "digter",
+   "Aarhus",
+   "dødsfald",
+   "digte"
+  ]
+ },
+ {
+  "id": "2020-056",
+  "topics": [
+   "terrorism",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Iran",
+   "attentatplan",
+   "retssag",
+   "efterretningstjeneste",
+   "Roskilde"
+  ]
+ },
+ {
+  "id": "2020-057",
+  "topics": [
+   "history_anniversary"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "gratitude"
+  ],
+  "danish_terms": [
+   "befrielsen",
+   "frihed",
+   "lys",
+   "dronningen",
+   "75"
+  ]
+ },
+ {
+  "id": "2020-058",
+  "topics": [
+   "pandemic",
+   "economy_jobs"
+  ],
+  "themes_evoked": [
+   "hope"
+  ],
+  "danish_terms": [
+   "genåbning",
+   "butikker",
+   "storcentre",
+   "restauranter",
+   "elever"
+  ]
+ },
+ {
+  "id": "2020-059",
+  "topics": [
+   "royal_births_weddings_children"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "prins",
+   "Joachim",
+   "prinsesse",
+   "Marie",
+   "Frankrig",
+   "hofdamer"
+  ]
+ },
+ {
+  "id": "2020-060",
+  "topics": [
+   "royal_initiatives",
+   "pandemic"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Royal-Run",
+   "kronprinsen",
+   "aflysning",
+   "Nuuk",
+   "løb"
+  ]
+ },
+ {
+  "id": "2020-061",
+  "topics": [
+   "pandemic",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "trust"
+  ],
+  "danish_terms": [
+   "Sundhedsstyrelsen",
+   "nedlukning",
+   "statsminister",
+   "mails",
+   "kritik"
+  ]
+ },
+ {
+  "id": "2020-062",
+  "topics": [
+   "equality_minorities",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "trust",
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Floyd",
+   "racisme",
+   "demonstration",
+   "USA",
+   "København"
+  ]
+ },
+ {
+  "id": "2020-063",
+  "topics": [
+   "greenland",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "realm_unity",
+   "security"
+  ],
+  "danish_terms": [
+   "USA",
+   "konsulat",
+   "Nuuk",
+   "Grønland",
+   "Arktis"
+  ]
+ },
+ {
+  "id": "2020-064",
+  "topics": [
+   "economy_jobs"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "feriepenge",
+   "udbetaling",
+   "forbrug",
+   "aftale",
+   "milliarder"
+  ]
+ },
+ {
+  "id": "2020-065",
+  "topics": [
+   "nordic_neighbours",
+   "pandemic"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "grænser",
+   "turister",
+   "Tyskland",
+   "Norge",
+   "Island",
+   "Sverige"
+  ]
+ },
+ {
+  "id": "2020-066",
+  "topics": [
+   "history_anniversary",
+   "south_schleswig_danes_abroad"
+  ],
+  "themes_evoked": [
+   "heritage_identity",
+   "togetherness"
+  ],
+  "danish_terms": [
+   "genforeningen",
+   "Sønderjylland",
+   "Valdemarsdag",
+   "1920",
+   "jubilæum"
+  ]
+ },
+ {
+  "id": "2020-067",
+  "topics": [
+   "royal_transition_jubilee",
+   "children_school"
+  ],
+  "themes_evoked": [
+   "royal_continuity",
+   "youth"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "børn",
+   "kommuner",
+   "kunstværker",
+   "Christiansborg"
+  ]
+ },
+ {
+  "id": "2020-068",
+  "topics": [
+   "pandemic",
+   "seafarers_fishing_farming"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "mink",
+   "minkfarme",
+   "coronavirus",
+   "Nordjylland",
+   "aflivning"
+  ]
+ },
+ {
+  "id": "2020-069",
+  "topics": [
+   "climate_green_transition"
+  ],
+  "themes_evoked": [
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "klimaaftale",
+   "energiøer",
+   "CO2-afgift",
+   "Jørgensen",
+   "industri"
+  ]
+ },
+ {
+  "id": "2020-070",
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "themes_evoked": [
+   "gratitude"
+  ],
+  "danish_terms": [
+   "hedebølge",
+   "sommer",
+   "strande",
+   "havtemperatur",
+   "sankthans"
+  ]
+ },
+ {
+  "id": "2020-071",
+  "topics": [
+   "royal_initiatives",
+   "climate_green_transition"
+  ],
+  "themes_evoked": [
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "kronprinsesse",
+   "Mary",
+   "WWF",
+   "Verdensnaturfonden",
+   "præsident"
+  ]
+ },
+ {
+  "id": "2020-072",
+  "topics": [
+   "sport",
+   "pandemic"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "pokalfinale",
+   "SønderjyskE",
+   "AaB",
+   "fans",
+   "Esbjerg"
+  ]
+ },
+ {
+  "id": "2020-073",
+  "topics": [
+   "equality_minorities"
+  ],
+  "themes_evoked": [
+   "trust"
+  ],
+  "danish_terms": [
+   "Bornholm",
+   "drab",
+   "racisme",
+   "demonstration",
+   "anklager"
+  ]
+ },
+ {
+  "id": "2020-074",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "FC-Midtjylland",
+   "Superliga",
+   "mesterskab",
+   "FCK",
+   "Herning"
+  ]
+ },
+ {
+  "id": "2020-075",
+  "topics": [
+   "history_anniversary",
+   "south_schleswig_danes_abroad"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "Christian-X",
+   "genforeningen",
+   "Christiansfeld",
+   "grænsen",
+   "Sønderjylland"
+  ]
+ },
+ {
+  "id": "2020-076",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Frederiksen",
+   "bryllup",
+   "Tengberg",
+   "Møn",
+   "kirke"
+  ]
+ },
+ {
+  "id": "2020-077",
+  "topics": [
+   "faroe_islands",
+   "seafarers_fishing_farming"
+  ],
+  "themes_evoked": [
+   "realm_unity"
+  ],
+  "danish_terms": [
+   "Færøerne",
+   "grindedrab",
+   "grind",
+   "hvalfangst",
+   "coronavirus"
+  ]
+ },
+ {
+  "id": "2020-078",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Dybkjær",
+   "Radikale",
+   "minister",
+   "dødsfald",
+   "politiker"
+  ]
+ },
+ {
+  "id": "2020-079",
+  "topics": [
+   "eu_europe",
+   "economy_jobs"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "EU",
+   "genopretningsfond",
+   "topmøde",
+   "rabat",
+   "Bruxelles"
+  ]
+ },
+ {
+  "id": "2020-080",
+  "topics": [
+   "usa_great_powers",
+   "greenland"
+  ],
+  "themes_evoked": [
+   "realm_unity",
+   "security"
+  ],
+  "danish_terms": [
+   "Pompeo",
+   "Kofod",
+   "Grønland",
+   "Færøerne",
+   "Arktis"
+  ]
+ },
+ {
+  "id": "2020-081",
+  "topics": [
+   "royal_births_weddings_children"
+  ],
+  "themes_evoked": [
+   "youth"
+  ],
+  "danish_terms": [
+   "prins",
+   "Felix",
+   "18",
+   "myndig",
+   "fødselsdag"
+  ]
+ },
+ {
+  "id": "2020-082",
+  "topics": [
+   "royal_travel_state_visits",
+   "history_anniversary"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "dronningen",
+   "Gråsten",
+   "køkkenhave",
+   "Benedikte",
+   "slot"
+  ]
+ },
+ {
+  "id": "2020-083",
+  "topics": [
+   "royal_illness_death"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "prins",
+   "Joachim",
+   "blodprop",
+   "operation",
+   "Toulouse"
+  ]
+ },
+ {
+  "id": "2020-084",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "Fabricius-Bjerre",
+   "komponist",
+   "Olsen-banden",
+   "dødsfald",
+   "musik"
+  ]
+ },
+ {
+  "id": "2020-085",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "responsibility"
+  ],
+  "danish_terms": [
+   "smitte",
+   "mundbind",
+   "bus",
+   "slagteri",
+   "coronavirus"
+  ]
+ },
+ {
+  "id": "2020-086",
+  "topics": [
+   "sport",
+   "pandemic"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Touren",
+   "-Départ",
+   "København",
+   "udsættelse",
+   "cykling"
+  ]
+ },
+ {
+  "id": "2020-087",
+  "topics": [
+   "nature_weather_disaster",
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "Beirut",
+   "eksplosion",
+   "Libanon",
+   "havn",
+   "ammoniumnitrat"
+  ]
+ },
+ {
+  "id": "2020-088",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "responsibility"
+  ],
+  "danish_terms": [
+   "Aarhus",
+   "smitteudbrud",
+   "mundbind",
+   "Festugen",
+   "Spanien"
+  ]
+ },
+ {
+  "id": "2020-089",
+  "topics": [
+   "economy_jobs",
+   "pandemic"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "BNP",
+   "fald",
+   "kvartal",
+   "økonomi",
+   "recession"
+  ]
+ },
+ {
+  "id": "2020-090",
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "hedebølge",
+   "tropenætter",
+   "tordenvejr",
+   "sommer",
+   "august"
+  ]
+ },
+ {
+  "id": "2020-091",
+  "topics": [
+   "welfare_elderly_health",
+   "economy_jobs"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "Arne-pension",
+   "seniorpension",
+   "nedslidte",
+   "Frederiksen",
+   "Hummelgaard"
+  ]
+ },
+ {
+  "id": "2020-092",
+  "topics": [
+   "climate_green_transition",
+   "science_research"
+  ],
+  "themes_evoked": [
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "indlandsis",
+   "Grønland",
+   "afsmeltning",
+   "Arktis",
+   "forskere"
+  ]
+ },
+ {
+  "id": "2020-093",
+  "topics": [
+   "climate_green_transition",
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "kronprinsen",
+   "Asnæsværket",
+   "Kalundborg",
+   "biomasse",
+   "kraftværk"
+  ]
+ },
+ {
+  "id": "2020-094",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "responsibility"
+  ],
+  "danish_terms": [
+   "mundbind",
+   "bus",
+   "vacciner",
+   "AstraZeneca",
+   "EU"
+  ]
+ },
+ {
+  "id": "2020-095",
+  "topics": [
+   "equality_minorities",
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [
+   "trust",
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "kronprinsesse",
+   "Mary",
+   "Pride",
+   "tale",
+   "København"
+  ]
+ },
+ {
+  "id": "2020-096",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Pia",
+   "sangerinde",
+   "Melodi--Prix",
+   "dødsfald",
+   "1966"
+  ]
+ },
+ {
+  "id": "2020-097",
+  "topics": [
+   "defence_nato_conscription"
+  ],
+  "themes_evoked": [
+   "security",
+   "trust"
+  ],
+  "danish_terms": [
+   "FE",
+   "Findsen",
+   "Bramsen",
+   "suspendering",
+   "tilsyn"
+  ]
+ },
+ {
+  "id": "2020-098",
+  "topics": [
+   "business_innovation",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsen",
+   "erhvervspris",
+   "virksomheder",
+   "eksport",
+   "København"
+  ]
+ },
+ {
+  "id": "2020-099",
+  "topics": [
+   "economy_jobs",
+   "pandemic"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "finanslov",
+   "Wammen",
+   "coronareserve",
+   "arbejdsfordeling",
+   "lønkompensation"
+  ]
+ },
+ {
+  "id": "2020-100",
+  "topics": [
+   "defence_nato_conscription",
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Rusland",
+   "kampfly",
+   "luftrum",
+   "Bornholm",
+   "ambassadør"
+  ]
+ },
+ {
+  "id": "2020-101",
+  "topics": [
+   "deployed_personnel"
+  ],
+  "themes_evoked": [
+   "gratitude",
+   "responsibility"
+  ],
+  "danish_terms": [
+   "flagdag",
+   "udsendte",
+   "soldater",
+   "veteraner",
+   "Kastellet"
+  ]
+ },
+ {
+  "id": "2020-102",
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Alternativet",
+   "Elbæk",
+   "Frie-Grønne",
+   "splittelse",
+   "Folketinget"
+  ]
+ },
+ {
+  "id": "2020-103",
+  "topics": [
+   "refugees_migration",
+   "seafarers_fishing_farming"
+  ],
+  "themes_evoked": [
+   "care",
+   "newcomers"
+  ],
+  "danish_terms": [
+   "Maersk",
+   "tankskib",
+   "migranter",
+   "Malta",
+   "Middelhavet"
+  ]
+ },
+ {
+  "id": "2020-104",
+  "topics": [
+   "other"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Madsen",
+   "ubåd",
+   "Wall",
+   "drab",
+   "dokumentar"
+  ]
+ },
+ {
+  "id": "2020-105",
+  "topics": [
+   "welfare_elderly_health",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "kronprinsesse",
+   "Mary",
+   "WHO",
+   "Europa",
+   "sundhed",
+   "København"
+  ]
+ },
+ {
+  "id": "2020-106",
+  "topics": [
+   "history_anniversary",
+   "public_debate_tone"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "trykkefrihed",
+   "Struensee",
+   "1770",
+   "ytringsfrihed",
+   "jubilæum"
+  ]
+ },
+ {
+  "id": "2020-107",
+  "topics": [
+   "royal_births_weddings_children",
+   "defence_nato_conscription"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "prins",
+   "Joachim",
+   "forsvarsattaché",
+   "Paris",
+   "ambassade"
+  ]
+ },
+ {
+  "id": "2020-108",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "responsibility"
+  ],
+  "danish_terms": [
+   "smitte",
+   "barer",
+   "restauranter",
+   "lukketid",
+   "mundbind"
+  ]
+ },
+ {
+  "id": "2020-109",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "COVID-19",
+   "dødsfald",
+   "verden",
+   "pandemi",
+   "million"
+  ]
+ },
+ {
+  "id": "2020-110",
+  "topics": [
+   "equality_minorities",
+   "public_debate_tone"
+  ],
+  "themes_evoked": [
+   "trust"
+  ],
+  "danish_terms": [
+   "MeToo",
+   "Linde",
+   "sexchikane",
+   "krænkelser",
+   "medier"
+  ]
+ },
+ {
+  "id": "2020-111",
+  "topics": [
+   "democracy_elections_politics",
+   "integration"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "folketingsåbning",
+   "statsminister",
+   "ungdomskriminalitet",
+   "indvandrere",
+   "Christiansborg"
+  ]
+ },
+ {
+  "id": "2020-112",
+  "topics": [
+   "democracy_elections_politics",
+   "equality_minorities"
+  ],
+  "themes_evoked": [
+   "trust"
+  ],
+  "danish_terms": [
+   "Østergaard",
+   "Radikale",
+   "krænkelse",
+   "formand",
+   "afgang"
+  ]
+ },
+ {
+  "id": "2020-113",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Pedersen",
+   "cykling",
+   "Gent-Wevelgem",
+   "roning",
+   "Nielsen"
+  ]
+ },
+ {
+  "id": "2020-114",
+  "topics": [
+   "culture_arts_language",
+   "other_war_conflict"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Muldvarpen",
+   "Brügger",
+   "Nordkorea",
+   "dokumentar",
+   "våbenhandel"
+  ]
+ },
+ {
+  "id": "2020-115",
+  "topics": [
+   "pandemic",
+   "seafarers_fishing_farming"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "mink",
+   "aflivning",
+   "Nordjylland",
+   "smitte",
+   "Jensen"
+  ]
+ },
+ {
+  "id": "2020-116",
+  "topics": [
+   "royal_births_weddings_children"
+  ],
+  "themes_evoked": [
+   "youth"
+  ],
+  "danish_terms": [
+   "prins",
+   "Christian",
+   "fødselsdag",
+   "kronprinsen",
+   "15"
+  ]
+ },
+ {
+  "id": "2020-117",
+  "topics": [
+   "democracy_elections_politics",
+   "equality_minorities"
+  ],
+  "themes_evoked": [
+   "trust"
+  ],
+  "danish_terms": [
+   "Jensen",
+   "overborgmester",
+   "København",
+   "krænkelser",
+   "afgang"
+  ]
+ },
+ {
+  "id": "2020-118",
+  "topics": [
+   "police_emergency_services"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Madsen",
+   "flugt",
+   "Herstedvester",
+   "fængsel",
+   "gidsel"
+  ]
+ },
+ {
+  "id": "2020-119",
+  "topics": [
+   "new_year_ritual",
+   "pandemic"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "nytårstaffel",
+   "nytårskur",
+   "aflysning",
+   "kongehuset",
+   "epidemi"
+  ]
+ },
+ {
+  "id": "2020-120",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "responsibility"
+  ],
+  "danish_terms": [
+   "forsamlingsforbud",
+   "mundbind",
+   "butikker",
+   "smitte",
+   "coronavirus"
+  ]
+ },
+ {
+  "id": "2020-121",
+  "topics": [
+   "terrorism",
+   "public_debate_tone"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Muhammed-tegninger",
+   "Frankrig",
+   "lærer",
+   "drab",
+   "ytringsfrihed"
+  ]
+ },
+ {
+  "id": "2020-122",
+  "topics": [
+   "royal_births_weddings_children",
+   "royal_initiatives"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsparret",
+   "Amalienborg",
+   "Randers",
+   "priser"
+  ]
+ },
+ {
+  "id": "2020-123",
+  "topics": [
+   "business_innovation",
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "kronprinsen",
+   "erhvervsfremstød",
+   "Holland",
+   "digitalt",
+   "eksport"
+  ]
+ },
+ {
+  "id": "2020-124",
+  "topics": [
+   "pandemic",
+   "seafarers_fishing_farming"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "mink",
+   "mutation",
+   "cluster5",
+   "aflivning",
+   "Mølbak"
+  ]
+ },
+ {
+  "id": "2020-125",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "togetherness"
+  ],
+  "danish_terms": [
+   "Nordjylland",
+   "nedlukning",
+   "kommuner",
+   "minkvariant",
+   "Storbritannien"
+  ]
+ },
+ {
+  "id": "2020-126",
+  "topics": [
+   "usa_great_powers",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "Biden",
+   "Trump",
+   "præsidentvalg",
+   "USA",
+   "valg"
+  ]
+ },
+ {
+  "id": "2020-127",
+  "topics": [
+   "democracy_elections_politics",
+   "seafarers_fishing_farming"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "trust"
+  ],
+  "danish_terms": [
+   "minksagen",
+   "lovhjemmel",
+   "aflivning",
+   "regeringen",
+   "Folketinget"
+  ]
+ },
+ {
+  "id": "2020-128",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "håndbold",
+   "EM",
+   "kvinder",
+   "Norge",
+   "værtskab"
+  ]
+ },
+ {
+  "id": "2020-129",
+  "topics": [
+   "democracy_elections_politics",
+   "seafarers_fishing_farming"
+  ],
+  "themes_evoked": [
+   "responsibility"
+  ],
+  "danish_terms": [
+   "Jensen",
+   "minister",
+   "mink",
+   "Prehn",
+   "afgang"
+  ]
+ },
+ {
+  "id": "2020-130",
+  "topics": [
+   "royal_births_weddings_children"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "prins",
+   "Joachim",
+   "prinsesse",
+   "Marie",
+   "kobberbryllup",
+   "ægteskab"
+  ]
+ },
+ {
+  "id": "2020-131",
+  "topics": [
+   "climate_green_transition",
+   "seafarers_fishing_farming"
+  ],
+  "themes_evoked": [
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "mink",
+   "massegrave",
+   "grundvand",
+   "Holstebro",
+   "Vestjylland"
+  ]
+ },
+ {
+  "id": "2020-132",
+  "topics": [
+   "seafarers_fishing_farming",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Frederiksen",
+   "minkavlere",
+   "tårer",
+   "Kolding",
+   "traktordemonstration"
+  ]
+ },
+ {
+  "id": "2020-133",
+  "topics": [
+   "pandemic",
+   "welfare_elderly_health"
+  ],
+  "themes_evoked": [
+   "hope",
+   "care"
+  ],
+  "danish_terms": [
+   "vaccinationsplan",
+   "Sundhedsstyrelsen",
+   "Brostrøm",
+   "vacciner",
+   "ældre"
+  ]
+ },
+ {
+  "id": "2020-134",
+  "topics": [
+   "greenland",
+   "faroe_islands"
+  ],
+  "themes_evoked": [
+   "realm_unity",
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "julekalender",
+   "rigsfællesskabet",
+   "dronningen",
+   "Grønland",
+   "Færøerne"
+  ]
+ },
+ {
+  "id": "2020-135",
+  "topics": [
+   "sport"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "håndbold",
+   "EM",
+   "kvinder",
+   "semifinale",
+   "Norge"
+  ]
+ },
+ {
+  "id": "2020-136",
+  "topics": [
+   "climate_green_transition"
+  ],
+  "themes_evoked": [
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "Nordsøen",
+   "olie",
+   "gas",
+   "udbudsrunder",
+   "elbiler"
+  ]
+ },
+ {
+  "id": "2020-137",
+  "topics": [
+   "economy_jobs",
+   "welfare_elderly_health"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "finanslov",
+   "ældrepleje",
+   "uddannelse",
+   "natur",
+   "Wammen"
+  ]
+ },
+ {
+  "id": "2020-138",
+  "topics": [
+   "defence_nato_conscription",
+   "royal_travel_state_visits"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "kronprinsen",
+   "NATO",
+   "øvelse",
+   "forsvaret",
+   "Steadfast"
+  ]
+ },
+ {
+  "id": "2020-139",
+  "topics": [
+   "royal_births_weddings_children",
+   "pandemic"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "prins",
+   "Christian",
+   "COVID-19",
+   "smittet",
+   "isolation",
+   "kronprinsparret"
+  ]
+ },
+ {
+  "id": "2020-140",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "responsibility"
+  ],
+  "danish_terms": [
+   "nedlukning",
+   "kommuner",
+   "restauranter",
+   "gymnasier",
+   "smitte"
+  ]
+ },
+ {
+  "id": "2020-141",
+  "topics": [
+   "greenland",
+   "history_anniversary"
+  ],
+  "themes_evoked": [
+   "realm_unity",
+   "care"
+  ],
+  "danish_terms": [
+   "undskyldning",
+   "eksperimentbørn",
+   "Grønland",
+   "1951",
+   "Frederiksen"
+  ]
+ },
+ {
+  "id": "2020-142",
+  "topics": [
+   "usa_great_powers"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "Rusland",
+   "spion",
+   "sigtelse",
+   "efterretningstjeneste",
+   "energiteknologi"
+  ]
+ },
+ {
+  "id": "2020-143",
+  "topics": [
+   "culture_arts_language"
+  ],
+  "themes_evoked": [
+   "gratitude"
+  ],
+  "danish_terms": [
+   "Druk",
+   "Vinterberg",
+   "Mikkelsen",
+   "filmpris",
+   "Europa"
+  ]
+ },
+ {
+  "id": "2020-144",
+  "topics": [
+   "democracy_elections_politics",
+   "refugees_migration"
+  ],
+  "themes_evoked": [
+   "freedom_democracy",
+   "trust"
+  ],
+  "danish_terms": [
+   "Støjberg",
+   "instrukskommissionen",
+   "asylpar",
+   "ulovlig",
+   "Folketinget"
+  ]
+ },
+ {
+  "id": "2020-145",
+  "topics": [
+   "culture_arts_language",
+   "history_anniversary"
+  ],
+  "themes_evoked": [
+   "heritage_identity"
+  ],
+  "danish_terms": [
+   "Kunstakademiet",
+   "rektor",
+   "buste",
+   "Frederik-V",
+   "kolonialisme"
+  ]
+ },
+ {
+  "id": "2020-146",
+  "topics": [
+   "pandemic",
+   "church_faith_christmas"
+  ],
+  "themes_evoked": [
+   "togetherness",
+   "responsibility"
+  ],
+  "danish_terms": [
+   "nedlukning",
+   "jul",
+   "butikker",
+   "skoler",
+   "Frederiksen"
+  ]
+ },
+ {
+  "id": "2020-147",
+  "topics": [
+   "equality_minorities",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "freedom_democracy"
+  ],
+  "danish_terms": [
+   "samtykkelov",
+   "voldtægt",
+   "Folketinget",
+   "Hækkerup",
+   "lov"
+  ]
+ },
+ {
+  "id": "2020-148",
+  "topics": [
+   "church_faith_christmas",
+   "new_year_ritual"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "dronningen",
+   "jul",
+   "Marselisborg",
+   "nytårskur",
+   "aflysning"
+  ]
+ },
+ {
+  "id": "2020-149",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "hope"
+  ],
+  "danish_terms": [
+   "vaccination",
+   "Pfizer",
+   "BioNTech",
+   "vaccine",
+   "COVID-19"
+  ]
+ },
+ {
+  "id": "2020-L01",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "security"
+  ],
+  "danish_terms": [
+   "fly",
+   "Storbritannien",
+   "variant",
+   "Sverige",
+   "indrejseforbud"
+  ]
+ },
+ {
+  "id": "2020-L02",
+  "topics": [
+   "pandemic",
+   "eu_europe"
+  ],
+  "themes_evoked": [
+   "hope"
+  ],
+  "danish_terms": [
+   "EMA",
+   "vaccine",
+   "Pfizer",
+   "EU",
+   "godkendelse"
+  ]
+ },
+ {
+  "id": "2020-L03",
+  "topics": [
+   "seafarers_fishing_farming",
+   "democracy_elections_politics"
+  ],
+  "themes_evoked": [
+   "nature_climate"
+  ],
+  "danish_terms": [
+   "mink",
+   "opgravning",
+   "minkavl",
+   "forbud",
+   "epidemilov"
+  ]
+ },
+ {
+  "id": "2020-L04",
+  "topics": [
+   "pandemic",
+   "welfare_elderly_health"
+  ],
+  "themes_evoked": [
+   "care"
+  ],
+  "danish_terms": [
+   "hospitaler",
+   "indlagte",
+   "COVID-19",
+   "patienter",
+   "sygehuse"
+  ]
+ },
+ {
+  "id": "2020-L05",
+  "topics": [
+   "church_faith_christmas",
+   "royal_births_weddings_children"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "dronningen",
+   "jul",
+   "Marselisborg",
+   "prins",
+   "Joachim"
+  ]
+ },
+ {
+  "id": "2020-L06",
+  "topics": [
+   "eu_europe",
+   "seafarers_fishing_farming"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Brexit",
+   "handelsaftale",
+   "Storbritannien",
+   "fiskere",
+   "EU"
+  ]
+ },
+ {
+  "id": "2020-L07",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "togetherness"
+  ],
+  "danish_terms": [
+   "nedlukning",
+   "butikker",
+   "skoler",
+   "juledag",
+   "coronavirus"
+  ]
+ },
+ {
+  "id": "2020-L08",
+  "topics": [
+   "pandemic",
+   "welfare_elderly_health"
+  ],
+  "themes_evoked": [
+   "hope"
+  ],
+  "danish_terms": [
+   "vaccination",
+   "Pfizer",
+   "vacciner",
+   "første",
+   "ældre"
+  ]
+ },
+ {
+  "id": "2020-L09",
+  "topics": [
+   "pandemic"
+  ],
+  "themes_evoked": [
+   "responsibility"
+  ],
+  "danish_terms": [
+   "nedlukning",
+   "forlængelse",
+   "januar",
+   "Frederiksen",
+   "regeringen"
+  ]
+ },
+ {
+  "id": "2020-L10",
+  "topics": [
+   "democracy_elections_politics",
+   "refugees_migration"
+  ],
+  "themes_evoked": [],
+  "danish_terms": [
+   "Støjberg",
+   "Venstre",
+   "næstformand",
+   "Ellemann-Jensen",
+   "asylsagen"
+  ]
+ }
+]

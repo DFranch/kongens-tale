@@ -462,11 +462,11 @@
  {
   "id": "2025-031",
   "topics": [
-   "economy_jobs",
-   "heritage_identity"
+   "economy_jobs"
   ],
   "themes_evoked": [
-   "change"
+   "change",
+   "heritage_identity"
   ],
   "danish_terms": [
    "PostNord",
@@ -569,7 +569,9 @@
   ],
   "danish_terms": [
    "jordskælv",
-   "Myanmar"
+   "Myanmar",
+   "ofre",
+   "nødhjælp"
   ]
  },
  {
@@ -658,9 +660,9 @@
   ],
   "danish_terms": [
    "besættelsen",
-   "9. april",
-   "1940",
-   "Tyskland"
+   "Tyskland",
+   "værnemagten",
+   "mindedag"
   ]
  },
  {
@@ -764,7 +766,7 @@
   ],
   "danish_terms": [
    "befrielsen",
-   "4. maj",
+   "befrielsesaften",
    "lys",
    "Ryvangen",
    "Vor Frue Kirke"
@@ -1341,7 +1343,7 @@
    "USA",
    "Løkke",
    "Grønland",
-   "chargé d'affaires"
+   "chargé"
   ]
  },
  {
@@ -1609,8 +1611,9 @@
    "youth"
   ],
   "danish_terms": [
-   "Folketingets åbning",
-   "sociale medier",
+   "Folketinget",
+   "åbning",
+   "medier",
    "forbud",
    "Frederiksen",
    "børn"

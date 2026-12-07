@@ -279,7 +279,7 @@
    "brev",
    "Støre",
    "Grønland",
-   "Nobels fredspris"
+   "fredspris"
   ]
  },
  {
@@ -788,7 +788,7 @@
   "themes_evoked": [],
   "danish_terms": [
    "dronningerunde",
-   "kongelig undersøger",
+   "undersøger",
    "Frederiksen",
    "Amalienborg",
    "kongen"
@@ -1098,7 +1098,7 @@
   "themes_evoked": [],
   "danish_terms": [
    "dronningerunde",
-   "kongelig undersøger",
+   "undersøger",
    "Poulsen",
    "Løkke",
    "kongen"
@@ -1230,7 +1230,7 @@
   "themes_evoked": [],
   "danish_terms": [
    "dronningerunde",
-   "kongelig undersøger",
+   "undersøger",
    "Frederiksen",
    "Amalienborg",
    "mandater"
@@ -1331,7 +1331,7 @@
    "heritage_identity"
   ],
   "danish_terms": [
-   "store bededag",
+   "bededag",
    "helligdag",
    "regeringsgrundlag",
    "Dyhr"
@@ -1489,7 +1489,7 @@
   "danish_terms": [
    "Hvidt",
    "historiker",
-   "Folketingets bibliotek",
+   "Folketinget",
    "død"
   ]
  },
@@ -1519,7 +1519,7 @@
   "themes_evoked": [],
   "danish_terms": [
    "Mads Pedersen",
-   "grøn trøje",
+   "trøje",
    "Tour de France"
   ]
  },
@@ -1561,7 +1561,7 @@
   "danish_terms": [
    "Norman Svendsen",
    "biskop",
-   "kongelig konfessionarius",
+   "konfessionarius",
    "død"
   ]
  },
@@ -1959,11 +1959,12 @@
    "freedom_democracy"
   ],
   "danish_terms": [
-   "Folketingets åbning",
+   "Folketinget",
+   "åbning",
    "Frederiksen",
    "Grønland",
    "pension",
-   "store bededag"
+   "bededag"
   ]
  },
  {

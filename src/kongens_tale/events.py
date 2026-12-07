@@ -8,6 +8,8 @@ import collections
 import json
 from pathlib import Path
 
+from .settlement import tokenize
+
 ROOT = Path(__file__).resolve().parents[2]
 DOSSIERS = ROOT / "data/raw/dossiers"
 TAGS = ROOT / "data/processed/event_tags"
@@ -41,7 +43,7 @@ class EventContext:
                     self.topic_max[year, topic] = max(self.topic_max[year, topic], sal)
                 for theme in tag["themes_evoked"]:
                     self.theme_mass[year, theme] += sal / len(tag["themes_evoked"])
-                for term in {t.lower() for t in tag["danish_terms"]}:
+                for term in {w for t in tag["danish_terms"] for w in tokenize(t)}:
                     self.term_max[year, term] = max(self.term_max[year, term], sal)
                     self.term_count[year, term] += 1
 
