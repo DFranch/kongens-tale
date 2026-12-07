@@ -3,7 +3,7 @@ name = "kongens-tale"
 version = "0.1.0"
 description = "Forecasting which words are said in the Danish monarch's New Year's speech"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = ["numpy"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

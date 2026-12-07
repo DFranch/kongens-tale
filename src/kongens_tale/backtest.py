@@ -1,0 +1,246 @@
+"""Walk-forward backtest: for each test year, predict from earlier speeches only.
+
+One observation is a (year, selection) pair; the label is the settlement matcher's answer.
+The locked years (2020-2025) are refused unless the caller passes locked=True, which
+is done once, after the experiment ladder is frozen (PLAN.md section 9.2).
+"""
+from __future__ import annotations
+
+import csv
+import math
+from dataclasses import dataclass, field
+from pathlib import Path
+
+import numpy as np
+
+from .settlement import accepted_forms, count_occurrences, tokenize
+
+ROOT = Path(__file__).resolve().parents[2]
+TEXT = ROOT / "data/raw/speeches/text"
+PROCESSED = ROOT / "data/processed"
+FIRST_YEAR = 1972
+LOCKED_FROM = 2020
+RITUAL_SLOTS = {"opening", "greenland", "faroe_islands", "danes_abroad", "services",
+                "royal_family", "thanks", "closing"}
+FEATURES = ("logit_rate_all", "logit_rate_10", "logit_rate_recency", "last1", "last3",
+            "gap", "log_mean_count", "ritual_share", "never_said")
+BASELINE_FEATURES = ("logit_rate_all", "last1", "last3")
+
+
+# ---------------------------------------------------------------- data
+
+@dataclass
+class Corpus:
+    years: list[int]                              # years with a speech, ascending
+    paragraphs: dict[int, list[list[str]]]        # year -> paragraphs -> tokens
+    slots: dict[int, list[set[str]]] = field(default_factory=dict)  # year -> paragraph -> slots (both annotators)
+
+    def tokens(self, year: int) -> list[str]:
+        return [t for p in self.paragraphs[year] for t in p]
+
+
+def load_corpus(last_year: int) -> Corpus:
+    """Speeches from 1972 up to and including last_year. Later files are never opened."""
+    paragraphs = {}
+    for year in range(FIRST_YEAR, last_year + 1):
+        path = TEXT / f"{year}.txt"
+        if path.exists():
+            blocks = [b for b in path.read_text(encoding="utf-8").split("\n\n") if b.strip()]
+            paragraphs[year] = [tokenize(b) for b in blocks]
+    slots: dict[int, list[set[str]]] = {y: [set() for _ in p] for y, p in paragraphs.items()}
+    labels = PROCESSED / "paragraph_labels.csv"
+    if labels.exists():
+        with labels.open(encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                y = int(row["year"])
+                if y in slots:
+                    slots[y][int(row["i"])].update((row["slot_a"], row["slot_b"]))
+    return Corpus(sorted(paragraphs), paragraphs, slots)
+
+
+def selections_from_2026_lists() -> list[str]:
+    """Stand-in vocabulary: every distinct 2026 selection, one per set of accepted forms."""
+    seen, out = set(), []
+    with (PROCESSED / "selections_2026.csv").open(encoding="utf-8") as fh:
+        for row in csv.DictReader(fh):
+            if row["accepted_forms"] not in seen:
+                seen.add(row["accepted_forms"])
+                out.append(row["selection"])
+    return out
+
+
+# ---------------------------------------------------------------- features
+
+def logit(p: float) -> float:
+    p = min(max(p, 1e-4), 1 - 1e-4)
+    return math.log(p / (1 - p))
+
+
+class History:
+    """Per-selection counts in every speech, so features are cheap to compute."""
+
+    def __init__(self, corpus: Corpus, selections: list[str]):
+        self.corpus, self.selections = corpus, selections
+        self.count = {}    # (selection, year) -> occurrences
+        self.ritual = {}   # (selection, year) -> occurrences inside ritual slots
+        for sel in selections:
+            for y in corpus.years:
+                total = ritual = 0
+                for tokens, slots in zip(corpus.paragraphs[y], corpus.slots[y]):
+                    c = count_occurrences(sel, tokens)
+                    total += c
+                    if c and slots and slots <= RITUAL_SLOTS:
+                        ritual += c
+                # a phrase can straddle nothing: paragraphs are separate blocks of text
+                self.count[sel, y], self.ritual[sel, y] = total, ritual
+
+    def said(self, sel: str, year: int) -> int:
+        return int(self.count[sel, year] > 0)
+
+    def features(self, sel: str, year: int, prior: float) -> dict[str, float] | None:
+        past = [y for y in self.corpus.years if y < year]
+        if len(past) < 10:
+            return None
+        said = [self.count[sel, y] > 0 for y in past]
+        k = 4.0  # prior strength, in speeches
+
+        def rate(flags, weights=None):
+            weights = weights or [1.0] * len(flags)
+            return (sum(w for f, w in zip(flags, weights) if f) + k * prior) / (sum(weights) + k)
+
+        decay = [0.5 ** ((year - y) / 5.0) for y in past]
+        last = max((y for y, s in zip(past, said) if s), default=None)
+        counts = [self.count[sel, y] for y in past[-10:] if self.count[sel, y]]
+        ritual = sum(self.ritual[sel, y] for y in past[-10:])
+        return {
+            "logit_rate_all": logit(rate(said)),
+            "logit_rate_10": logit(rate(said[-10:])),
+            "logit_rate_recency": logit(rate(said, decay)),
+            "last1": float(said[-1]),
+            "last3": float(any(said[-3:])),
+            "gap": min(year - last, 30) / 30 if last else 1.0,
+            "log_mean_count": math.log(sum(counts) / len(counts)) if counts else 0.0,
+            "ritual_share": ritual / sum(counts) if counts else 0.0,
+            "never_said": float(last is None),
+        }
+
+
+# ---------------------------------------------------------------- models
+
+def fit_logistic(x: np.ndarray, y: np.ndarray, l2: float) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    """L2-penalised logistic regression by Newton's method. Returns (mean, scale, weights)."""
+    mean, scale = x.mean(0), x.std(0)
+    scale[scale == 0] = 1.0
+    z = np.hstack([np.ones((len(x), 1)), (x - mean) / scale])
+    w = np.zeros(z.shape[1])
+    penalty = np.eye(z.shape[1]) * l2
+    penalty[0, 0] = 0.0
+    for _ in range(50):
+        p = 1 / (1 + np.exp(-z @ w))
+        grad = z.T @ (p - y) + penalty @ w
+        hess = (z * (p * (1 - p))[:, None]).T @ z + penalty
+        step = np.linalg.solve(hess, grad)
+        w -= step
+        if np.abs(step).max() < 1e-8:
+            break
+    return mean, scale, w
+
+
+def predict_logistic(model, x: np.ndarray) -> np.ndarray:
+    mean, scale, w = model
+    z = np.hstack([np.ones((len(x), 1)), (x - mean) / scale])
+    return 1 / (1 + np.exp(-z @ w))
+
+
+# ---------------------------------------------------------------- backtest
+
+@dataclass
+class Row:
+    year: int
+    selection: str
+    label: int
+    feats: dict[str, float]
+    preds: dict[str, float] = field(default_factory=dict)
+
+
+def build_rows(history: History, years: list[int]) -> list[Row]:
+    rows = []
+    for year in years:
+        past = [y for y in history.corpus.years if y < year]
+        # prior for smoothing: average rate over the vocabulary in earlier speeches only
+        prior = float(np.mean([history.said(s, y) for s in history.selections for y in past])) if past else 0.1
+        for sel in history.selections:
+            feats = history.features(sel, year, prior)
+            if feats is not None:
+                rows.append(Row(year, sel, history.said(sel, year), feats))
+    return rows
+
+
+def walk_forward(test_years: list[int], selections: list[str] | None = None,
+                 l2: float = 10.0, locked: bool = False) -> list[Row]:
+    """Predict each test year from earlier years only. Returns the test rows with predictions."""
+    if max(test_years) >= LOCKED_FROM and not locked:
+        raise ValueError("Locked years (2020-2025) are run once, after the ladder is frozen.")
+    corpus = load_corpus(max(test_years))
+    selections = selections or selections_from_2026_lists()
+    history = History(corpus, selections)
+    rows = build_rows(history, [y for y in corpus.years if y <= max(test_years)])
+    out = []
+    for year in test_years:
+        train = [r for r in rows if r.year < year]
+        test = [r for r in rows if r.year == year]
+        if not test:
+            continue
+        y = np.array([r.label for r in train], dtype=float)
+        for name, cols in (("B3", BASELINE_FEATURES), ("E1", FEATURES)):
+            model = fit_logistic(np.array([[r.feats[c] for c in cols] for r in train]), y, l2)
+            p = predict_logistic(model, np.array([[r.feats[c] for c in cols] for r in test]))
+            for r, v in zip(test, p):
+                r.preds[name] = float(v)
+        # B1: how often a word was said, given whether it was said last year / in the last three
+        cell = {}
+        for r in train:
+            cell.setdefault((r.feats["last1"], r.feats["last3"]), []).append(r.label)
+        base = float(y.mean())
+        for r in test:
+            got = cell.get((r.feats["last1"], r.feats["last3"]), [])
+            r.preds["B1"] = (sum(got) + base) / (len(got) + 1)
+            r.preds["B0"] = 1 / (1 + math.exp(-r.feats["logit_rate_all"]))
+        out.extend(test)
+    return out
+
+
+# ---------------------------------------------------------------- scoring
+
+def brier(rows: list[Row], name: str) -> float:
+    return float(np.mean([(r.preds[name] - r.label) ** 2 for r in rows]))
+
+
+def log_loss(rows: list[Row], name: str) -> float:
+    return float(np.mean([-math.log(max(1e-6, r.preds[name] if r.label else 1 - r.preds[name])) for r in rows]))
+
+
+def calibration_slope(rows: list[Row], name: str) -> float:
+    x = np.array([[logit(r.preds[name])] for r in rows])
+    y = np.array([r.label for r in rows], dtype=float)
+    mean, scale, w = fit_logistic(x, y, 0.0)
+    return float(w[1] / scale[0])
+
+
+def skill(rows: list[Row], name: str, base: str) -> float:
+    return 1 - brier(rows, name) / brier(rows, base)
+
+
+def bootstrap_skill(rows: list[Row], name: str, base: str, n: int = 2000, seed: int = 0) -> tuple[float, float]:
+    """95% interval for Brier skill, resampling whole years."""
+    by_year: dict[int, list[Row]] = {}
+    for r in rows:
+        by_year.setdefault(r.year, []).append(r)
+    years = sorted(by_year)
+    rng = np.random.default_rng(seed)
+    vals = []
+    for _ in range(n):
+        sample = [r for y in rng.choice(years, len(years)) for r in by_year[int(y)]]
+        vals.append(skill(sample, name, base))
+    lo, hi = np.percentile(vals, [2.5, 97.5])
+    return float(lo), float(hi)
