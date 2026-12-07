@@ -16,3 +16,5 @@ What was decided, tried, kept and dropped, and why. Newest last.
 | 2026-12-07 | Phases start without waiting for approval; approval only for irreversible steps or changes of direction | Project owner's instruction |
 | 2026-12-07 | Full speech texts are not committed; the repo keeps links, a fetch script and derived data until reuse terms are checked | Sources publish the texts with the publisher's permission |
 | 2026-12-07 | Year dossiers are piloted on 2024, 2025 and 2026 before the other years are collected | Checks that the schema and the no-hindsight rule work before spending on 20+ more years |
+| 2026-12-07 | The prediction target is the text published on kongehuset.dk, in the exact forms a selection lists | That is what the bookmakers with readable rules settle on |
+| 2026-12-07 | Remaining year dossiers start from script-fetched, dated documents rather than agent search | Pilot agents reported that their event selection leaned on memory past the cutoff |

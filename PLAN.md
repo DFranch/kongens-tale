@@ -1,6 +1,6 @@
 # Plan: predicting the words of the King's New Year's speech
 
-Status: **Phase 0 in progress.** Target: the speech on 31 December 2026 at 18:00 (Frederik X's third).
+Status: **Phase 0 done; Phase 1 first wave done (remaining year dossiers and past word lists still to collect).** Section 14 lists what the findings changed. Target: the speech on 31 December 2026 at 18:00 (Frederik X's third).
 
 ## 1. The question, stated so it can be tested
 
@@ -308,3 +308,22 @@ One command reruns the whole backtest from `data/raw/`, with fixed random seeds.
 
 1. The exact set of bookmakers, once A0 has compared rules, limits and prices.
 2. Whether to store full speech texts in the repo or only links plus derived data (to be checked against the terms of the sources in Phase 1).
+
+## 14. What Phase 0 and Phase 1 changed
+
+Findings from the first collection round, and the change each one makes to the plan above. Sources are in `data/markets/`, `data/raw/` and `docs/literature/`.
+
+| Finding | Change |
+|---|---|
+| Bookmakers whose rules could be read (Danske Spil, Unibet) settle on the **text published on kongehuset.dk**, not on the broadcast. Inflected forms count only when the selection lists them ("Krig/-en"). | The target is the published manuscript. The settlement matcher works on exact listed forms. Section 1's worry about spoken deviations no longer applies to these bookmakers. |
+| Other market types exist: over/under on how often a word appears (two-sided) and three-word combinations. | Count markets are added as a target; they are the only two-sided markets found. Combinations need joint probabilities, which the topic and theme routes can give. |
+| Real multi-bookmaker prices exist for 2025 (about 500 words across five bookmakers) and partial lists for 2023–2024, plus full 2026 snapshots. | A real market comparison is possible for 2025, as part of the locked run. It is one year, so it is an illustration, not proof. Section 9.5's stand-in market stays for the other years. |
+| In 2018 and 2019 about one word in ten on the list was said (34 of 300+, 26 of 265). | Sets the base rate for a listed word, and a first sanity check for calibration. |
+| Research on "mention markets": a word's own history is the baseline to beat, language-model gains shrink sharply in honest tests, and "yes" tends to be overpriced. | "Said in recent speeches" (B1) is the headline baseline. Any language-model backtest is reported as an upper bound. Expect few value bets and keep the edge threshold high. |
+| Research: a damped update of the market price beat both the market and the model alone. | Section 10 step 2 stands; the blending weight is fixed and written down before odds are compared. |
+| Research: borrow from an earlier regime with a discounted prior; score calibration with stable reliability diagrams; bootstrap over whole speeches. | E1's pooling of Margrethe's speeches uses a discount fixed in advance, with a sensitivity check. Calibration plots follow that method. |
+| The draft reaches the monarch around mid-November; the text went to the broadcaster's subtitler two days ahead in 2023; the press gets no advance copy. The latest outside event ever included came five days before the speech. | Supports H9. Late odds moves remain a warning sign. The 27 and 30 December refreshes stay. |
+| The office of Cabinet Secretary was abolished in January 2024; who helps Frederik X write is not documented. | The "two voices" rung (E4) rests on weaker ground for Frederik and is first to be dropped. |
+| Pilot dossiers (2024, 2025, 2026) pass the cutoff check, but the agents report that event selection leaned on their own memory, several Danish news sites could not be read, and salience is a judgement. | For the remaining years, the Wikipedia as-of pages and the royal house news archive are fetched by script first and handed to the agents, so selection starts from dated documents. Salience is cross-checked against measured news volume where available. |
+| The 1979 speech is missing from every reachable source. | 53 of 54 speeches are in the corpus; 1979 is treated as missing unless a library copy turns up. |
+| Ready-made resources exist: a Danish NLP pipeline, a dated corpus of Danish speeches, and a multi-country corpus of royal year-end speeches. | Adopted for Phase 2 where licences allow; the royal corpora are used to cross-check our texts. |
