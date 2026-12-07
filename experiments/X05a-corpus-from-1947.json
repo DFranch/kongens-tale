@@ -1,0 +1,24 @@
+{
+  "id": "X05a-corpus-from-1947",
+  "date": "2026-12-07",
+  "hypothesis": "Adding Frederik IX's speeches (1947-1971) as history does not hurt predictions for 1990-2019.",
+  "source_of_idea": "Needed before testing new-monarch features, which require a change of monarch inside the corpus.",
+  "test_years": [
+    1990,
+    2019
+  ],
+  "periods": [
+    [
+      2008,
+      2019
+    ]
+  ],
+  "base": {
+    "model": "E4"
+  },
+  "candidate": {
+    "model": "E4",
+    "first_year": 1947
+  },
+  "decision_rule": "Proceed with the longer corpus if log loss on all selections is not worse than -0.5%."
+}

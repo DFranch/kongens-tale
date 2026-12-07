@@ -1,0 +1,6388 @@
+[
+{
+"id": 0,
+"selection": "Dronning Mary",
+"accepted_forms": [
+"dronning mary"
+]
+},
+{
+"id": 1,
+"selection": "Folk(et)",
+"accepted_forms": [
+"folk",
+"folket"
+]
+},
+{
+"id": 2,
+"selection": "Verden",
+"accepted_forms": [
+"verden"
+]
+},
+{
+"id": 3,
+"selection": "Europa",
+"accepted_forms": [
+"europa"
+]
+},
+{
+"id": 4,
+"selection": "Glæde",
+"accepted_forms": [
+"glæde"
+]
+},
+{
+"id": 5,
+"selection": "Kronprinsen",
+"accepted_forms": [
+"kronprinsen"
+]
+},
+{
+"id": 6,
+"selection": "Børn",
+"accepted_forms": [
+"børn"
+]
+},
+{
+"id": 7,
+"selection": "Isabella",
+"accepted_forms": [
+"isabella"
+]
+},
+{
+"id": 8,
+"selection": "Ukraine",
+"accepted_forms": [
+"ukraine"
+]
+},
+{
+"id": 9,
+"selection": "Unge",
+"accepted_forms": [
+"unge"
+]
+},
+{
+"id": 10,
+"selection": "Dronning Margrethe",
+"accepted_forms": [
+"dronning margrethe"
+]
+},
+{
+"id": 11,
+"selection": "Håb",
+"accepted_forms": [
+"håb"
+]
+},
+{
+"id": 12,
+"selection": "Særlig",
+"accepted_forms": [
+"særlig"
+]
+},
+{
+"id": 13,
+"selection": "Generationer",
+"accepted_forms": [
+"generationer"
+]
+},
+{
+"id": 14,
+"selection": "Forskellige",
+"accepted_forms": [
+"forskellige"
+]
+},
+{
+"id": 15,
+"selection": "Sommer",
+"accepted_forms": [
+"sommer"
+]
+},
+{
+"id": 16,
+"selection": "Fødselsdag(e)",
+"accepted_forms": [
+"fødselsdag",
+"fødselsdage"
+]
+},
+{
+"id": 17,
+"selection": "Hverdag",
+"accepted_forms": [
+"hverdag"
+]
+},
+{
+"id": 18,
+"selection": "Muligheder",
+"accepted_forms": [
+"muligheder"
+]
+},
+{
+"id": 19,
+"selection": "Norge",
+"accepted_forms": [
+"norge"
+]
+},
+{
+"id": 20,
+"selection": "Respekt",
+"accepted_forms": [
+"respekt"
+]
+},
+{
+"id": 21,
+"selection": "USA",
+"accepted_forms": [
+"usa"
+]
+},
+{
+"id": 22,
+"selection": "Josephine",
+"accepted_forms": [
+"josephine"
+]
+},
+{
+"id": 23,
+"selection": "Nordatlanten",
+"accepted_forms": [
+"nordatlanten"
+]
+},
+{
+"id": 24,
+"selection": "Afstand",
+"accepted_forms": [
+"afstand"
+]
+},
+{
+"id": 25,
+"selection": "Ensomhed",
+"accepted_forms": [
+"ensomhed"
+]
+},
+{
+"id": 26,
+"selection": "Jul",
+"accepted_forms": [
+"jul"
+]
+},
+{
+"id": 27,
+"selection": "Kultur",
+"accepted_forms": [
+"kultur"
+]
+},
+{
+"id": 28,
+"selection": "Skærm",
+"accepted_forms": [
+"skærm"
+]
+},
+{
+"id": 29,
+"selection": "Håndbold",
+"accepted_forms": [
+"håndbold"
+]
+},
+{
+"id": 30,
+"selection": "Sygeplejersker",
+"accepted_forms": [
+"sygeplejersker"
+]
+},
+{
+"id": 31,
+"selection": "Penge",
+"accepted_forms": [
+"penge"
+]
+},
+{
+"id": 32,
+"selection": "Beskæftigelse / Besættelse",
+"accepted_forms": [
+"beskæftigelse",
+"besættelse"
+]
+},
+{
+"id": 33,
+"selection": "Kreativitet",
+"accepted_forms": [
+"kreativitet"
+]
+},
+{
+"id": 34,
+"selection": "Folk på søen",
+"accepted_forms": [
+"folk på søen"
+]
+},
+{
+"id": 35,
+"selection": "Fake News",
+"accepted_forms": [
+"fake news"
+]
+},
+{
+"id": 36,
+"selection": "Udkants Danmark",
+"accepted_forms": [
+"udkants danmark"
+]
+},
+{
+"id": 37,
+"selection": "Deepfake",
+"accepted_forms": [
+"deepfake"
+]
+},
+{
+"id": 38,
+"selection": "Mors dreng",
+"accepted_forms": [
+"mors dreng"
+]
+},
+{
+"id": 39,
+"selection": "Six Seven",
+"accepted_forms": [
+"six seven"
+]
+},
+{
+"id": 40,
+"selection": "Skibidi",
+"accepted_forms": [
+"skibidi"
+]
+},
+{
+"id": 41,
+"selection": "Sonderthon",
+"accepted_forms": [
+"sonderthon"
+]
+},
+{
+"id": 42,
+"selection": "Krig/-en",
+"accepted_forms": [
+"krig",
+"krigen"
+]
+},
+{
+"id": 43,
+"selection": "Forsvaret",
+"accepted_forms": [
+"forsvaret"
+]
+},
+{
+"id": 44,
+"selection": "Glæde/-r",
+"accepted_forms": [
+"glæde",
+"glæder"
+]
+},
+{
+"id": 45,
+"selection": "Udsendte",
+"accepted_forms": [
+"udsendte"
+]
+},
+{
+"id": 46,
+"selection": "Australien",
+"accepted_forms": [
+"australien"
+]
+},
+{
+"id": 47,
+"selection": "Beredskabet",
+"accepted_forms": [
+"beredskabet"
+]
+},
+{
+"id": 48,
+"selection": "Fred/-en",
+"accepted_forms": [
+"fred",
+"freden"
+]
+},
+{
+"id": 49,
+"selection": "Politi/-et",
+"accepted_forms": [
+"politi",
+"politiet"
+]
+},
+{
+"id": 50,
+"selection": "Stolt/-e",
+"accepted_forms": [
+"stolt",
+"stolte"
+]
+},
+{
+"id": 51,
+"selection": "Taknemmelig/-hed",
+"accepted_forms": [
+"taknemmelig",
+"taknemmelighed"
+]
+},
+{
+"id": 52,
+"selection": "2026",
+"accepted_forms": [
+"2026"
+]
+},
+{
+"id": 53,
+"selection": "Nytårsaften",
+"accepted_forms": [
+"nytårsaften"
+]
+},
+{
+"id": 54,
+"selection": "Royal Run",
+"accepted_forms": [
+"royal run"
+]
+},
+{
+"id": 55,
+"selection": "Soldater",
+"accepted_forms": [
+"soldater"
+]
+},
+{
+"id": 56,
+"selection": "Nytårshilsen",
+"accepted_forms": [
+"nytårshilsen"
+]
+},
+{
+"id": 57,
+"selection": "2027",
+"accepted_forms": [
+"2027"
+]
+},
+{
+"id": 58,
+"selection": "Arbejde/-t",
+"accepted_forms": [
+"arbejde",
+"arbejdet"
+]
+},
+{
+"id": 59,
+"selection": "Christian",
+"accepted_forms": [
+"christian"
+]
+},
+{
+"id": 60,
+"selection": "Frihed/-en",
+"accepted_forms": [
+"frihed",
+"friheden"
+]
+},
+{
+"id": 61,
+"selection": "Håb/-et",
+"accepted_forms": [
+"håb",
+"håbet"
+]
+},
+{
+"id": 62,
+"selection": "Nærmeste",
+"accepted_forms": [
+"nærmeste"
+]
+},
+{
+"id": 63,
+"selection": "Sikkerhed",
+"accepted_forms": [
+"sikkerhed"
+]
+},
+{
+"id": 64,
+"selection": "Sydslesvig",
+"accepted_forms": [
+"sydslesvig"
+]
+},
+{
+"id": 65,
+"selection": "Særlig/-t",
+"accepted_forms": [
+"særlig",
+"særligt"
+]
+},
+{
+"id": 66,
+"selection": "Uro/-en",
+"accepted_forms": [
+"uro",
+"uroen"
+]
+},
+{
+"id": 67,
+"selection": "Zelenskyj",
+"accepted_forms": [
+"zelenskyj"
+]
+},
+{
+"id": 68,
+"selection": "Forpligtet",
+"accepted_forms": [
+"forpligtet"
+]
+},
+{
+"id": 69,
+"selection": "Fællesskab/-et",
+"accepted_forms": [
+"fællesskab",
+"fællesskabet"
+]
+},
+{
+"id": 70,
+"selection": "Kongeriget Danmark",
+"accepted_forms": [
+"kongeriget danmark"
+]
+},
+{
+"id": 71,
+"selection": "Mindretal",
+"accepted_forms": [
+"mindretal"
+]
+},
+{
+"id": 72,
+"selection": "Ansvar",
+"accepted_forms": [
+"ansvar"
+]
+},
+{
+"id": 73,
+"selection": "Klima/-et",
+"accepted_forms": [
+"klima",
+"klimaet"
+]
+},
+{
+"id": 74,
+"selection": "NATO",
+"accepted_forms": [
+"nato"
+]
+},
+{
+"id": 75,
+"selection": "Rigsfællesskab/-et",
+"accepted_forms": [
+"rigsfællesskab",
+"rigsfællesskabet"
+]
+},
+{
+"id": 76,
+"selection": "Sommer/-en",
+"accepted_forms": [
+"sommer",
+"sommeren"
+]
+},
+{
+"id": 77,
+"selection": "Traditioner",
+"accepted_forms": [
+"traditioner"
+]
+},
+{
+"id": 78,
+"selection": "Arktis",
+"accepted_forms": [
+"arktis"
+]
+},
+{
+"id": 79,
+"selection": "Forbundne",
+"accepted_forms": [
+"forbundne"
+]
+},
+{
+"id": 80,
+"selection": "Kunstig intelligens",
+"accepted_forms": [
+"kunstig intelligens"
+]
+},
+{
+"id": 81,
+"selection": "Kærlighed",
+"accepted_forms": [
+"kærlighed"
+]
+},
+{
+"id": 82,
+"selection": "Mellemøsten",
+"accepted_forms": [
+"mellemøsten"
+]
+},
+{
+"id": 83,
+"selection": "Mor",
+"accepted_forms": [
+"mor"
+]
+},
+{
+"id": 84,
+"selection": "Prins Joachim",
+"accepted_forms": [
+"prins joachim"
+]
+},
+{
+"id": 85,
+"selection": "Prinsesse Marie",
+"accepted_forms": [
+"prinsesse marie"
+]
+},
+{
+"id": 86,
+"selection": "Tillid/-en",
+"accepted_forms": [
+"tillid",
+"tilliden"
+]
+},
+{
+"id": 87,
+"selection": "Ungdommen",
+"accepted_forms": [
+"ungdommen"
+]
+},
+{
+"id": 88,
+"selection": "Allierede",
+"accepted_forms": [
+"allierede"
+]
+},
+{
+"id": 89,
+"selection": "Baltikum/De baltiske lande",
+"accepted_forms": [
+"baltikum",
+"de baltiske lande"
+]
+},
+{
+"id": 90,
+"selection": "Befolkning/-en",
+"accepted_forms": [
+"befolkning",
+"befolkningen"
+]
+},
+{
+"id": 91,
+"selection": "Dagligdag/-en",
+"accepted_forms": [
+"dagligdag",
+"dagligdagen"
+]
+},
+{
+"id": 92,
+"selection": "Demokrati/-et",
+"accepted_forms": [
+"demokrati",
+"demokratiet"
+]
+},
+{
+"id": 93,
+"selection": "Forventning/-er",
+"accepted_forms": [
+"forventning",
+"forventninger"
+]
+},
+{
+"id": 94,
+"selection": "Frankrig",
+"accepted_forms": [
+"frankrig"
+]
+},
+{
+"id": 95,
+"selection": "Frivillig/-e",
+"accepted_forms": [
+"frivillig",
+"frivillige"
+]
+},
+{
+"id": 96,
+"selection": "Hybridkrig",
+"accepted_forms": [
+"hybridkrig"
+]
+},
+{
+"id": 97,
+"selection": "Jord/-en",
+"accepted_forms": [
+"jord",
+"jorden"
+]
+},
+{
+"id": 98,
+"selection": "Naturen/-s",
+"accepted_forms": [
+"naturen",
+"naturens"
+]
+},
+{
+"id": 99,
+"selection": "Norden",
+"accepted_forms": [
+"norden"
+]
+},
+{
+"id": 100,
+"selection": "Omsorg",
+"accepted_forms": [
+"omsorg"
+]
+},
+{
+"id": 101,
+"selection": "Opgaver",
+"accepted_forms": [
+"opgaver"
+]
+},
+{
+"id": 102,
+"selection": "Student/-er",
+"accepted_forms": [
+"student",
+"studenter"
+]
+},
+{
+"id": 103,
+"selection": "Dannebrog",
+"accepted_forms": [
+"dannebrog"
+]
+},
+{
+"id": 104,
+"selection": "Drone/-r",
+"accepted_forms": [
+"drone",
+"droner"
+]
+},
+{
+"id": 105,
+"selection": "EU",
+"accepted_forms": [
+"eu"
+]
+},
+{
+"id": 106,
+"selection": "Far",
+"accepted_forms": [
+"far"
+]
+},
+{
+"id": 107,
+"selection": "Forsvarssystem",
+"accepted_forms": [
+"forsvarssystem"
+]
+},
+{
+"id": 108,
+"selection": "Gensyn/-et",
+"accepted_forms": [
+"gensyn",
+"gensynet"
+]
+},
+{
+"id": 109,
+"selection": "Gæstfrihed",
+"accepted_forms": [
+"gæstfrihed"
+]
+},
+{
+"id": 110,
+"selection": "Harald",
+"accepted_forms": [
+"harald"
+]
+},
+{
+"id": 111,
+"selection": "Israel",
+"accepted_forms": [
+"israel"
+]
+},
+{
+"id": 112,
+"selection": "Konflikt/-en",
+"accepted_forms": [
+"konflikt",
+"konflikten"
+]
+},
+{
+"id": 113,
+"selection": "Løjtnantsuddannelse",
+"accepted_forms": [
+"løjtnantsuddannelse"
+]
+},
+{
+"id": 114,
+"selection": "Medmennesker",
+"accepted_forms": [
+"medmennesker"
+]
+},
+{
+"id": 115,
+"selection": "Nytårsønsker",
+"accepted_forms": [
+"nytårsønsker"
+]
+},
+{
+"id": 116,
+"selection": "Opmærksomhed/-en",
+"accepted_forms": [
+"opmærksomhed",
+"opmærksomheden"
+]
+},
+{
+"id": 117,
+"selection": "Samarbejde",
+"accepted_forms": [
+"samarbejde"
+]
+},
+{
+"id": 118,
+"selection": "Samhørighed/-en",
+"accepted_forms": [
+"samhørighed",
+"samhørigheden"
+]
+},
+{
+"id": 119,
+"selection": "Skole/-r",
+"accepted_forms": [
+"skole",
+"skoler"
+]
+},
+{
+"id": 120,
+"selection": "Sociale Medier",
+"accepted_forms": [
+"sociale medier"
+]
+},
+{
+"id": 121,
+"selection": "Stolthed",
+"accepted_forms": [
+"stolthed"
+]
+},
+{
+"id": 122,
+"selection": "Trusler/Truslen",
+"accepted_forms": [
+"truslen",
+"trusler"
+]
+},
+{
+"id": 123,
+"selection": "Vincent",
+"accepted_forms": [
+"vincent"
+]
+},
+{
+"id": 124,
+"selection": "Værnepligt",
+"accepted_forms": [
+"værnepligt"
+]
+},
+{
+"id": 125,
+"selection": "Ældre",
+"accepted_forms": [
+"ældre"
+]
+},
+{
+"id": 126,
+"selection": "Estland",
+"accepted_forms": [
+"estland"
+]
+},
+{
+"id": 127,
+"selection": "Letland",
+"accepted_forms": [
+"letland"
+]
+},
+{
+"id": 128,
+"selection": "Litauen",
+"accepted_forms": [
+"litauen"
+]
+},
+{
+"id": 129,
+"selection": "AI",
+"accepted_forms": [
+"ai"
+]
+},
+{
+"id": 130,
+"selection": "Alvor/-en",
+"accepted_forms": [
+"alvor",
+"alvoren"
+]
+},
+{
+"id": 131,
+"selection": "Atleter",
+"accepted_forms": [
+"atleter"
+]
+},
+{
+"id": 132,
+"selection": "Civil/-e",
+"accepted_forms": [
+"civil",
+"civile"
+]
+},
+{
+"id": 133,
+"selection": "Cyberangreb",
+"accepted_forms": [
+"cyberangreb"
+]
+},
+{
+"id": 134,
+"selection": "Danske værdier",
+"accepted_forms": [
+"danske værdier"
+]
+},
+{
+"id": 135,
+"selection": "Ensom/-hed",
+"accepted_forms": [
+"ensom",
+"ensomhed"
+]
+},
+{
+"id": 136,
+"selection": "Fredsaftale",
+"accepted_forms": [
+"fredsaftale"
+]
+},
+{
+"id": 137,
+"selection": "Global/-e",
+"accepted_forms": [
+"global",
+"globale"
+]
+},
+{
+"id": 138,
+"selection": "Grænse/-n",
+"accepted_forms": [
+"grænse",
+"grænsen"
+]
+},
+{
+"id": 139,
+"selection": "Historie/-r",
+"accepted_forms": [
+"historie",
+"historier"
+]
+},
+{
+"id": 140,
+"selection": "Hjemmeberedskab",
+"accepted_forms": [
+"hjemmeberedskab"
+]
+},
+{
+"id": 141,
+"selection": "Hjerte/-t",
+"accepted_forms": [
+"hjerte",
+"hjertet"
+]
+},
+{
+"id": 142,
+"selection": "Jul/-en",
+"accepted_forms": [
+"jul",
+"julen"
+]
+},
+{
+"id": 143,
+"selection": "Klimaforandringer/-ne",
+"accepted_forms": [
+"klimaforandringer",
+"klimaforandringerne"
+]
+},
+{
+"id": 144,
+"selection": "Konfirmation",
+"accepted_forms": [
+"konfirmation"
+]
+},
+{
+"id": 145,
+"selection": "Kongeskibet",
+"accepted_forms": [
+"kongeskibet"
+]
+},
+{
+"id": 146,
+"selection": "Kultur/-en",
+"accepted_forms": [
+"kultur",
+"kulturen"
+]
+},
+{
+"id": 147,
+"selection": "Livgarde/-n",
+"accepted_forms": [
+"livgarde",
+"livgarden"
+]
+},
+{
+"id": 148,
+"selection": "Medfølelse",
+"accepted_forms": [
+"medfølelse"
+]
+},
+{
+"id": 149,
+"selection": "Medmenneskelighed/-en",
+"accepted_forms": [
+"medmenneskelighed",
+"medmenneskeligheden"
+]
+},
+{
+"id": 150,
+"selection": "Minder",
+"accepted_forms": [
+"minder"
+]
+},
+{
+"id": 151,
+"selection": "Nabo/-er",
+"accepted_forms": [
+"nabo",
+"naboer"
+]
+},
+{
+"id": 152,
+"selection": "Odense",
+"accepted_forms": [
+"odense"
+]
+},
+{
+"id": 153,
+"selection": "Pårørende",
+"accepted_forms": [
+"pårørende"
+]
+},
+{
+"id": 154,
+"selection": "Siriuspatruljen",
+"accepted_forms": [
+"siriuspatruljen"
+]
+},
+{
+"id": 155,
+"selection": "Skærm/-en",
+"accepted_forms": [
+"skærm",
+"skærmen"
+]
+},
+{
+"id": 156,
+"selection": "Statsministeren",
+"accepted_forms": [
+"statsministeren"
+]
+},
+{
+"id": 157,
+"selection": "Støtte",
+"accepted_forms": [
+"støtte"
+]
+},
+{
+"id": 158,
+"selection": "Sundhedspersonale/-t",
+"accepted_forms": [
+"sundhedspersonale",
+"sundhedspersonalet"
+]
+},
+{
+"id": 159,
+"selection": "Sygdom",
+"accepted_forms": [
+"sygdom"
+]
+},
+{
+"id": 160,
+"selection": "Teknologi/-en",
+"accepted_forms": [
+"teknologi",
+"teknologien"
+]
+},
+{
+"id": 161,
+"selection": "Terror/-en",
+"accepted_forms": [
+"terror",
+"terroren"
+]
+},
+{
+"id": 162,
+"selection": "Trivsel",
+"accepted_forms": [
+"trivsel"
+]
+},
+{
+"id": 163,
+"selection": "Tryghed/-en",
+"accepted_forms": [
+"tryghed",
+"trygheden"
+]
+},
+{
+"id": 164,
+"selection": "Udsatte",
+"accepted_forms": [
+"udsatte"
+]
+},
+{
+"id": 165,
+"selection": "Urolig/-e",
+"accepted_forms": [
+"urolig",
+"urolige"
+]
+},
+{
+"id": 166,
+"selection": "Antisemetisme/-n",
+"accepted_forms": [
+"antisemetisme",
+"antisemetismen"
+]
+},
+{
+"id": 167,
+"selection": "Cybersikkerhed",
+"accepted_forms": [
+"cybersikkerhed"
+]
+},
+{
+"id": 168,
+"selection": "Flygtninge",
+"accepted_forms": [
+"flygtninge"
+]
+},
+{
+"id": 169,
+"selection": "Foreningsliv/-et",
+"accepted_forms": [
+"foreningsliv",
+"foreningslivet"
+]
+},
+{
+"id": 170,
+"selection": "Forskelligheder",
+"accepted_forms": [
+"forskelligheder"
+]
+},
+{
+"id": 171,
+"selection": "Geopolitisk/-e",
+"accepted_forms": [
+"geopolitisk",
+"geopolitiske"
+]
+},
+{
+"id": 172,
+"selection": "Jøder/jødisk",
+"accepted_forms": [
+"jøder",
+"jødisk"
+]
+},
+{
+"id": 173,
+"selection": "Kong Harald",
+"accepted_forms": [
+"kong harald"
+]
+},
+{
+"id": 174,
+"selection": "Kongehuset",
+"accepted_forms": [
+"kongehuset"
+]
+},
+{
+"id": 175,
+"selection": "Kriminel/-le",
+"accepted_forms": [
+"kriminel",
+"kriminelle"
+]
+},
+{
+"id": 176,
+"selection": "Krise/-n",
+"accepted_forms": [
+"krise",
+"krisen"
+]
+},
+{
+"id": 177,
+"selection": "Mangfoldighed",
+"accepted_forms": [
+"mangfoldighed"
+]
+},
+{
+"id": 178,
+"selection": "Miljø/-et",
+"accepted_forms": [
+"miljø",
+"miljøet"
+]
+},
+{
+"id": 179,
+"selection": "Mistrives",
+"accepted_forms": [
+"mistrives"
+]
+},
+{
+"id": 180,
+"selection": "Mistrivsel",
+"accepted_forms": [
+"mistrivsel"
+]
+},
+{
+"id": 181,
+"selection": "Nærvær",
+"accepted_forms": [
+"nærvær"
+]
+},
+{
+"id": 182,
+"selection": "Online",
+"accepted_forms": [
+"online"
+]
+},
+{
+"id": 183,
+"selection": "Optimisme/-n",
+"accepted_forms": [
+"optimisme",
+"optimismen"
+]
+},
+{
+"id": 184,
+"selection": "Rigshospitalet/Riget",
+"accepted_forms": [
+"riget",
+"rigshospitalet"
+]
+},
+{
+"id": 185,
+"selection": "Sverige",
+"accepted_forms": [
+"sverige"
+]
+},
+{
+"id": 186,
+"selection": "Teenager/-e",
+"accepted_forms": [
+"teenager",
+"teenagere"
+]
+},
+{
+"id": 187,
+"selection": "Tilbageblik",
+"accepted_forms": [
+"tilbageblik"
+]
+},
+{
+"id": 188,
+"selection": "Uddannelse",
+"accepted_forms": [
+"uddannelse"
+]
+},
+{
+"id": 189,
+"selection": "Udlændinge",
+"accepted_forms": [
+"udlændinge"
+]
+},
+{
+"id": 190,
+"selection": "Udvikle/-t",
+"accepted_forms": [
+"udvikle",
+"udviklet"
+]
+},
+{
+"id": 191,
+"selection": "Økonomi/-en",
+"accepted_forms": [
+"økonomi",
+"økonomien"
+]
+},
+{
+"id": 192,
+"selection": "Amalienborg",
+"accepted_forms": [
+"amalienborg"
+]
+},
+{
+"id": 193,
+"selection": "Atter",
+"accepted_forms": [
+"atter"
+]
+},
+{
+"id": 194,
+"selection": "Energi",
+"accepted_forms": [
+"energi"
+]
+},
+{
+"id": 195,
+"selection": "Fejle",
+"accepted_forms": [
+"fejle"
+]
+},
+{
+"id": 196,
+"selection": "Frivillighed",
+"accepted_forms": [
+"frivillighed"
+]
+},
+{
+"id": 197,
+"selection": "Grenaa",
+"accepted_forms": [
+"grenaa"
+]
+},
+{
+"id": 198,
+"selection": "Helbred/-et",
+"accepted_forms": [
+"helbred",
+"helbredet"
+]
+},
+{
+"id": 199,
+"selection": "Hensyn/-et",
+"accepted_forms": [
+"hensyn",
+"hensynet"
+]
+},
+{
+"id": 200,
+"selection": "Holbæk",
+"accepted_forms": [
+"holbæk"
+]
+},
+{
+"id": 201,
+"selection": "Idræt",
+"accepted_forms": [
+"idræt"
+]
+},
+{
+"id": 202,
+"selection": "Innovation",
+"accepted_forms": [
+"innovation"
+]
+},
+{
+"id": 203,
+"selection": "Juleaften",
+"accepted_forms": [
+"juleaften"
+]
+},
+{
+"id": 204,
+"selection": "Katastrofe/-r",
+"accepted_forms": [
+"katastrofe",
+"katastrofer"
+]
+},
+{
+"id": 205,
+"selection": "Klode/-n",
+"accepted_forms": [
+"klode",
+"kloden"
+]
+},
+{
+"id": 206,
+"selection": "Konsekvenser",
+"accepted_forms": [
+"konsekvenser"
+]
+},
+{
+"id": 207,
+"selection": "Krisetid/-er",
+"accepted_forms": [
+"krisetid",
+"krisetider"
+]
+},
+{
+"id": 208,
+"selection": "København",
+"accepted_forms": [
+"københavn"
+]
+},
+{
+"id": 209,
+"selection": "Miste/-t",
+"accepted_forms": [
+"miste",
+"mistet"
+]
+},
+{
+"id": 210,
+"selection": "Nytårsfest/-en",
+"accepted_forms": [
+"nytårsfest",
+"nytårsfesten"
+]
+},
+{
+"id": 211,
+"selection": "PISA-undersøgelse/-n",
+"accepted_forms": [
+"pisa-undersøgelse",
+"pisa-undersøgelsen"
+]
+},
+{
+"id": 212,
+"selection": "Positiv/-e",
+"accepted_forms": [
+"positiv",
+"positive"
+]
+},
+{
+"id": 213,
+"selection": "Rådhusklokkerne",
+"accepted_forms": [
+"rådhusklokkerne"
+]
+},
+{
+"id": 214,
+"selection": "Skive",
+"accepted_forms": [
+"skive"
+]
+},
+{
+"id": 215,
+"selection": "Stormagt/-er",
+"accepted_forms": [
+"stormagt",
+"stormagter"
+]
+},
+{
+"id": 216,
+"selection": "Stunder",
+"accepted_forms": [
+"stunder"
+]
+},
+{
+"id": 217,
+"selection": "Succes",
+"accepted_forms": [
+"succes"
+]
+},
+{
+"id": 218,
+"selection": "Time/-r",
+"accepted_forms": [
+"time",
+"timer"
+]
+},
+{
+"id": 219,
+"selection": "Valdemar",
+"accepted_forms": [
+"valdemar"
+]
+},
+{
+"id": 220,
+"selection": "Velvilje",
+"accepted_forms": [
+"velvilje"
+]
+},
+{
+"id": 221,
+"selection": "Vinder",
+"accepted_forms": [
+"vinder"
+]
+},
+{
+"id": 222,
+"selection": "Washington",
+"accepted_forms": [
+"washington"
+]
+},
+{
+"id": 223,
+"selection": "Afsavn",
+"accepted_forms": [
+"afsavn"
+]
+},
+{
+"id": 224,
+"selection": "Beskytte/-r",
+"accepted_forms": [
+"beskytte",
+"beskytter"
+]
+},
+{
+"id": 225,
+"selection": "Bæredygtighed",
+"accepted_forms": [
+"bæredygtighed"
+]
+},
+{
+"id": 226,
+"selection": "ChatGPT",
+"accepted_forms": [
+"chatgpt"
+]
+},
+{
+"id": 227,
+"selection": "Digitalisering",
+"accepted_forms": [
+"digitalisering"
+]
+},
+{
+"id": 228,
+"selection": "Ekstremisme",
+"accepted_forms": [
+"ekstremisme"
+]
+},
+{
+"id": 229,
+"selection": "Festlighed/-er",
+"accepted_forms": [
+"festlighed",
+"festligheder"
+]
+},
+{
+"id": 230,
+"selection": "Folkefest",
+"accepted_forms": [
+"folkefest"
+]
+},
+{
+"id": 231,
+"selection": "Folkeskole/-n",
+"accepted_forms": [
+"folkeskole",
+"folkeskolen"
+]
+},
+{
+"id": 232,
+"selection": "Folketinget",
+"accepted_forms": [
+"folketinget"
+]
+},
+{
+"id": 233,
+"selection": "Freya/Freyja",
+"accepted_forms": [
+"freya",
+"freyja"
+]
+},
+{
+"id": 234,
+"selection": "Gaza",
+"accepted_forms": [
+"gaza"
+]
+},
+{
+"id": 235,
+"selection": "Grøn/-ne omstilling",
+"accepted_forms": [
+"grøn omstilling",
+"grønne omstilling"
+]
+},
+{
+"id": 236,
+"selection": "Guld",
+"accepted_forms": [
+"guld"
+]
+},
+{
+"id": 237,
+"selection": "H.C.Andersens hus",
+"accepted_forms": [
+"h c andersens hus"
+]
+},
+{
+"id": 238,
+"selection": "Hackerangreb",
+"accepted_forms": [
+"hackerangreb"
+]
+},
+{
+"id": 239,
+"selection": "Herrelandsholdet",
+"accepted_forms": [
+"herrelandsholdet"
+]
+},
+{
+"id": 240,
+"selection": "Hygge/-r",
+"accepted_forms": [
+"hygge",
+"hygger"
+]
+},
+{
+"id": 241,
+"selection": "Identitet",
+"accepted_forms": [
+"identitet"
+]
+},
+{
+"id": 242,
+"selection": "Inflation/-en",
+"accepted_forms": [
+"inflation",
+"inflationen"
+]
+},
+{
+"id": 243,
+"selection": "Institution/-er",
+"accepted_forms": [
+"institution",
+"institutioner"
+]
+},
+{
+"id": 244,
+"selection": "Klimaansvar",
+"accepted_forms": [
+"klimaansvar"
+]
+},
+{
+"id": 245,
+"selection": "Klimakrise/-n",
+"accepted_forms": [
+"klimakrise",
+"klimakrisen"
+]
+},
+{
+"id": 246,
+"selection": "Landbrug/-et",
+"accepted_forms": [
+"landbrug",
+"landbruget"
+]
+},
+{
+"id": 247,
+"selection": "Læger",
+"accepted_forms": [
+"læger"
+]
+},
+{
+"id": 248,
+"selection": "Mobning",
+"accepted_forms": [
+"mobning"
+]
+},
+{
+"id": 249,
+"selection": "Nytårsforsæt",
+"accepted_forms": [
+"nytårsforsæt"
+]
+},
+{
+"id": 250,
+"selection": "Paris",
+"accepted_forms": [
+"paris"
+]
+},
+{
+"id": 251,
+"selection": "Preppe",
+"accepted_forms": [
+"preppe"
+]
+},
+{
+"id": 252,
+"selection": "Rekord",
+"accepted_forms": [
+"rekord"
+]
+},
+{
+"id": 253,
+"selection": "Samfundssind",
+"accepted_forms": [
+"samfundssind"
+]
+},
+{
+"id": 254,
+"selection": "Skandinavien",
+"accepted_forms": [
+"skandinavien"
+]
+},
+{
+"id": 255,
+"selection": "Skolelærer/-e",
+"accepted_forms": [
+"skolelærer",
+"skolelærere"
+]
+},
+{
+"id": 256,
+"selection": "Slagelse",
+"accepted_forms": [
+"slagelse"
+]
+},
+{
+"id": 257,
+"selection": "Sorg",
+"accepted_forms": [
+"sorg"
+]
+},
+{
+"id": 258,
+"selection": "Sportsudøvere",
+"accepted_forms": [
+"sportsudøvere"
+]
+},
+{
+"id": 259,
+"selection": "Sygeplejersker/-ne",
+"accepted_forms": [
+"sygeplejersker",
+"sygeplejerskerne"
+]
+},
+{
+"id": 260,
+"selection": "Sønderjylland",
+"accepted_forms": [
+"sønderjylland"
+]
+},
+{
+"id": 261,
+"selection": "Tolerance",
+"accepted_forms": [
+"tolerance"
+]
+},
+{
+"id": 262,
+"selection": "Vejr/-et",
+"accepted_forms": [
+"vejr",
+"vejret"
+]
+},
+{
+"id": 263,
+"selection": "Verdenssamfundet",
+"accepted_forms": [
+"verdenssamfundet"
+]
+},
+{
+"id": 264,
+"selection": "Værdig",
+"accepted_forms": [
+"værdig"
+]
+},
+{
+"id": 265,
+"selection": "Aarhus",
+"accepted_forms": [
+"aarhus"
+]
+},
+{
+"id": 266,
+"selection": "Afkald",
+"accepted_forms": [
+"afkald"
+]
+},
+{
+"id": 267,
+"selection": "Bevægende",
+"accepted_forms": [
+"bevægende"
+]
+},
+{
+"id": 268,
+"selection": "Bornholm",
+"accepted_forms": [
+"bornholm"
+]
+},
+{
+"id": 269,
+"selection": "Den amerikanske præsident",
+"accepted_forms": [
+"den amerikanske præsident"
+]
+},
+{
+"id": 270,
+"selection": "Dialog",
+"accepted_forms": [
+"dialog"
+]
+},
+{
+"id": 271,
+"selection": "Elbil/-er",
+"accepted_forms": [
+"elbil",
+"elbiler"
+]
+},
+{
+"id": 272,
+"selection": "Erhvervslivet",
+"accepted_forms": [
+"erhvervslivet"
+]
+},
+{
+"id": 273,
+"selection": "Fattigdom",
+"accepted_forms": [
+"fattigdom"
+]
+},
+{
+"id": 274,
+"selection": "Ferie/-r",
+"accepted_forms": [
+"ferie",
+"ferier"
+]
+},
+{
+"id": 275,
+"selection": "Folketingsvalg/-et",
+"accepted_forms": [
+"folketingsvalg",
+"folketingsvalget"
+]
+},
+{
+"id": 276,
+"selection": "Fredserklæring/-en",
+"accepted_forms": [
+"fredserklæring",
+"fredserklæringen"
+]
+},
+{
+"id": 277,
+"selection": "Global/-e opvarmning",
+"accepted_forms": [
+"global opvarmning",
+"globale opvarmning"
+]
+},
+{
+"id": 278,
+"selection": "Hospital/-er",
+"accepted_forms": [
+"hospital",
+"hospitaler"
+]
+},
+{
+"id": 279,
+"selection": "Integration",
+"accepted_forms": [
+"integration"
+]
+},
+{
+"id": 280,
+"selection": "Julehjælp",
+"accepted_forms": [
+"julehjælp"
+]
+},
+{
+"id": 281,
+"selection": "Kvindelandsholdet",
+"accepted_forms": [
+"kvindelandsholdet"
+]
+},
+{
+"id": 282,
+"selection": "Kyiv",
+"accepted_forms": [
+"kyiv"
+]
+},
+{
+"id": 283,
+"selection": "Landshold/-et",
+"accepted_forms": [
+"landshold",
+"landsholdet"
+]
+},
+{
+"id": 284,
+"selection": "Lighed/-er",
+"accepted_forms": [
+"lighed",
+"ligheder"
+]
+},
+{
+"id": 285,
+"selection": "Menneskerettigheder",
+"accepted_forms": [
+"menneskerettigheder"
+]
+},
+{
+"id": 286,
+"selection": "Myndig",
+"accepted_forms": [
+"myndig"
+]
+},
+{
+"id": 287,
+"selection": "Mærkedag",
+"accepted_forms": [
+"mærkedag"
+]
+},
+{
+"id": 288,
+"selection": "Norges kongehus",
+"accepted_forms": [
+"norges kongehus"
+]
+},
+{
+"id": 289,
+"selection": "Palæstina",
+"accepted_forms": [
+"palæstina"
+]
+},
+{
+"id": 290,
+"selection": "Penge/-ne",
+"accepted_forms": [
+"penge",
+"pengene"
+]
+},
+{
+"id": 291,
+"selection": "Populær/-e",
+"accepted_forms": [
+"populær",
+"populære"
+]
+},
+{
+"id": 292,
+"selection": "Selvbestemmelse",
+"accepted_forms": [
+"selvbestemmelse"
+]
+},
+{
+"id": 293,
+"selection": "Skelsættende",
+"accepted_forms": [
+"skelsættende"
+]
+},
+{
+"id": 294,
+"selection": "Sømænd",
+"accepted_forms": [
+"sømænd"
+]
+},
+{
+"id": 295,
+"selection": "Tyskland",
+"accepted_forms": [
+"tyskland"
+]
+},
+{
+"id": 296,
+"selection": "Uanset hvad",
+"accepted_forms": [
+"uanset hvad"
+]
+},
+{
+"id": 297,
+"selection": "Økonomiske",
+"accepted_forms": [
+"økonomiske"
+]
+},
+{
+"id": 298,
+"selection": "Alderdom/-men",
+"accepted_forms": [
+"alderdom",
+"alderdommen"
+]
+},
+{
+"id": 299,
+"selection": "Donald Trump",
+"accepted_forms": [
+"donald trump"
+]
+},
+{
+"id": 300,
+"selection": "Erhverv",
+"accepted_forms": [
+"erhverv"
+]
+},
+{
+"id": 301,
+"selection": "Eventyr/-et",
+"accepted_forms": [
+"eventyr",
+"eventyret"
+]
+},
+{
+"id": 302,
+"selection": "Flag/-et",
+"accepted_forms": [
+"flag",
+"flaget"
+]
+},
+{
+"id": 303,
+"selection": "Fodbold",
+"accepted_forms": [
+"fodbold"
+]
+},
+{
+"id": 304,
+"selection": "Fyrværkeri",
+"accepted_forms": [
+"fyrværkeri"
+]
+},
+{
+"id": 305,
+"selection": "Globalisering",
+"accepted_forms": [
+"globalisering"
+]
+},
+{
+"id": 306,
+"selection": "Helt sikker",
+"accepted_forms": [
+"helt sikker"
+]
+},
+{
+"id": 307,
+"selection": "Influencer/-e",
+"accepted_forms": [
+"influencer",
+"influencere"
+]
+},
+{
+"id": 308,
+"selection": "Juletræ/-et",
+"accepted_forms": [
+"juletræ",
+"juletræet"
+]
+},
+{
+"id": 309,
+"selection": "Krone",
+"accepted_forms": [
+"krone"
+]
+},
+{
+"id": 310,
+"selection": "Ligestilling/-en",
+"accepted_forms": [
+"ligestilling",
+"ligestillingen"
+]
+},
+{
+"id": 311,
+"selection": "Likes",
+"accepted_forms": [
+"likes"
+]
+},
+{
+"id": 312,
+"selection": "Mette Frederiksen",
+"accepted_forms": [
+"mette frederiksen"
+]
+},
+{
+"id": 313,
+"selection": "Negativ/-e",
+"accepted_forms": [
+"negativ",
+"negative"
+]
+},
+{
+"id": 314,
+"selection": "Plejehjem/-mene",
+"accepted_forms": [
+"plejehjem",
+"plejehjemmene"
+]
+},
+{
+"id": 315,
+"selection": "Prisstigning/-er",
+"accepted_forms": [
+"prisstigning",
+"prisstigninger"
+]
+},
+{
+"id": 316,
+"selection": "Told",
+"accepted_forms": [
+"told"
+]
+},
+{
+"id": 317,
+"selection": "Tronen",
+"accepted_forms": [
+"tronen"
+]
+},
+{
+"id": 318,
+"selection": "Verdensmesterskaber/-ne",
+"accepted_forms": [
+"verdensmesterskaber",
+"verdensmesterskaberne"
+]
+},
+{
+"id": 319,
+"selection": "Voksnes rækker",
+"accepted_forms": [
+"voksnes rækker"
+]
+},
+{
+"id": 320,
+"selection": "Vækst/-en",
+"accepted_forms": [
+"vækst",
+"væksten"
+]
+},
+{
+"id": 321,
+"selection": "Begavet",
+"accepted_forms": [
+"begavet"
+]
+},
+{
+"id": 322,
+"selection": "Beskyttelsesrum",
+"accepted_forms": [
+"beskyttelsesrum"
+]
+},
+{
+"id": 323,
+"selection": "Cykling",
+"accepted_forms": [
+"cykling"
+]
+},
+{
+"id": 324,
+"selection": "Erhvervsdrivende",
+"accepted_forms": [
+"erhvervsdrivende"
+]
+},
+{
+"id": 325,
+"selection": "Folketingsvalg",
+"accepted_forms": [
+"folketingsvalg"
+]
+},
+{
+"id": 326,
+"selection": "Hjemløs/-e",
+"accepted_forms": [
+"hjemløs",
+"hjemløse"
+]
+},
+{
+"id": 327,
+"selection": "Instagram",
+"accepted_forms": [
+"instagram"
+]
+},
+{
+"id": 328,
+"selection": "Kram",
+"accepted_forms": [
+"kram"
+]
+},
+{
+"id": 329,
+"selection": "Landmænd/-ene",
+"accepted_forms": [
+"landmænd",
+"landmændene"
+]
+},
+{
+"id": 330,
+"selection": "Luksus",
+"accepted_forms": [
+"luksus"
+]
+},
+{
+"id": 331,
+"selection": "Mærkeår",
+"accepted_forms": [
+"mærkeår"
+]
+},
+{
+"id": 332,
+"selection": "Nettet",
+"accepted_forms": [
+"nettet"
+]
+},
+{
+"id": 333,
+"selection": "Nordsøen",
+"accepted_forms": [
+"nordsøen"
+]
+},
+{
+"id": 334,
+"selection": "Nytårskur",
+"accepted_forms": [
+"nytårskur"
+]
+},
+{
+"id": 335,
+"selection": "Scrolle/-r",
+"accepted_forms": [
+"scrolle",
+"scroller"
+]
+},
+{
+"id": 336,
+"selection": "Smartphone/-s",
+"accepted_forms": [
+"smartphone",
+"smartphones"
+]
+},
+{
+"id": 337,
+"selection": "Søfolk",
+"accepted_forms": [
+"søfolk"
+]
+},
+{
+"id": 338,
+"selection": "TikTok",
+"accepted_forms": [
+"tiktok"
+]
+},
+{
+"id": 339,
+"selection": "Søens Folk",
+"accepted_forms": [
+"søens folk"
+]
+},
+{
+"id": 340,
+"selection": "DNA",
+"accepted_forms": [
+"dna"
+]
+},
+{
+"id": 341,
+"selection": "Datacentre",
+"accepted_forms": [
+"datacentre"
+]
+},
+{
+"id": 342,
+"selection": "Er du helt væk",
+"accepted_forms": [
+"er du helt væk"
+]
+},
+{
+"id": 343,
+"selection": "Folketingets talerstol",
+"accepted_forms": [
+"folketingets talerstol"
+]
+},
+{
+"id": 344,
+"selection": "Herning",
+"accepted_forms": [
+"herning"
+]
+},
+{
+"id": 345,
+"selection": "Island",
+"accepted_forms": [
+"island"
+]
+},
+{
+"id": 346,
+"selection": "Krænke/-t",
+"accepted_forms": [
+"krænke",
+"krænket"
+]
+},
+{
+"id": 347,
+"selection": "Krænkelseskultur",
+"accepted_forms": [
+"krænkelseskultur"
+]
+},
+{
+"id": 348,
+"selection": "Novo Nordisk",
+"accepted_forms": [
+"novo nordisk"
+]
+},
+{
+"id": 349,
+"selection": "Onkel",
+"accepted_forms": [
+"onkel"
+]
+},
+{
+"id": 350,
+"selection": "Pokémon kort",
+"accepted_forms": [
+"pokémon kort"
+]
+},
+{
+"id": 351,
+"selection": "Swipe/-r",
+"accepted_forms": [
+"swipe",
+"swiper"
+]
+},
+{
+"id": 352,
+"selection": "Topmøde/-t",
+"accepted_forms": [
+"topmøde",
+"topmødet"
+]
+},
+{
+"id": 353,
+"selection": "Ulve/-n",
+"accepted_forms": [
+"ulve",
+"ulven"
+]
+},
+{
+"id": 354,
+"selection": "Verdensmålene",
+"accepted_forms": [
+"verdensmålene"
+]
+},
+{
+"id": 355,
+"selection": "Det plejede mor at gøre",
+"accepted_forms": [
+"det plejede mor at gøre"
+]
+},
+{
+"id": 356,
+"selection": "Familier som vores",
+"accepted_forms": [
+"familier som vores"
+]
+},
+{
+"id": 357,
+"selection": "Fodboldlandsholdet",
+"accepted_forms": [
+"fodboldlandsholdet"
+]
+},
+{
+"id": 358,
+"selection": "Folkemøde/-t",
+"accepted_forms": [
+"folkemøde",
+"folkemødet"
+]
+},
+{
+"id": 359,
+"selection": "Jernmarker",
+"accepted_forms": [
+"jernmarker"
+]
+},
+{
+"id": 360,
+"selection": "Julekalender",
+"accepted_forms": [
+"julekalender"
+]
+},
+{
+"id": 361,
+"selection": "MeToo",
+"accepted_forms": [
+"metoo"
+]
+},
+{
+"id": 362,
+"selection": "Skyggeflåde/-r",
+"accepted_forms": [
+"skyggeflåde",
+"skyggeflåder"
+]
+},
+{
+"id": 363,
+"selection": "Store Bededag",
+"accepted_forms": [
+"store bededag"
+]
+},
+{
+"id": 364,
+"selection": "Toldkrig",
+"accepted_forms": [
+"toldkrig"
+]
+},
+{
+"id": 365,
+"selection": "Udkantsdanmark",
+"accepted_forms": [
+"udkantsdanmark"
+]
+},
+{
+"id": 366,
+"selection": "VM i fodbold",
+"accepted_forms": [
+"vm i fodbold"
+]
+},
+{
+"id": 367,
+"selection": "Vi er danskerne",
+"accepted_forms": [
+"vi er danskerne"
+]
+},
+{
+"id": 368,
+"selection": "Youtuber/-e",
+"accepted_forms": [
+"youtuber",
+"youtubere"
+]
+},
+{
+"id": 369,
+"selection": "Økologi/-sk",
+"accepted_forms": [
+"økologi",
+"økologisk"
+]
+},
+{
+"id": 370,
+"selection": "Det er typisk dansk",
+"accepted_forms": [
+"det er typisk dansk"
+]
+},
+{
+"id": 371,
+"selection": "Jonas Vingegaard",
+"accepted_forms": [
+"jonas vingegaard"
+]
+},
+{
+"id": 372,
+"selection": "Problemulv",
+"accepted_forms": [
+"problemulv"
+]
+},
+{
+"id": 373,
+"selection": "GTA 6",
+"accepted_forms": [
+"gta 6"
+]
+},
+{
+"id": 374,
+"selection": "Ged/Goat",
+"accepted_forms": [
+"ged",
+"goat"
+]
+},
+{
+"id": 375,
+"selection": "Rizz",
+"accepted_forms": [
+"rizz"
+]
+},
+{
+"id": 376,
+"selection": "Woke",
+"accepted_forms": [
+"woke"
+]
+},
+{
+"id": 377,
+"selection": "AI-slop",
+"accepted_forms": [
+"ai-slop"
+]
+},
+{
+"id": 378,
+"selection": "Aura-farming",
+"accepted_forms": [
+"aura-farming"
+]
+},
+{
+"id": 379,
+"selection": "Cooked",
+"accepted_forms": [
+"cooked"
+]
+},
+{
+"id": 380,
+"selection": "Crash out",
+"accepted_forms": [
+"crash out"
+]
+},
+{
+"id": 381,
+"selection": "Hydration break",
+"accepted_forms": [
+"hydration break"
+]
+},
+{
+"id": 382,
+"selection": "Lock/-ed in",
+"accepted_forms": [
+"lock in",
+"locked in"
+]
+},
+{
+"id": 383,
+"selection": "Maxxing",
+"accepted_forms": [
+"maxxing"
+]
+},
+{
+"id": 384,
+"selection": "Mogging",
+"accepted_forms": [
+"mogging"
+]
+},
+{
+"id": 385,
+"selection": "Unc",
+"accepted_forms": [
+"unc"
+]
+},
+{
+"id": 386,
+"selection": "Alle elsker god stil",
+"accepted_forms": [
+"alle elsker god stil"
+]
+},
+{
+"id": 387,
+"selection": "Alle elsker Rasmus",
+"accepted_forms": [
+"alle elsker rasmus"
+]
+},
+{
+"id": 388,
+"selection": "Miraklet i Portugal",
+"accepted_forms": [
+"miraklet i portugal"
+]
+},
+{
+"id": 389,
+"selection": "Rasmus Wallbridge",
+"accepted_forms": [
+"rasmus wallbridge"
+]
+},
+{
+"id": 390,
+"selection": "Sønderthon",
+"accepted_forms": [
+"sønderthon"
+]
+},
+{
+"id": 391,
+"selection": "Brian Riemer",
+"accepted_forms": [
+"brian riemer"
+]
+},
+{
+"id": 392,
+"selection": "Dolly Parton",
+"accepted_forms": [
+"dolly parton"
+]
+},
+{
+"id": 393,
+"selection": "Hr. Stig",
+"accepted_forms": [
+"hr stig"
+]
+},
+{
+"id": 394,
+"selection": "Jørn Hjorting",
+"accepted_forms": [
+"jørn hjorting"
+]
+},
+{
+"id": 395,
+"selection": "Lars Løkke Rasmussen",
+"accepted_forms": [
+"lars løkke rasmussen"
+]
+},
+{
+"id": 396,
+"selection": "Larven fra helvede",
+"accepted_forms": [
+"larven fra helvede"
+]
+},
+{
+"id": 397,
+"selection": "Særligt / Særligt",
+"accepted_forms": [
+"særligt"
+]
+},
+{
+"id": 398,
+"selection": "Østersøen",
+"accepted_forms": [
+"østersøen"
+]
+},
+{
+"id": 399,
+"selection": "Gamere",
+"accepted_forms": [
+"gamere"
+]
+},
+{
+"id": 400,
+"selection": "Natur / Naturen",
+"accepted_forms": [
+"natur",
+"naturen"
+]
+},
+{
+"id": 401,
+"selection": "Livgarden",
+"accepted_forms": [
+"livgarden"
+]
+},
+{
+"id": 402,
+"selection": "Foreningslivet",
+"accepted_forms": [
+"foreningslivet"
+]
+},
+{
+"id": 403,
+"selection": "Grøn omstilling",
+"accepted_forms": [
+"grøn omstilling"
+]
+},
+{
+"id": 404,
+"selection": "Influencere",
+"accepted_forms": [
+"influencere"
+]
+},
+{
+"id": 405,
+"selection": "AGF",
+"accepted_forms": [
+"agf"
+]
+},
+{
+"id": 406,
+"selection": "Facebook",
+"accepted_forms": [
+"facebook"
+]
+},
+{
+"id": 407,
+"selection": "Skyggeflade / Skyggeflader",
+"accepted_forms": [
+"skyggeflade",
+"skyggeflader"
+]
+},
+{
+"id": 408,
+"selection": "Tour de France",
+"accepted_forms": [
+"tour de france"
+]
+},
+{
+"id": 409,
+"selection": "GTA VI / GTA 6",
+"accepted_forms": [
+"gta 6",
+"gta vi"
+]
+},
+{
+"id": 410,
+"selection": "Brøndby",
+"accepted_forms": [
+"brøndby"
+]
+},
+{
+"id": 411,
+"selection": "Christian Eriksen",
+"accepted_forms": [
+"christian eriksen"
+]
+},
+{
+"id": 412,
+"selection": "FC København",
+"accepted_forms": [
+"fc københavn"
+]
+},
+{
+"id": 413,
+"selection": "FC Midtjylland",
+"accepted_forms": [
+"fc midtjylland"
+]
+},
+{
+"id": 414,
+"selection": "Holger Rune",
+"accepted_forms": [
+"holger rune"
+]
+},
+{
+"id": 415,
+"selection": "Merkur",
+"accepted_forms": [
+"merkur"
+]
+},
+{
+"id": 416,
+"selection": "Viktor Axelsen",
+"accepted_forms": [
+"viktor axelsen"
+]
+},
+{
+"id": 417,
+"selection": "Færøerne",
+"accepted_forms": [
+"færøerne"
+]
+},
+{
+"id": 418,
+"selection": "Grønland",
+"accepted_forms": [
+"grønland"
+]
+},
+{
+"id": 419,
+"selection": "Krig",
+"accepted_forms": [
+"krig"
+]
+},
+{
+"id": 420,
+"selection": "Beredskab",
+"accepted_forms": [
+"beredskab"
+]
+},
+{
+"id": 421,
+"selection": "Fred",
+"accepted_forms": [
+"fred"
+]
+},
+{
+"id": 422,
+"selection": "Frihed",
+"accepted_forms": [
+"frihed"
+]
+},
+{
+"id": 423,
+"selection": "Militær",
+"accepted_forms": [
+"militær"
+]
+},
+{
+"id": 424,
+"selection": "Soldat/Soldater",
+"accepted_forms": [
+"soldat",
+"soldater"
+]
+},
+{
+"id": 425,
+"selection": "Prinsesse Isabella",
+"accepted_forms": [
+"prinsesse isabella"
+]
+},
+{
+"id": 426,
+"selection": "Taknemmeglihed",
+"accepted_forms": [
+"taknemmeglihed"
+]
+},
+{
+"id": 427,
+"selection": "Arbejde",
+"accepted_forms": [
+"arbejde"
+]
+},
+{
+"id": 428,
+"selection": "Kronprins Christian",
+"accepted_forms": [
+"kronprins christian"
+]
+},
+{
+"id": 429,
+"selection": "Moderne",
+"accepted_forms": [
+"moderne"
+]
+},
+{
+"id": 430,
+"selection": "Fællesskab",
+"accepted_forms": [
+"fællesskab"
+]
+},
+{
+"id": 431,
+"selection": "Klima",
+"accepted_forms": [
+"klima"
+]
+},
+{
+"id": 432,
+"selection": "Kunstig inteligens",
+"accepted_forms": [
+"kunstig inteligens"
+]
+},
+{
+"id": 433,
+"selection": "Pligt",
+"accepted_forms": [
+"pligt"
+]
+},
+{
+"id": 434,
+"selection": "Rigsfællesskabet",
+"accepted_forms": [
+"rigsfællesskabet"
+]
+},
+{
+"id": 435,
+"selection": "Zelenskjy",
+"accepted_forms": [
+"zelenskjy"
+]
+},
+{
+"id": 436,
+"selection": "Modstandskraft",
+"accepted_forms": [
+"modstandskraft"
+]
+},
+{
+"id": 437,
+"selection": "Tillid",
+"accepted_forms": [
+"tillid"
+]
+},
+{
+"id": 438,
+"selection": "Ungdom",
+"accepted_forms": [
+"ungdom"
+]
+},
+{
+"id": 439,
+"selection": "Fordragelighed",
+"accepted_forms": [
+"fordragelighed"
+]
+},
+{
+"id": 440,
+"selection": "Iran",
+"accepted_forms": [
+"iran"
+]
+},
+{
+"id": 441,
+"selection": "Demokrati",
+"accepted_forms": [
+"demokrati"
+]
+},
+{
+"id": 442,
+"selection": "Bror",
+"accepted_forms": [
+"bror"
+]
+},
+{
+"id": 443,
+"selection": "Børnebørn",
+"accepted_forms": [
+"børnebørn"
+]
+},
+{
+"id": 444,
+"selection": "Droner",
+"accepted_forms": [
+"droner"
+]
+},
+{
+"id": 445,
+"selection": "Frivillige",
+"accepted_forms": [
+"frivillige"
+]
+},
+{
+"id": 446,
+"selection": "Sammenhold",
+"accepted_forms": [
+"sammenhold"
+]
+},
+{
+"id": 447,
+"selection": "Usikkerhed",
+"accepted_forms": [
+"usikkerhed"
+]
+},
+{
+"id": 448,
+"selection": "Gardehusar",
+"accepted_forms": [
+"gardehusar"
+]
+},
+{
+"id": 449,
+"selection": "Gardehusarregimentet",
+"accepted_forms": [
+"gardehusarregimentet"
+]
+},
+{
+"id": 450,
+"selection": "Klimaforandringer",
+"accepted_forms": [
+"klimaforandringer"
+]
+},
+{
+"id": 451,
+"selection": "Kongehus/Kongehuset",
+"accepted_forms": [
+"kongehus",
+"kongehuset"
+]
+},
+{
+"id": 452,
+"selection": "Terror",
+"accepted_forms": [
+"terror"
+]
+},
+{
+"id": 453,
+"selection": "Utryghed",
+"accepted_forms": [
+"utryghed"
+]
+},
+{
+"id": 454,
+"selection": "COP30",
+"accepted_forms": [
+"cop30"
+]
+},
+{
+"id": 455,
+"selection": "COP32",
+"accepted_forms": [
+"cop32"
+]
+},
+{
+"id": 456,
+"selection": "H.C. Andersen",
+"accepted_forms": [
+"h c andersen"
+]
+},
+{
+"id": 457,
+"selection": "Inflation",
+"accepted_forms": [
+"inflation"
+]
+},
+{
+"id": 458,
+"selection": "Kina",
+"accepted_forms": [
+"kina"
+]
+},
+{
+"id": 459,
+"selection": "Kloden",
+"accepted_forms": [
+"kloden"
+]
+},
+{
+"id": 460,
+"selection": "Kong Frederik",
+"accepted_forms": [
+"kong frederik"
+]
+},
+{
+"id": 461,
+"selection": "Pension",
+"accepted_forms": [
+"pension"
+]
+},
+{
+"id": 462,
+"selection": "Tjeneste",
+"accepted_forms": [
+"tjeneste"
+]
+},
+{
+"id": 463,
+"selection": "Folkesundhed",
+"accepted_forms": [
+"folkesundhed"
+]
+},
+{
+"id": 464,
+"selection": "Geopolitisk",
+"accepted_forms": [
+"geopolitisk"
+]
+},
+{
+"id": 465,
+"selection": "Hormuzstrædet",
+"accepted_forms": [
+"hormuzstrædet"
+]
+},
+{
+"id": 466,
+"selection": "Katastrofe",
+"accepted_forms": [
+"katastrofe"
+]
+},
+{
+"id": 467,
+"selection": "Krænket",
+"accepted_forms": [
+"krænket"
+]
+},
+{
+"id": 468,
+"selection": "Polarisering",
+"accepted_forms": [
+"polarisering"
+]
+},
+{
+"id": 469,
+"selection": "Foreningsliv",
+"accepted_forms": [
+"foreningsliv"
+]
+},
+{
+"id": 470,
+"selection": "Boligmangel",
+"accepted_forms": [
+"boligmangel"
+]
+},
+{
+"id": 471,
+"selection": "Digital dannelse",
+"accepted_forms": [
+"digital dannelse"
+]
+},
+{
+"id": 472,
+"selection": "Festligheder",
+"accepted_forms": [
+"festligheder"
+]
+},
+{
+"id": 473,
+"selection": "Gen Z",
+"accepted_forms": [
+"gen z"
+]
+},
+{
+"id": 474,
+"selection": "Hjemmeværnet",
+"accepted_forms": [
+"hjemmeværnet"
+]
+},
+{
+"id": 475,
+"selection": "Klimatopmøde",
+"accepted_forms": [
+"klimatopmøde"
+]
+},
+{
+"id": 476,
+"selection": "Krypto",
+"accepted_forms": [
+"krypto"
+]
+},
+{
+"id": 477,
+"selection": "Ordre",
+"accepted_forms": [
+"ordre"
+]
+},
+{
+"id": 478,
+"selection": "Prepping",
+"accepted_forms": [
+"prepping"
+]
+},
+{
+"id": 479,
+"selection": "Ulighed",
+"accepted_forms": [
+"ulighed"
+]
+},
+{
+"id": 480,
+"selection": "Anthropic",
+"accepted_forms": [
+"anthropic"
+]
+},
+{
+"id": 481,
+"selection": "Automatisering",
+"accepted_forms": [
+"automatisering"
+]
+},
+{
+"id": 482,
+"selection": "Danskhed",
+"accepted_forms": [
+"danskhed"
+]
+},
+{
+"id": 483,
+"selection": "Dømmekraft",
+"accepted_forms": [
+"dømmekraft"
+]
+},
+{
+"id": 484,
+"selection": "Asyl",
+"accepted_forms": [
+"asyl"
+]
+},
+{
+"id": 485,
+"selection": "Bevægelse",
+"accepted_forms": [
+"bevægelse"
+]
+},
+{
+"id": 486,
+"selection": "Diagnoser",
+"accepted_forms": [
+"diagnoser"
+]
+},
+{
+"id": 487,
+"selection": "Efterskole",
+"accepted_forms": [
+"efterskole"
+]
+},
+{
+"id": 488,
+"selection": "Ekstremvejr",
+"accepted_forms": [
+"ekstremvejr"
+]
+},
+{
+"id": 489,
+"selection": "Elbiler",
+"accepted_forms": [
+"elbiler"
+]
+},
+{
+"id": 490,
+"selection": "Ferie",
+"accepted_forms": [
+"ferie"
+]
+},
+{
+"id": 491,
+"selection": "Flyve fra reden",
+"accepted_forms": [
+"flyve fra reden"
+]
+},
+{
+"id": 492,
+"selection": "Fordybelse",
+"accepted_forms": [
+"fordybelse"
+]
+},
+{
+"id": 493,
+"selection": "Hjemmefronten",
+"accepted_forms": [
+"hjemmefronten"
+]
+},
+{
+"id": 494,
+"selection": "I trøjen",
+"accepted_forms": [
+"i trøjen"
+]
+},
+{
+"id": 495,
+"selection": "Klimakrise",
+"accepted_forms": [
+"klimakrise"
+]
+},
+{
+"id": 496,
+"selection": "Kommunalvalg",
+"accepted_forms": [
+"kommunalvalg"
+]
+},
+{
+"id": 497,
+"selection": "Landbruget",
+"accepted_forms": [
+"landbruget"
+]
+},
+{
+"id": 498,
+"selection": "Mobiltelefon",
+"accepted_forms": [
+"mobiltelefon"
+]
+},
+{
+"id": 499,
+"selection": "Sømand",
+"accepted_forms": [
+"sømand"
+]
+},
+{
+"id": 500,
+"selection": "Trump",
+"accepted_forms": [
+"trump"
+]
+},
+{
+"id": 501,
+"selection": "Våben",
+"accepted_forms": [
+"våben"
+]
+},
+{
+"id": 502,
+"selection": "Beskyttelsesbriller",
+"accepted_forms": [
+"beskyttelsesbriller"
+]
+},
+{
+"id": 503,
+"selection": "Billige boliger",
+"accepted_forms": [
+"billige boliger"
+]
+},
+{
+"id": 504,
+"selection": "Det Hvide Hus",
+"accepted_forms": [
+"det hvide hus"
+]
+},
+{
+"id": 505,
+"selection": "Handelskrig",
+"accepted_forms": [
+"handelskrig"
+]
+},
+{
+"id": 506,
+"selection": "Landsholdet",
+"accepted_forms": [
+"landsholdet"
+]
+},
+{
+"id": 507,
+"selection": "Misinformation",
+"accepted_forms": [
+"misinformation"
+]
+},
+{
+"id": 508,
+"selection": "Renter",
+"accepted_forms": [
+"renter"
+]
+},
+{
+"id": 509,
+"selection": "VM",
+"accepted_forms": [
+"vm"
+]
+},
+{
+"id": 510,
+"selection": "X",
+"accepted_forms": [
+"x"
+]
+},
+{
+"id": 511,
+"selection": "Beklage",
+"accepted_forms": [
+"beklage"
+]
+},
+{
+"id": 512,
+"selection": "Bitcoin",
+"accepted_forms": [
+"bitcoin"
+]
+},
+{
+"id": 513,
+"selection": "Grev Felix",
+"accepted_forms": [
+"grev felix"
+]
+},
+{
+"id": 514,
+"selection": "Influencer",
+"accepted_forms": [
+"influencer"
+]
+},
+{
+"id": 515,
+"selection": "Kong Charles",
+"accepted_forms": [
+"kong charles"
+]
+},
+{
+"id": 516,
+"selection": "Overvågning",
+"accepted_forms": [
+"overvågning"
+]
+},
+{
+"id": 517,
+"selection": "Badabing",
+"accepted_forms": [
+"badabing"
+]
+},
+{
+"id": 518,
+"selection": "Bred regering",
+"accepted_forms": [
+"bred regering"
+]
+},
+{
+"id": 519,
+"selection": "Christiania",
+"accepted_forms": [
+"christiania"
+]
+},
+{
+"id": 520,
+"selection": "Doomscrolling",
+"accepted_forms": [
+"doomscrolling"
+]
+},
+{
+"id": 521,
+"selection": "Femern forbindelsen",
+"accepted_forms": [
+"femern forbindelsen"
+]
+},
+{
+"id": 522,
+"selection": "Folkemødet",
+"accepted_forms": [
+"folkemødet"
+]
+},
+{
+"id": 523,
+"selection": "Frømand",
+"accepted_forms": [
+"frømand"
+]
+},
+{
+"id": 524,
+"selection": "G20",
+"accepted_forms": [
+"g20"
+]
+},
+{
+"id": 525,
+"selection": "Gen AI",
+"accepted_forms": [
+"gen ai"
+]
+},
+{
+"id": 526,
+"selection": "Grev Henrik",
+"accepted_forms": [
+"grev henrik"
+]
+},
+{
+"id": 527,
+"selection": "Grev Nikolai",
+"accepted_forms": [
+"grev nikolai"
+]
+},
+{
+"id": 528,
+"selection": "Grundloven",
+"accepted_forms": [
+"grundloven"
+]
+},
+{
+"id": 529,
+"selection": "Grænsekontrol",
+"accepted_forms": [
+"grænsekontrol"
+]
+},
+{
+"id": 530,
+"selection": "Iværksætter",
+"accepted_forms": [
+"iværksætter"
+]
+},
+{
+"id": 531,
+"selection": "Jensen Huang",
+"accepted_forms": [
+"jensen huang"
+]
+},
+{
+"id": 532,
+"selection": "Karantæne",
+"accepted_forms": [
+"karantæne"
+]
+},
+{
+"id": 533,
+"selection": "Kærshovedgård",
+"accepted_forms": [
+"kærshovedgård"
+]
+},
+{
+"id": 534,
+"selection": "Mobilskuffe",
+"accepted_forms": [
+"mobilskuffe"
+]
+},
+{
+"id": 535,
+"selection": "Putin",
+"accepted_forms": [
+"putin"
+]
+},
+{
+"id": 536,
+"selection": "Smukfest",
+"accepted_forms": [
+"smukfest"
+]
+},
+{
+"id": 537,
+"selection": "Snapchat",
+"accepted_forms": [
+"snapchat"
+]
+},
+{
+"id": 538,
+"selection": "Sommerhus",
+"accepted_forms": [
+"sommerhus"
+]
+},
+{
+"id": 539,
+"selection": "SpaceX",
+"accepted_forms": [
+"spacex"
+]
+},
+{
+"id": 540,
+"selection": "Østerbro",
+"accepted_forms": [
+"østerbro"
+]
+},
+{
+"id": 541,
+"selection": "Biohacking",
+"accepted_forms": [
+"biohacking"
+]
+},
+{
+"id": 542,
+"selection": "Amazonas",
+"accepted_forms": [
+"amazonas"
+]
+},
+{
+"id": 543,
+"selection": "Apanage",
+"accepted_forms": [
+"apanage"
+]
+},
+{
+"id": 544,
+"selection": "Benjamin Netanyahu",
+"accepted_forms": [
+"benjamin netanyahu"
+]
+},
+{
+"id": 545,
+"selection": "Cannabis",
+"accepted_forms": [
+"cannabis"
+]
+},
+{
+"id": 546,
+"selection": "Champagne",
+"accepted_forms": [
+"champagne"
+]
+},
+{
+"id": 547,
+"selection": "Cigaret",
+"accepted_forms": [
+"cigaret"
+]
+},
+{
+"id": 548,
+"selection": "Co2 afgift",
+"accepted_forms": [
+"co2 afgift"
+]
+},
+{
+"id": 549,
+"selection": "Den store bagedyst",
+"accepted_forms": [
+"den store bagedyst"
+]
+},
+{
+"id": 550,
+"selection": "Eliten",
+"accepted_forms": [
+"eliten"
+]
+},
+{
+"id": 551,
+"selection": "Elon Musk",
+"accepted_forms": [
+"elon musk"
+]
+},
+{
+"id": 552,
+"selection": "Faktaresistens",
+"accepted_forms": [
+"faktaresistens"
+]
+},
+{
+"id": 553,
+"selection": "Fredagsøl",
+"accepted_forms": [
+"fredagsøl"
+]
+},
+{
+"id": 554,
+"selection": "Haaland",
+"accepted_forms": [
+"haaland"
+]
+},
+{
+"id": 555,
+"selection": "Mike Doustar",
+"accepted_forms": [
+"mike doustar"
+]
+},
+{
+"id": 556,
+"selection": "Pyha",
+"accepted_forms": [
+"pyha"
+]
+},
+{
+"id": 557,
+"selection": "Remigration",
+"accepted_forms": [
+"remigration"
+]
+},
+{
+"id": 558,
+"selection": "Sofaen",
+"accepted_forms": [
+"sofaen"
+]
+},
+{
+"id": 559,
+"selection": "Komtesse Athena",
+"accepted_forms": [
+"komtesse athena"
+]
+},
+{
+"id": 560,
+"selection": "Barbara Bertelsen",
+"accepted_forms": [
+"barbara bertelsen"
+]
+},
+{
+"id": 561,
+"selection": "Benjamin Hav",
+"accepted_forms": [
+"benjamin hav"
+]
+},
+{
+"id": 562,
+"selection": "FCK",
+"accepted_forms": [
+"fck"
+]
+},
+{
+"id": 563,
+"selection": "Halloween",
+"accepted_forms": [
+"halloween"
+]
+},
+{
+"id": 564,
+"selection": "Harry Kane",
+"accepted_forms": [
+"harry kane"
+]
+},
+{
+"id": 565,
+"selection": "Kaffemik",
+"accepted_forms": [
+"kaffemik"
+]
+},
+{
+"id": 566,
+"selection": "Kondisko",
+"accepted_forms": [
+"kondisko"
+]
+},
+{
+"id": 567,
+"selection": "Ozempic",
+"accepted_forms": [
+"ozempic"
+]
+},
+{
+"id": 568,
+"selection": "Pete Hegseth",
+"accepted_forms": [
+"pete hegseth"
+]
+},
+{
+"id": 569,
+"selection": "Radio Nova",
+"accepted_forms": [
+"radio nova"
+]
+},
+{
+"id": 570,
+"selection": "Ramasjang",
+"accepted_forms": [
+"ramasjang"
+]
+},
+{
+"id": 571,
+"selection": "Rasmus Søndergaard",
+"accepted_forms": [
+"rasmus søndergaard"
+]
+},
+{
+"id": 572,
+"selection": "Roblox",
+"accepted_forms": [
+"roblox"
+]
+},
+{
+"id": 573,
+"selection": "Snøre løbeskoene",
+"accepted_forms": [
+"snøre løbeskoene"
+]
+},
+{
+"id": 574,
+"selection": "Temu",
+"accepted_forms": [
+"temu"
+]
+},
+{
+"id": 575,
+"selection": "Tesla",
+"accepted_forms": [
+"tesla"
+]
+},
+{
+"id": 576,
+"selection": "Topskat",
+"accepted_forms": [
+"topskat"
+]
+},
+{
+"id": 577,
+"selection": "Ulla Pors",
+"accepted_forms": [
+"ulla pors"
+]
+},
+{
+"id": 578,
+"selection": "Vabler",
+"accepted_forms": [
+"vabler"
+]
+},
+{
+"id": 579,
+"selection": "Brøndby IF",
+"accepted_forms": [
+"brøndby if"
+]
+},
+{
+"id": 580,
+"selection": "Champions League",
+"accepted_forms": [
+"champions league"
+]
+},
+{
+"id": 581,
+"selection": "Cringe",
+"accepted_forms": [
+"cringe"
+]
+},
+{
+"id": 582,
+"selection": "Cristiano Ronaldo",
+"accepted_forms": [
+"cristiano ronaldo"
+]
+},
+{
+"id": 583,
+"selection": "GTA VI",
+"accepted_forms": [
+"gta vi"
+]
+},
+{
+"id": 584,
+"selection": "Infantino",
+"accepted_forms": [
+"infantino"
+]
+},
+{
+"id": 585,
+"selection": "Kom så de hviie / kå så de hviie",
+"accepted_forms": [
+"kom så de hviie",
+"kå så de hviie"
+]
+},
+{
+"id": 586,
+"selection": "Lamine Yamal",
+"accepted_forms": [
+"lamine yamal"
+]
+},
+{
+"id": 587,
+"selection": "OnlyFans",
+"accepted_forms": [
+"onlyfans"
+]
+},
+{
+"id": 588,
+"selection": "Peace Out",
+"accepted_forms": [
+"peace out"
+]
+},
+{
+"id": 589,
+"selection": "Slette-Mette",
+"accepted_forms": [
+"slette-mette"
+]
+},
+{
+"id": 590,
+"selection": "Fuck",
+"accepted_forms": [
+"fuck"
+]
+},
+{
+"id": 591,
+"selection": "Inger Støjberg",
+"accepted_forms": [
+"inger støjberg"
+]
+},
+{
+"id": 592,
+"selection": "The King Has Left the Building",
+"accepted_forms": [
+"the king has left the building"
+]
+},
+{
+"id": 593,
+"selection": "Unibet",
+"accepted_forms": [
+"unibet"
+]
+},
+{
+"id": 594,
+"selection": "100 år/-et",
+"accepted_forms": [
+"100 år",
+"100 året"
+]
+},
+{
+"id": 595,
+"selection": "14.januar",
+"accepted_forms": [
+"14 januar"
+]
+},
+{
+"id": 596,
+"selection": "2016",
+"accepted_forms": [
+"2016"
+]
+},
+{
+"id": 597,
+"selection": "2017",
+"accepted_forms": [
+"2017"
+]
+},
+{
+"id": 598,
+"selection": "2021",
+"accepted_forms": [
+"2021"
+]
+},
+{
+"id": 599,
+"selection": "2022",
+"accepted_forms": [
+"2022"
+]
+},
+{
+"id": 600,
+"selection": "2023",
+"accepted_forms": [
+"2023"
+]
+},
+{
+"id": 601,
+"selection": "2024",
+"accepted_forms": [
+"2024"
+]
+},
+{
+"id": 602,
+"selection": "2025",
+"accepted_forms": [
+"2025"
+]
+},
+{
+"id": 603,
+"selection": "80-års fødselsdag",
+"accepted_forms": [
+"80-års fødselsdag"
+]
+},
+{
+"id": 604,
+"selection": "888ligaen",
+"accepted_forms": [
+"888ligaen"
+]
+},
+{
+"id": 605,
+"selection": "Abdicere",
+"accepted_forms": [
+"abdicere"
+]
+},
+{
+"id": 606,
+"selection": "Abdicere/-er",
+"accepted_forms": [
+"abdicere",
+"abdicerer"
+]
+},
+{
+"id": 607,
+"selection": "Afghanistan",
+"accepted_forms": [
+"afghanistan"
+]
+},
+{
+"id": 608,
+"selection": "Alderdom",
+"accepted_forms": [
+"alderdom"
+]
+},
+{
+"id": 609,
+"selection": "Alex Vanopslagh",
+"accepted_forms": [
+"alex vanopslagh"
+]
+},
+{
+"id": 610,
+"selection": "Alexandra",
+"accepted_forms": [
+"alexandra"
+]
+},
+{
+"id": 611,
+"selection": "Alvor",
+"accepted_forms": [
+"alvor"
+]
+},
+{
+"id": 612,
+"selection": "Angela Merkel",
+"accepted_forms": [
+"angela merkel"
+]
+},
+{
+"id": 613,
+"selection": "Antisemitisme",
+"accepted_forms": [
+"antisemitisme"
+]
+},
+{
+"id": 614,
+"selection": "Aphaca",
+"accepted_forms": [
+"aphaca"
+]
+},
+{
+"id": 615,
+"selection": "Arktisk",
+"accepted_forms": [
+"arktisk"
+]
+},
+{
+"id": 616,
+"selection": "August Holmgren",
+"accepted_forms": [
+"august holmgren"
+]
+},
+{
+"id": 617,
+"selection": "Befolkning",
+"accepted_forms": [
+"befolkning"
+]
+},
+{
+"id": 618,
+"selection": "Befolkningen",
+"accepted_forms": [
+"befolkningen"
+]
+},
+{
+"id": 619,
+"selection": "Befrielsen",
+"accepted_forms": [
+"befrielsen"
+]
+},
+{
+"id": 620,
+"selection": "Bent Mejding",
+"accepted_forms": [
+"bent mejding"
+]
+},
+{
+"id": 621,
+"selection": "Beskytte",
+"accepted_forms": [
+"beskytte"
+]
+},
+{
+"id": 622,
+"selection": "Beskyttelseesbriller",
+"accepted_forms": [
+"beskyttelseesbriller"
+]
+},
+{
+"id": 623,
+"selection": "Betano",
+"accepted_forms": [
+"betano"
+]
+},
+{
+"id": 624,
+"selection": "Bitcoins",
+"accepted_forms": [
+"bitcoins"
+]
+},
+{
+"id": 625,
+"selection": "Blomster",
+"accepted_forms": [
+"blomster"
+]
+},
+{
+"id": 626,
+"selection": "Blomstrer",
+"accepted_forms": [
+"blomstrer"
+]
+},
+{
+"id": 627,
+"selection": "Blue Sky",
+"accepted_forms": [
+"blue sky"
+]
+},
+{
+"id": 628,
+"selection": "Borgmester",
+"accepted_forms": [
+"borgmester"
+]
+},
+{
+"id": 629,
+"selection": "Brexit",
+"accepted_forms": [
+"brexit"
+]
+},
+{
+"id": 630,
+"selection": "Børsen",
+"accepted_forms": [
+"børsen"
+]
+},
+{
+"id": 631,
+"selection": "Cityring",
+"accepted_forms": [
+"cityring"
+]
+},
+{
+"id": 632,
+"selection": "Civilperson",
+"accepted_forms": [
+"civilperson"
+]
+},
+{
+"id": 633,
+"selection": "Corona",
+"accepted_forms": [
+"corona"
+]
+},
+{
+"id": 634,
+"selection": "Corona-virus",
+"accepted_forms": [
+"corona-virus"
+]
+},
+{
+"id": 635,
+"selection": "corona/en",
+"accepted_forms": [
+"corona",
+"en"
+]
+},
+{
+"id": 636,
+"selection": "coronapas/set",
+"accepted_forms": [
+"coronapas",
+"set"
+]
+},
+{
+"id": 637,
+"selection": "Counter-Strike",
+"accepted_forms": [
+"counter-strike"
+]
+},
+{
+"id": 638,
+"selection": "COVID-19",
+"accepted_forms": [
+"covid-19"
+]
+},
+{
+"id": 639,
+"selection": "Daddy Vanopslagh",
+"accepted_forms": [
+"daddy vanopslagh"
+]
+},
+{
+"id": 640,
+"selection": "Dagligdag",
+"accepted_forms": [
+"dagligdag"
+]
+},
+{
+"id": 641,
+"selection": "Danmark / Danmarks: Over 7,5",
+"accepted_forms": [
+"danmark",
+"danmarks over 7 5"
+]
+},
+{
+"id": 642,
+"selection": "Den Europæiske Union / EU",
+"accepted_forms": [
+"den europæiske union",
+"eu"
+]
+},
+{
+"id": 643,
+"selection": "Den sidste viking",
+"accepted_forms": [
+"den sidste viking"
+]
+},
+{
+"id": 644,
+"selection": "Despacito",
+"accepted_forms": [
+"despacito"
+]
+},
+{
+"id": 645,
+"selection": "Dronning Camilla",
+"accepted_forms": [
+"dronning camilla"
+]
+},
+{
+"id": 646,
+"selection": "Druk",
+"accepted_forms": [
+"druk"
+]
+},
+{
+"id": 647,
+"selection": "Dumsmarte",
+"accepted_forms": [
+"dumsmarte"
+]
+},
+{
+"id": 648,
+"selection": "E-Sport",
+"accepted_forms": [
+"e-sport"
+]
+},
+{
+"id": 649,
+"selection": "Efterfølger",
+"accepted_forms": [
+"efterfølger"
+]
+},
+{
+"id": 650,
+"selection": "El-løbehjul",
+"accepted_forms": [
+"el-løbehjul"
+]
+},
+{
+"id": 651,
+"selection": "EM i fodbold",
+"accepted_forms": [
+"em i fodbold"
+]
+},
+{
+"id": 652,
+"selection": "EM i Tyskland",
+"accepted_forms": [
+"em i tyskland"
+]
+},
+{
+"id": 653,
+"selection": "En del af noget større",
+"accepted_forms": [
+"en del af noget større"
+]
+},
+{
+"id": 654,
+"selection": "Epstein",
+"accepted_forms": [
+"epstein"
+]
+},
+{
+"id": 655,
+"selection": "Erhvervsliv",
+"accepted_forms": [
+"erhvervsliv"
+]
+},
+{
+"id": 656,
+"selection": "Erik Clausen",
+"accepted_forms": [
+"erik clausen"
+]
+},
+{
+"id": 657,
+"selection": "Esport",
+"accepted_forms": [
+"esport"
+]
+},
+{
+"id": 658,
+"selection": "Europa: Over 3,5",
+"accepted_forms": [
+"europa over 3 5"
+]
+},
+{
+"id": 659,
+"selection": "Facetime",
+"accepted_forms": [
+"facetime"
+]
+},
+{
+"id": 660,
+"selection": "Fact-checking",
+"accepted_forms": [
+"fact-checking"
+]
+},
+{
+"id": 661,
+"selection": "Familie",
+"accepted_forms": [
+"familie"
+]
+},
+{
+"id": 662,
+"selection": "Fejring(er)",
+"accepted_forms": [
+"fejring",
+"fejringer"
+]
+},
+{
+"id": 663,
+"selection": "Flagermus",
+"accepted_forms": [
+"flagermus"
+]
+},
+{
+"id": 664,
+"selection": "flere fans på stadion",
+"accepted_forms": [
+"flere fans på stadion"
+]
+},
+{
+"id": 665,
+"selection": "flexitar",
+"accepted_forms": [
+"flexitar"
+]
+},
+{
+"id": 666,
+"selection": "Flåde",
+"accepted_forms": [
+"flåde"
+]
+},
+{
+"id": 667,
+"selection": "Folk",
+"accepted_forms": [
+"folk"
+]
+},
+{
+"id": 668,
+"selection": "Forbundet",
+"accepted_forms": [
+"forbundet"
+]
+},
+{
+"id": 669,
+"selection": "Forsvar",
+"accepted_forms": [
+"forsvar"
+]
+},
+{
+"id": 670,
+"selection": "Forventning",
+"accepted_forms": [
+"forventning"
+]
+},
+{
+"id": 671,
+"selection": "Frygt intet",
+"accepted_forms": [
+"frygt intet"
+]
+},
+{
+"id": 672,
+"selection": "Fællesskabet",
+"accepted_forms": [
+"fællesskabet"
+]
+},
+{
+"id": 673,
+"selection": "Fødselsdag",
+"accepted_forms": [
+"fødselsdag"
+]
+},
+{
+"id": 674,
+"selection": "Født",
+"accepted_forms": [
+"født"
+]
+},
+{
+"id": 675,
+"selection": "Gamle",
+"accepted_forms": [
+"gamle"
+]
+},
+{
+"id": 676,
+"selection": "Genforeningen",
+"accepted_forms": [
+"genforeningen"
+]
+},
+{
+"id": 677,
+"selection": "Genova Casanova",
+"accepted_forms": [
+"genova casanova"
+]
+},
+{
+"id": 678,
+"selection": "Gensyn",
+"accepted_forms": [
+"gensyn"
+]
+},
+{
+"id": 679,
+"selection": "Gidsler",
+"accepted_forms": [
+"gidsler"
+]
+},
+{
+"id": 680,
+"selection": "Global",
+"accepted_forms": [
+"global"
+]
+},
+{
+"id": 681,
+"selection": "Global opvarmning",
+"accepted_forms": [
+"global opvarmning"
+]
+},
+{
+"id": 682,
+"selection": "glæde/r",
+"accepted_forms": [
+"glæde",
+"r"
+]
+},
+{
+"id": 683,
+"selection": "Glæder",
+"accepted_forms": [
+"glæder"
+]
+},
+{
+"id": 684,
+"selection": "Goodwill",
+"accepted_forms": [
+"goodwill"
+]
+},
+{
+"id": 685,
+"selection": "Greta Thunberg",
+"accepted_forms": [
+"greta thunberg"
+]
+},
+{
+"id": 686,
+"selection": "Grænsen",
+"accepted_forms": [
+"grænsen"
+]
+},
+{
+"id": 687,
+"selection": "Grænser",
+"accepted_forms": [
+"grænser"
+]
+},
+{
+"id": 688,
+"selection": "Gulddreng",
+"accepted_forms": [
+"gulddreng"
+]
+},
+{
+"id": 689,
+"selection": "Gulddrengs EM-basker",
+"accepted_forms": [
+"gulddrengs em-basker"
+]
+},
+{
+"id": 690,
+"selection": "Hamas",
+"accepted_forms": [
+"hamas"
+]
+},
+{
+"id": 691,
+"selection": "Helt sikkert",
+"accepted_forms": [
+"helt sikkert"
+]
+},
+{
+"id": 692,
+"selection": "Hensyn",
+"accepted_forms": [
+"hensyn"
+]
+},
+{
+"id": 693,
+"selection": "Hjemløse",
+"accepted_forms": [
+"hjemløse"
+]
+},
+{
+"id": 694,
+"selection": "Hjerte",
+"accepted_forms": [
+"hjerte"
+]
+},
+{
+"id": 695,
+"selection": "hjælpepakker",
+"accepted_forms": [
+"hjælpepakker"
+]
+},
+{
+"id": 696,
+"selection": "Hug",
+"accepted_forms": [
+"hug"
+]
+},
+{
+"id": 697,
+"selection": "hvidvask",
+"accepted_forms": [
+"hvidvask"
+]
+},
+{
+"id": 698,
+"selection": "håndsprit",
+"accepted_forms": [
+"håndsprit"
+]
+},
+{
+"id": 699,
+"selection": "Igen",
+"accepted_forms": [
+"igen"
+]
+},
+{
+"id": 700,
+"selection": "Irak",
+"accepted_forms": [
+"irak"
+]
+},
+{
+"id": 701,
+"selection": "Japan",
+"accepted_forms": [
+"japan"
+]
+},
+{
+"id": 702,
+"selection": "Joe Biden",
+"accepted_forms": [
+"joe biden"
+]
+},
+{
+"id": 703,
+"selection": "Johnny Madsen",
+"accepted_forms": [
+"johnny madsen"
+]
+},
+{
+"id": 704,
+"selection": "Jorden",
+"accepted_forms": [
+"jorden"
+]
+},
+{
+"id": 705,
+"selection": "Jubilæum",
+"accepted_forms": [
+"jubilæum"
+]
+},
+{
+"id": 706,
+"selection": "julehandel",
+"accepted_forms": [
+"julehandel"
+]
+},
+{
+"id": 707,
+"selection": "Jytte Abildstrøm",
+"accepted_forms": [
+"jytte abildstrøm"
+]
+},
+{
+"id": 708,
+"selection": "Jøder",
+"accepted_forms": [
+"jøder"
+]
+},
+{
+"id": 709,
+"selection": "Jøder / Jødiske",
+"accepted_forms": [
+"jøder",
+"jødiske"
+]
+},
+{
+"id": 710,
+"selection": "Jørgen Leth",
+"accepted_forms": [
+"jørgen leth"
+]
+},
+{
+"id": 711,
+"selection": "Kamala Harris",
+"accepted_forms": [
+"kamala harris"
+]
+},
+{
+"id": 712,
+"selection": "Kasper Hjulmand",
+"accepted_forms": [
+"kasper hjulmand"
+]
+},
+{
+"id": 713,
+"selection": "Kastanjemanden",
+"accepted_forms": [
+"kastanjemanden"
+]
+},
+{
+"id": 714,
+"selection": "Kim Larsen",
+"accepted_forms": [
+"kim larsen"
+]
+},
+{
+"id": 715,
+"selection": "Kirsten Birgit Schiøtz Kretz Hørsholm",
+"accepted_forms": [
+"kirsten birgit schiøtz kretz hørsholm"
+]
+},
+{
+"id": 716,
+"selection": "Klimaet",
+"accepted_forms": [
+"klimaet"
+]
+},
+{
+"id": 717,
+"selection": "klimastrejke",
+"accepted_forms": [
+"klimastrejke"
+]
+},
+{
+"id": 718,
+"selection": "Klimaændringer",
+"accepted_forms": [
+"klimaændringer"
+]
+},
+{
+"id": 719,
+"selection": "Kom så de hviiie",
+"accepted_forms": [
+"kom så de hviiie"
+]
+},
+{
+"id": 720,
+"selection": "Konflikt",
+"accepted_forms": [
+"konflikt"
+]
+},
+{
+"id": 721,
+"selection": "Konklavet",
+"accepted_forms": [
+"konklavet"
+]
+},
+{
+"id": 722,
+"selection": "Krigen",
+"accepted_forms": [
+"krigen"
+]
+},
+{
+"id": 723,
+"selection": "Krise",
+"accepted_forms": [
+"krise"
+]
+},
+{
+"id": 724,
+"selection": "Krise(r)",
+"accepted_forms": [
+"krise",
+"kriser"
+]
+},
+{
+"id": 725,
+"selection": "Kronprins Frederik",
+"accepted_forms": [
+"kronprins frederik"
+]
+},
+{
+"id": 726,
+"selection": "Kronprinseparret",
+"accepted_forms": [
+"kronprinseparret"
+]
+},
+{
+"id": 727,
+"selection": "Kronprinsesse Mary",
+"accepted_forms": [
+"kronprinsesse mary"
+]
+},
+{
+"id": 728,
+"selection": "Kronprinsessen",
+"accepted_forms": [
+"kronprinsessen"
+]
+},
+{
+"id": 729,
+"selection": "Kronprinsparret",
+"accepted_forms": [
+"kronprinsparret"
+]
+},
+{
+"id": 730,
+"selection": "Krænke",
+"accepted_forms": [
+"krænke"
+]
+},
+{
+"id": 731,
+"selection": "Kulturhovedstad",
+"accepted_forms": [
+"kulturhovedstad"
+]
+},
+{
+"id": 732,
+"selection": "Kunstig intelligens (AI)",
+"accepted_forms": [
+"kunstig intelligens",
+"kunstig intelligens ai"
+]
+},
+{
+"id": 733,
+"selection": "Kunstig intelligens / AI",
+"accepted_forms": [
+"ai",
+"kunstig intelligens"
+]
+},
+{
+"id": 734,
+"selection": "Kurt Thybo",
+"accepted_forms": [
+"kurt thybo"
+]
+},
+{
+"id": 735,
+"selection": "Kviktest",
+"accepted_forms": [
+"kviktest"
+]
+},
+{
+"id": 736,
+"selection": "Landbrug",
+"accepted_forms": [
+"landbrug"
+]
+},
+{
+"id": 737,
+"selection": "Landmænd",
+"accepted_forms": [
+"landmænd"
+]
+},
+{
+"id": 738,
+"selection": "Lev med det",
+"accepted_forms": [
+"lev med det"
+]
+},
+{
+"id": 739,
+"selection": "Licens",
+"accepted_forms": [
+"licens"
+]
+},
+{
+"id": 740,
+"selection": "Ligestilling",
+"accepted_forms": [
+"ligestilling"
+]
+},
+{
+"id": 741,
+"selection": "Ligheder",
+"accepted_forms": [
+"ligheder"
+]
+},
+{
+"id": 742,
+"selection": "Lionel Messi",
+"accepted_forms": [
+"lionel messi"
+]
+},
+{
+"id": 743,
+"selection": "Lockdown",
+"accepted_forms": [
+"lockdown"
+]
+},
+{
+"id": 744,
+"selection": "Lord Bendtner",
+"accepted_forms": [
+"lord bendtner"
+]
+},
+{
+"id": 745,
+"selection": "Lord Siva",
+"accepted_forms": [
+"lord siva"
+]
+},
+{
+"id": 746,
+"selection": "Los Angeles",
+"accepted_forms": [
+"los angeles"
+]
+},
+{
+"id": 747,
+"selection": "Louvre",
+"accepted_forms": [
+"louvre"
+]
+},
+{
+"id": 748,
+"selection": "Luftballon",
+"accepted_forms": [
+"luftballon"
+]
+},
+{
+"id": 749,
+"selection": "Marie",
+"accepted_forms": [
+"marie"
+]
+},
+{
+"id": 750,
+"selection": "Mars",
+"accepted_forms": [
+"mars"
+]
+},
+{
+"id": 751,
+"selection": "Mary Fonden",
+"accepted_forms": [
+"mary fonden"
+]
+},
+{
+"id": 752,
+"selection": "Mary: Over 4,5",
+"accepted_forms": [
+"mary over 4 5"
+]
+},
+{
+"id": 753,
+"selection": "Melvin Kakooza",
+"accepted_forms": [
+"melvin kakooza"
+]
+},
+{
+"id": 754,
+"selection": "Middelhavet",
+"accepted_forms": [
+"middelhavet"
+]
+},
+{
+"id": 755,
+"selection": "Mikkel Hansen",
+"accepted_forms": [
+"mikkel hansen"
+]
+},
+{
+"id": 756,
+"selection": "Militærtjeneste",
+"accepted_forms": [
+"militærtjeneste"
+]
+},
+{
+"id": 757,
+"selection": "Miljø",
+"accepted_forms": [
+"miljø"
+]
+},
+{
+"id": 758,
+"selection": "Miljøet",
+"accepted_forms": [
+"miljøet"
+]
+},
+{
+"id": 759,
+"selection": "Mineccraft",
+"accepted_forms": [
+"mineccraft"
+]
+},
+{
+"id": 760,
+"selection": "Mink",
+"accepted_forms": [
+"mink"
+]
+},
+{
+"id": 761,
+"selection": "Minkpels",
+"accepted_forms": [
+"minkpels"
+]
+},
+{
+"id": 762,
+"selection": "Morten Grundwald",
+"accepted_forms": [
+"morten grundwald"
+]
+},
+{
+"id": 763,
+"selection": "Morten Grunwald",
+"accepted_forms": [
+"morten grunwald"
+]
+},
+{
+"id": 764,
+"selection": "Morten Møgsvin",
+"accepted_forms": [
+"morten møgsvin"
+]
+},
+{
+"id": 765,
+"selection": "Nak og Æd",
+"accepted_forms": [
+"nak og æd"
+]
+},
+{
+"id": 766,
+"selection": "Natur",
+"accepted_forms": [
+"natur"
+]
+},
+{
+"id": 767,
+"selection": "Naturen",
+"accepted_forms": [
+"naturen"
+]
+},
+{
+"id": 768,
+"selection": "nedbørsrekord",
+"accepted_forms": [
+"nedbørsrekord"
+]
+},
+{
+"id": 769,
+"selection": "Nede-Mette",
+"accepted_forms": [
+"nede-mette"
+]
+},
+{
+"id": 770,
+"selection": "Nicki Pedersen",
+"accepted_forms": [
+"nicki pedersen"
+]
+},
+{
+"id": 771,
+"selection": "Nordkorea",
+"accepted_forms": [
+"nordkorea"
+]
+},
+{
+"id": 772,
+"selection": "Norge til VM",
+"accepted_forms": [
+"norge til vm"
+]
+},
+{
+"id": 773,
+"selection": "Notre Dame",
+"accepted_forms": [
+"notre dame"
+]
+},
+{
+"id": 774,
+"selection": "NPC",
+"accepted_forms": [
+"npc"
+]
+},
+{
+"id": 775,
+"selection": "Nvidia",
+"accepted_forms": [
+"nvidia"
+]
+},
+{
+"id": 776,
+"selection": "Nytår: Over 2,5",
+"accepted_forms": [
+"nytår over 2 5"
+]
+},
+{
+"id": 777,
+"selection": "Nytårshilsen(er)",
+"accepted_forms": [
+"nytårshilsen",
+"nytårshilsener"
+]
+},
+{
+"id": 778,
+"selection": "Nørrebro",
+"accepted_forms": [
+"nørrebro"
+]
+},
+{
+"id": 779,
+"selection": "Odense Boldklub",
+"accepted_forms": [
+"odense boldklub"
+]
+},
+{
+"id": 780,
+"selection": "OL",
+"accepted_forms": [
+"ol"
+]
+},
+{
+"id": 781,
+"selection": "OL i Paris",
+"accepted_forms": [
+"ol i paris"
+]
+},
+{
+"id": 782,
+"selection": "Om lidt bli´r her stille",
+"accepted_forms": [
+"om lidt bli r her stille"
+]
+},
+{
+"id": 783,
+"selection": "Om lidt bli’r her stille",
+"accepted_forms": [
+"om lidt bli'r her stille"
+]
+},
+{
+"id": 784,
+"selection": "omikron",
+"accepted_forms": [
+"omikron"
+]
+},
+{
+"id": 785,
+"selection": "Omstilling",
+"accepted_forms": [
+"omstilling"
+]
+},
+{
+"id": 786,
+"selection": "Onkel Reje",
+"accepted_forms": [
+"onkel reje"
+]
+},
+{
+"id": 787,
+"selection": "Opbrud",
+"accepted_forms": [
+"opbrud"
+]
+},
+{
+"id": 788,
+"selection": "Opmærksomhed",
+"accepted_forms": [
+"opmærksomhed"
+]
+},
+{
+"id": 789,
+"selection": "Oprustning",
+"accepted_forms": [
+"oprustning"
+]
+},
+{
+"id": 790,
+"selection": "optimisme",
+"accepted_forms": [
+"optimisme"
+]
+},
+{
+"id": 791,
+"selection": "Ozzy Osbourne",
+"accepted_forms": [
+"ozzy osbourne"
+]
+},
+{
+"id": 792,
+"selection": "P Diddy",
+"accepted_forms": [
+"p diddy"
+]
+},
+{
+"id": 793,
+"selection": "pandemi",
+"accepted_forms": [
+"pandemi"
+]
+},
+{
+"id": 794,
+"selection": "PCR-test",
+"accepted_forms": [
+"pcr-test"
+]
+},
+{
+"id": 795,
+"selection": "Peace agreement",
+"accepted_forms": [
+"peace agreement"
+]
+},
+{
+"id": 796,
+"selection": "Pernille Rosenkratnz-Theil",
+"accepted_forms": [
+"pernille rosenkratnz-theil"
+]
+},
+{
+"id": 797,
+"selection": "Pilfingerdansen",
+"accepted_forms": [
+"pilfingerdansen"
+]
+},
+{
+"id": 798,
+"selection": "Pleje",
+"accepted_forms": [
+"pleje"
+]
+},
+{
+"id": 799,
+"selection": "Pokémon Go",
+"accepted_forms": [
+"pokémon go"
+]
+},
+{
+"id": 800,
+"selection": "Polen",
+"accepted_forms": [
+"polen"
+]
+},
+{
+"id": 801,
+"selection": "Politiet",
+"accepted_forms": [
+"politiet"
+]
+},
+{
+"id": 802,
+"selection": "Princess Mary",
+"accepted_forms": [
+"princess mary"
+]
+},
+{
+"id": 803,
+"selection": "Prins Christian",
+"accepted_forms": [
+"prins christian"
+]
+},
+{
+"id": 804,
+"selection": "Prins Henrik",
+"accepted_forms": [
+"prins henrik"
+]
+},
+{
+"id": 805,
+"selection": "Prinsgemalen",
+"accepted_forms": [
+"prinsgemalen"
+]
+},
+{
+"id": 806,
+"selection": "Privatliv",
+"accepted_forms": [
+"privatliv"
+]
+},
+{
+"id": 807,
+"selection": "Qatar",
+"accepted_forms": [
+"qatar"
+]
+},
+{
+"id": 808,
+"selection": "Reformationen",
+"accepted_forms": [
+"reformationen"
+]
+},
+{
+"id": 809,
+"selection": "Rekordsommer",
+"accepted_forms": [
+"rekordsommer"
+]
+},
+{
+"id": 810,
+"selection": "Restriktioner",
+"accepted_forms": [
+"restriktioner"
+]
+},
+{
+"id": 811,
+"selection": "Rusland",
+"accepted_forms": [
+"rusland"
+]
+},
+{
+"id": 812,
+"selection": "Rygestop",
+"accepted_forms": [
+"rygestop"
+]
+},
+{
+"id": 813,
+"selection": "sammen hver for sig",
+"accepted_forms": [
+"sammen hver for sig"
+]
+},
+{
+"id": 814,
+"selection": "Sansa Stark",
+"accepted_forms": [
+"sansa stark"
+]
+},
+{
+"id": 815,
+"selection": "Selfie",
+"accepted_forms": [
+"selfie"
+]
+},
+{
+"id": 816,
+"selection": "Selfiestang",
+"accepted_forms": [
+"selfiestang"
+]
+},
+{
+"id": 817,
+"selection": "Selvkørende biler",
+"accepted_forms": [
+"selvkørende biler"
+]
+},
+{
+"id": 818,
+"selection": "sexelancen",
+"accepted_forms": [
+"sexelancen"
+]
+},
+{
+"id": 819,
+"selection": "Shelter",
+"accepted_forms": [
+"shelter"
+]
+},
+{
+"id": 820,
+"selection": "Shitstorm",
+"accepted_forms": [
+"shitstorm"
+]
+},
+{
+"id": 821,
+"selection": "Six-seven",
+"accepted_forms": [
+"six-seven"
+]
+},
+{
+"id": 822,
+"selection": "Skole",
+"accepted_forms": [
+"skole"
+]
+},
+{
+"id": 823,
+"selection": "skolestart",
+"accepted_forms": [
+"skolestart"
+]
+},
+{
+"id": 824,
+"selection": "Skuffet",
+"accepted_forms": [
+"skuffet"
+]
+},
+{
+"id": 825,
+"selection": "Smadremanden",
+"accepted_forms": [
+"smadremanden"
+]
+},
+{
+"id": 826,
+"selection": "Smartphone",
+"accepted_forms": [
+"smartphone"
+]
+},
+{
+"id": 827,
+"selection": "smittespredning",
+"accepted_forms": [
+"smittespredning"
+]
+},
+{
+"id": 828,
+"selection": "Social Media",
+"accepted_forms": [
+"social media"
+]
+},
+{
+"id": 829,
+"selection": "Sofie Linde",
+"accepted_forms": [
+"sofie linde"
+]
+},
+{
+"id": 830,
+"selection": "Squid Game",
+"accepted_forms": [
+"squid game"
+]
+},
+{
+"id": 831,
+"selection": "Statsminister",
+"accepted_forms": [
+"statsminister"
+]
+},
+{
+"id": 832,
+"selection": "Stolt",
+"accepted_forms": [
+"stolt"
+]
+},
+{
+"id": 833,
+"selection": "Stolthed / Stoltheden",
+"accepted_forms": [
+"stolthed",
+"stoltheden"
+]
+},
+{
+"id": 834,
+"selection": "Stormagter",
+"accepted_forms": [
+"stormagter"
+]
+},
+{
+"id": 835,
+"selection": "Stormflod",
+"accepted_forms": [
+"stormflod"
+]
+},
+{
+"id": 836,
+"selection": "Stormy Daniels",
+"accepted_forms": [
+"stormy daniels"
+]
+},
+{
+"id": 837,
+"selection": "Student",
+"accepted_forms": [
+"student"
+]
+},
+{
+"id": 838,
+"selection": "Sundhed",
+"accepted_forms": [
+"sundhed"
+]
+},
+{
+"id": 839,
+"selection": "Sundhedspersonale",
+"accepted_forms": [
+"sundhedspersonale"
+]
+},
+{
+"id": 840,
+"selection": "sundhedspersonale/t",
+"accepted_forms": [
+"sundhedspersonale",
+"t"
+]
+},
+{
+"id": 841,
+"selection": "Syrien",
+"accepted_forms": [
+"syrien"
+]
+},
+{
+"id": 842,
+"selection": "Søen folk",
+"accepted_forms": [
+"søen folk"
+]
+},
+{
+"id": 843,
+"selection": "Søren Brostrøm",
+"accepted_forms": [
+"søren brostrøm"
+]
+},
+{
+"id": 844,
+"selection": "Tak: Over 4,5",
+"accepted_forms": [
+"tak over 4 5"
+]
+},
+{
+"id": 845,
+"selection": "Taknemmelig",
+"accepted_forms": [
+"taknemmelig"
+]
+},
+{
+"id": 846,
+"selection": "Taknemmelighed",
+"accepted_forms": [
+"taknemmelighed"
+]
+},
+{
+"id": 847,
+"selection": "Talentfuld",
+"accepted_forms": [
+"talentfuld"
+]
+},
+{
+"id": 848,
+"selection": "Tappert",
+"accepted_forms": [
+"tappert"
+]
+},
+{
+"id": 849,
+"selection": "Taylor Swift",
+"accepted_forms": [
+"taylor swift"
+]
+},
+{
+"id": 850,
+"selection": "Teknologi",
+"accepted_forms": [
+"teknologi"
+]
+},
+{
+"id": 851,
+"selection": "Tiger King",
+"accepted_forms": [
+"tiger king"
+]
+},
+{
+"id": 852,
+"selection": "Timeouts",
+"accepted_forms": [
+"timeouts"
+]
+},
+{
+"id": 853,
+"selection": "trampolin",
+"accepted_forms": [
+"trampolin"
+]
+},
+{
+"id": 854,
+"selection": "Tronskifte",
+"accepted_forms": [
+"tronskifte"
+]
+},
+{
+"id": 855,
+"selection": "Trusler",
+"accepted_forms": [
+"trusler"
+]
+},
+{
+"id": 856,
+"selection": "Tryghed",
+"accepted_forms": [
+"tryghed"
+]
+},
+{
+"id": 857,
+"selection": "Twitter",
+"accepted_forms": [
+"twitter"
+]
+},
+{
+"id": 858,
+"selection": "Tyrkiet",
+"accepted_forms": [
+"tyrkiet"
+]
+},
+{
+"id": 859,
+"selection": "Udvikle",
+"accepted_forms": [
+"udvikle"
+]
+},
+{
+"id": 860,
+"selection": "Ufred",
+"accepted_forms": [
+"ufred"
+]
+},
+{
+"id": 861,
+"selection": "Ulf Pilgaard",
+"accepted_forms": [
+"ulf pilgaard"
+]
+},
+{
+"id": 862,
+"selection": "Ulve",
+"accepted_forms": [
+"ulve"
+]
+},
+{
+"id": 863,
+"selection": "Ulykke",
+"accepted_forms": [
+"ulykke"
+]
+},
+{
+"id": 864,
+"selection": "Uro",
+"accepted_forms": [
+"uro"
+]
+},
+{
+"id": 865,
+"selection": "Utilfredshed",
+"accepted_forms": [
+"utilfredshed"
+]
+},
+{
+"id": 866,
+"selection": "Vaccine",
+"accepted_forms": [
+"vaccine"
+]
+},
+{
+"id": 867,
+"selection": "vaccine/n",
+"accepted_forms": [
+"n",
+"vaccine"
+]
+},
+{
+"id": 868,
+"selection": "VAR ud af fodbold",
+"accepted_forms": [
+"var ud af fodbold"
+]
+},
+{
+"id": 869,
+"selection": "Varmerekord",
+"accepted_forms": [
+"varmerekord"
+]
+},
+{
+"id": 870,
+"selection": "Veganerpartiet",
+"accepted_forms": [
+"veganerpartiet"
+]
+},
+{
+"id": 871,
+"selection": "Vejret",
+"accepted_forms": [
+"vejret"
+]
+},
+{
+"id": 872,
+"selection": "Verden: Over 2,5",
+"accepted_forms": [
+"verden over 2 5"
+]
+},
+{
+"id": 873,
+"selection": "Vesterbro",
+"accepted_forms": [
+"vesterbro"
+]
+},
+{
+"id": 874,
+"selection": "Vild Med Dans",
+"accepted_forms": [
+"vild med dans"
+]
+},
+{
+"id": 875,
+"selection": "Virtual Reality",
+"accepted_forms": [
+"virtual reality"
+]
+},
+{
+"id": 876,
+"selection": "VM i USA",
+"accepted_forms": [
+"vm i usa"
+]
+},
+{
+"id": 877,
+"selection": "Vodka i Rusland",
+"accepted_forms": [
+"vodka i rusland"
+]
+},
+{
+"id": 878,
+"selection": "Vækst",
+"accepted_forms": [
+"vækst"
+]
+},
+{
+"id": 879,
+"selection": "Værdig / Værdighed",
+"accepted_forms": [
+"værdig",
+"værdighed"
+]
+},
+{
+"id": 880,
+"selection": "Will Grigg's on fire",
+"accepted_forms": [
+"will grigg's on fire"
+]
+},
+{
+"id": 881,
+"selection": "Wuhan",
+"accepted_forms": [
+"wuhan"
+]
+},
+{
+"id": 882,
+"selection": "X Factor",
+"accepted_forms": [
+"x factor"
+]
+},
+{
+"id": 883,
+"selection": "Yakety-yakety-yakety-yak",
+"accepted_forms": [
+"yakety-yakety-yakety-yak"
+]
+},
+{
+"id": 884,
+"selection": "Zelensky",
+"accepted_forms": [
+"zelensky"
+]
+},
+{
+"id": 885,
+"selection": "Zlatan",
+"accepted_forms": [
+"zlatan"
+]
+},
+{
+"id": 886,
+"selection": "Zlatan Ibrahimovic",
+"accepted_forms": [
+"zlatan ibrahimovic"
+]
+},
+{
+"id": 887,
+"selection": "Århus",
+"accepted_forms": [
+"århus"
+]
+},
+{
+"id": 888,
+"selection": "Økologi",
+"accepted_forms": [
+"økologi"
+]
+},
+{
+"id": 889,
+"selection": "Økologi / Økologiske",
+"accepted_forms": [
+"økologi",
+"økologiske"
+]
+},
+{
+"id": 890,
+"selection": "Økonomi",
+"accepted_forms": [
+"økonomi"
+]
+}
+]

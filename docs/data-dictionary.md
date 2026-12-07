@@ -225,6 +225,20 @@ Agreement between the passes: type 0.91 (kappa 0.89); topics mean overlap 0.91; 
 
 One tagging, in the same format, of the 297 selections that were on bookmaker lists in 2016–2025 but are not on the 2026 lists. Used only when a model is tested on an earlier year's real list.
 
+### `word_lists/selections.json`
+
+The 891 items given to the taggers of word properties and related words: `id`, `selection` as the bookmaker prints it, and `accepted_forms`. The 594 distinct selections of the 2026 lists come first, then the 297 from earlier lists. The taggers' answers refer to these ids.
+
+### `word_properties/A.json`, `word_properties/B.json`, `word_properties.csv`
+
+Two independent ratings of each item as a word of the Danish language (brief: `docs/agent-briefs/rate-word-properties.md`): `register` 1–5 (how natural in a solemn address by a head of state), `specificity` 1–5 (how narrow its reference), `polarity` −1/0/1, `everyday` 1–5 (how common in ordinary written Danish). The CSV holds the mean of the two and each rating (`_a`, `_b`). Built by `scripts/build_word_features.py`. The taggers saw no speech text and no odds.
+
+Agreement between the passes (correlation, share of identical ratings): register 0.94 (0.76), specificity 0.97 (0.86), polarity 0.92 (0.95), everyday 0.93 (0.83).
+
+### `related_words/A.json`, `related_words/B.json`, `related_words.csv`
+
+Two independent lists of ten Danish words from the same field of meaning as each item (brief: `docs/agent-briefs/list-related-words.md`), not inflections or compounds of the item itself. The CSV holds both lists per selection, `|`-separated, after dropping entries that are not a single word or that repeat a word of the selection. Built by `scripts/build_word_features.py`.
+
 ### `event_tags/<year>.json`
 
 One object per event in that year's dossier (`data/raw/dossiers/<year>/dossier.json`), in dossier order:
@@ -244,7 +258,11 @@ The tagger saw the dossier and the codebook only, no speech text.
 |---|---|
 | `dry-run/predictions.csv` | Rehearsal of the locked run on development years 2014–2019: one row per selection and year with each model's probability, the price it was offered at (stand-in or real), whether it was said, and whether the betting rule would have bet |
 | `locked/predictions.csv` | The same for the locked years 2020–2025, written once by `scripts/run_locked.py --locked` |
-| `<year>/` | The forecast for a speech not yet given, written by `scripts/forecast.py`: `word_probabilities.csv`, `count_markets.csv`, `combinations.csv` |
+| `<year>/` | The forecast for a speech not yet given from the frozen first version (v1), written by `scripts/forecast.py`: `word_probabilities.csv`, `count_markets.csv`, `combinations.csv` |
+| `<year>-<version>/` | The same from a later version (`models/<version>.json`), written by `scripts/forecast_version.py`: `word_probabilities.csv` (with `p_v1` next to the version's probability before and after calibration) and `combinations.csv` (with `p_estimate`, the joint probability between independent and fully tied) |
+| `<year>/edge/edge_<date>.csv` | Where the fixed betting rule would bet at the prices collected on that date, per version (`scripts/edge_table.py`). A reading aid, not a bet list: `value_<version>` is blended probability × odds (the rule bets above 1.15), `group` marks selections that are the same word in two spellings |
+| `<year>/postmortem/` | After the speech: `scores.csv`, `selections.csv`, `report.txt` from `scripts/postmortem.py` (plan: `docs/postmortem-plan.md`). Does not exist before the published text is stored |
+| `locked/look_<version>.csv`, `.txt` | One labelled look at a later version on 2020–2025 next to v1 (`scripts/look_locked.py`). Not a test: the version was chosen before and is not changed by it |
 
 Columns of `predictions.csv`: `vocabulary` (`stand-in` = the 2026 selections at realistic synthetic prices; `real` = selections with a published pre-speech price that year), `year`, `selection`, `said`, `never_said`, `odds`, `bet`, and `p_<model>`.
 
@@ -256,4 +274,10 @@ Each folder also holds `run.json`, the run record described in `docs/reproducibi
 |---|---|
 | `backtest_development.csv` | Every score of the development backtest (test years 1990–2019): one row per segment and model with observations, how many were said, Brier score, log loss, calibration slope, skill over B3 in both scores with its 95% interval, and log-loss skill over the previous rung |
 | `backtest_development.run.json` | Its run record |
+| `experiments/<id>.csv` | Scores of one experiment made after the locked run (`experiments/<id>.json`): one row per period and segment with observations, how many were said, log loss and Brier score of base and candidate, the candidate's skill over the base with its 95% interval, and both calibration slopes |
+| `experiments/summary.csv` | The rows of every experiment's main period in one file |
+| `combinations.csv` | How often three selections were all said, against the product and the smallest of their probabilities, and the fitted weight between the two (`scripts/combination_backtest.py`) |
+| `monarch_change.csv` | Margrethe II's speeches 1973–1981 predicted from her predecessor's record, her own, and blends (`scripts/monarch_change.py`) |
+
+Every result file has a run record next to it (`<name>.run.json`).
 

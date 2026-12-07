@@ -1,0 +1,7 @@
+experiment,test_years,segment,observations,said,log_loss_base,log_loss_candidate,log_loss_skill,log_loss_skill_low,log_loss_skill_high,brier_base,brier_candidate,brier_skill,brier_skill_low,brier_skill_high,slope_base,slope_candidate
+X01-register-prior,1990-2019,all,17820,1413,0.16494,0.16602,-0.0065,-0.0208,0.0034,0.04819,0.04869,-0.0105,-0.0232,-0.0014,0.927,0.920
+X01-register-prior,1990-2019,base rate under 20%,16005,563,0.11326,0.11335,-0.0008,-0.0114,0.0075,0.02923,0.02944,-0.0072,-0.0210,0.0016,1.000,0.982
+X01-register-prior,1990-2019,never said before,12066,92,0.04177,0.04115,0.0149,0.0025,0.0265,0.00752,0.00751,0.0003,-0.0043,0.0035,0.990,1.021
+X01-register-prior,2008-2019,all,7128,720,0.19606,0.19607,-0.0000,-0.0063,0.0061,0.05909,0.05943,-0.0059,-0.0126,0.0013,0.888,0.890
+X01-register-prior,2008-2019,base rate under 20%,6324,308,0.13900,0.13818,0.0059,-0.0015,0.0127,0.03775,0.03777,-0.0004,-0.0064,0.0060,0.995,1.004
+X01-register-prior,2008-2019,never said before,4556,39,0.04672,0.04573,0.0211,0.0016,0.0394,0.00845,0.00843,0.0023,-0.0015,0.0061,0.894,0.992

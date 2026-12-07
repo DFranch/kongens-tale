@@ -1,0 +1,344 @@
+"""Experiments made after the ladder was frozen: new features and settings, tested on development years.
+
+An experiment is a small JSON file in experiments/ that names a base model and a candidate (the base
+plus or minus features, another penalty, a longer corpus, a calibration step). `run` fits both
+walk-forward and scores the candidate against the base. Nothing here changes the frozen models in
+backtest.py; extra features are added to the rows afterwards.
+
+Test years from 2020 are refused: after the locked run those years have been seen once, and choosing
+between candidates on them would be tuning to them. See docs/experiments.md.
+"""
+from __future__ import annotations
+
+import csv
+import json
+import math
+from pathlib import Path
+
+import numpy as np
+
+from . import backtest as bt
+
+ROOT = Path(__file__).resolve().parents[2]
+CONFIGS = ROOT / "experiments"
+RESULTS = ROOT / "results/experiments"
+MONARCH_FROM = {1947: "Frederik IX", 1972: "Margrethe II", 2024: "Frederik X"}
+EARLY_YEARS = 10   # a monarch counts as new for this many speeches
+PROXIMITY_YEARS = 10.0   # scale of "close to the year the list was made"
+CALIBRATION_MIN_YEARS = 8   # the calibration step needs this many earlier years of out-of-sample predictions
+
+REGISTER_FEATURES = ("reg_gov_log", "reg_gov_any", "reg_news_log", "reg_news_any")
+REGISTER_NEVER_FEATURES = ("never_x_gov_log", "never_x_news_log")
+REGIME_FEATURES = ("early", "regime_shift", "regime_dropped", "early_x_rate")
+PROPERTY_FEATURES = ("prop_register", "prop_specificity", "prop_polarity", "prop_everyday",
+                     "never_x_register", "never_x_everyday")
+NEIGHBOUR_FEATURES = ("nb_rate_10", "nb_last", "nb_gov", "nb_news", "never_x_nb_rate_10", "never_x_nb_gov")
+NEIGHBOUR_STEM_FEATURES = tuple(f"{name}_stem" for name in NEIGHBOUR_FEATURES)
+EXTRA_GROUPS = {
+    "proximity": ("never_x_proximity",),
+    "neighbours": NEIGHBOUR_FEATURES, "neighbours_stem": NEIGHBOUR_STEM_FEATURES,
+    "register": REGISTER_FEATURES, "register_never": REGISTER_NEVER_FEATURES, "regime": REGIME_FEATURES,
+    "properties": PROPERTY_FEATURES,
+    "properties_register_only": ("prop_register", "never_x_register"),
+    "properties_without_register": ("prop_specificity", "prop_polarity", "prop_everyday", "never_x_everyday"),
+}
+
+
+def word_properties() -> dict[frozenset, dict[str, float]]:
+    """Accepted forms -> word properties rated by two taggers, averaged and scaled to 0..1 (polarity -1..1)."""
+    path = bt.PROCESSED / "word_properties.csv"
+    out: dict[frozenset, dict[str, float]] = {}
+    if path.exists():
+        with path.open(encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                out[frozenset(bt.accepted_forms(row["selection"]))] = {
+                    "prop_register": (float(row["register"]) - 1) / 4,
+                    "prop_specificity": (float(row["specificity"]) - 1) / 4,
+                    "prop_polarity": float(row["polarity"]),
+                    "prop_everyday": (float(row["everyday"]) - 1) / 4,
+                }
+    return out
+
+
+def related_words() -> dict[frozenset, list[str]]:
+    """Accepted forms -> words from the same field of meaning, listed by two taggers (both lists joined)."""
+    path = bt.PROCESSED / "related_words.csv"
+    out: dict[frozenset, list[str]] = {}
+    if path.exists():
+        with path.open(encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                words = sorted(set(row["related_a"].split("|") + row["related_b"].split("|")) - {""})
+                out[frozenset(bt.accepted_forms(row["selection"]))] = words
+    return out
+
+
+class Extra:
+    """Extra features for a row, computed from the same history the frozen features use."""
+
+    def __init__(self, history: bt.History, vocabulary_year: int = bt.VOCABULARY_YEAR):
+        self.h = history
+        self.vocabulary_year = vocabulary_year
+        self.properties = word_properties()
+        self.first = history.corpus.years[0]
+        # related words: which texts hold each of them, as the exact word and as the beginning of a word
+        self.related = related_words()
+        corpus = history.corpus
+        self.speech_words = {y: set(corpus.tokens(y)) for y in corpus.years}
+        self.speech_starts = {y: bt.prefixes(corpus.tokens(y)) for y in corpus.years}
+        self.gov_words: dict[int, set[str]] = {}
+        self.news_words: dict[int, set[str]] = {}
+        for (kind, y), tokens in corpus.upstream.items():
+            target = self.gov_words if kind in ("opening", "pm") else self.news_words if kind in ("wiki", "royal") else None
+            if target is not None:
+                target.setdefault(y, set()).update(tokens)
+        self.gov_starts = {y: bt.prefixes(list(w)) for y, w in self.gov_words.items()}
+        self.news_starts = {y: bt.prefixes(list(w)) for y, w in self.news_words.items()}
+        # cumulative counts in government texts and news signals, by selection and year
+        self.gov: dict[str, dict[int, int]] = {}
+        self.news: dict[str, dict[int, int]] = {}
+        for (sel, (kind, year)), count in history.up.items():
+            target = self.gov if kind in ("opening", "pm") else self.news if kind in ("wiki", "royal") else None
+            if target is not None and count:
+                target.setdefault(sel, {})[year] = target.get(sel, {}).get(year, 0) + count
+
+    def features(self, sel: str, year: int, feats: dict[str, float]) -> dict[str, float]:
+        h = self.h
+        out: dict[str, float] = {}
+        # register prior: has the word been used in earlier years' government speeches or news signals at all?
+        gov = sum(c for y, c in self.gov.get(sel, {}).items() if y < year)
+        news = sum(c for y, c in self.news.get(sel, {}).items() if y < year)
+        out.update(reg_gov_log=math.log1p(gov), reg_gov_any=float(gov > 0),
+                   reg_news_log=math.log1p(news), reg_news_any=float(news > 0),
+                   never_x_gov_log=feats["never_said"] * math.log1p(gov),
+                   never_x_news_log=feats["never_said"] * math.log1p(news))
+        # closeness to the year the list was made: a list holds that year's subjects, so a word on it that has
+        # never been said is likelier to be said for the first time near that year than long before it
+        out["never_x_proximity"] = feats["never_said"] * math.exp(-(self.vocabulary_year - year) / PROXIMITY_YEARS)
+        # new monarch: how far the present monarch's own speeches depart from the recent record
+        start = max(s for s in MONARCH_FROM if s <= year)
+        past = [y for y in h.corpus.years if y < year]
+        own = [y for y in past if y >= start]
+        before = [y for y in past if y < start]
+        early = max(0.0, 1 - len(own) / EARLY_YEARS) if before else 0.0
+        p10 = 1 / (1 + math.exp(-feats["logit_rate_10"]))
+        said_own = sum(h.count[sel, y] > 0 for y in own)
+        own_rate = (said_own + p10) / (len(own) + 1)
+        dropped = bool(own) and said_own == 0 and any(h.count[sel, y] > 0 for y in before[-5:])
+        out.update(early=early, regime_shift=early * (bt.logit(own_rate) - feats["logit_rate_10"]),
+                   regime_dropped=early * float(dropped), early_x_rate=early * feats["logit_rate_10"])
+        # word properties rated by taggers
+        props = self.properties.get(frozenset(bt.accepted_forms(sel)),
+                                    {"prop_register": 0.5, "prop_specificity": 0.5, "prop_polarity": 0.0,
+                                     "prop_everyday": 0.5})
+        out.update(props)
+        out["never_x_register"] = feats["never_said"] * props["prop_register"]
+        out["never_x_everyday"] = feats["never_said"] * props["prop_everyday"]
+        # related words: how much of the word's field of meaning is in earlier speeches and in this year's other texts
+        words = self.related.get(frozenset(bt.accepted_forms(sel)), [])
+        last10 = past[-10:]
+        for suffix, key, speech, gov_texts, news_texts in (
+                ("", lambda w: w, self.speech_words, self.gov_words, self.news_words),
+                ("_stem", bt.stem, self.speech_starts, self.gov_starts, self.news_starts)):
+            keys = [k for k in map(key, words) if k]
+            share = lambda texts: sum(k in texts for k in keys) / len(keys) if keys else 0.0
+            rate = sum(share(speech[y]) for y in last10) / len(last10) if last10 else 0.0
+            gov = share(gov_texts.get(year, ()))
+            out.update({f"nb_rate_10{suffix}": rate, f"nb_last{suffix}": share(speech[past[-1]]) if past else 0.0,
+                        f"nb_gov{suffix}": gov, f"nb_news{suffix}": share(news_texts.get(year, ())),
+                        f"never_x_nb_rate_10{suffix}": feats["never_said"] * rate,
+                        f"never_x_nb_gov{suffix}": feats["never_said"] * gov})
+        return out
+
+
+_ROWS: dict[tuple, list[bt.Row]] = {}
+
+
+def rows_for(first_year: int, last_year: int) -> list[bt.Row]:
+    """Rows (frozen plus extra features) for every year the corpus allows, on the stand-in vocabulary."""
+    key = (first_year, last_year)
+    if key not in _ROWS:
+        corpus = bt.load_corpus(last_year, first_year)
+        history = bt.History(corpus, bt.selections_from_2026_lists())
+        rows = bt.build_rows(history, corpus.years)
+        extra = Extra(history)
+        for r in rows:
+            r.feats.update(extra.features(r.selection, r.year, r.feats))
+        _ROWS[key] = rows
+    return _ROWS[key]
+
+
+def columns(spec: dict) -> list[str]:
+    cols = [c for c in bt.MODEL_FEATURES[spec.get("model", "E4")] if c not in spec.get("drop", [])]
+    for name in spec.get("add", []):
+        cols.extend(EXTRA_GROUPS.get(name, (name,)))
+    return cols
+
+
+def _fit(x: np.ndarray, y: np.ndarray, l2: float, weights: np.ndarray | None):
+    """backtest.fit_logistic, with an optional weight per observation."""
+    if weights is None:
+        return bt.fit_logistic(x, y, l2)
+    mean, scale = x.mean(0), x.std(0)
+    scale[scale == 0] = 1.0
+    z = np.hstack([np.ones((len(x), 1)), (x - mean) / scale])
+    w = np.zeros(z.shape[1])
+    penalty = np.eye(z.shape[1]) * l2
+    penalty[0, 0] = 0.0
+    for _ in range(50):
+        p = 1 / (1 + np.exp(-z @ w))
+        grad = z.T @ (weights * (p - y)) + penalty @ w
+        hess = (z * (weights * p * (1 - p))[:, None]).T @ z + penalty
+        step = np.linalg.solve(hess, grad)
+        w -= step
+        if np.abs(step).max() < 1e-8:
+            break
+    return mean, scale, w
+
+
+def _fit_predict(train: list[bt.Row], test: list[bt.Row], cols: list[str], l2: float,
+                 half_life: float | None = None) -> list[float]:
+    """Fit on `train`, predict `test`. With a half-life, a training year that many years before the test year counts half."""
+    weights = None
+    if half_life:
+        weights = np.array([0.5 ** ((test[0].year - r.year) / half_life) for r in train])
+        weights *= len(train) / weights.sum()   # same total weight, so the penalty means the same
+    model = _fit(np.array([[r.feats[c] for c in cols] for r in train]),
+                 np.array([r.label for r in train], dtype=float), l2, weights)
+    return [float(p) for p in bt.predict_logistic(model, np.array([[r.feats[c] for c in cols] for r in test]))]
+
+
+def _walk_forward(rows: list[bt.Row], cols: list[str], l2: float, wanted: list[int],
+                  half_life: float | None = None) -> dict[tuple[int, str], float]:
+    """Out-of-sample prediction for every row of the wanted years, each year from earlier years only."""
+    by_year: dict[int, list[bt.Row]] = {}
+    for r in rows:
+        by_year.setdefault(r.year, []).append(r)
+    raw: dict[tuple[int, str], float] = {}
+    for year in wanted:
+        train = [r for y in by_year if y < year for r in by_year[y]]
+        if year not in by_year or len({r.year for r in train}) < 5:
+            continue
+        for r, p in zip(by_year[year], _fit_predict(train, by_year[year], cols, l2, half_life)):
+            raw[r.year, r.selection] = p
+    return raw
+
+
+def _calibrated(earlier: list[tuple[float, bt.Row]], now: list[tuple[float, bt.Row]]) -> list[float]:
+    """Refit a + b * logit(p) + c * never_said on earlier out-of-sample predictions and apply it to `now`."""
+    if len({r.year for _, r in earlier}) < CALIBRATION_MIN_YEARS:
+        return [p for p, _ in now]
+    design = lambda pairs: np.array([[bt.logit(p), r.feats["never_said"]] for p, r in pairs])
+    model = bt.fit_logistic(design(earlier), np.array([r.label for _, r in earlier], dtype=float), 1.0)
+    return [float(p) for p in bt.predict_logistic(model, design(now))]
+
+
+def predict(spec: dict, test_years: list[int]) -> dict[tuple[int, str], float]:
+    """Walk-forward predictions of one model specification, keyed by (year, selection)."""
+    rows = rows_for(spec.get("first_year", bt.FIRST_YEAR), max(test_years))
+    cols, l2 = columns(spec), float(spec.get("l2", 10.0))
+    years = sorted({r.year for r in rows})
+    raw = _walk_forward(rows, cols, l2, years if spec.get("calibrate") else [y for y in years if y in test_years],
+                        spec.get("half_life"))
+    if not spec.get("calibrate"):
+        return raw
+    lookup = {(r.year, r.selection): r for r in rows}
+    out = {}
+    for year in test_years:
+        earlier = [(p, lookup[k]) for k, p in raw.items() if k[0] < year]
+        now = [k for k in raw if k[0] == year]
+        out.update(zip(now, _calibrated(earlier, [(raw[k], lookup[k]) for k in now])))
+    return out
+
+
+def forecast(spec: dict, year: int, selections: list[str]) -> list[bt.Row]:
+    """Probabilities for a speech that has not been given yet, from one model specification.
+
+    Mirrors backtest.forecast: trained on every earlier speech, the selections read as that year's list.
+    Returns one Row per selection with label -1 and preds["raw"] and preds["p"] (after calibration, if asked)."""
+    corpus = bt.load_corpus(year, spec.get("first_year", bt.FIRST_YEAR))
+    if year in corpus.years:
+        raise ValueError(f"The {year} speech already exists.")
+    history = bt.History(corpus, selections, year)
+    train = bt.build_rows(history, corpus.years)
+    prior = float(np.mean([history.said(s, y) for s in selections for y in corpus.years]))
+    rows = [bt.Row(year, sel, -1, history.features(sel, year, prior)) for sel in selections]
+    extra = Extra(history, year)
+    for r in train + rows:
+        r.feats.update(extra.features(r.selection, r.year, r.feats))
+    cols, l2 = columns(spec), float(spec.get("l2", 10.0))
+    for r, p in zip(rows, _fit_predict(train, rows, cols, l2, spec.get("half_life"))):
+        r.preds["raw"] = r.preds["p"] = p
+    if spec.get("calibrate"):
+        raw = _walk_forward(train, cols, l2, sorted({r.year for r in train}), spec.get("half_life"))
+        lookup = {(r.year, r.selection): r for r in train}
+        fitted = _calibrated([(p, lookup[k]) for k, p in raw.items()], [(r.preds["raw"], r) for r in rows])
+        for r, p in zip(rows, fitted):
+            r.preds["p"] = p
+    return rows
+
+
+SEGMENTS = (("all", lambda r: True), ("base rate under 20%", lambda r: r.preds["B0"] < 0.2),
+            ("never said before", lambda r: bool(r.feats["never_said"])))
+
+
+def scored_rows(config: dict, look: bool = False) -> list[bt.Row]:
+    """Test rows with preds "base", "candidate" and "B0". Test years from 2020 are refused unless `look`
+    is set, which only scripts/look_locked.py does (one labelled look per frozen version)."""
+    first, last = config["test_years"]
+    if last >= bt.LOCKED_FROM and not look:
+        raise ValueError("Experiments are scored on development years only (see docs/experiments.md).")
+    test_years = list(range(first, last + 1))
+    base = predict(config["base"], test_years)
+    cand = predict(config["candidate"], test_years)
+    reference = rows_for(config["candidate"].get("first_year", bt.FIRST_YEAR), last)
+    rows = []
+    for r in reference:
+        key = (r.year, r.selection)
+        if key in base and key in cand:
+            row = bt.Row(r.year, r.selection, r.label, r.feats)
+            row.preds = {"base": base[key], "candidate": cand[key],
+                         "B0": 1 / (1 + math.exp(-r.feats["logit_rate_all"]))}
+            rows.append(row)
+    return rows
+
+
+def run(config: dict, look: bool = False) -> list[list]:
+    """Fit base and candidate, return the score table (one row per period and segment)."""
+    first, last = config["test_years"]
+    rows = scored_rows(config, look)
+    table = []
+    periods = [(f"{first}-{last}", first, last)] + [(f"{a}-{b}", a, b) for a, b in config.get("periods", [])]
+    for label, a, b in periods:
+        for segment, keep in SEGMENTS:
+            seg = [r for r in rows if a <= r.year <= b and keep(r)]
+            if not seg or len({r.year for r in seg}) < 2:
+                continue
+            line = [config["id"], label, segment, len(seg), sum(r.label for r in seg)]
+            for metric, score in (("log_loss", bt.log_loss), ("brier", bt.brier)):
+                lo, hi = bt.bootstrap_skill(seg, "candidate", "base", metric=metric)
+                line += [f"{score(seg, 'base'):.5f}", f"{score(seg, 'candidate'):.5f}",
+                         f"{bt.skill(seg, 'candidate', 'base', metric):.4f}", f"{lo:.4f}", f"{hi:.4f}"]
+            line += [f"{bt.calibration_slope(seg, 'base'):.3f}", f"{bt.calibration_slope(seg, 'candidate'):.3f}"]
+            table.append(line)
+    return table
+
+
+HEADER = ["experiment", "test_years", "segment", "observations", "said",
+          "log_loss_base", "log_loss_candidate", "log_loss_skill", "log_loss_skill_low", "log_loss_skill_high",
+          "brier_base", "brier_candidate", "brier_skill", "brier_skill_low", "brier_skill_high",
+          "slope_base", "slope_candidate"]
+
+
+def load_configs(ids: list[str] | None = None) -> list[dict]:
+    configs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(CONFIGS.glob("*.json"))]
+    return [c for c in configs if not ids or c["id"] in ids]
+
+
+def write(config: dict, table: list[list]) -> Path:
+    RESULTS.mkdir(parents=True, exist_ok=True)
+    out = RESULTS / f"{config['id']}.csv"
+    with out.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(HEADER)
+        w.writerows(table)
+    return out

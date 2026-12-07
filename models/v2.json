@@ -1,0 +1,13 @@
+{
+  "id": "v2",
+  "frozen": "2026-12-07",
+  "spec": {
+    "model": "E4",
+    "add": [
+      "properties"
+    ],
+    "calibrate": true
+  },
+  "evidence": "Chosen on development years 1990-2019 only: X06 (word properties) and X10a (calibration step) met their rules; X01-X05, X07-X09 and X10b were dropped. Headline: X11. See docs/experiments.md.",
+  "forecast": "data/forecasts/2026-v2/ (scripts/forecast_version.py v2 2026)"
+}

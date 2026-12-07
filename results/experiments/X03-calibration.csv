@@ -1,0 +1,7 @@
+experiment,test_years,segment,observations,said,log_loss_base,log_loss_candidate,log_loss_skill,log_loss_skill_low,log_loss_skill_high,brier_base,brier_candidate,brier_skill,brier_skill_low,brier_skill_high,slope_base,slope_candidate
+X03-calibration,1990-2019,all,17820,1413,0.16494,0.16455,0.0024,-0.0018,0.0062,0.04819,0.04809,0.0020,-0.0010,0.0047,0.927,0.951
+X03-calibration,1990-2019,base rate under 20%,16005,563,0.11326,0.11302,0.0022,-0.0048,0.0080,0.02923,0.02918,0.0017,-0.0030,0.0059,1.000,0.978
+X03-calibration,1990-2019,never said before,12066,92,0.04177,0.04188,-0.0028,-0.0067,0.0015,0.00752,0.00752,-0.0001,-0.0009,0.0007,0.990,1.038
+X03-calibration,2008-2019,all,7128,720,0.19606,0.19511,0.0049,-0.0008,0.0106,0.05909,0.05886,0.0038,-0.0002,0.0080,0.888,0.922
+X03-calibration,2008-2019,base rate under 20%,6324,308,0.13900,0.13838,0.0044,-0.0054,0.0136,0.03775,0.03764,0.0031,-0.0034,0.0093,0.995,0.982
+X03-calibration,2008-2019,never said before,4556,39,0.04672,0.04683,-0.0023,-0.0103,0.0081,0.00845,0.00845,-0.0001,-0.0016,0.0023,0.894,0.970

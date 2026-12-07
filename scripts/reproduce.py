@@ -3,12 +3,13 @@
 Usage: PYTHONPATH=src python scripts/reproduce.py
 
 Steps: check the inputs against their checksums, run the unit tests, rebuild the tables, rerun the
-development backtest, the dry run, the forecast and (once it has been made) the locked run.
+development backtest, the dry run, the forecast, the experiments made after the locked run and
+(once it has been made) the locked run.
 Afterwards every result file is compared byte for byte with the committed version.
 Exit code 0 only if every step passed and every result file is identical.
 
 Needs the package versions in requirements.lock (see docs/reproducibility.md).
-Takes a few minutes.
+Takes about a quarter of an hour.
 """
 from __future__ import annotations
 
@@ -28,6 +29,13 @@ STEPS = [
     ("development backtest 1990-2019", ["scripts/run_backtest.py"]),
     ("dry run of the locked test, 2014-2019", ["scripts/run_locked.py", "--dry-run"]),
     ("forecast 2026", ["scripts/forecast.py", "2026"]),
+    ("tables: word properties and related words", ["scripts/build_word_features.py"]),
+    ("experiments after the locked run (development years)", ["scripts/run_experiment.py"]),
+    ("combination bets on development years", ["scripts/combination_backtest.py"]),
+    ("change of monarch, 1973-1981", ["scripts/monarch_change.py"]),
+    ("forecast 2026 from the later version", ["scripts/forecast_version.py", "v2", "2026"]),
+    ("look at the later version on 2020-2025, recomputed and compared", ["scripts/look_locked.py", "v2"]),
+    ("edge table at the collected prices", ["scripts/edge_table.py", "2026"]),
 ]
 RESULTS = ["data/processed/word_counts_by_year.csv", "data/processed/selections_2026.csv",
            "data/processed/paragraph_labels.csv", "data/processed/speech_labels.csv",
@@ -35,7 +43,11 @@ RESULTS = ["data/processed/word_counts_by_year.csv", "data/processed/selections_
            "data/forecasts/dry-run/predictions.csv", "data/forecasts/dry-run/report.txt",
            "data/forecasts/2026/word_probabilities.csv", "data/forecasts/2026/count_markets.csv",
            "data/forecasts/2026/combinations.csv",
-           "data/forecasts/locked/predictions.csv", "data/forecasts/locked/report.txt"]
+           "data/forecasts/locked/predictions.csv", "data/forecasts/locked/report.txt",
+           "data/processed/word_properties.csv", "data/processed/related_words.csv",
+           "results/combinations.csv", "results/monarch_change.csv",
+           "data/forecasts/2026-v2/word_probabilities.csv", "data/forecasts/2026-v2/combinations.csv",
+           "data/forecasts/locked/look_v2.csv", "data/forecasts/locked/look_v2.txt"]
 
 
 def main() -> int:
@@ -54,7 +66,9 @@ def main() -> int:
             print((done.stdout + done.stderr)[-1500:])
     print("\nResult files against the committed version:")
     different = []
-    for name in RESULTS:
+    experiments = sorted(str(p.relative_to(ROOT)) for folder in ("results/experiments", "data/forecasts/2026/edge")
+                         for p in (ROOT / folder).glob("*.csv"))
+    for name in RESULTS + experiments:
         tracked = subprocess.run(["git", "ls-files", "--error-unmatch", name], cwd=ROOT, capture_output=True)
         if tracked.returncode != 0:
             status = "not committed yet"
@@ -68,7 +82,7 @@ def main() -> int:
     if failed or different:
         print(f"\nNot reproduced: {len(failed)} step(s) failed, {len(different)} file(s) differ.")
         return 1
-    print(f"\nReproduced: all {len(steps)} steps passed and all {len(RESULTS)} result files are identical.")
+    print(f"\nReproduced: all {len(steps)} steps passed and all {len(RESULTS) + len(experiments)} result files are identical.")
     return 0
 
 

@@ -1,0 +1,30 @@
+{
+  "id": "X10b-properties-plus-register",
+  "date": "2026-12-07",
+  "hypothesis": "Earlier use in government texts and news (X02, counted from texts) still adds for never-said words once the rated word properties are in the model.",
+  "source_of_idea": "X02 came close to its rule and is the leak-free cousin of the register rating.",
+  "test_years": [
+    1990,
+    2019
+  ],
+  "periods": [
+    [
+      2008,
+      2019
+    ]
+  ],
+  "base": {
+    "model": "E4",
+    "add": [
+      "properties"
+    ]
+  },
+  "candidate": {
+    "model": "E4",
+    "add": [
+      "properties",
+      "register_never"
+    ]
+  },
+  "decision_rule": "Add to the next version if log-loss skill over the base on the never-said segment is positive with an interval above zero in 1990-2019. Written before the run."
+}

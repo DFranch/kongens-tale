@@ -1,0 +1,32 @@
+{
+  "id": "X05b-new-monarch",
+  "date": "2026-12-07",
+  "hypothesis": "In a monarch's first ten speeches, the monarch's own few speeches say more about a word than the predecessor's long record: words the new monarch has dropped or adopted should move faster than the ordinary recency features allow.",
+  "source_of_idea": "Panel and locked run: Frederik X has not used year numbers, 'nytårsønsker' or 'fødselsdag', which Margrethe II used; the frozen model still gives '2026' 77%. Tested on Margrethe II's first years after Frederik IX.",
+  "test_years": [
+    1973,
+    2019
+  ],
+  "periods": [
+    [
+      1973,
+      1981
+    ],
+    [
+      1982,
+      2019
+    ]
+  ],
+  "base": {
+    "model": "E4",
+    "first_year": 1947
+  },
+  "candidate": {
+    "model": "E4",
+    "first_year": 1947,
+    "add": [
+      "regime"
+    ]
+  },
+  "decision_rule": "Keep if log-loss skill on all selections is positive with an interval above zero in 1973-1981 and not negative in 1982-2019."
+}

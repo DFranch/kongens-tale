@@ -1,0 +1,11 @@
+{
+  "id": "X01-register-prior",
+  "date": "2026-12-07",
+  "hypothesis": "A word that earlier government speeches or news signals have used at all is more likely to be said than one they never used, beyond what this year's texts show. Expected to help never-said words most.",
+  "source_of_idea": "Run 8: never-said words differ widely (a formal word against a joke entry), and the model only sees same-year and five-year government usage.",
+  "test_years": [1990, 2019],
+  "periods": [[2008, 2019]],
+  "base": {"model": "E4"},
+  "candidate": {"model": "E4", "add": ["register"]},
+  "decision_rule": "Keep if log-loss skill over the base on the base-rate-under-20% segment is positive with an interval above zero in 1990-2019."
+}
