@@ -312,14 +312,13 @@ def skill(rows: list[Row], name: str, base: str) -> float:
 
 def bootstrap_skill(rows: list[Row], name: str, base: str, n: int = 2000, seed: int = 0) -> tuple[float, float]:
     """95% interval for Brier skill, resampling whole years."""
-    by_year: dict[int, list[Row]] = {}
+    years = sorted({r.year for r in rows})
+    pos = {y: i for i, y in enumerate(years)}
+    sums = np.zeros((len(years), 2))   # per year: squared error of the model, of the baseline
     for r in rows:
-        by_year.setdefault(r.year, []).append(r)
-    years = sorted(by_year)
+        sums[pos[r.year]] += ((r.preds[name] - r.label) ** 2, (r.preds[base] - r.label) ** 2)
     rng = np.random.default_rng(seed)
-    vals = []
-    for _ in range(n):
-        sample = [r for y in rng.choice(years, len(years)) for r in by_year[int(y)]]
-        vals.append(skill(sample, name, base))
-    lo, hi = np.percentile(vals, [2.5, 97.5])
+    picks = rng.integers(0, len(years), size=(n, len(years)))
+    totals = sums[picks].sum(axis=1)
+    lo, hi = np.percentile(1 - totals[:, 0] / totals[:, 1], [2.5, 97.5])
     return float(lo), float(hi)

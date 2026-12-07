@@ -14,9 +14,10 @@ For test year Y, the model sees the speeches before Y and nothing later. One obs
 | B1 | Whether it was said last year, or in the last three years |
 | B3 | A blend of B0 and B1, standing in for a sensible odds compiler. News volume (B2) is not in it yet |
 | E1U | E1 plus the government's own texts from the same year: whether the selection is in the Prime Minister's opening speech to the Folketing (October) and in the Prime Minister's New Year speech of 1 January, and how habitual it is in those texts |
+| E1N | E1U plus dated Danish news signals: whether the selection occurs on Danish Wikipedia's page for the year as it stood on 20 December (from 2004), and in the titles of what the royal house published that year up to 20 December (from 2011) |
 | E1 | B3 plus: the rate in the last ten speeches, a recency-weighted rate, years since last said, how many times it is said when it is said, the share of its uses that fall in ritual parts of the speech, and a never-said flag |
 
-B3, E1 and E1U are regularised logistic models pooled over all selections and refitted for every test year.
+B3, E1, E1U and E1N are regularised logistic models pooled over all selections and refitted for every test year.
 
 ## Vocabulary: a stand-in
 
@@ -66,4 +67,26 @@ What this shows:
 - It changes few predictions, so the overall score barely moves, and the gain over E1 is not yet distinguishable from zero. E1U stays on the ladder as a candidate, not as a confirmed rung.
 - Even with the lift, a first-time word reaches only 3–7%. A bet on such a word needs odds above roughly 15 to 30 to be worth it.
 - Most first-time words (74 of 92) were in neither government text. Exact-word matching misses them; the topic and theme routes are the next test.
+
+## Run 3 (7 December 2026): dated Danish news signals (a first version of B2)
+
+Same vocabulary. The news signals only exist from 2004 (Wikipedia) and 2011 (royal house), so the fair comparison is on test years 2008–2019 (7,128 observations, 9.8% said).
+
+| Segment (test years 2008–2019) | Model | Brier | Skill over B3 | 95% interval | Skill over E1 | 95% interval |
+|---|---|---|---|---|---|---|
+| All | E1 | 0.0595 | 0.023 | 0.011 to 0.036 | | |
+| All | E1U | 0.0591 | 0.031 | 0.017 to 0.045 | 0.008 | 0.001 to 0.016 |
+| All | E1N | 0.0588 | 0.036 | 0.013 to 0.055 | 0.012 | −0.003 to 0.026 |
+| Base rate under 20% (6,348 obs., 4.9% said) | E1 | 0.0391 | 0.038 | 0.031 to 0.046 | | |
+| Base rate under 20% | E1U | 0.0387 | 0.048 | 0.035 to 0.062 | 0.010 | 0.000 to 0.021 |
+| Base rate under 20% | E1N | 0.0381 | 0.062 | 0.042 to 0.080 | 0.025 | 0.007 to 0.038 |
+| Never said before (4,580 obs., 0.9% said) | E1N | 0.0084 | 0.003 | −0.002 to 0.005 | 0.003 | −0.002 to 0.005 |
+
+Over all test years 1990–2019 E1N is no better than E1 (skill over E1 −0.007, interval −0.027 to 0.007): before 2008 there is too little news data to learn from, and the extra features only add noise.
+
+What this shows:
+
+- In the years where they exist, the government texts and the dated news signals together improve the rarely said words by about 2.5% over word history alone, and the interval excludes zero. That is the segment that matters for betting.
+- For words never said before, the gain is still too small to tell from zero.
+- Each step so far is worth one to three percent. Nothing yet suggests a large edge from word-level signals.
 
