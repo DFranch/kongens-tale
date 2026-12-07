@@ -220,3 +220,30 @@ Two independent taggings of the 594 distinct 2026 selections by meaning: `type` 
 
 Agreement between the passes: type 0.91 (kappa 0.89); topics mean overlap 0.91; themes 0.87. Most type differences are between `function` and `event` or `value`.
 
+
+### `word_tags/past.json`
+
+One tagging, in the same format, of the 297 selections that were on bookmaker lists in 2016–2025 but are not on the 2026 lists. Used only when a model is tested on an earlier year's real list.
+
+### `event_tags/<year>.json`
+
+One object per event in that year's dossier (`data/raw/dossiers/<year>/dossier.json`), in dossier order:
+
+| Field | Meaning |
+|---|---|
+| `id` | The event's id in the dossier |
+| `topics` | One or two codebook topics the event is about |
+| `themes_evoked` | Up to two codebook themes a speaker would naturally connect with the event |
+| `danish_terms` | Three to six Danish words the news used for the event at the time |
+
+The tagger saw the dossier and the codebook only, no speech text.
+
+## `data/forecasts/`
+
+| Folder | Content |
+|---|---|
+| `dry-run/predictions.csv` | Rehearsal of the locked run on development years 2014–2019: one row per selection and year with each model's probability, the price it was offered at (stand-in or real), whether it was said, and whether the betting rule would have bet |
+| `locked/predictions.csv` | The same for the locked years 2020–2025, written once by `scripts/run_locked.py --locked` |
+| `<year>/` | The forecast for a speech not yet given, written by `scripts/forecast.py`: `word_probabilities.csv`, `count_markets.csv`, `combinations.csv` |
+
+Columns of `predictions.csv`: `vocabulary` (`stand-in` = the 2026 selections at realistic synthetic prices; `real` = selections with a published pre-speech price that year), `year`, `selection`, `said`, `never_said`, `odds`, `bet`, and `p_<model>`.

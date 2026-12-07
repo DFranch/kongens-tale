@@ -117,16 +117,31 @@ def load_upstream(last_year: int) -> dict[tuple[str, int], list[str]]:
     return out
 
 
-def word_types() -> dict[str, dict[str, float]]:
-    """Selection -> weight per word type, each of the two taggers counting half."""
-    out: dict[str, dict[str, float]] = {}
+def word_types() -> dict[frozenset, dict[str, float]]:
+    """Accepted forms of a selection -> weight per word type.
+
+    Selections on the 2026 lists were tagged twice (each tagger counts half); selections that
+    only appear on earlier years' lists were tagged once (data/processed/word_tags/past.json)."""
+    out: dict[frozenset, dict[str, float]] = {}
+    past = PROCESSED / "word_tags/past.json"
+    if past.exists():
+        for row in json.loads(past.read_text(encoding="utf-8")):
+            out[frozenset(accepted_forms(row["selection"]))] = {row["type"]: 1.0}
     path = PROCESSED / "word_tags.csv"
     if path.exists():
+        seen = set()
         with path.open(encoding="utf-8") as fh:
             for row in csv.DictReader(fh):
-                weights = out.setdefault(row["selection"], {})
+                key = frozenset(accepted_forms(row["selection"]))
+                if key not in seen:
+                    seen.add(key)
+                    out[key] = {}
                 for t in (row["type_a"], row["type_b"]):
-                    weights[t] = weights.get(t, 0.0) + 0.5
+                    out[key][t] = out[key].get(t, 0.0) + 0.5
+    for key, weights in out.items():   # same forms listed under two spellings: keep weights summing to one
+        total = sum(weights.values())
+        for t in weights:
+            weights[t] /= total
     return out
 
 
@@ -198,22 +213,24 @@ def fast_count(forms: list[tuple[str, ...]], tokens: list[str], index: dict[str,
     return count
 
 
-def forms_in_year(sel: str, year: int) -> list[tuple[str, ...]]:
+def forms_in_year(sel: str, year: int, vocabulary_year: int = VOCABULARY_YEAR) -> list[tuple[str, ...]]:
     """Accepted forms of a selection when it is applied to the speech of `year`, longest first.
 
-    The selections come from the 2026 lists. "2026" and "2027" there mean "this year" and
-    "next year", so for another speech year they are shifted to that year's numbers."""
-    if re.fullmatch(r"\d{4}", sel) and 0 <= int(sel) - VOCABULARY_YEAR <= 1:
-        return [(str(year + int(sel) - VOCABULARY_YEAR),)]
+    The selections come from the bookmaker lists of `vocabulary_year`. That year's number and
+    the next one mean "this year" and "next year" there, so for another speech year they are
+    shifted to that year's numbers."""
+    if re.fullmatch(r"\d{4}", sel) and 0 <= int(sel) - vocabulary_year <= 1:
+        return [(str(year + int(sel) - vocabulary_year),)]
     return sorted(accepted_forms(sel), key=len, reverse=True)
 
 
 class History:
     """Per-selection counts in every speech, so features are cheap to compute."""
 
-    def __init__(self, corpus: Corpus, selections: list[str]):
+    def __init__(self, corpus: Corpus, selections: list[str], vocabulary_year: int = VOCABULARY_YEAR):
         self.corpus, self.selections = corpus, selections
-        self.types = word_types()
+        types = word_types()
+        self.types = {sel: types.get(frozenset(accepted_forms(sel)), {}) for sel in selections}
         self.subjects = word_subjects()
         self.themes = ThemeContext(corpus) if (PROCESSED / "paragraph_labels.csv").exists() else None
         self.events = EventContext(corpus.years[-1])
@@ -236,7 +253,7 @@ class History:
         up_index = {key: index_tokens(tokens) for key, tokens in corpus.upstream.items()}
         for sel in selections:
             for y in corpus.years:
-                forms = forms_in_year(sel, y)
+                forms = forms_in_year(sel, y, vocabulary_year)
                 total = ritual = 0
                 for tokens, index, slots in zip(corpus.paragraphs[y], para_index[y], corpus.slots[y]):
                     c = fast_count(forms, tokens, index)
@@ -245,7 +262,7 @@ class History:
                         ritual += c
                 self.count[sel, y], self.ritual[sel, y] = total, ritual
             for key, tokens in corpus.upstream.items():
-                self.up[sel, key] = fast_count(forms_in_year(sel, key[1]), tokens, up_index[key])
+                self.up[sel, key] = fast_count(forms_in_year(sel, key[1], vocabulary_year), tokens, up_index[key])
 
     def said(self, sel: str, year: int) -> int:
         return int(self.count[sel, year] > 0)
@@ -386,13 +403,16 @@ def build_rows(history: History, years: list[int]) -> list[Row]:
 
 
 def walk_forward(test_years: list[int], selections: list[str] | None = None,
-                 l2: float = 10.0, locked: bool = False) -> list[Row]:
-    """Predict each test year from earlier years only. Returns the test rows with predictions."""
+                 l2: float = 10.0, locked: bool = False, vocabulary_year: int = VOCABULARY_YEAR) -> list[Row]:
+    """Predict each test year from earlier years only. Returns the test rows with predictions.
+
+    `selections` defaults to the 2026 lists; pass another year's list together with its
+    `vocabulary_year` to test on the words that were really on offer that year."""
     if max(test_years) >= LOCKED_FROM and not locked:
         raise ValueError("Locked years (2020-2025) are run once, after the ladder is frozen.")
     corpus = load_corpus(max(test_years))
     selections = selections or selections_from_2026_lists()
-    history = History(corpus, selections)
+    history = History(corpus, selections, vocabulary_year)
     rows = build_rows(history, [y for y in corpus.years if y <= max(test_years)])
     out = []
     for year in test_years:
@@ -428,7 +448,7 @@ def forecast(year: int, selections: list[str], models: tuple[str, ...], l2: floa
     corpus = load_corpus(year)
     if year in corpus.years:
         raise ValueError(f"The {year} speech already exists; use walk_forward to test on it.")
-    history = History(corpus, selections)
+    history = History(corpus, selections, year)
     train = build_rows(history, corpus.years)
     past = corpus.years
     prior = float(np.mean([history.said(s, y) for s in selections for y in past]))

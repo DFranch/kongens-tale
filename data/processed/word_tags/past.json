@@ -1,0 +1,3615 @@
+[
+ {
+  "id": 0,
+  "selection": "100 år/-et",
+  "type": "forward",
+  "themes": [],
+  "topics": [
+   "history_anniversary"
+  ],
+  "entity": null,
+  "english": "100 years / the centenary",
+  "note": ""
+ },
+ {
+  "id": 1,
+  "selection": "14.januar",
+  "type": "event",
+  "themes": [
+   "royal_continuity"
+  ],
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "entity": null,
+  "english": "14 January",
+  "note": "date of the 2024 throne change; could also be forward"
+ },
+ {
+  "id": 2,
+  "selection": "2016",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "2016 (year)",
+  "note": ""
+ },
+ {
+  "id": 3,
+  "selection": "2017",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "2017 (year)",
+  "note": ""
+ },
+ {
+  "id": 4,
+  "selection": "2021",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "2021 (year)",
+  "note": ""
+ },
+ {
+  "id": 5,
+  "selection": "2022",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "2022 (year)",
+  "note": ""
+ },
+ {
+  "id": 6,
+  "selection": "2023",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "2023 (year)",
+  "note": ""
+ },
+ {
+  "id": 7,
+  "selection": "2024",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "2024 (year)",
+  "note": ""
+ },
+ {
+  "id": 8,
+  "selection": "2025",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "2025 (year)",
+  "note": ""
+ },
+ {
+  "id": 9,
+  "selection": "80-års fødselsdag",
+  "type": "forward",
+  "themes": [
+   "royal_continuity"
+  ],
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "entity": null,
+  "english": "80th birthday",
+  "note": ""
+ },
+ {
+  "id": 10,
+  "selection": "888ligaen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "brand",
+  "english": "888ligaen (sponsored football league name)",
+  "note": ""
+ },
+ {
+  "id": 11,
+  "selection": "Abdicere",
+  "type": "event",
+  "themes": [
+   "royal_continuity"
+  ],
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "entity": null,
+  "english": "abdicate",
+  "note": ""
+ },
+ {
+  "id": 12,
+  "selection": "Abdicere/-er",
+  "type": "event",
+  "themes": [
+   "royal_continuity"
+  ],
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "entity": null,
+  "english": "abdicate / abdicates",
+  "note": ""
+ },
+ {
+  "id": 13,
+  "selection": "Afghanistan",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "other_war_conflict"
+  ],
+  "entity": "country",
+  "english": "Afghanistan",
+  "note": ""
+ },
+ {
+  "id": 14,
+  "selection": "Alderdom",
+  "type": "personal",
+  "themes": [],
+  "topics": [
+   "welfare_elderly_health"
+  ],
+  "entity": null,
+  "english": "old age",
+  "note": "general noun; could be function"
+ },
+ {
+  "id": 15,
+  "selection": "Alex Vanopslagh",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "entity": "politician",
+  "english": "Alex Vanopslagh",
+  "note": ""
+ },
+ {
+  "id": 16,
+  "selection": "Alexandra",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "royal_person",
+  "english": "Alexandra (Countess Alexandra)",
+  "note": "could be another Alexandra"
+ },
+ {
+  "id": 17,
+  "selection": "Alvor",
+  "type": "value",
+  "themes": [
+   "responsibility"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "seriousness, gravity",
+  "note": ""
+ },
+ {
+  "id": 18,
+  "selection": "Angela Merkel",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "eu_europe"
+  ],
+  "entity": "politician",
+  "english": "Angela Merkel",
+  "note": ""
+ },
+ {
+  "id": 19,
+  "selection": "Antisemitisme",
+  "type": "event",
+  "themes": [
+   "trust"
+  ],
+  "topics": [
+   "equality_minorities"
+  ],
+  "entity": null,
+  "english": "antisemitism",
+  "note": ""
+ },
+ {
+  "id": 20,
+  "selection": "Aphaca",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "Aphaca (unknown)",
+  "note": "unknown word, possibly a typo or joke"
+ },
+ {
+  "id": 21,
+  "selection": "Arktisk",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "greenland"
+  ],
+  "entity": null,
+  "english": "Arctic",
+  "note": ""
+ },
+ {
+  "id": 22,
+  "selection": "August Holmgren",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "other_person",
+  "english": "August Holmgren (tennis player)",
+  "note": ""
+ },
+ {
+  "id": 23,
+  "selection": "Befolkning",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "population",
+  "note": ""
+ },
+ {
+  "id": 24,
+  "selection": "Befolkningen",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "the population",
+  "note": ""
+ },
+ {
+  "id": 25,
+  "selection": "Befrielsen",
+  "type": "forward",
+  "themes": [
+   "heritage_identity",
+   "freedom_democracy"
+  ],
+  "topics": [
+   "history_anniversary"
+  ],
+  "entity": null,
+  "english": "the Liberation (1945)",
+  "note": ""
+ },
+ {
+  "id": 26,
+  "selection": "Bent Mejding",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Bent Mejding (actor)",
+  "note": ""
+ },
+ {
+  "id": 27,
+  "selection": "Beskytte",
+  "type": "value",
+  "themes": [
+   "care",
+   "security"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "protect",
+  "note": ""
+ },
+ {
+  "id": 28,
+  "selection": "Beskyttelseesbriller",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "protective goggles",
+  "note": "misspelt; likely a pandemic-era bet"
+ },
+ {
+  "id": 29,
+  "selection": "Betano",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "brand",
+  "english": "Betano (bookmaker)",
+  "note": ""
+ },
+ {
+  "id": 30,
+  "selection": "Bitcoins",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai",
+   "economy_jobs"
+  ],
+  "entity": null,
+  "english": "bitcoins",
+  "note": ""
+ },
+ {
+  "id": 31,
+  "selection": "Blomster",
+  "type": "other",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "flowers",
+  "note": ""
+ },
+ {
+  "id": 32,
+  "selection": "Blomstrer",
+  "type": "other",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "blooms / flourishes",
+  "note": "literal or figurative"
+ },
+ {
+  "id": 33,
+  "selection": "Blue Sky",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": "brand",
+  "english": "Bluesky (social network)",
+  "note": "could be literal blue sky"
+ },
+ {
+  "id": 34,
+  "selection": "Borgmester",
+  "type": "function",
+  "themes": [],
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "entity": null,
+  "english": "mayor",
+  "note": ""
+ },
+ {
+  "id": 35,
+  "selection": "Brexit",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "eu_europe"
+  ],
+  "entity": null,
+  "english": "Brexit",
+  "note": ""
+ },
+ {
+  "id": 36,
+  "selection": "Børsen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "history_anniversary",
+   "culture_arts_language"
+  ],
+  "entity": "place",
+  "english": "Børsen (old stock exchange building, burned 2024)",
+  "note": "also a newspaper name"
+ },
+ {
+  "id": 37,
+  "selection": "Cityring",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "other",
+  "english": "City Circle (Copenhagen metro line)",
+  "note": ""
+ },
+ {
+  "id": 38,
+  "selection": "Civilperson",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "other_war_conflict"
+  ],
+  "entity": null,
+  "english": "civilian",
+  "note": ""
+ },
+ {
+  "id": 39,
+  "selection": "Corona",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "corona(virus)",
+  "note": ""
+ },
+ {
+  "id": 40,
+  "selection": "Corona-virus",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "corona(virus)",
+  "note": ""
+ },
+ {
+  "id": 41,
+  "selection": "corona/en",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "corona(virus)",
+  "note": ""
+ },
+ {
+  "id": 42,
+  "selection": "coronapas/set",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "corona passport",
+  "note": ""
+ },
+ {
+  "id": 43,
+  "selection": "Counter-Strike",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai",
+   "sport"
+  ],
+  "entity": "brand",
+  "english": "Counter-Strike (video game)",
+  "note": ""
+ },
+ {
+  "id": 44,
+  "selection": "COVID-19",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "COVID-19",
+  "note": ""
+ },
+ {
+  "id": 45,
+  "selection": "Daddy Vanopslagh",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "entity": null,
+  "english": "\"Daddy Vanopslagh\" (nickname)",
+  "note": "novelty nickname"
+ },
+ {
+  "id": 46,
+  "selection": "Dagligdag",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "everyday life",
+  "note": ""
+ },
+ {
+  "id": 47,
+  "selection": "Danmark / Danmarks: Over 7,5",
+  "type": "name",
+  "themes": [
+   "heritage_identity"
+  ],
+  "topics": [],
+  "entity": "country",
+  "english": "Denmark",
+  "note": "count market (number of mentions); tagged by the word"
+ },
+ {
+  "id": 48,
+  "selection": "Den Europæiske Union / EU",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "eu_europe"
+  ],
+  "entity": "organisation",
+  "english": "the European Union / EU",
+  "note": ""
+ },
+ {
+  "id": 49,
+  "selection": "Den sidste viking",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": null,
+  "english": "\"The last Viking\"",
+  "note": "unclear reference (title or nickname)"
+ },
+ {
+  "id": 50,
+  "selection": "Despacito",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other",
+  "english": "Despacito (song)",
+  "note": ""
+ },
+ {
+  "id": 51,
+  "selection": "Dronning Camilla",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "royal_person",
+  "english": "Queen Camilla (UK)",
+  "note": ""
+ },
+ {
+  "id": 52,
+  "selection": "Druk",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other",
+  "english": "Druk / Another Round (film); also \"binge drinking\"",
+  "note": "ambiguous: film title or common noun"
+ },
+ {
+  "id": 53,
+  "selection": "Dumsmarte",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "\"dumb-smart\" (slang)",
+  "note": "slang, meaning unsure"
+ },
+ {
+  "id": 54,
+  "selection": "E-Sport",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "sport",
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "e-sport",
+  "note": ""
+ },
+ {
+  "id": 55,
+  "selection": "Efterfølger",
+  "type": "event",
+  "themes": [
+   "royal_continuity"
+  ],
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "entity": null,
+  "english": "successor",
+  "note": ""
+ },
+ {
+  "id": 56,
+  "selection": "El-løbehjul",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "electric scooter",
+  "note": ""
+ },
+ {
+  "id": 57,
+  "selection": "EM i fodbold",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": null,
+  "english": "European football championship",
+  "note": ""
+ },
+ {
+  "id": 58,
+  "selection": "EM i Tyskland",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": null,
+  "english": "Euros in Germany (2024)",
+  "note": ""
+ },
+ {
+  "id": 59,
+  "selection": "En del af noget større",
+  "type": "value",
+  "themes": [
+   "togetherness"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "part of something bigger",
+  "note": ""
+ },
+ {
+  "id": 60,
+  "selection": "Epstein",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "other_person",
+  "english": "Epstein",
+  "note": ""
+ },
+ {
+  "id": 61,
+  "selection": "Erhvervsliv",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "business_innovation",
+   "economy_jobs"
+  ],
+  "entity": null,
+  "english": "business community",
+  "note": ""
+ },
+ {
+  "id": 62,
+  "selection": "Erik Clausen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Erik Clausen (filmmaker)",
+  "note": ""
+ },
+ {
+  "id": 63,
+  "selection": "Esport",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "sport",
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "esport",
+  "note": ""
+ },
+ {
+  "id": 64,
+  "selection": "Europa: Over 3,5",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "eu_europe"
+  ],
+  "entity": "place",
+  "english": "Europe",
+  "note": "count market (number of mentions); tagged by the word"
+ },
+ {
+  "id": 65,
+  "selection": "Facetime",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": "brand",
+  "english": "FaceTime",
+  "note": ""
+ },
+ {
+  "id": 66,
+  "selection": "Fact-checking",
+  "type": "event",
+  "themes": [
+   "trust"
+  ],
+  "topics": [
+   "public_debate_tone",
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "fact-checking",
+  "note": ""
+ },
+ {
+  "id": 67,
+  "selection": "Familie",
+  "type": "value",
+  "themes": [
+   "togetherness"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "family",
+  "note": ""
+ },
+ {
+  "id": 68,
+  "selection": "Fejring(er)",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "celebration(s)",
+  "note": ""
+ },
+ {
+  "id": 69,
+  "selection": "Flagermus",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "bats",
+  "note": "animal linked to the coronavirus origin"
+ },
+ {
+  "id": 70,
+  "selection": "flere fans på stadion",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "sport",
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "more fans in the stadium",
+  "note": ""
+ },
+ {
+  "id": 71,
+  "selection": "flexitar",
+  "type": "other",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "climate_green_transition"
+  ],
+  "entity": null,
+  "english": "flexitarian",
+  "note": "misspelt; novelty"
+ },
+ {
+  "id": 72,
+  "selection": "Flåde",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "defence_nato_conscription"
+  ],
+  "entity": null,
+  "english": "navy, fleet",
+  "note": ""
+ },
+ {
+  "id": 73,
+  "selection": "Folk",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "people",
+  "note": ""
+ },
+ {
+  "id": 74,
+  "selection": "Forbundet",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "connected / the union",
+  "note": "ambiguous: adjective or \"the federation\""
+ },
+ {
+  "id": 75,
+  "selection": "Forsvar",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "defence_nato_conscription"
+  ],
+  "entity": null,
+  "english": "defence",
+  "note": ""
+ },
+ {
+  "id": 76,
+  "selection": "Forventning",
+  "type": "value",
+  "themes": [
+   "hope"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "expectation",
+  "note": ""
+ },
+ {
+  "id": 77,
+  "selection": "Frygt intet",
+  "type": "value",
+  "themes": [
+   "hope"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "fear nothing",
+  "note": ""
+ },
+ {
+  "id": 78,
+  "selection": "Fællesskabet",
+  "type": "value",
+  "themes": [
+   "togetherness"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "the community",
+  "note": ""
+ },
+ {
+  "id": 79,
+  "selection": "Fødselsdag",
+  "type": "personal",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "birthday",
+  "note": ""
+ },
+ {
+  "id": 80,
+  "selection": "Født",
+  "type": "function",
+  "themes": [],
+  "topics": [
+   "royal_births_weddings_children"
+  ],
+  "entity": null,
+  "english": "born",
+  "note": ""
+ },
+ {
+  "id": 81,
+  "selection": "Gamle",
+  "type": "function",
+  "themes": [],
+  "topics": [
+   "welfare_elderly_health"
+  ],
+  "entity": null,
+  "english": "old / the old",
+  "note": ""
+ },
+ {
+  "id": 82,
+  "selection": "Genforeningen",
+  "type": "forward",
+  "themes": [
+   "heritage_identity",
+   "realm_unity"
+  ],
+  "topics": [
+   "history_anniversary",
+   "south_schleswig_danes_abroad"
+  ],
+  "entity": null,
+  "english": "the Reunification (1920)",
+  "note": ""
+ },
+ {
+  "id": 83,
+  "selection": "Genova Casanova",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": null,
+  "english": "Genova Casanova",
+  "note": "unknown reference; possibly a music act"
+ },
+ {
+  "id": 84,
+  "selection": "Gensyn",
+  "type": "value",
+  "themes": [
+   "togetherness"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "reunion, seeing again",
+  "note": ""
+ },
+ {
+  "id": 85,
+  "selection": "Gidsler",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "other_war_conflict",
+   "terrorism"
+  ],
+  "entity": null,
+  "english": "hostages",
+  "note": ""
+ },
+ {
+  "id": 86,
+  "selection": "Global",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "global",
+  "note": ""
+ },
+ {
+  "id": 87,
+  "selection": "Global opvarmning",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "climate_green_transition"
+  ],
+  "entity": null,
+  "english": "global warming",
+  "note": ""
+ },
+ {
+  "id": 88,
+  "selection": "glæde/r",
+  "type": "value",
+  "themes": [
+   "gratitude"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "joy / joys",
+  "note": ""
+ },
+ {
+  "id": 89,
+  "selection": "Glæder",
+  "type": "value",
+  "themes": [
+   "gratitude"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "joys / rejoices",
+  "note": ""
+ },
+ {
+  "id": 90,
+  "selection": "Goodwill",
+  "type": "value",
+  "themes": [
+   "trust"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "goodwill",
+  "note": ""
+ },
+ {
+  "id": 91,
+  "selection": "Greta Thunberg",
+  "type": "name",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "climate_green_transition"
+  ],
+  "entity": "other_person",
+  "english": "Greta Thunberg",
+  "note": ""
+ },
+ {
+  "id": 92,
+  "selection": "Grænsen",
+  "type": "event",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "the border",
+  "note": "pandemic border closures or South Schleswig; context-dependent"
+ },
+ {
+  "id": 93,
+  "selection": "Grænser",
+  "type": "event",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "borders",
+  "note": "context-dependent (pandemic, migration)"
+ },
+ {
+  "id": 94,
+  "selection": "Gulddreng",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Gulddreng (Danish rapper persona)",
+  "note": ""
+ },
+ {
+  "id": 95,
+  "selection": "Gulddrengs EM-basker",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "culture_arts_language",
+   "sport"
+  ],
+  "entity": null,
+  "english": "Gulddreng's Euro beret",
+  "note": ""
+ },
+ {
+  "id": 96,
+  "selection": "Hamas",
+  "type": "name",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "other_war_conflict",
+   "terrorism"
+  ],
+  "entity": "organisation",
+  "english": "Hamas",
+  "note": ""
+ },
+ {
+  "id": 97,
+  "selection": "Helt sikkert",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "definitely",
+  "note": ""
+ },
+ {
+  "id": 98,
+  "selection": "Hensyn",
+  "type": "value",
+  "themes": [
+   "care",
+   "trust"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "consideration",
+  "note": ""
+ },
+ {
+  "id": 99,
+  "selection": "Hjemløse",
+  "type": "event",
+  "themes": [
+   "care"
+  ],
+  "topics": [
+   "disability_vulnerable_groups"
+  ],
+  "entity": null,
+  "english": "the homeless",
+  "note": ""
+ },
+ {
+  "id": 100,
+  "selection": "Hjerte",
+  "type": "value",
+  "themes": [
+   "care"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "heart",
+  "note": ""
+ },
+ {
+  "id": 101,
+  "selection": "hjælpepakker",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic",
+   "economy_jobs"
+  ],
+  "entity": null,
+  "english": "relief packages",
+  "note": ""
+ },
+ {
+  "id": 102,
+  "selection": "Hug",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "hug (English)",
+  "note": ""
+ },
+ {
+  "id": 103,
+  "selection": "hvidvask",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "economy_jobs"
+  ],
+  "entity": null,
+  "english": "money laundering",
+  "note": ""
+ },
+ {
+  "id": 104,
+  "selection": "håndsprit",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "hand sanitiser",
+  "note": ""
+ },
+ {
+  "id": 105,
+  "selection": "Igen",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "again",
+  "note": ""
+ },
+ {
+  "id": 106,
+  "selection": "Irak",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "other_war_conflict"
+  ],
+  "entity": "country",
+  "english": "Iraq",
+  "note": ""
+ },
+ {
+  "id": 107,
+  "selection": "Japan",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "country",
+  "english": "Japan",
+  "note": ""
+ },
+ {
+  "id": 108,
+  "selection": "Joe Biden",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "usa_great_powers"
+  ],
+  "entity": "politician",
+  "english": "Joe Biden",
+  "note": ""
+ },
+ {
+  "id": 109,
+  "selection": "Johnny Madsen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Johnny Madsen (musician)",
+  "note": ""
+ },
+ {
+  "id": 110,
+  "selection": "Jorden",
+  "type": "function",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "the Earth",
+  "note": "could be other"
+ },
+ {
+  "id": 111,
+  "selection": "Jubilæum",
+  "type": "forward",
+  "themes": [
+   "royal_continuity"
+  ],
+  "topics": [
+   "royal_transition_jubilee",
+   "history_anniversary"
+  ],
+  "entity": null,
+  "english": "jubilee, anniversary",
+  "note": ""
+ },
+ {
+  "id": 112,
+  "selection": "julehandel",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "economy_jobs"
+  ],
+  "entity": null,
+  "english": "Christmas shopping",
+  "note": ""
+ },
+ {
+  "id": 113,
+  "selection": "Jytte Abildstrøm",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Jytte Abildstrøm (actress)",
+  "note": ""
+ },
+ {
+  "id": 114,
+  "selection": "Jøder",
+  "type": "name",
+  "themes": [
+   "trust"
+  ],
+  "topics": [
+   "equality_minorities",
+   "church_faith_christmas"
+  ],
+  "entity": "other",
+  "english": "Jews",
+  "note": ""
+ },
+ {
+  "id": 115,
+  "selection": "Jøder / Jødiske",
+  "type": "name",
+  "themes": [
+   "trust"
+  ],
+  "topics": [
+   "equality_minorities",
+   "church_faith_christmas"
+  ],
+  "entity": "other",
+  "english": "Jews / Jewish",
+  "note": ""
+ },
+ {
+  "id": 116,
+  "selection": "Jørgen Leth",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Jørgen Leth (filmmaker)",
+  "note": ""
+ },
+ {
+  "id": 117,
+  "selection": "Kamala Harris",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "usa_great_powers"
+  ],
+  "entity": "politician",
+  "english": "Kamala Harris",
+  "note": ""
+ },
+ {
+  "id": 118,
+  "selection": "Kasper Hjulmand",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "other_person",
+  "english": "Kasper Hjulmand (football coach)",
+  "note": ""
+ },
+ {
+  "id": 119,
+  "selection": "Kastanjemanden",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other",
+  "english": "The Chestnut Man (TV series)",
+  "note": ""
+ },
+ {
+  "id": 120,
+  "selection": "Kim Larsen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Kim Larsen (musician)",
+  "note": ""
+ },
+ {
+  "id": 121,
+  "selection": "Kirsten Birgit Schiøtz Kretz Hørsholm",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": null,
+  "english": "Kirsten Birgit (comic character, full name)",
+  "note": ""
+ },
+ {
+  "id": 122,
+  "selection": "Klimaet",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "climate_green_transition"
+  ],
+  "entity": null,
+  "english": "the climate",
+  "note": ""
+ },
+ {
+  "id": 123,
+  "selection": "klimastrejke",
+  "type": "event",
+  "themes": [
+   "nature_climate",
+   "youth"
+  ],
+  "topics": [
+   "climate_green_transition"
+  ],
+  "entity": null,
+  "english": "climate strike",
+  "note": ""
+ },
+ {
+  "id": 124,
+  "selection": "Klimaændringer",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "climate_green_transition"
+  ],
+  "entity": null,
+  "english": "climate change",
+  "note": ""
+ },
+ {
+  "id": 125,
+  "selection": "Kom så de hviiie",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": null,
+  "english": "\"Come on, the whites\" (football chant)",
+  "note": ""
+ },
+ {
+  "id": 126,
+  "selection": "Konflikt",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "other_war_conflict"
+  ],
+  "entity": null,
+  "english": "conflict",
+  "note": ""
+ },
+ {
+  "id": 127,
+  "selection": "Konklavet",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "church_faith_christmas"
+  ],
+  "entity": null,
+  "english": "the conclave",
+  "note": ""
+ },
+ {
+  "id": 128,
+  "selection": "Krigen",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "other_war_conflict",
+   "ukraine_war"
+  ],
+  "entity": null,
+  "english": "the war",
+  "note": ""
+ },
+ {
+  "id": 129,
+  "selection": "Krise",
+  "type": "event",
+  "themes": [
+   "change"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "crisis",
+  "note": ""
+ },
+ {
+  "id": 130,
+  "selection": "Krise(r)",
+  "type": "event",
+  "themes": [
+   "change"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "crisis / crises",
+  "note": ""
+ },
+ {
+  "id": 131,
+  "selection": "Kronprins Frederik",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "royal_person",
+  "english": "Crown Prince Frederik",
+  "note": ""
+ },
+ {
+  "id": 132,
+  "selection": "Kronprinseparret",
+  "type": "personal",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "the Crown Prince couple",
+  "note": "misspelt form"
+ },
+ {
+  "id": 133,
+  "selection": "Kronprinsesse Mary",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "royal_person",
+  "english": "Crown Princess Mary",
+  "note": ""
+ },
+ {
+  "id": 134,
+  "selection": "Kronprinsessen",
+  "type": "personal",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "the Crown Princess",
+  "note": ""
+ },
+ {
+  "id": 135,
+  "selection": "Kronprinsparret",
+  "type": "personal",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "the Crown Prince couple",
+  "note": ""
+ },
+ {
+  "id": 136,
+  "selection": "Krænke",
+  "type": "value",
+  "themes": [
+   "trust"
+  ],
+  "topics": [
+   "public_debate_tone"
+  ],
+  "entity": null,
+  "english": "offend, violate",
+  "note": ""
+ },
+ {
+  "id": 137,
+  "selection": "Kulturhovedstad",
+  "type": "forward",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": null,
+  "english": "capital of culture",
+  "note": ""
+ },
+ {
+  "id": 138,
+  "selection": "Kunstig intelligens (AI)",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "artificial intelligence (AI)",
+  "note": ""
+ },
+ {
+  "id": 139,
+  "selection": "Kunstig intelligens / AI",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "artificial intelligence / AI",
+  "note": ""
+ },
+ {
+  "id": 140,
+  "selection": "Kurt Thybo",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "other_person",
+  "english": "Kurt Thybo",
+  "note": "person unclear (possibly sports commentator Kurt Thyboe)"
+ },
+ {
+  "id": 141,
+  "selection": "Kviktest",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "rapid test",
+  "note": ""
+ },
+ {
+  "id": 142,
+  "selection": "Landbrug",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "seafarers_fishing_farming"
+  ],
+  "entity": null,
+  "english": "agriculture",
+  "note": ""
+ },
+ {
+  "id": 143,
+  "selection": "Landmænd",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "seafarers_fishing_farming"
+  ],
+  "entity": null,
+  "english": "farmers",
+  "note": ""
+ },
+ {
+  "id": 144,
+  "selection": "Lev med det",
+  "type": "value",
+  "themes": [
+   "change"
+  ],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "live with it",
+  "note": ""
+ },
+ {
+  "id": 145,
+  "selection": "Licens",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": null,
+  "english": "licence (TV licence fee)",
+  "note": "ambiguous: TV licence or other licence"
+ },
+ {
+  "id": 146,
+  "selection": "Ligestilling",
+  "type": "value",
+  "themes": [
+   "freedom_democracy",
+   "trust"
+  ],
+  "topics": [
+   "equality_minorities"
+  ],
+  "entity": null,
+  "english": "equality",
+  "note": ""
+ },
+ {
+  "id": 147,
+  "selection": "Ligheder",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "similarities",
+  "note": ""
+ },
+ {
+  "id": 148,
+  "selection": "Lionel Messi",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "other_person",
+  "english": "Lionel Messi",
+  "note": ""
+ },
+ {
+  "id": 149,
+  "selection": "Lockdown",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "lockdown",
+  "note": ""
+ },
+ {
+  "id": 150,
+  "selection": "Lord Bendtner",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": null,
+  "english": "Lord Bendtner (footballer nickname)",
+  "note": ""
+ },
+ {
+  "id": 151,
+  "selection": "Lord Siva",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Lord Siva (singer)",
+  "note": ""
+ },
+ {
+  "id": 152,
+  "selection": "Los Angeles",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "place",
+  "english": "Los Angeles",
+  "note": ""
+ },
+ {
+  "id": 153,
+  "selection": "Louvre",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "place",
+  "english": "the Louvre",
+  "note": ""
+ },
+ {
+  "id": 154,
+  "selection": "Luftballon",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "hot-air balloon",
+  "note": ""
+ },
+ {
+  "id": 155,
+  "selection": "Marie",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "royal_person",
+  "english": "Marie (Princess Marie)",
+  "note": "common first name; likely the princess"
+ },
+ {
+  "id": 156,
+  "selection": "Mars",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "science_research"
+  ],
+  "entity": "place",
+  "english": "Mars (planet)",
+  "note": "planet; not the month (marts)"
+ },
+ {
+  "id": 157,
+  "selection": "Mary Fonden",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "royal_initiatives"
+  ],
+  "entity": "organisation",
+  "english": "The Mary Foundation",
+  "note": ""
+ },
+ {
+  "id": 158,
+  "selection": "Mary: Over 4,5",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "royal_person",
+  "english": "Mary",
+  "note": "count market (number of mentions); tagged by the word"
+ },
+ {
+  "id": 159,
+  "selection": "Melvin Kakooza",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Melvin Kakooza (TV personality)",
+  "note": ""
+ },
+ {
+  "id": 160,
+  "selection": "Middelhavet",
+  "type": "name",
+  "themes": [
+   "newcomers"
+  ],
+  "topics": [
+   "refugees_migration"
+  ],
+  "entity": "place",
+  "english": "the Mediterranean",
+  "note": ""
+ },
+ {
+  "id": 161,
+  "selection": "Mikkel Hansen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "other_person",
+  "english": "Mikkel Hansen (handball player)",
+  "note": ""
+ },
+ {
+  "id": 162,
+  "selection": "Militærtjeneste",
+  "type": "event",
+  "themes": [
+   "security",
+   "responsibility"
+  ],
+  "topics": [
+   "defence_nato_conscription"
+  ],
+  "entity": null,
+  "english": "military service",
+  "note": ""
+ },
+ {
+  "id": 163,
+  "selection": "Miljø",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "climate_green_transition"
+  ],
+  "entity": null,
+  "english": "environment",
+  "note": ""
+ },
+ {
+  "id": 164,
+  "selection": "Miljøet",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "climate_green_transition"
+  ],
+  "entity": null,
+  "english": "the environment",
+  "note": ""
+ },
+ {
+  "id": 165,
+  "selection": "Mineccraft",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": "brand",
+  "english": "Minecraft (misspelt)",
+  "note": ""
+ },
+ {
+  "id": 166,
+  "selection": "Mink",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic",
+   "seafarers_fishing_farming"
+  ],
+  "entity": null,
+  "english": "mink",
+  "note": ""
+ },
+ {
+  "id": 167,
+  "selection": "Minkpels",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic",
+   "seafarers_fishing_farming"
+  ],
+  "entity": null,
+  "english": "mink fur",
+  "note": ""
+ },
+ {
+  "id": 168,
+  "selection": "Morten Grundwald",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Morten Grunwald (actor, misspelt)",
+  "note": ""
+ },
+ {
+  "id": 169,
+  "selection": "Morten Grunwald",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Morten Grunwald (actor)",
+  "note": ""
+ },
+ {
+  "id": 170,
+  "selection": "Morten Møgsvin",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": null,
+  "english": "Morten Møgsvin (comic character)",
+  "note": "novelty; unsure of reference"
+ },
+ {
+  "id": 171,
+  "selection": "Nak og Æd",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other",
+  "english": "Nak og Æd (TV show)",
+  "note": ""
+ },
+ {
+  "id": 172,
+  "selection": "Natur",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "entity": null,
+  "english": "nature",
+  "note": "general subject noun"
+ },
+ {
+  "id": 173,
+  "selection": "Naturen",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "entity": null,
+  "english": "the nature",
+  "note": "general subject noun"
+ },
+ {
+  "id": 174,
+  "selection": "nedbørsrekord",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "entity": null,
+  "english": "rainfall record",
+  "note": ""
+ },
+ {
+  "id": 175,
+  "selection": "Nede-Mette",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "entity": null,
+  "english": "\"Nede-Mette\" (nickname)",
+  "note": "slang nickname, likely for the PM"
+ },
+ {
+  "id": 176,
+  "selection": "Nicki Pedersen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "other_person",
+  "english": "Nicki Pedersen (speedway rider)",
+  "note": ""
+ },
+ {
+  "id": 177,
+  "selection": "Nordkorea",
+  "type": "name",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "usa_great_powers"
+  ],
+  "entity": "country",
+  "english": "North Korea",
+  "note": ""
+ },
+ {
+  "id": 178,
+  "selection": "Norge til VM",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "sport",
+   "nordic_neighbours"
+  ],
+  "entity": null,
+  "english": "Norway to the World Cup",
+  "note": ""
+ },
+ {
+  "id": 179,
+  "selection": "Notre Dame",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language",
+   "church_faith_christmas"
+  ],
+  "entity": "place",
+  "english": "Notre-Dame",
+  "note": ""
+ },
+ {
+  "id": 180,
+  "selection": "NPC",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "NPC (gaming slang)",
+  "note": ""
+ },
+ {
+  "id": 181,
+  "selection": "Nvidia",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai",
+   "business_innovation"
+  ],
+  "entity": "brand",
+  "english": "Nvidia",
+  "note": ""
+ },
+ {
+  "id": 182,
+  "selection": "Nytår: Over 2,5",
+  "type": "ritual",
+  "themes": [],
+  "topics": [
+   "new_year_ritual"
+  ],
+  "entity": null,
+  "english": "New Year",
+  "note": "count market (number of mentions); tagged by the word"
+ },
+ {
+  "id": 183,
+  "selection": "Nytårshilsen(er)",
+  "type": "ritual",
+  "themes": [],
+  "topics": [
+   "new_year_ritual"
+  ],
+  "entity": null,
+  "english": "New Year greeting(s)",
+  "note": ""
+ },
+ {
+  "id": 184,
+  "selection": "Nørrebro",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "place",
+  "english": "Nørrebro",
+  "note": ""
+ },
+ {
+  "id": 185,
+  "selection": "Odense Boldklub",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "organisation",
+  "english": "Odense Boldklub",
+  "note": ""
+ },
+ {
+  "id": 186,
+  "selection": "OL",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": null,
+  "english": "Olympics",
+  "note": ""
+ },
+ {
+  "id": 187,
+  "selection": "OL i Paris",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": null,
+  "english": "Olympics in Paris",
+  "note": ""
+ },
+ {
+  "id": 188,
+  "selection": "Om lidt bli´r her stille",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": null,
+  "english": "\"Soon it will be quiet here\" (Kim Larsen song)",
+  "note": ""
+ },
+ {
+  "id": 189,
+  "selection": "Om lidt bli’r her stille",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": null,
+  "english": "\"Soon it will be quiet here\" (Kim Larsen song)",
+  "note": ""
+ },
+ {
+  "id": 190,
+  "selection": "omikron",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "omicron",
+  "note": ""
+ },
+ {
+  "id": 191,
+  "selection": "Omstilling",
+  "type": "event",
+  "themes": [
+   "change"
+  ],
+  "topics": [
+   "climate_green_transition"
+  ],
+  "entity": null,
+  "english": "transition, conversion",
+  "note": ""
+ },
+ {
+  "id": 192,
+  "selection": "Onkel Reje",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other",
+  "english": "Onkel Reje (children's TV character)",
+  "note": ""
+ },
+ {
+  "id": 193,
+  "selection": "Opbrud",
+  "type": "event",
+  "themes": [
+   "change"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "upheaval, break-up",
+  "note": ""
+ },
+ {
+  "id": 194,
+  "selection": "Opmærksomhed",
+  "type": "value",
+  "themes": [
+   "care"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "attention",
+  "note": ""
+ },
+ {
+  "id": 195,
+  "selection": "Oprustning",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "defence_nato_conscription"
+  ],
+  "entity": null,
+  "english": "rearmament",
+  "note": ""
+ },
+ {
+  "id": 196,
+  "selection": "optimisme",
+  "type": "value",
+  "themes": [
+   "hope"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "optimism",
+  "note": ""
+ },
+ {
+  "id": 197,
+  "selection": "Ozzy Osbourne",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Ozzy Osbourne",
+  "note": ""
+ },
+ {
+  "id": 198,
+  "selection": "P Diddy",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "P Diddy",
+  "note": ""
+ },
+ {
+  "id": 199,
+  "selection": "pandemi",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "pandemic",
+  "note": ""
+ },
+ {
+  "id": 200,
+  "selection": "PCR-test",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "PCR test",
+  "note": ""
+ },
+ {
+  "id": 201,
+  "selection": "Peace agreement",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "other_war_conflict"
+  ],
+  "entity": null,
+  "english": "peace agreement (English)",
+  "note": ""
+ },
+ {
+  "id": 202,
+  "selection": "Pernille Rosenkratnz-Theil",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "entity": "politician",
+  "english": "Pernille Rosenkrantz-Theil (misspelt)",
+  "note": ""
+ },
+ {
+  "id": 203,
+  "selection": "Pilfingerdansen",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": null,
+  "english": "the arrow-finger dance",
+  "note": ""
+ },
+ {
+  "id": 204,
+  "selection": "Pleje",
+  "type": "value",
+  "themes": [
+   "care"
+  ],
+  "topics": [
+   "welfare_elderly_health"
+  ],
+  "entity": null,
+  "english": "care, nursing",
+  "note": ""
+ },
+ {
+  "id": 205,
+  "selection": "Pokémon Go",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": "brand",
+  "english": "Pokémon Go",
+  "note": ""
+ },
+ {
+  "id": 206,
+  "selection": "Polen",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "country",
+  "english": "Poland",
+  "note": ""
+ },
+ {
+  "id": 207,
+  "selection": "Politiet",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "police_emergency_services"
+  ],
+  "entity": "organisation",
+  "english": "the police",
+  "note": ""
+ },
+ {
+  "id": 208,
+  "selection": "Princess Mary",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "royal_person",
+  "english": "Princess Mary",
+  "note": ""
+ },
+ {
+  "id": 209,
+  "selection": "Prins Christian",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "royal_person",
+  "english": "Prince Christian",
+  "note": ""
+ },
+ {
+  "id": 210,
+  "selection": "Prins Henrik",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "royal_person",
+  "english": "Prince Henrik",
+  "note": ""
+ },
+ {
+  "id": 211,
+  "selection": "Prinsgemalen",
+  "type": "personal",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "the Prince Consort",
+  "note": ""
+ },
+ {
+  "id": 212,
+  "selection": "Privatliv",
+  "type": "value",
+  "themes": [
+   "freedom_democracy"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "privacy, private life",
+  "note": ""
+ },
+ {
+  "id": 213,
+  "selection": "Qatar",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "country",
+  "english": "Qatar",
+  "note": ""
+ },
+ {
+  "id": 214,
+  "selection": "Reformationen",
+  "type": "forward",
+  "themes": [
+   "heritage_identity"
+  ],
+  "topics": [
+   "history_anniversary",
+   "church_faith_christmas"
+  ],
+  "entity": null,
+  "english": "the Reformation",
+  "note": ""
+ },
+ {
+  "id": 215,
+  "selection": "Rekordsommer",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "entity": null,
+  "english": "record summer",
+  "note": ""
+ },
+ {
+  "id": 216,
+  "selection": "Restriktioner",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "restrictions",
+  "note": ""
+ },
+ {
+  "id": 217,
+  "selection": "Rusland",
+  "type": "name",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "ukraine_war"
+  ],
+  "entity": "country",
+  "english": "Russia",
+  "note": ""
+ },
+ {
+  "id": 218,
+  "selection": "Rygestop",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "welfare_elderly_health"
+  ],
+  "entity": null,
+  "english": "quitting smoking",
+  "note": ""
+ },
+ {
+  "id": 219,
+  "selection": "sammen hver for sig",
+  "type": "event",
+  "themes": [
+   "togetherness"
+  ],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "together apart",
+  "note": ""
+ },
+ {
+  "id": 220,
+  "selection": "Sansa Stark",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other",
+  "english": "Sansa Stark (fictional character)",
+  "note": ""
+ },
+ {
+  "id": 221,
+  "selection": "Selfie",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "selfie",
+  "note": ""
+ },
+ {
+  "id": 222,
+  "selection": "Selfiestang",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "selfie stick",
+  "note": ""
+ },
+ {
+  "id": 223,
+  "selection": "Selvkørende biler",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "self-driving cars",
+  "note": ""
+ },
+ {
+  "id": 224,
+  "selection": "sexelancen",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "\"sexelancen\" (slang)",
+  "note": "slang, meaning unsure"
+ },
+ {
+  "id": 225,
+  "selection": "Shelter",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "shelter",
+  "note": "could be air-raid shelter or nature shelter"
+ },
+ {
+  "id": 226,
+  "selection": "Shitstorm",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "public_debate_tone",
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "shitstorm",
+  "note": ""
+ },
+ {
+  "id": 227,
+  "selection": "Six-seven",
+  "type": "other",
+  "themes": [
+   "youth"
+  ],
+  "topics": [
+   "youth_wellbeing"
+  ],
+  "entity": null,
+  "english": "\"six-seven\" (meme)",
+  "note": ""
+ },
+ {
+  "id": 228,
+  "selection": "Skole",
+  "type": "event",
+  "themes": [
+   "youth"
+  ],
+  "topics": [
+   "children_school"
+  ],
+  "entity": null,
+  "english": "school",
+  "note": ""
+ },
+ {
+  "id": 229,
+  "selection": "skolestart",
+  "type": "event",
+  "themes": [
+   "youth"
+  ],
+  "topics": [
+   "children_school"
+  ],
+  "entity": null,
+  "english": "start of school",
+  "note": ""
+ },
+ {
+  "id": 230,
+  "selection": "Skuffet",
+  "type": "value",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "disappointed",
+  "note": ""
+ },
+ {
+  "id": 231,
+  "selection": "Smadremanden",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": "other_person",
+  "english": "Smadremanden (YouTuber)",
+  "note": ""
+ },
+ {
+  "id": 232,
+  "selection": "Smartphone",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "smartphone",
+  "note": ""
+ },
+ {
+  "id": 233,
+  "selection": "smittespredning",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "spread of infection",
+  "note": ""
+ },
+ {
+  "id": 234,
+  "selection": "Social Media",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "social media (English)",
+  "note": ""
+ },
+ {
+  "id": 235,
+  "selection": "Sofie Linde",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "equality_minorities",
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Sofie Linde (TV host)",
+  "note": ""
+ },
+ {
+  "id": 236,
+  "selection": "Squid Game",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other",
+  "english": "Squid Game (TV series)",
+  "note": ""
+ },
+ {
+  "id": 237,
+  "selection": "Statsminister",
+  "type": "function",
+  "themes": [],
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "entity": null,
+  "english": "prime minister",
+  "note": ""
+ },
+ {
+  "id": 238,
+  "selection": "Stolt",
+  "type": "value",
+  "themes": [
+   "heritage_identity"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "proud",
+  "note": ""
+ },
+ {
+  "id": 239,
+  "selection": "Stolthed / Stoltheden",
+  "type": "value",
+  "themes": [
+   "heritage_identity"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "pride",
+  "note": ""
+ },
+ {
+  "id": 240,
+  "selection": "Stormagter",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "usa_great_powers"
+  ],
+  "entity": null,
+  "english": "great powers",
+  "note": ""
+ },
+ {
+  "id": 241,
+  "selection": "Stormflod",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "entity": null,
+  "english": "storm surge",
+  "note": ""
+ },
+ {
+  "id": 242,
+  "selection": "Stormy Daniels",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "usa_great_powers"
+  ],
+  "entity": "other_person",
+  "english": "Stormy Daniels",
+  "note": ""
+ },
+ {
+  "id": 243,
+  "selection": "Student",
+  "type": "event",
+  "themes": [
+   "youth"
+  ],
+  "topics": [
+   "children_school"
+  ],
+  "entity": null,
+  "english": "student, graduate",
+  "note": ""
+ },
+ {
+  "id": 244,
+  "selection": "Sundhed",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "welfare_elderly_health"
+  ],
+  "entity": null,
+  "english": "health",
+  "note": ""
+ },
+ {
+  "id": 245,
+  "selection": "Sundhedspersonale",
+  "type": "event",
+  "themes": [
+   "gratitude"
+  ],
+  "topics": [
+   "welfare_elderly_health",
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "health staff",
+  "note": ""
+ },
+ {
+  "id": 246,
+  "selection": "sundhedspersonale/t",
+  "type": "event",
+  "themes": [
+   "gratitude"
+  ],
+  "topics": [
+   "welfare_elderly_health",
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "(the) health staff",
+  "note": ""
+ },
+ {
+  "id": 247,
+  "selection": "Syrien",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "other_war_conflict",
+   "refugees_migration"
+  ],
+  "entity": "country",
+  "english": "Syria",
+  "note": ""
+ },
+ {
+  "id": 248,
+  "selection": "Søen folk",
+  "type": "ritual",
+  "themes": [],
+  "topics": [
+   "seafarers_fishing_farming"
+  ],
+  "entity": null,
+  "english": "seafarers (\"søens folk\")",
+  "note": "misspelt form of \"søens folk\""
+ },
+ {
+  "id": 249,
+  "selection": "Søren Brostrøm",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "pandemic",
+   "welfare_elderly_health"
+  ],
+  "entity": "other_person",
+  "english": "Søren Brostrøm (health director)",
+  "note": ""
+ },
+ {
+  "id": 250,
+  "selection": "Tak: Over 4,5",
+  "type": "value",
+  "themes": [
+   "gratitude"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "thanks",
+  "note": "count market (number of mentions); tagged by the word; also a ritual word"
+ },
+ {
+  "id": 251,
+  "selection": "Taknemmelig",
+  "type": "value",
+  "themes": [
+   "gratitude"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "grateful",
+  "note": ""
+ },
+ {
+  "id": 252,
+  "selection": "Taknemmelighed",
+  "type": "value",
+  "themes": [
+   "gratitude"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "gratitude",
+  "note": ""
+ },
+ {
+  "id": 253,
+  "selection": "Talentfuld",
+  "type": "value",
+  "themes": [
+   "youth"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "talented",
+  "note": ""
+ },
+ {
+  "id": 254,
+  "selection": "Tappert",
+  "type": "value",
+  "themes": [
+   "hope"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "bravely",
+  "note": ""
+ },
+ {
+  "id": 255,
+  "selection": "Taylor Swift",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Taylor Swift",
+  "note": ""
+ },
+ {
+  "id": 256,
+  "selection": "Teknologi",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "technology",
+  "note": ""
+ },
+ {
+  "id": 257,
+  "selection": "Tiger King",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other",
+  "english": "Tiger King (TV series)",
+  "note": ""
+ },
+ {
+  "id": 258,
+  "selection": "Timeouts",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "timeouts",
+  "note": ""
+ },
+ {
+  "id": 259,
+  "selection": "trampolin",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "trampoline",
+  "note": ""
+ },
+ {
+  "id": 260,
+  "selection": "Tronskifte",
+  "type": "event",
+  "themes": [
+   "royal_continuity"
+  ],
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "entity": null,
+  "english": "change of monarch",
+  "note": ""
+ },
+ {
+  "id": 261,
+  "selection": "Trusler",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "threats",
+  "note": ""
+ },
+ {
+  "id": 262,
+  "selection": "Tryghed",
+  "type": "value",
+  "themes": [
+   "security"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "security, feeling safe",
+  "note": ""
+ },
+ {
+  "id": 263,
+  "selection": "Twitter",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": "brand",
+  "english": "Twitter",
+  "note": ""
+ },
+ {
+  "id": 264,
+  "selection": "Tyrkiet",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "country",
+  "english": "Turkey",
+  "note": ""
+ },
+ {
+  "id": 265,
+  "selection": "Udvikle",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "develop",
+  "note": ""
+ },
+ {
+  "id": 266,
+  "selection": "Ufred",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "other_war_conflict"
+  ],
+  "entity": null,
+  "english": "strife, unrest",
+  "note": ""
+ },
+ {
+  "id": 267,
+  "selection": "Ulf Pilgaard",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Ulf Pilgaard (actor)",
+  "note": ""
+ },
+ {
+  "id": 268,
+  "selection": "Ulve",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "seafarers_fishing_farming"
+  ],
+  "entity": null,
+  "english": "wolves",
+  "note": ""
+ },
+ {
+  "id": 269,
+  "selection": "Ulykke",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "entity": null,
+  "english": "accident, disaster",
+  "note": ""
+ },
+ {
+  "id": 270,
+  "selection": "Uro",
+  "type": "event",
+  "themes": [
+   "change",
+   "security"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "unrest",
+  "note": ""
+ },
+ {
+  "id": 271,
+  "selection": "Utilfredshed",
+  "type": "value",
+  "themes": [],
+  "topics": [
+   "public_debate_tone"
+  ],
+  "entity": null,
+  "english": "dissatisfaction",
+  "note": ""
+ },
+ {
+  "id": 272,
+  "selection": "Vaccine",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "vaccine",
+  "note": ""
+ },
+ {
+  "id": 273,
+  "selection": "vaccine/n",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": null,
+  "english": "(the) vaccine",
+  "note": ""
+ },
+ {
+  "id": 274,
+  "selection": "VAR ud af fodbold",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": null,
+  "english": "VAR out of football",
+  "note": ""
+ },
+ {
+  "id": 275,
+  "selection": "Varmerekord",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "nature_weather_disaster",
+   "climate_green_transition"
+  ],
+  "entity": null,
+  "english": "heat record",
+  "note": ""
+ },
+ {
+  "id": 276,
+  "selection": "Veganerpartiet",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "entity": "organisation",
+  "english": "the Vegan Party",
+  "note": ""
+ },
+ {
+  "id": 277,
+  "selection": "Vejret",
+  "type": "function",
+  "themes": [],
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "entity": null,
+  "english": "the weather",
+  "note": ""
+ },
+ {
+  "id": 278,
+  "selection": "Verden: Over 2,5",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "world",
+  "note": "count market (number of mentions); tagged by the word"
+ },
+ {
+  "id": 279,
+  "selection": "Vesterbro",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "place",
+  "english": "Vesterbro",
+  "note": ""
+ },
+ {
+  "id": 280,
+  "selection": "Vild Med Dans",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other",
+  "english": "Vild med dans (TV show)",
+  "note": ""
+ },
+ {
+  "id": 281,
+  "selection": "Virtual Reality",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "virtual reality",
+  "note": ""
+ },
+ {
+  "id": 282,
+  "selection": "VM i USA",
+  "type": "forward",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": null,
+  "english": "World Cup in the USA (2026)",
+  "note": ""
+ },
+ {
+  "id": 283,
+  "selection": "Vodka i Rusland",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "vodka in Russia",
+  "note": ""
+ },
+ {
+  "id": 284,
+  "selection": "Vækst",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "economy_jobs"
+  ],
+  "entity": null,
+  "english": "growth",
+  "note": ""
+ },
+ {
+  "id": 285,
+  "selection": "Værdig / Værdighed",
+  "type": "value",
+  "themes": [
+   "care",
+   "trust"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "dignified / dignity",
+  "note": ""
+ },
+ {
+  "id": 286,
+  "selection": "Will Grigg's on fire",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": null,
+  "english": "Will Grigg's on fire (football chant)",
+  "note": ""
+ },
+ {
+  "id": 287,
+  "selection": "Wuhan",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "pandemic"
+  ],
+  "entity": "place",
+  "english": "Wuhan",
+  "note": ""
+ },
+ {
+  "id": 288,
+  "selection": "X Factor",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other",
+  "english": "X Factor (TV show)",
+  "note": ""
+ },
+ {
+  "id": 289,
+  "selection": "Yakety-yakety-yakety-yak",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "Yakety yak (song refrain)",
+  "note": ""
+ },
+ {
+  "id": 290,
+  "selection": "Zelensky",
+  "type": "name",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "ukraine_war"
+  ],
+  "entity": "politician",
+  "english": "Zelensky",
+  "note": ""
+ },
+ {
+  "id": 291,
+  "selection": "Zlatan",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "other_person",
+  "english": "Zlatan",
+  "note": ""
+ },
+ {
+  "id": 292,
+  "selection": "Zlatan Ibrahimovic",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "other_person",
+  "english": "Zlatan Ibrahimović",
+  "note": ""
+ },
+ {
+  "id": 293,
+  "selection": "Århus",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "place",
+  "english": "Aarhus",
+  "note": ""
+ },
+ {
+  "id": 294,
+  "selection": "Økologi",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "climate_green_transition",
+   "seafarers_fishing_farming"
+  ],
+  "entity": null,
+  "english": "organic farming",
+  "note": ""
+ },
+ {
+  "id": 295,
+  "selection": "Økologi / Økologiske",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "climate_green_transition",
+   "seafarers_fishing_farming"
+  ],
+  "entity": null,
+  "english": "organic(s)",
+  "note": ""
+ },
+ {
+  "id": 296,
+  "selection": "Økonomi",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "economy_jobs"
+  ],
+  "entity": null,
+  "english": "economy",
+  "note": ""
+ }
+]
