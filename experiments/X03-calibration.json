@@ -1,0 +1,24 @@
+{
+  "id": "X03-calibration",
+  "date": "2026-12-07",
+  "hypothesis": "Refitting the model's probabilities on its own earlier out-of-sample predictions (intercept, slope, and an offset for never-said words) removes the overconfidence without losing skill.",
+  "source_of_idea": "Locked run: calibration slope 0.82, favourites at 89% came in at 81%; development years 2008-2019 already showed 0.89.",
+  "test_years": [
+    1990,
+    2019
+  ],
+  "periods": [
+    [
+      2008,
+      2019
+    ]
+  ],
+  "base": {
+    "model": "E4"
+  },
+  "candidate": {
+    "model": "E4",
+    "calibrate": true
+  },
+  "decision_rule": "Keep if the calibration slope moves closer to 1 in both periods and log loss is not worse."
+}

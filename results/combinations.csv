@@ -1,0 +1,7 @@
+triples,method,observations,share_all_said,mean_prediction,log_loss,mean_weight_walk_forward,weight_fitted_on_all_years
+random,independent,100000,0.0148,0.0122,0.06167,,
+random,minimum,100000,0.0148,0.0759,0.10673,,
+random,fitted,100000,0.0148,0.0152,0.06144,0.15,0.15
+same subject,independent,100000,0.0279,0.0154,0.09171,,
+same subject,minimum,100000,0.0279,0.0789,0.11845,,
+same subject,fitted,100000,0.0279,0.0216,0.08709,0.20,0.40

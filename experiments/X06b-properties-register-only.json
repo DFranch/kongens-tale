@@ -1,0 +1,26 @@
+{
+  "id": "X06b-properties-register-only",
+  "date": "2026-12-07",
+  "hypothesis": "The register rating alone carries most of the gain of X06.",
+  "source_of_idea": "X06: the gain was large. The raters are language models that know the speeches of the test years, and 'fits a solemn address' is the rating where that knowledge can leak in most easily.",
+  "test_years": [
+    1990,
+    2019
+  ],
+  "periods": [
+    [
+      2008,
+      2019
+    ]
+  ],
+  "base": {
+    "model": "E4"
+  },
+  "candidate": {
+    "model": "E4",
+    "add": [
+      "properties_register_only"
+    ]
+  },
+  "decision_rule": "Descriptive: reports how much of the gain of X06 rests on the register rating. No keep or drop decision of its own."
+}

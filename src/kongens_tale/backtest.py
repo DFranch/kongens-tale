@@ -61,10 +61,10 @@ class Corpus:
         return [t for p in self.paragraphs[year] for t in p]
 
 
-def load_corpus(last_year: int) -> Corpus:
-    """Speeches from 1972 up to and including last_year. Later files are never opened."""
+def load_corpus(last_year: int, first_year: int = FIRST_YEAR) -> Corpus:
+    """Speeches from first_year (default 1972) up to and including last_year. Later files are never opened."""
     paragraphs = {}
-    for year in range(FIRST_YEAR, last_year + 1):
+    for year in range(first_year, last_year + 1):
         path = TEXT / f"{year}.txt"
         if path.exists():
             blocks = [b for b in path.read_text(encoding="utf-8").split("\n\n") if b.strip()]

@@ -1,0 +1,26 @@
+{
+  "id": "X07a-related-words",
+  "date": "2026-12-07",
+  "hypothesis": "A never-said or rarely said word is likelier when words from the same field of meaning (listed by two taggers, ten each) are in recent speeches or in this year's government texts.",
+  "source_of_idea": "The word-family features (run 7) helped a little by looking past the exact form. The panel reasoned the same way one step further: a word is likelier when its subject is already in the monarch's vocabulary or in the year's government speeches, even if the word itself is not.",
+  "test_years": [
+    1990,
+    2019
+  ],
+  "periods": [
+    [
+      2008,
+      2019
+    ]
+  ],
+  "base": {
+    "model": "E4"
+  },
+  "candidate": {
+    "model": "E4",
+    "add": [
+      "neighbours"
+    ]
+  },
+  "decision_rule": "Keep if log-loss skill over the base on the base-rate-under-20% segment is positive with an interval above zero in 1990-2019, and the all-selections segment is not worse. Written before the taggers' lists were delivered."
+}

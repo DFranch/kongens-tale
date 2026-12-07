@@ -1,0 +1,22 @@
+{
+  "command": "scripts/run_experiment.py X02-register-never-only",
+  "run_at_utc": "2026-12-07T21:46:30Z",
+  "git": {
+    "commit": "7567c1443f370048218c4938d0c0d34f3e3f2e11",
+    "uncommitted_changes": true
+  },
+  "inputs": {
+    "fingerprint": "55992f567d8f8e285e93da409c2b48e3bc8f57f1e0b4305f0e25f9fbd7996717",
+    "texts_checked": 308,
+    "texts_missing": [],
+    "texts_changed": []
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39"
+  },
+  "outputs": {
+    "results/experiments/X02-register-never-only.csv": "2671846a8e28fa047a28373f70b8caf268c6ced8620e978a9fa58e9c2f0983cd"
+  }
+}

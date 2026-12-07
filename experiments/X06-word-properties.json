@@ -1,0 +1,11 @@
+{
+  "id": "X06-word-properties",
+  "date": "2026-12-07",
+  "hypothesis": "How well a word fits a solemn address (register), how narrow it is (specificity), its tone and how common it is add information beyond the eight kinds of word, most of all for never-said words.",
+  "source_of_idea": "Run 5: the kind of word was the largest single gain for never-said words. The panel's reasons often turned on register ('not his vocabulary', 'too informal').",
+  "test_years": [1990, 2019],
+  "periods": [[2008, 2019]],
+  "base": {"model": "E4"},
+  "candidate": {"model": "E4", "add": ["properties"]},
+  "decision_rule": "Keep if log-loss skill over the base on the base-rate-under-20% segment is positive with an interval above zero in 1990-2019, and the all-selections segment is not worse."
+}

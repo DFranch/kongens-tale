@@ -1,0 +1,7 @@
+experiment,test_years,segment,observations,said,log_loss_base,log_loss_candidate,log_loss_skill,log_loss_skill_low,log_loss_skill_high,brier_base,brier_candidate,brier_skill,brier_skill_low,brier_skill_high,slope_base,slope_candidate
+X06b-properties-register-only,1990-2019,all,17820,1413,0.16494,0.16273,0.0134,0.0075,0.0196,0.04819,0.04788,0.0064,0.0024,0.0108,0.927,0.912
+X06b-properties-register-only,1990-2019,base rate under 20%,16005,563,0.11326,0.11130,0.0173,0.0101,0.0252,0.02923,0.02905,0.0061,0.0028,0.0095,1.000,0.980
+X06b-properties-register-only,1990-2019,never said before,12066,92,0.04177,0.03983,0.0464,0.0253,0.0653,0.00752,0.00748,0.0052,0.0017,0.0086,0.990,1.001
+X06b-properties-register-only,2008-2019,all,7128,720,0.19606,0.19418,0.0096,-0.0001,0.0198,0.05909,0.05866,0.0073,0.0005,0.0144,0.888,0.871
+X06b-properties-register-only,2008-2019,base rate under 20%,6324,308,0.13900,0.13764,0.0098,-0.0009,0.0210,0.03775,0.03755,0.0055,0.0005,0.0111,0.995,0.965
+X06b-properties-register-only,2008-2019,never said before,4556,39,0.04672,0.04554,0.0252,-0.0142,0.0555,0.00845,0.00843,0.0028,-0.0031,0.0062,0.894,0.794
