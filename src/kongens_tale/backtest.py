@@ -371,6 +371,37 @@ def walk_forward(test_years: list[int], selections: list[str] | None = None,
     return out
 
 
+MODEL_FEATURES = {
+    "B3": BASELINE_FEATURES,
+    "E1": FEATURES,
+    "E1T": FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES,
+    "E4": FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES + OWN_FEATURES,
+    "E2": FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES + EVENT_FEATURES,
+}
+
+
+def forecast(year: int, selections: list[str], models: tuple[str, ...], l2: float = 10.0) -> list[Row]:
+    """Probabilities for a speech that has not been given yet, trained on every earlier speech.
+
+    Returns one Row per selection with label -1 (unknown) and a prediction per model."""
+    corpus = load_corpus(year)
+    if year in corpus.years:
+        raise ValueError(f"The {year} speech already exists; use walk_forward to test on it.")
+    history = History(corpus, selections)
+    train = build_rows(history, corpus.years)
+    past = corpus.years
+    prior = float(np.mean([history.said(s, y) for s in selections for y in past]))
+    rows = [Row(year, sel, -1, history.features(sel, year, prior)) for sel in selections]
+    y = np.array([r.label for r in train], dtype=float)
+    for name in models:
+        cols = MODEL_FEATURES[name]
+        model = fit_logistic(np.array([[r.feats[c] for c in cols] for r in train]), y, l2)
+        p = predict_logistic(model, np.array([[r.feats[c] for c in cols] for r in rows]))
+        for r, v in zip(rows, p):
+            r.preds[name] = float(v)
+    return rows
+
+
 # ---------------------------------------------------------------- scoring
 
 def brier(rows: list[Row], name: str) -> float:
