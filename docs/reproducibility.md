@@ -24,7 +24,10 @@ PYTHONPATH=src python scripts/reproduce.py
 # optional: download the speeches again from their sources and compare with the stored texts
 python data/raw/speeches/fetch_speeches.py --check
 python data/raw/government-voice/fetch_government_voice.py --check
+python data/raw/kings-voice/fetch_kings_voice.py --outdir /tmp/kings-voice-check   # then compare with the manifest checksums
 ```
+
+Checked on 7 December 2026: a fresh clone from GitHub reproduced all result files byte for byte (same machine type and package versions; an independent machine has not been tried).
 
 `reproduce.py` ends with "Reproduced: all steps passed and all result files are identical", or lists what failed or differs. Its steps:
 
@@ -70,7 +73,7 @@ A re-run that produces identical files leaves the record untouched, so the recor
 
 The New Year's speeches, government speeches and the King's other speeches (308 texts) are stored in `data/raw/<source>/text/`. Each has its source link and the SHA-256 it had when fetched in `data/raw/<source>/manifest.json`, and a fetch script that rebuilds it from the source page.
 
-They were first kept out of the repository because the publishers' reuse terms are unclear (`data/raw/speeches/reuse_terms.md`). On 7 December 2026 the project owner decided to commit them: without them, a publisher editing or removing a page would make the results impossible to recompute. On the same day all 78 New Year's speeches were downloaded again from their sources and came out identical to the stored texts.
+They were first kept out of the repository because the publishers' reuse terms are unclear (`data/raw/speeches/reuse_terms.md`). On 7 December 2026 the project owner decided to commit them: without them, a publisher editing or removing a page would make the results impossible to recompute. On the same day all 308 texts were downloaded again from their sources into a separate folder and came out identical to the stored texts.
 
 ## Inputs made by agents
 
