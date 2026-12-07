@@ -328,5 +328,20 @@
       "chars": 19237
     },
     "cutoff": "2024-12-20"
+  },
+  "2026": {
+    "da": {
+      "title": "2026",
+      "revision_id": 12428460,
+      "timestamp": "2026-12-07T11:56:43Z",
+      "chars": 12043
+    },
+    "en": {
+      "title": "2026 in Denmark",
+      "revision_id": 1385023823,
+      "timestamp": "2026-11-11T13:21:03Z",
+      "chars": 13593
+    },
+    "cutoff": "2026-12-20"
   }
 }
