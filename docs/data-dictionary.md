@@ -261,6 +261,7 @@ The tagger saw the dossier and the codebook only, no speech text.
 | `<year>/` | The forecast for a speech not yet given from the frozen first version (v1), written by `scripts/forecast.py`: `word_probabilities.csv`, `count_markets.csv`, `combinations.csv` |
 | `<year>-<version>/` | The same from a later version (`models/<version>.json`), written by `scripts/forecast_version.py`: `word_probabilities.csv` (with `p_v1` next to the version's probability before and after calibration) and `combinations.csv` (with `p_estimate`, the joint probability between independent and fully tied) |
 | `<year>/edge/edge_<date>.csv` | Where the fixed betting rule would bet at the prices collected on that date, per version (`scripts/edge_table.py`). A reading aid, not a bet list: `value_<version>` is blended probability × odds (the rule bets above 1.15), `group` marks selections that are the same word in two spellings |
+| `<year>/postmortem/` | After the speech: `scores.csv`, `selections.csv`, `report.txt` from `scripts/postmortem.py` (plan: `docs/postmortem-plan.md`). Does not exist before the published text is stored |
 | `locked/look_<version>.csv`, `.txt` | One labelled look at a later version on 2020–2025 next to v1 (`scripts/look_locked.py`). Not a test: the version was chosen before and is not changed by it |
 
 Columns of `predictions.csv`: `vocabulary` (`stand-in` = the 2026 selections at realistic synthetic prices; `real` = selections with a published pre-speech price that year), `year`, `selection`, `said`, `never_said`, `odds`, `bet`, and `p_<model>`.
