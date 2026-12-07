@@ -1,0 +1,3868 @@
+{
+ "year": 2017,
+ "cutoff": "2017-12-20",
+ "collected_at": "2026-12-07",
+ "wikipedia_asof": {
+  "da_revision_id": 9328520,
+  "da_revision_timestamp": "2017-12-17T20:02:26Z",
+  "en_page": "2017 in Denmark",
+  "en_revision_id": 815777658,
+  "en_revision_timestamp": "2017-12-17T02:22:58Z"
+ },
+ "events": [
+  {
+   "id": "2017-001",
+   "date": "2017-01-01",
+   "end_date": "2017-01-04",
+   "type": "royal_duty",
+   "title": "New Year banquet and courts",
+   "description": "The Queen holds the New Year banquet at Amalienborg; New Year courts follow on 3-4 January with the gold coach ride to Christiansborg.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Amalienborg",
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/gaesteliste-ved-nytaarstaffel-1-januar-2017",
+     "published": "2017-01-01"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170104/see-denmarks-queen-take-her-annual-gold-carriage-ride-through-copenhagen",
+     "published": "2017-01-04"
+    }
+   ]
+  },
+  {
+   "id": "2017-002",
+   "date": "2017-01-02",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Daughter of South Korean scandal figure arrested in Denmark",
+   "description": "Chung Yoo-ra, daughter of Choi Soon-sil at the centre of South Korea's impeachment scandal, is arrested in Aalborg; Denmark later agrees to extradite her.",
+   "people": [
+    "Chung Yoo-ra",
+    "Choi Soon-sil"
+   ],
+   "places": [
+    "Aalborg",
+    "South Korea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170102/daughter-of-south-koreas-rasputin-arrested-in-denmark",
+     "published": "2017-01-02"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170317/denmark-extradites-scandal-hit-south-korean-equestrian",
+     "published": "2017-03-17"
+    }
+   ]
+  },
+  {
+   "id": "2017-003",
+   "date": "2017-01-02",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Former EU commissioner Henning Christophersen dies",
+   "description": "Henning Christophersen, former Venstre leader, finance minister and European Commission vice-president who helped design the euro, dies aged 77.",
+   "people": [
+    "Henning Christophersen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170102/denmarks-euro-architect-henning-christophersen-dies",
+     "published": "2017-01-02"
+    }
+   ]
+  },
+  {
+   "id": "2017-004",
+   "date": "2017-01-04",
+   "end_date": "2017-01-05",
+   "type": "climate_weather",
+   "title": "Storm surge brings '100-year' flooding",
+   "description": "A winter storm pushes record-high water into southern and eastern Danish coasts, flooding homes and harbours; authorities warn of further rising water.",
+   "people": [],
+   "places": [
+    "Denmark",
+    "Zealand",
+    "Lolland-Falster"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170103/winter-storm-to-come-roaring-back-to-denmark",
+     "published": "2017-01-03"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170105/photos-100-year-flood-hits-denmark",
+     "published": "2017-01-05"
+    }
+   ]
+  },
+  {
+   "id": "2017-005",
+   "date": "2017-01-10",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Six found dead in family killing in central Jutland",
+   "description": "A father kills his wife and four children before taking his own life in a house in central Jutland, shocking the country.",
+   "people": [],
+   "places": [
+    "Central Jutland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170110/six-found-dead-in-a-house-in-central-denmark",
+     "published": "2017-01-10"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170111/danish-father-killed-his-four-kids-and-wife-before-committing-suicide-police",
+     "published": "2017-01-11"
+    }
+   ]
+  },
+  {
+   "id": "2017-006",
+   "date": "2017-01-20",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Donald Trump inaugurated as US president",
+   "description": "Donald Trump becomes the 45th US president; his entry ban on seven Muslim-majority countries later draws rare public criticism from Danish foreign minister Anders Samuelsen.",
+   "people": [
+    "Donald Trump",
+    "Anders Samuelsen"
+   ],
+   "places": [
+    "United States"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=9328520",
+     "published": "2017-12-17"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170130/in-rare-move-denmarks-foreign-minister-speaks-out-against-trumps-entry-ban",
+     "published": "2017-01-30"
+    }
+   ]
+  },
+  {
+   "id": "2017-007",
+   "date": "2017-01-20",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Danish special forces to Syria",
+   "description": "The government decides to send special forces into Syria as part of the coalition fight against Islamic State.",
+   "people": [],
+   "places": [
+    "Syria",
+    "Iraq"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170120/denmark-to-send-special-troops-into-syria",
+     "published": "2017-01-20"
+    }
+   ]
+  },
+  {
+   "id": "2017-008",
+   "date": "2017-01-21",
+   "end_date": null,
+   "type": "culture",
+   "title": "Aarhus opens as European Capital of Culture",
+   "description": "The Queen opens Aarhus 2017, European Capital of Culture, with a large open-air show; the year brings hundreds of events across Central Jutland.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=9328520",
+     "published": "2017-12-17"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningens-tale-ved-aabningen-af-europaeisk-kulturhovedstad-aarhus-2017",
+     "published": "2017-01-21"
+    }
+   ]
+  },
+  {
+   "id": "2017-009",
+   "date": "2017-01-22",
+   "end_date": null,
+   "type": "sport",
+   "title": "Olympic champions knocked out of handball World Cup",
+   "description": "Denmark's men, reigning Olympic champions, lose to Hungary in the last 16 of the World Championship in France.",
+   "people": [],
+   "places": [
+    "France"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170122/handball-shocker-olympic-champs-denmark-knocked-out-by-hungary",
+     "published": "2017-01-22"
+    }
+   ]
+  },
+  {
+   "id": "2017-010",
+   "date": "2017-01-24",
+   "end_date": "2017-01-25",
+   "type": "royal_duty",
+   "title": "State visit from Iceland",
+   "description": "Iceland's President Guðni Th. Jóhannesson and his wife pay a state visit; gala dinner at Amalienborg and programme in Copenhagen.",
+   "people": [
+    "Margrethe II",
+    "Guðni Th. Jóhannesson"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-statsbesoeg-fra-island",
+     "published": "2017-01-23"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningens-tale-i-anledning-af-statsbesoeg-fra-island",
+     "published": "2017-01-24"
+    }
+   ]
+  },
+  {
+   "id": "2017-011",
+   "date": "2017-01-24",
+   "end_date": null,
+   "type": "culture",
+   "title": "Land of Mine nominated for an Oscar",
+   "description": "Martin Zandvliet's post-war drama 'Under sandet' (Land of Mine) is nominated for best foreign-language film.",
+   "people": [
+    "Martin Zandvliet"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170124/denmarks-land-of-mine-and-viggo-mortensen-up-for-2017-oscars",
+     "published": "2017-01-24"
+    }
+   ]
+  },
+  {
+   "id": "2017-012",
+   "date": "2017-01-26",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Border controls extended again",
+   "description": "The government extends temporary controls at the German border until May, citing migration pressure and terror risk.",
+   "people": [
+    "Inger Støjberg"
+   ],
+   "places": [
+    "Danish-German border"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170126/denmarks-temporary-border-controls-extended-again-may",
+     "published": "2017-01-26"
+    }
+   ]
+  },
+  {
+   "id": "2017-013",
+   "date": "2017-01-28",
+   "end_date": null,
+   "type": "culture",
+   "title": "Royal Arena inaugurated",
+   "description": "Copenhagen's new 16,000-seat Royal Arena in Ørestad is inaugurated, with royal attendance.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/indvielse-af-royal-arena",
+     "published": "2017-01-28"
+    }
+   ]
+  },
+  {
+   "id": "2017-014",
+   "date": "2017-02-02",
+   "end_date": null,
+   "type": "economy",
+   "title": "DONG Energy to end coal use by 2023",
+   "description": "DONG Energy announces it will stop using coal at its power stations by 2023.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170202/denmarks-dong-energy-to-ditch-coal-by-2023",
+     "published": "2017-02-02"
+    }
+   ]
+  },
+  {
+   "id": "2017-015",
+   "date": "2017-02-07",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Jazz violinist Svend Asmussen dies at 100",
+   "description": "Svend Asmussen, internationally known jazz violinist, dies aged 100.",
+   "people": [
+    "Svend Asmussen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=815777658",
+     "published": "2017-12-17"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170208/danish-jazz-violonist-svend-asmussen-dies-aged-100",
+     "published": "2017-02-08"
+    }
+   ]
+  },
+  {
+   "id": "2017-016",
+   "date": "2017-02-07",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Denmark leads alliance against US 'gag rule'",
+   "description": "Development minister Ulla Tørnæs gathers European countries and funding for women's reproductive health after Trump reinstates the global gag rule.",
+   "people": [
+    "Ulla Tørnæs"
+   ],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170207/denmark-leads-european-alliance-for-womens-rights-to-counter-trumps-global-gag-rule",
+     "published": "2017-02-07"
+    }
+   ]
+  },
+  {
+   "id": "2017-017",
+   "date": "2017-02-08",
+   "end_date": null,
+   "type": "economy",
+   "title": "Maersk posts loss; chairman steps down",
+   "description": "A.P. Moller-Maersk reports a heavy 2016 loss amid weak freight and oil prices, and chairman Michael Pram Rasmussen announces his departure.",
+   "people": [
+    "Michael Pram Rasmussen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170208/maersk-posts-heavy-2016-loss-as-chairman-resigns",
+     "published": "2017-02-08"
+    }
+   ]
+  },
+  {
+   "id": "2017-018",
+   "date": "2017-02-10",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Terror charge against 'Kundby girl'",
+   "description": "Prosecutors charge a 16-year-old girl from Kundby with terrorism for planning bomb attacks on two schools, the first female terror defendant in Denmark.",
+   "people": [],
+   "places": [
+    "Kundby"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170210/denmark-files-terrorism-charge-against-16-year-old-girl",
+     "published": "2017-02-10"
+    }
+   ]
+  },
+  {
+   "id": "2017-019",
+   "date": "2017-02-12",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "Faroes plan constitution referendum",
+   "description": "The Faroese government announces a referendum on a new Faroese constitution, planned for 2018.",
+   "people": [],
+   "places": [
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170212/faroes-to-hold-referendum-on-new-constitution-in-2018",
+     "published": "2017-02-12"
+    }
+   ]
+  },
+  {
+   "id": "2017-020",
+   "date": "2017-02-17",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Badminton legend Erland Kops dies",
+   "description": "Erland Kops, winner of seven All England singles titles, dies aged 80.",
+   "people": [
+    "Erland Kops"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=815777658",
+     "published": "2017-12-17"
+    },
+    {
+     "url": "https://cphpost.dk/2017-02-20/news/danish-badminton-legend-dies/",
+     "published": "2017-02-20"
+    }
+   ]
+  },
+  {
+   "id": "2017-021",
+   "date": "2017-02-22",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "First blasphemy charge in decades for Koran burning",
+   "description": "A man who burned a Koran and posted the video online is charged under the blasphemy clause, reviving debate on free speech.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170222/danish-man-who-burned-koran-charged-for-blasphemy",
+     "published": "2017-02-22"
+    }
+   ]
+  },
+  {
+   "id": "2017-022",
+   "date": "2017-02-25",
+   "end_date": null,
+   "type": "culture",
+   "title": "Anja Nissen wins Melodi Grand Prix",
+   "description": "Anja Nissen wins the Danish song contest with 'Where I Am' and will represent Denmark at Eurovision in Kyiv.",
+   "people": [
+    "Anja Nissen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2017-02-27/news/aussie-dane-wins-denmarks-eurovision-contest/",
+     "published": "2017-02-27"
+    }
+   ]
+  },
+  {
+   "id": "2017-023",
+   "date": "2017-03-04",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Prince Joachim visits Nepal",
+   "description": "Prince Joachim visits Nepal to see Danish-supported development and reconstruction projects.",
+   "people": [
+    "Prince Joachim"
+   ],
+   "places": [
+    "Nepal"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-besoeg-i-nepal",
+     "published": "2017-02-24"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-besoeg-i-nepal",
+     "published": "2017-02-24"
+    }
+   ]
+  },
+  {
+   "id": "2017-024",
+   "date": "2017-03-13",
+   "end_date": "2017-03-21",
+   "type": "royal_family",
+   "title": "Prince Richard dies",
+   "description": "Prince Richard of Sayn-Wittgenstein-Berleburg, husband of the Queen's sister Princess Benedikte, dies suddenly in Berleburg aged 82; funeral 21 March.",
+   "people": [
+    "Prince Richard",
+    "Princess Benedikte"
+   ],
+   "places": [
+    "Bad Berleburg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hans-hoejhed-prins-richard-er-afgaaet-ved-doeden",
+     "published": "2017-03-14"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170314/danish-prince-dies-at-82",
+     "published": "2017-03-14"
+    }
+   ]
+  },
+  {
+   "id": "2017-025",
+   "date": "2017-03-14",
+   "end_date": "2017-03-17",
+   "type": "realm_greenland",
+   "title": "Princess Marie in Greenland for autism conference",
+   "description": "Princess Marie visits Nuuk as patron of the Danish autism association to open a conference on autism in Greenland.",
+   "people": [
+    "Princess Marie"
+   ],
+   "places": [
+    "Nuuk"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-besoeg-paa-groenland",
+     "published": "2017-03-14"
+    }
+   ]
+  },
+  {
+   "id": "2017-026",
+   "date": "2017-03-15",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Støjberg's 'cake' post over 50 immigration curbs",
+   "description": "Immigration minister Inger Støjberg posts a photo with a cake celebrating her 50th immigration restriction, drawing wide criticism.",
+   "people": [
+    "Inger Støjberg"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170315/danish-minister-in-controversial-cake-post",
+     "published": "2017-03-15"
+    }
+   ]
+  },
+  {
+   "id": "2017-027",
+   "date": "2017-03-20",
+   "end_date": null,
+   "type": "economy",
+   "title": "Denmark free of foreign-currency debt",
+   "description": "The state repays its last foreign-currency loan, leaving Denmark without debt in foreign currency for the first time since 1834.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=815777658",
+     "published": "2017-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2017-028",
+   "date": "2017-03-22",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Westminster terror attack",
+   "description": "A car attack on Westminster Bridge and a stabbing at Parliament in London kill several people.",
+   "people": [],
+   "places": [
+    "London"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=9328520",
+     "published": "2017-12-17"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/uk-39355940",
+     "published": "2017-03-22"
+    }
+   ]
+  },
+  {
+   "id": "2017-029",
+   "date": "2017-03-28",
+   "end_date": "2017-03-29",
+   "type": "royal_duty",
+   "title": "Belgian state visit",
+   "description": "King Philippe and Queen Mathilde of the Belgians pay a state visit; gala banquet at Christiansborg.",
+   "people": [
+    "Margrethe II",
+    "King Philippe",
+    "Queen Mathilde"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-statsbesoeg-fra-belgien",
+     "published": "2017-03-27"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningens-tale-i-anledning-af-statsbesoeg-fra-belgien",
+     "published": "2017-03-28"
+    }
+   ]
+  },
+  {
+   "id": "2017-030",
+   "date": "2017-03-29",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "UK triggers Article 50",
+   "description": "The United Kingdom formally starts its exit from the EU; Løkke Rasmussen says Denmark is among the countries most affected by Brexit.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "United Kingdom"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/uk-politics-39422353",
+     "published": "2017-03-28"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170421/denmark-potentially-most-affected-by-brexit-pm",
+     "published": "2017-04-21"
+    }
+   ]
+  },
+  {
+   "id": "2017-031",
+   "date": "2017-03-30",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Løkke Rasmussen meets Trump",
+   "description": "PM Lars Løkke Rasmussen meets President Trump at the White House, discussing NATO spending and the fight against IS.",
+   "people": [
+    "Lars Løkke Rasmussen",
+    "Donald Trump"
+   ],
+   "places": [
+    "Washington"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170330/danish-pm-first-and-foremost-i-want-a-good-meeting-with-trump",
+     "published": "2017-03-30"
+    }
+   ]
+  },
+  {
+   "id": "2017-032",
+   "date": "2017-04-01",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Felix confirmed",
+   "description": "Prince Felix, younger son of Prince Joachim, is confirmed in Fredensborg Palace Chapel.",
+   "people": [
+    "Prince Felix",
+    "Prince Joachim"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/officielle-billeder-fra-prins-felix-konfirmation",
+     "published": "2017-04-01"
+    }
+   ]
+  },
+  {
+   "id": "2017-033",
+   "date": "2017-04-05",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen receives Ukraine's president",
+   "description": "The Queen receives President Petro Poroshenko during his official visit to Denmark.",
+   "people": [
+    "Margrethe II",
+    "Petro Poroshenko"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/modtagelse-af-ukraines-praesident",
+     "published": "2017-04-05"
+    }
+   ]
+  },
+  {
+   "id": "2017-034",
+   "date": "2017-04-06",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess in Bangladesh",
+   "description": "Crown Princess Mary visits Bangladesh with UNFPA, focusing on maternal health and girls' rights.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Bangladesh"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-kronprinsessen-i-bangladesh",
+     "published": "2017-04-06"
+    }
+   ]
+  },
+  {
+   "id": "2017-035",
+   "date": "2017-04-07",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Stockholm truck attack",
+   "description": "A hijacked lorry is driven into shoppers on Drottninggatan in Stockholm, killing five; the Queen sends condolences to the Swedish king, and Danish terror threat level is unchanged.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Stockholm"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=9328520",
+     "published": "2017-12-17"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningen-sender-kondolence-til-hm-kongen-af-sverige",
+     "published": "2017-04-08"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170410/stockholm-attack-does-not-change-denmark-threat-level-security-services",
+     "published": "2017-04-10"
+    }
+   ]
+  },
+  {
+   "id": "2017-036",
+   "date": "2017-04-07",
+   "end_date": null,
+   "type": "war_security",
+   "title": "US strikes Syria after chemical attack",
+   "description": "After a chemical attack in Khan Shaykhun, the US fires missiles at a Syrian airbase; the Danish foreign minister backs the strike.",
+   "people": [
+    "Anders Samuelsen"
+   ],
+   "places": [
+    "Syria"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "http://www.nbcnews.com/news/us-news/u-s-launches-missiles-syrian-base-after-chemical-weapons-attack-n743636?cid=eml_nbn_20170406",
+     "published": "2017-04-07"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170407/danish-foreign-minister-supports-us-syria-bombing",
+     "published": "2017-04-07"
+    }
+   ]
+  },
+  {
+   "id": "2017-037",
+   "date": "2017-04-16",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "The Queen turns 77",
+   "description": "The Queen celebrates her 77th birthday at Marselisborg in Aarhus, greeting crowds from the balcony.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hm-dronningens-foedselsdag",
+     "published": "2017-04-16"
+    }
+   ]
+  },
+  {
+   "id": "2017-038",
+   "date": "2017-04-23",
+   "end_date": "2017-05-07",
+   "type": "politics_international",
+   "title": "French presidential election",
+   "description": "Emmanuel Macron and Marine Le Pen go through to the run-off; Macron wins on 7 May and is welcomed by Danish politicians.",
+   "people": [
+    "Emmanuel Macron"
+   ],
+   "places": [
+    "France"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=9328520",
+     "published": "2017-12-17"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170508/danish-politicians-congratulate-macron-on-french-election-victory",
+     "published": "2017-05-08"
+    }
+   ]
+  },
+  {
+   "id": "2017-039",
+   "date": "2017-04-24",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Russian hackers breached Danish defence emails",
+   "description": "The defence minister says Russian-linked hackers read Danish armed forces employees' emails in 2015-16.",
+   "people": [
+    "Claus Hjort Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170424/russian-hackers-harvested-information-from-danish-armed-forces-pet",
+     "published": "2017-04-24"
+    }
+   ]
+  },
+  {
+   "id": "2017-040",
+   "date": "2017-05-02",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "First list of banned hate preachers",
+   "description": "Denmark publishes its first entry ban list of six foreign religious preachers deemed to spread hate.",
+   "people": [
+    "Inger Støjberg"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170502/denmark-bans-six-hate-preachers-including-five-muslims",
+     "published": "2017-05-02"
+    }
+   ]
+  },
+  {
+   "id": "2017-041",
+   "date": "2017-05-05",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "Wolf pack confirmed in Jutland",
+   "description": "DNA confirms a female wolf has joined males in west Jutland, Denmark's first wolf pack in some 200 years; farmers worry about livestock.",
+   "people": [],
+   "places": [
+    "West Jutland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170505/wolves-return-to-denmark-for-first-time-in-200-years",
+     "published": "2017-05-05"
+    }
+   ]
+  },
+  {
+   "id": "2017-042",
+   "date": "2017-05-06",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Jetski crash kills two US students",
+   "description": "Two American exchange students die when jetskis collide with their boat in Copenhagen harbour, leading to tougher jetski rules.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2017-05-07/news/jetski-accident-kills-two-american-students-in-copenhagen/",
+     "published": "2017-05-07"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170524/denmark-to-introduce-tougher-jetski-rules-after-tragedy",
+     "published": "2017-05-24"
+    }
+   ]
+  },
+  {
+   "id": "2017-043",
+   "date": "2017-05-09",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen celebrates Norwegian royal couple's 80th birthdays",
+   "description": "The Queen joins European royals in Oslo for the joint 80th birthday celebrations of King Harald and Queen Sonja.",
+   "people": [
+    "Margrethe II",
+    "King Harald V",
+    "Queen Sonja"
+   ],
+   "places": [
+    "Oslo"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/fejring-af-dm-kong-harald-og-dronning-sonja-af-norge",
+     "published": "2017-05-09"
+    }
+   ]
+  },
+  {
+   "id": "2017-044",
+   "date": "2017-05-14",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Prince patron of 2018 ice hockey World Championship",
+   "description": "Crown Prince Frederik becomes patron of the 2018 IIHF World Championship in Copenhagen and Herning.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Copenhagen",
+    "Herning"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsen-bliver-protektor-for-vm-i-ishockey-2018",
+     "published": "2017-05-14"
+    }
+   ]
+  },
+  {
+   "id": "2017-045",
+   "date": "2017-05-19",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "'Kundby girl' sentenced to six years",
+   "description": "The teenage girl from Kundby is convicted of planning terror bombings against two schools and sentenced to six years.",
+   "people": [],
+   "places": [
+    "Holbæk"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170519/danish-kundby-girl-gets-six-years-for-school-bomb-terror-plot",
+     "published": "2017-05-19"
+    }
+   ]
+  },
+  {
+   "id": "2017-046",
+   "date": "2017-05-22",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Manchester Arena bombing",
+   "description": "A suicide bomber kills 22 people at an Ariana Grande concert in Manchester; the Queen sends condolences to Queen Elizabeth II.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Manchester"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.bbc.com/news/uk-england-manchester-40007886",
+     "published": "2017-05-22"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningen-sender-kondolence-til-hm-dronning-elizabeth-ii-af-storbritannien",
+     "published": "2017-05-23"
+    }
+   ]
+  },
+  {
+   "id": "2017-047",
+   "date": "2017-05-22",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Government drops higher retirement age plan",
+   "description": "The government abandons its plan to raise the pension age by six months, part of its 2025 plan, after lacking support.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170522/danish-government-drops-plan-to-increase-retirement-age",
+     "published": "2017-05-22"
+    }
+   ]
+  },
+  {
+   "id": "2017-048",
+   "date": "2017-05-23",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Støjberg under fire over separating asylum couples",
+   "description": "Immigration minister Inger Støjberg faces mounting pressure over an unlawful order to separate young asylum-seeking couples, leading to parliamentary consultations.",
+   "people": [
+    "Inger Støjberg"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170523/denmarks-integration-minister-stjberg-under-pressure-for-forced-separation-of-asylum-couples",
+     "published": "2017-05-23"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170602/stjberg-hearing-over-illegal-asylum-order-ends-in-stalemate",
+     "published": "2017-06-02"
+    }
+   ]
+  },
+  {
+   "id": "2017-049",
+   "date": "2017-05-25",
+   "end_date": null,
+   "type": "sport",
+   "title": "Worst fan violence since 2000 after cup final",
+   "description": "Serious hooligan clashes follow the Danish cup final, the worst football violence in years.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170526/worst-fan-violence-since-2000-after-danish-cup-final",
+     "published": "2017-05-26"
+    }
+   ]
+  },
+  {
+   "id": "2017-050",
+   "date": "2017-05-26",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal Run announced for Crown Prince's 50th",
+   "description": "The palace announces Royal Run, a mass run in five cities on 21 May 2018 to mark the Crown Prince's 50th birthday.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Aalborg",
+    "Aarhus",
+    "Esbjerg",
+    "Odense",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/royal-run",
+     "published": "2017-05-26"
+    }
+   ]
+  },
+  {
+   "id": "2017-051",
+   "date": "2017-05-28",
+   "end_date": null,
+   "type": "culture",
+   "title": "'The Square' with Claes Bang wins Palme d'Or",
+   "description": "Ruben Östlund's 'The Square', with Danish actor Claes Bang in the lead, wins the Palme d'Or in Cannes.",
+   "people": [
+    "Claes Bang",
+    "Ruben Östlund"
+   ],
+   "places": [
+    "Cannes"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/article/us-filmfestival-cannes-winners-announcem-idUSKBN18O0NY",
+     "published": "2017-05-28"
+    }
+   ]
+  },
+  {
+   "id": "2017-052",
+   "date": "2017-05-29",
+   "end_date": "2017-05-31",
+   "type": "royal_duty",
+   "title": "Crown Prince leads business delegation to Sweden",
+   "description": "Crown Prince Frederik heads a Danish business promotion in Stockholm on liveable cities.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Stockholm"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-erhvervsfremstoed-i-sverige",
+     "published": "2017-05-28"
+    }
+   ]
+  },
+  {
+   "id": "2017-053",
+   "date": "2017-06-01",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen at Finland's centenary celebrations",
+   "description": "The Queen attends a Nordic celebration in Helsinki of 100 years of Finnish independence.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Helsinki"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/nordisk-fest-i-anledning-af-finlands-100-aars-jubilaeum",
+     "published": "2017-06-01"
+    }
+   ]
+  },
+  {
+   "id": "2017-054",
+   "date": "2017-06-01",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "US to leave Paris climate agreement",
+   "description": "Trump announces US withdrawal from the Paris Agreement; Løkke Rasmussen regrets it but says he cannot dictate to Trump.",
+   "people": [
+    "Donald Trump",
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "United States"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/environment/2017/jun/01/donald-trump-confirms-us-will-quit-paris-climate-deal",
+     "published": "2017-06-01"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170601/danish-pm-on-paris-agreement-i-cant-dictate-to-trump",
+     "published": "2017-06-01"
+    }
+   ]
+  },
+  {
+   "id": "2017-055",
+   "date": "2017-06-02",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Blasphemy law repealed",
+   "description": "Parliament abolishes the 334-year-old blasphemy clause after the government changes its position.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170602/denmark-revokes-334-year-old-blasphemy-law",
+     "published": "2017-06-02"
+    }
+   ]
+  },
+  {
+   "id": "2017-056",
+   "date": "2017-06-03",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Former foreign minister Niels Helveg Petersen dies",
+   "description": "Niels Helveg Petersen, Radikale Venstre veteran and foreign minister 1993-2000, dies aged 77.",
+   "people": [
+    "Niels Helveg Petersen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=815777658",
+     "published": "2017-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2017-057",
+   "date": "2017-06-03",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "London Bridge attack",
+   "description": "Attackers drive into pedestrians on London Bridge and stab people in Borough Market, killing eight.",
+   "people": [],
+   "places": [
+    "London"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=9328520",
+     "published": "2017-12-17"
+    },
+    {
+     "url": "https://www.bbc.com/news/uk-40146916",
+     "published": "2017-06-03"
+    }
+   ]
+  },
+  {
+   "id": "2017-058",
+   "date": "2017-06-06",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Gang shootings in Aarhus",
+   "description": "A series of gang-related shootings in western Aarhus over the Whitsun weekend raises fears of escalating gang violence.",
+   "people": [],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170606/shootings-in-aarhus-mar-holiday-weekend-as-gang-violence-escalates",
+     "published": "2017-06-06"
+    }
+   ]
+  },
+  {
+   "id": "2017-059",
+   "date": "2017-06-10",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Golden wedding of the Queen and Prince Henrik",
+   "description": "The Queen and Prince Henrik mark 50 years of marriage; celebrations at Fredensborg on 5 June, a commemorative medal and stamp issued.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/guldbryllup-den-10-juni-2017",
+     "published": "2017-06-07"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningens-og-hkh-prins-henriks-guldbryllup",
+     "published": "2017-06-10"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/guldbryllupsfejring-paa-fredensborg-slot",
+     "published": "2017-06-05"
+    }
+   ]
+  },
+  {
+   "id": "2017-060",
+   "date": "2017-06-14",
+   "end_date": null,
+   "type": "economy",
+   "title": "New Danish tax administration outlined",
+   "description": "The government presents a plan to split the troubled SKAT into seven agencies after the debt-collection IT failure and dividend fraud.",
+   "people": [
+    "Karsten Lauritzen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170614/heres-how-denmarks-reformed-tax-administration-will-look",
+     "published": "2017-06-14"
+    }
+   ]
+  },
+  {
+   "id": "2017-061",
+   "date": "2017-06-14",
+   "end_date": "2017-06-16",
+   "type": "royal_duty",
+   "title": "Queen's summer cruise in Kalundborg and Mariagerfjord",
+   "description": "The Queen visits Kalundborg and Mariagerfjord municipalities aboard the royal yacht Dannebrog.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Kalundborg",
+    "Hobro"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/sommertogt-i-kalundborg-kommune",
+     "published": "2017-06-14"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/sommertogt-i-mariagerfjord-kommune",
+     "published": "2017-06-16"
+    }
+   ]
+  },
+  {
+   "id": "2017-062",
+   "date": "2017-06-15",
+   "end_date": "2017-06-20",
+   "type": "royal_duty",
+   "title": "Crown Prince of Japan visits Denmark",
+   "description": "Crown Prince Naruhito visits Denmark to mark 150 years of Danish-Japanese diplomatic relations.",
+   "people": [
+    "Naruhito",
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsen-af-japan-paa-besoeg-i-danmark-0",
+     "published": "2017-06-15"
+    }
+   ]
+  },
+  {
+   "id": "2017-063",
+   "date": "2017-06-17",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Landslide tsunami hits Nuugaatsiaq",
+   "description": "A huge landslide triggers a tsunami that strikes the settlement of Nuugaatsiaq in northwest Greenland; four people die and villages are evacuated. The Queen sends a message to premier Kim Kielsen.",
+   "people": [
+    "Kim Kielsen",
+    "Margrethe II"
+   ],
+   "places": [
+    "Nuugaatsiaq",
+    "Illorsuit"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170619/denmark-sends-police-to-greenland-after-earthquake-and-floods",
+     "published": "2017-06-19"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningen-sender-meddelelse-til-formanden-for-naalakkersuisut-kim-kielsen",
+     "published": "2017-06-19"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170627/police-call-off-search-for-missing-after-greenland-tsunami",
+     "published": "2017-06-27"
+    }
+   ]
+  },
+  {
+   "id": "2017-064",
+   "date": "2017-06-23",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Støjberg accused of lying at hearing",
+   "description": "In a heated parliamentary consultation, opposition parties accuse Inger Støjberg of misleading parliament over the asylum couples directive.",
+   "people": [
+    "Inger Støjberg"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170623/immigration-minister-stjberg-accused-of-lying-in-fiery-parliament-hearing",
+     "published": "2017-06-23"
+    }
+   ]
+  },
+  {
+   "id": "2017-065",
+   "date": "2017-06-24",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal fund supports Greenland relief",
+   "description": "The Queen and Prince Henrik's fund supports the Red Cross relief effort in West Greenland after the tsunami.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/dronning-margrethes-og-prins-henriks-fond-stoetter-roede-kors-noedhjaelpsindsats-i-vestgroenland",
+     "published": "2017-06-24"
+    }
+   ]
+  },
+  {
+   "id": "2017-066",
+   "date": "2017-06-27",
+   "end_date": null,
+   "type": "economy",
+   "title": "NotPetya cyberattack cripples Maersk",
+   "description": "A global cyberattack shuts down Maersk's IT systems, halting container terminals worldwide for days; one of Denmark's largest companies is badly hit.",
+   "people": [],
+   "places": [
+    "Copenhagen",
+    "worldwide"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170629/cyberattack-blocks-maersk-terminals-new-orders",
+     "published": "2017-06-29"
+    }
+   ]
+  },
+  {
+   "id": "2017-067",
+   "date": "2017-07-10",
+   "end_date": null,
+   "type": "economy",
+   "title": "Apple announces second Danish data centre",
+   "description": "Apple says it will build a second large data centre in Denmark, near Aabenraa.",
+   "people": [],
+   "places": [
+    "Aabenraa"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170710/apple-to-invest-900mn-in-danish-data-plant",
+     "published": "2017-07-10"
+    }
+   ]
+  },
+  {
+   "id": "2017-068",
+   "date": "2017-07-10",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Mosul retaken from IS",
+   "description": "Iraqi forces declare victory over Islamic State in Mosul; Denmark, part of the coalition, pledges aid for displaced Iraqis.",
+   "people": [],
+   "places": [
+    "Mosul"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170710/denmarks-aid-will-help-displace-iraqis-return-home-after-mosul-victory-ministry",
+     "published": "2017-07-10"
+    }
+   ]
+  },
+  {
+   "id": "2017-069",
+   "date": "2017-07-13",
+   "end_date": "2017-07-17",
+   "type": "royal_family",
+   "title": "Prince Henrik hospitalised and operated",
+   "description": "Prince Henrik is admitted to hospital in Aarhus with a leg infection and on 17 July undergoes surgery for narrowed arteries.",
+   "people": [
+    "Prince Henrik"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hans-kongelige-hoejhed-prins-henrik-indlagt",
+     "published": "2017-07-13"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hans-kongelige-hoejhed-prins-henrik-opereret",
+     "published": "2017-07-17"
+    }
+   ]
+  },
+  {
+   "id": "2017-070",
+   "date": "2017-07-15",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal couple's summer at Gråsten",
+   "description": "The Queen takes up summer residence at Gråsten Palace and receives the town's ring-riders' parade.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Gråsten"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/modtagelse-af-graasten-ringriderforenings-optog",
+     "published": "2017-07-15"
+    }
+   ]
+  },
+  {
+   "id": "2017-071",
+   "date": "2017-07-22",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Princess Benedikte at national scout camp",
+   "description": "Princess Benedikte visits Spejdernes Lejr in Sønderborg, Denmark's largest scout camp with some 37,000 participants.",
+   "people": [
+    "Princess Benedikte"
+   ],
+   "places": [
+    "Sønderborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/spejdernes-lejr",
+     "published": "2017-07-21"
+    }
+   ]
+  },
+  {
+   "id": "2017-072",
+   "date": "2017-07-26",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "First July without a summer day in 38 years",
+   "description": "Denmark records a July without a single day above 25 degrees for the first time since 1979; a wet, grey summer follows.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170726/denmark-faces-first-summer-less-july-in-38-years",
+     "published": "2017-07-26"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170901/denmarks-2017-summer-had-least-sun-for-17-years-most-rain-in-six",
+     "published": "2017-09-01"
+    }
+   ]
+  },
+  {
+   "id": "2017-073",
+   "date": "2017-07-30",
+   "end_date": "2017-08-03",
+   "type": "sport",
+   "title": "Denmark stun Germany at Women's Euro",
+   "description": "Denmark knock out eight-time champions Germany in the quarter-final, then beat Austria on penalties to reach the final.",
+   "people": [
+    "Pernille Harder",
+    "Nadia Nadim"
+   ],
+   "places": [
+    "Netherlands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170731/denmark-stun-germany-to-set-up-austria-semi-final-clash",
+     "published": "2017-07-31"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170803/denmark-beat-austria-on-penalties-to-reach-euro-2017-final",
+     "published": "2017-08-03"
+    }
+   ]
+  },
+  {
+   "id": "2017-074",
+   "date": "2017-08-02",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Gang war on Nørrebro",
+   "description": "A gang conflict brings repeated shootings to Nørrebro; police set up stop-and-search zones in August and later a hotline. Residents march in protest.",
+   "people": [],
+   "places": [
+    "Copenhagen",
+    "Nørrebro"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170802/copenhagens-nrrebro-district-has-third-shooting-in-a-week",
+     "published": "2017-08-02"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170803/copenhagen-police-extend-stop-and-search-zone",
+     "published": "2017-08-03"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170815/copenhagen-police-raid-gang-leaders-as-residents-march-in-protest",
+     "published": "2017-08-15"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170816/copenhagen-police-set-up-second-stop-and-search-zone",
+     "published": "2017-08-16"
+    }
+   ]
+  },
+  {
+   "id": "2017-075",
+   "date": "2017-08-03",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Henrik will not be buried beside the Queen",
+   "description": "The palace announces Prince Henrik does not wish to be buried in Roskilde Cathedral beside the Queen, citing his unequal status; he later criticises the Queen publicly in interviews.",
+   "people": [
+    "Prince Henrik",
+    "Margrethe II"
+   ],
+   "places": [
+    "Roskilde"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-prins-henrik-begraves-ikke-i-roskilde-domkirke",
+     "published": "2017-08-03"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170804/denmarks-prince-henrik-refuses-to-be-buried-with-queen",
+     "published": "2017-08-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170808/queen-making-a-fool-of-me-says-denmarks-prince-henrik-in-bizarre-rant",
+     "published": "2017-08-08"
+    }
+   ]
+  },
+  {
+   "id": "2017-076",
+   "date": "2017-08-06",
+   "end_date": null,
+   "type": "sport",
+   "title": "Women's team loses Euro 2017 final",
+   "description": "Denmark lose the Women's Euro final 4-2 to the Netherlands in Enschede; the Crown Prince attends. The silver medal is celebrated at home.",
+   "people": [
+    "Crown Prince Frederik",
+    "Pernille Harder",
+    "Nadia Nadim"
+   ],
+   "places": [
+    "Enschede"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170806/denmark-defeated-by-dutch-in-euro-2017-final",
+     "published": "2017-08-06"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-kronprinsen-overvaerede-em-finalen-i-fodbold",
+     "published": "2017-08-06"
+    }
+   ]
+  },
+  {
+   "id": "2017-077",
+   "date": "2017-08-07",
+   "end_date": "2017-08-11",
+   "type": "royal_family",
+   "title": "Royal twins and Princess Athena start school",
+   "description": "Prince Vincent and Princess Josephine start school at Tranegårdskolen; Princess Athena starts at Sankt Joseph's School.",
+   "people": [
+    "Prince Vincent",
+    "Princess Josephine",
+    "Princess Athena"
+   ],
+   "places": [
+    "Gentofte",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/skolestart",
+     "published": "2017-08-07"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hh-prinsesse-athenas-foerste-skoledag",
+     "published": "2017-08-11"
+    }
+   ]
+  },
+  {
+   "id": "2017-078",
+   "date": "2017-08-10",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Journalist Kim Wall killed on Peter Madsen's submarine",
+   "description": "Swedish journalist Kim Wall disappears after boarding inventor Peter Madsen's submarine UC3 Nautilus, which he sinks; her dismembered body is later found. Madsen is charged with murder.",
+   "people": [
+    "Kim Wall",
+    "Peter Madsen"
+   ],
+   "places": [
+    "Copenhagen",
+    "Køge Bay"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170811/swedish-woman-still-missing-as-denmark-sends-divers-to-stricken-sub",
+     "published": "2017-08-11"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170814/danish-diy-sub-deliberately-sunk-after-journalist-vanished",
+     "published": "2017-08-14"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170823/police-confirm-body-found-in-copenhagen-waters-is-kim-wall",
+     "published": "2017-08-23"
+    }
+   ]
+  },
+  {
+   "id": "2017-079",
+   "date": "2017-08-11",
+   "end_date": null,
+   "type": "health",
+   "title": "Fipronil egg scandal reaches Denmark",
+   "description": "Eggs contaminated with the insecticide fipronil from the Netherlands reach Denmark; two people are arrested over relabelled eggs.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170811/two-arrested-as-europe-egg-scandal-spreads-to-denmark",
+     "published": "2017-08-11"
+    }
+   ]
+  },
+  {
+   "id": "2017-080",
+   "date": "2017-08-14",
+   "end_date": "2017-08-22",
+   "type": "royal_family",
+   "title": "Prince Henrik admitted to Rigshospitalet",
+   "description": "Prince Henrik is admitted to Rigshospitalet with leg pain after his July operation; he is discharged on 22 August.",
+   "people": [
+    "Prince Henrik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-prins-henrik-indlagt-paa-rigshospitalet",
+     "published": "2017-08-14"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-prins-henrik-udskrevet",
+     "published": "2017-08-22"
+    }
+   ]
+  },
+  {
+   "id": "2017-081",
+   "date": "2017-08-14",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Wildfire in Greenland",
+   "description": "An unusually large wildfire burns near Sisimiut in West Greenland after record warmth.",
+   "people": [],
+   "places": [
+    "Sisimiut"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170814/wildfires-hit-greenland-after-record-temperatures",
+     "published": "2017-08-14"
+    }
+   ]
+  },
+  {
+   "id": "2017-082",
+   "date": "2017-08-14",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Government drops top-tax cut for the rich",
+   "description": "The government abandons its plan to cut the top income tax, facing resistance from the Danish People's Party.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170814/denmark-government-drops-plan-to-cut-tax-for-rich",
+     "published": "2017-08-14"
+    }
+   ]
+  },
+  {
+   "id": "2017-083",
+   "date": "2017-08-17",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Barcelona van attack",
+   "description": "A van is driven into crowds on La Rambla in Barcelona, killing 13; the Queen sends condolences to the King of Spain.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Barcelona"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=9328520",
+     "published": "2017-12-17"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningen-sender-kondolence-til-hm-kongen-af-spanien",
+     "published": "2017-08-18"
+    }
+   ]
+  },
+  {
+   "id": "2017-084",
+   "date": "2017-08-21",
+   "end_date": null,
+   "type": "economy",
+   "title": "Total buys Maersk Oil",
+   "description": "French Total agrees to buy Maersk Oil for about 7.45 billion dollars, as Maersk refocuses on transport and logistics.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170822/frances-total-to-buy-maersk-oil-for-billions",
+     "published": "2017-08-22"
+    }
+   ]
+  },
+  {
+   "id": "2017-085",
+   "date": "2017-08-27",
+   "end_date": null,
+   "type": "sport",
+   "title": "Viktor Axelsen badminton world champion",
+   "description": "Viktor Axelsen wins the men's singles at the badminton World Championships in Glasgow.",
+   "people": [
+    "Viktor Axelsen"
+   ],
+   "places": [
+    "Glasgow"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=815777658",
+     "published": "2017-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2017-086",
+   "date": "2017-08-28",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Nikolai turns 18",
+   "description": "Prince Nikolai, the Queen's eldest grandson, turns 18; the Queen hosts a dinner aboard Dannebrog.",
+   "people": [
+    "Prince Nikolai",
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hh-prins-nikolai-18-aar",
+     "published": "2017-08-28"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/foedselsdagsfejring-paa-kongeskibet-dannebrog",
+     "published": "2017-08-28"
+    }
+   ]
+  },
+  {
+   "id": "2017-087",
+   "date": "2017-08-29",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Government presents tax plan",
+   "description": "The government launches a tax plan with lower taxes on work and pensions, launching autumn negotiations with the Danish People's Party.",
+   "people": [
+    "Kristian Jensen",
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170829/denmarks-government-announces-new-tax-plan",
+     "published": "2017-08-29"
+    }
+   ]
+  },
+  {
+   "id": "2017-088",
+   "date": "2017-08-29",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen unveils war sailors' memorial",
+   "description": "The Queen unveils a memorial to Danish sailors who served in the Second World War.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hm-dronningen-afsloerer-mindesmaerke-for-krigssejlere",
+     "published": "2017-08-29"
+    }
+   ]
+  },
+  {
+   "id": "2017-089",
+   "date": "2017-08-30",
+   "end_date": "2017-09-01",
+   "type": "royal_duty",
+   "title": "Queen's summer cruise to Bornholm",
+   "description": "The Queen visits Bornholm aboard the royal yacht Dannebrog.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Bornholm"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/sommertogt-i-bornholms-regionskommune-dag-1",
+     "published": "2017-08-30"
+    }
+   ]
+  },
+  {
+   "id": "2017-090",
+   "date": "2017-09-02",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Copenhagen celebrates 850 years",
+   "description": "The Queen attends the official celebration of Copenhagen's 850th anniversary at City Hall.",
+   "people": [
+    "Margrethe II",
+    "Frank Jensen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/fejring-af-koebenhavns-850-aars-jubilaeum",
+     "published": "2017-09-04"
+    }
+   ]
+  },
+  {
+   "id": "2017-091",
+   "date": "2017-09-03",
+   "end_date": null,
+   "type": "war_security",
+   "title": "North Korea nuclear test",
+   "description": "North Korea carries out its sixth and largest nuclear test amid escalating missile tensions with the US.",
+   "people": [],
+   "places": [
+    "North Korea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.washingtonpost.com/world/south-koreas-defense-minister-raises-the-idea-of-bringing-back-tactical-us-nuclear-weapons/2017/09/04/7a468314-9155-11e7-b9bc-b2f7903bab0d_story.html?utm_term=.115c9b854c91",
+     "published": "2017-09-04"
+    }
+   ]
+  },
+  {
+   "id": "2017-092",
+   "date": "2017-09-05",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Flag day for Danes deployed abroad",
+   "description": "The royal family and government mark the annual flag day for Danish soldiers and personnel serving abroad.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/flagdag-for-danmarks-udsendte",
+     "published": "2017-09-05"
+    }
+   ]
+  },
+  {
+   "id": "2017-093",
+   "date": "2017-09-05",
+   "end_date": null,
+   "type": "economy",
+   "title": "Lego to cut 1,400 jobs",
+   "description": "Lego announces it will cut 8 percent of its workforce after falling sales in the US and Europe.",
+   "people": [],
+   "places": [
+    "Billund"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170905/denmark-lego-to-slash-eight-percent-of-workforce-after-sales-drop-in-us-europe",
+     "published": "2017-09-05"
+    }
+   ]
+  },
+  {
+   "id": "2017-094",
+   "date": "2017-09-06",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Henrik diagnosed with dementia",
+   "description": "The palace announces that Prince Henrik suffers from dementia, affecting his judgement and behaviour; he will further scale back official duties.",
+   "people": [
+    "Prince Henrik",
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-prins-henriks-helbred",
+     "published": "2017-09-06"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170906/denmarks-prince-henrik-suffering-from-dementia-palace",
+     "published": "2017-09-06"
+    },
+    {
+     "url": "https://www.altinget.dk/artikel/hkh-prins-henrik-lider-af-demens",
+     "published": "2017-09-06"
+    }
+   ]
+  },
+  {
+   "id": "2017-095",
+   "date": "2017-09-18",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess at UN General Assembly",
+   "description": "Crown Princess Mary takes part in UN events in New York on women's and girls' rights.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "New York"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsessen-deltager-i-fns-generalforsamling-i-new-york",
+     "published": "2017-09-12"
+    }
+   ]
+  },
+  {
+   "id": "2017-096",
+   "date": "2017-09-23",
+   "end_date": "2017-09-26",
+   "type": "royal_duty",
+   "title": "Crown Prince visits China",
+   "description": "Crown Prince Frederik visits China during the Danish-Chinese tourism year, including a run on the Great Wall.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Beijing"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-hkh-kronprinsens-besoeg-i-kina",
+     "published": "2017-09-22"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170925/watch-denmarks-crown-prince-frederik-charms-china",
+     "published": "2017-09-25"
+    }
+   ]
+  },
+  {
+   "id": "2017-097",
+   "date": "2017-09-24",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "German federal election",
+   "description": "Angela Merkel's CDU/CSU wins the German election but loses ground, while the AfD enters the Bundestag.",
+   "people": [
+    "Angela Merkel"
+   ],
+   "places": [
+    "Germany"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=9328520",
+     "published": "2017-12-17"
+    },
+    {
+     "url": "https://www.thelocal.dk/20170925/danish-liberal-colleagues-split-over-german-election-result",
+     "published": "2017-09-25"
+    }
+   ]
+  },
+  {
+   "id": "2017-098",
+   "date": "2017-09-28",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Soldiers to take over border and guard duties",
+   "description": "The government decides armed soldiers will relieve police at the German border and at some guard posts in Copenhagen.",
+   "people": [],
+   "places": [
+    "Danish-German border",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20170928/armed-military-to-replace-cops-on-danish-streets-and-border",
+     "published": "2017-09-28"
+    }
+   ]
+  },
+  {
+   "id": "2017-099",
+   "date": "2017-09-28",
+   "end_date": null,
+   "type": "culture",
+   "title": "LEGO House opens in Billund",
+   "description": "The Crown Prince family opens LEGO House, the Bjarke Ingels-designed experience centre in Billund.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Billund"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kronprinsfamilien-aabnede-lego-house",
+     "published": "2017-09-28"
+    }
+   ]
+  },
+  {
+   "id": "2017-100",
+   "date": "2017-10-01",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Catalonia independence referendum",
+   "description": "Catalonia holds an independence referendum declared illegal by Spain; police violence and the later declaration of independence dominate European news.",
+   "people": [
+    "Anders Samuelsen"
+   ],
+   "places": [
+    "Catalonia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=9328520",
+     "published": "2017-12-17"
+    },
+    {
+     "url": "https://www.thelocal.dk/20171002/danish-foreign-minister-concerned-but-stops-short-of-condemning-catalonia-violence",
+     "published": "2017-10-02"
+    }
+   ]
+  },
+  {
+   "id": "2017-101",
+   "date": "2017-10-01",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Las Vegas mass shooting",
+   "description": "A gunman kills 58 people at a concert in Las Vegas, the deadliest mass shooting in modern US history.",
+   "people": [],
+   "places": [
+    "Las Vegas"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=9328520",
+     "published": "2017-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2017-102",
+   "date": "2017-10-03",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Folketing opens",
+   "description": "Parliament opens its new session with the Prime Minister's opening speech, attended by the royal family; tax, welfare and integration top the agenda.",
+   "people": [
+    "Lars Løkke Rasmussen",
+    "Margrethe II"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/folketingets-aabning-0",
+     "published": "2017-10-03"
+    },
+    {
+     "url": "https://www.thelocal.dk/20171003/denmarks-parliament-returns-for-new-session",
+     "published": "2017-10-03"
+    }
+   ]
+  },
+  {
+   "id": "2017-103",
+   "date": "2017-10-05",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark closer to World Cup",
+   "description": "A crucial away qualifying win puts Denmark on course for the World Cup play-offs, where they are drawn against Ireland on 17 October.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171006/denmark-aiming-for-world-cup-spot-after-crucial-qualifying-win",
+     "published": "2017-10-06"
+    },
+    {
+     "url": "https://www.thelocal.dk/20171017/denmark-to-meet-republic-of-ireland-in-world-cup-playoff",
+     "published": "2017-10-17"
+    }
+   ]
+  },
+  {
+   "id": "2017-104",
+   "date": "2017-10-06",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Government backs burqa ban",
+   "description": "The government announces it will support a ban on face-covering garments such as the burqa and niqab.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171006/denmark-government-announces-support-for-burqa-ban",
+     "published": "2017-10-06"
+    }
+   ]
+  },
+  {
+   "id": "2017-105",
+   "date": "2017-10-08",
+   "end_date": "2017-10-12",
+   "type": "royal_duty",
+   "title": "Crown Prince couple visit Japan",
+   "description": "The Crown Prince couple visit Japan for the 150th anniversary of relations, including the tsunami-hit town of Higashi-Matsushima.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Tokyo",
+    "Higashi-Matsushima"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-besoeg-i-japan",
+     "published": "2017-10-06"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/tilbage-til-higashi-matsushima",
+     "published": "2017-10-10"
+    }
+   ]
+  },
+  {
+   "id": "2017-106",
+   "date": "2017-10-10",
+   "end_date": null,
+   "type": "health",
+   "title": "Doctors protest junior doctor ruling",
+   "description": "Thousands of doctors and nurses back a campaign after a junior doctor is convicted of negligence over a patient's death, arguing system errors were blamed on one person.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171010/danish-junior-doctors-start-viral-campaign-to-overturn-key-ruling-against-colleague",
+     "published": "2017-10-10"
+    },
+    {
+     "url": "https://www.thelocal.dk/20171014/blame-for-tragic-case-should-not-be-individualised-nurses-join-denmark-doctors-campaign",
+     "published": "2017-10-14"
+    }
+   ]
+  },
+  {
+   "id": "2017-107",
+   "date": "2017-10-12",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Border control extended to May 2018",
+   "description": "Denmark again extends temporary border controls, now until May 2018, and pushes to change Schengen rules.",
+   "people": [],
+   "places": [
+    "Danish-German border"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171012/denmark-extends-border-control-until-may-2018",
+     "published": "2017-10-12"
+    }
+   ]
+  },
+  {
+   "id": "2017-108",
+   "date": "2017-10-13",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "No Støjberg inquiry before election",
+   "description": "After a final hearing on the asylum couples directive, parliament decides against a commission of inquiry for now.",
+   "people": [
+    "Inger Støjberg"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171013/denmark-no-stjberg-inquiry-before-election-after-final-hearing",
+     "published": "2017-10-13"
+    }
+   ]
+  },
+  {
+   "id": "2017-109",
+   "date": "2017-10-13",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Law to allow blocking Nord Stream 2",
+   "description": "Denmark moves toward legislation allowing it to block the Russian Nord Stream 2 gas pipeline through Danish waters on security grounds.",
+   "people": [],
+   "places": [
+    "Baltic Sea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171013/denmark-could-block-russian-pipeline",
+     "published": "2017-10-13"
+    }
+   ]
+  },
+  {
+   "id": "2017-110",
+   "date": "2017-10-17",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "16-year-old killed in Copenhagen shooting",
+   "description": "A 16-year-old is shot dead in Copenhagen in the ongoing gang conflict; police appeal to young people to stay away.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171017/16-year-old-dies-in-copenhagen-shooting",
+     "published": "2017-10-17"
+    },
+    {
+     "url": "https://www.thelocal.dk/20171018/danish-police-appeal-to-copenhagen-youths-after-shooting",
+     "published": "2017-10-18"
+    }
+   ]
+  },
+  {
+   "id": "2017-111",
+   "date": "2017-10-17",
+   "end_date": null,
+   "type": "culture",
+   "title": "Björk accuses Lars von Trier of harassment",
+   "description": "In the #MeToo wave, Björk alleges harassment by an unnamed Danish director; Lars von Trier denies it, and harassment claims at Zentropa follow.",
+   "people": [
+    "Lars von Trier",
+    "Björk"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171017/lars-von-trier-denies-bjrks-sexual-harassment-claim",
+     "published": "2017-10-17"
+    },
+    {
+     "url": "https://www.thelocal.dk/20171113/danish-authority-to-look-at-film-company-harassment-claims",
+     "published": "2017-11-13"
+    }
+   ]
+  },
+  {
+   "id": "2017-112",
+   "date": "2017-10-18",
+   "end_date": "2017-10-20",
+   "type": "sport",
+   "title": "Women's national team strike cancels qualifier",
+   "description": "The Danish FA cancels a World Cup qualifier against Sweden amid a pay dispute with the women's team; a deal ends the strike on 20 October.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171018/danish-football-union-cancels-womens-world-cup-qualifier-against-sweden-over-contract-dispute",
+     "published": "2017-10-18"
+    },
+    {
+     "url": "https://www.thelocal.dk/20171020/denmarks-womens-national-team-calls-off-strike",
+     "published": "2017-10-20"
+    }
+   ]
+  },
+  {
+   "id": "2017-113",
+   "date": "2017-10-21",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Hunger strike at Kærshovedgård deportation centre",
+   "description": "Rejected asylum seekers at Kærshovedgård go on hunger strike over conditions; the immigration minister is later escorted out during a visit.",
+   "people": [
+    "Inger Støjberg"
+   ],
+   "places": [
+    "Kærshovedgård"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171021/rejected-asylum-seekers-at-denmark-deportation-centre-hunger-strike-in-bid-to-bring-attention-to-intolerable-circumstances",
+     "published": "2017-10-21"
+    },
+    {
+     "url": "https://www.thelocal.dk/20171103/danish-immigration-minister-escorted-from-deportation-centre-as-tensions-boil-over",
+     "published": "2017-11-03"
+    }
+   ]
+  },
+  {
+   "id": "2017-114",
+   "date": "2017-10-25",
+   "end_date": "2017-10-26",
+   "type": "royal_duty",
+   "title": "Prince Harry visits Copenhagen",
+   "description": "Prince Harry makes an official visit to Copenhagen, meets the Queen and, with Prince Joachim, Danish Invictus Games athletes.",
+   "people": [
+    "Prince Harry",
+    "Margrethe II",
+    "Prince Joachim"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hm-dronningen-modtog-hkh-prins-harry-i-audiens",
+     "published": "2017-10-25"
+    },
+    {
+     "url": "https://www.thelocal.dk/20171026/prince-harry-charms-danes-on-official-visit",
+     "published": "2017-10-26"
+    }
+   ]
+  },
+  {
+   "id": "2017-115",
+   "date": "2017-10-26",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess visits Danish troops in Mali",
+   "description": "Crown Princess Mary visits Mali with UNFPA and meets Danish soldiers in the UN mission; a planned Senegal leg is cancelled for security reasons.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Mali"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-kronprinsessen-besoeger-mali",
+     "published": "2017-10-26"
+    },
+    {
+     "url": "https://www.thelocal.dk/20171023/denmarks-princess-mary-cancels-senegal-trip-over-security",
+     "published": "2017-10-23"
+    }
+   ]
+  },
+  {
+   "id": "2017-116",
+   "date": "2017-10-26",
+   "end_date": "2017-10-28",
+   "type": "royal_duty",
+   "title": "Queen visits Rome",
+   "description": "The Queen visits Rome and Tarquinia with focus on the Danish Institute and archaeology, including excavations at Caesar's Forum.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Rome",
+    "Tarquinia"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-besoeg-i-rom",
+     "published": "2017-10-25"
+    }
+   ]
+  },
+  {
+   "id": "2017-117",
+   "date": "2017-10-29",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Storm Ingolf",
+   "description": "Storm Ingolf brings storm-force gusts and raised water levels to Danish coasts.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171027/denmark-to-get-windy-weekend-with-storm-strength-gusts",
+     "published": "2017-10-27"
+    },
+    {
+     "url": "https://www.thelocal.dk/20171030/storm-ingolf-raises-water-levels-in-denmark",
+     "published": "2017-10-30"
+    }
+   ]
+  },
+  {
+   "id": "2017-118",
+   "date": "2017-10-29",
+   "end_date": null,
+   "type": "sport",
+   "title": "Caroline Wozniacki wins WTA Finals",
+   "description": "Caroline Wozniacki wins the season-ending WTA Finals in Singapore, beating Venus Williams 6-4, 6-4, the biggest title of her career.",
+   "people": [
+    "Caroline Wozniacki"
+   ],
+   "places": [
+    "Singapore"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/sport/tennis/41795680",
+     "published": "2017-10-29"
+    }
+   ]
+  },
+  {
+   "id": "2017-119",
+   "date": "2017-10-30",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Peter Madsen admits dismembering Kim Wall",
+   "description": "Police say Peter Madsen now admits dismembering Kim Wall's body but still denies killing her.",
+   "people": [
+    "Peter Madsen",
+    "Kim Wall"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171030/denmark-submarine-owner-peter-madsen-admits-dismembering-swedish-journalist-kim-wall",
+     "published": "2017-10-30"
+    }
+   ]
+  },
+  {
+   "id": "2017-120",
+   "date": "2017-10-31",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "500th anniversary of the Reformation",
+   "description": "Denmark marks 500 years since Luther's theses with a ceremony in the Folketing where the Queen speaks, and a festive concert.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=9328520",
+     "published": "2017-12-17"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/den-kongelige-familie-deltager-i-fejring-af-reformationsjubilaeet",
+     "published": "2017-10-31"
+    }
+   ]
+  },
+  {
+   "id": "2017-121",
+   "date": "2017-11-01",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Fatal shooting in Mjølnerparken",
+   "description": "One man is killed and two wounded in a shooting on Nørrebro, deepening residents' fear amid the gang conflict.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171101/copenhagen-denmark-norrebro-residents-living-in-fear-after-one-killed-two-wounded-in-shooting",
+     "published": "2017-11-01"
+    }
+   ]
+  },
+  {
+   "id": "2017-122",
+   "date": "2017-11-13",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Copenhagen gangs agree ceasefire",
+   "description": "Rival gangs behind the Nørrebro shootings reportedly agree to a ceasefire, which holds into December.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171113/danish-gangs-agree-on-ceasefire-report",
+     "published": "2017-11-13"
+    },
+    {
+     "url": "https://www.thelocal.dk/20171212/copenhagen-gangs-continue-ceasefire-report",
+     "published": "2017-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2017-123",
+   "date": "2017-11-14",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark qualify for World Cup with 5-1 win in Dublin",
+   "description": "After 0-0 in Copenhagen, Denmark beat Ireland 5-1 in Dublin, with a Christian Eriksen hat-trick, to qualify for the 2018 World Cup in Russia.",
+   "people": [
+    "Christian Eriksen",
+    "Åge Hareide"
+   ],
+   "places": [
+    "Dublin"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=815777658",
+     "published": "2017-12-17"
+    },
+    {
+     "url": "https://www.thelocal.dk/20171115/sublime-eriksen-propels-denmark-to-world-cup",
+     "published": "2017-11-15"
+    }
+   ]
+  },
+  {
+   "id": "2017-124",
+   "date": "2017-11-16",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Coal-free power by 2030 pledged",
+   "description": "At the UN climate summit in Bonn, Denmark revives its goal of coal-free electricity by 2030 and joins an alliance to phase out coal.",
+   "people": [
+    "Lars Christian Lilleholt"
+   ],
+   "places": [
+    "Bonn"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171116/denmark-revives-goal-to-be-coal-free-by-2030-at-un-climate-summit",
+     "published": "2017-11-16"
+    }
+   ]
+  },
+  {
+   "id": "2017-125",
+   "date": "2017-11-20",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Copenhagen loses bid for EU medicines agency",
+   "description": "Copenhagen loses the contest to host the European Medicines Agency moving from London; Amsterdam wins and Danish politicians blame Sweden.",
+   "people": [],
+   "places": [
+    "Copenhagen",
+    "Amsterdam"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171121/sweden-let-us-down-denmark-after-losing-out-on-eu-agency",
+     "published": "2017-11-21"
+    }
+   ]
+  },
+  {
+   "id": "2017-126",
+   "date": "2017-11-21",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Local and regional elections",
+   "description": "Social Democrats gain in municipal and regional elections, winning about 32 percent; Venstre and the Danish People's Party lose ground.",
+   "people": [
+    "Mette Frederiksen",
+    "Lars Løkke Rasmussen",
+    "Kristian Thulesen Dahl"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=9328520",
+     "published": "2017-12-17"
+    },
+    {
+     "url": "https://www.thelocal.dk/20171122/social-democrats-make-gains-as-liberals-df-lose-ground-in-denmarks-municipal-elections",
+     "published": "2017-11-22"
+    },
+    {
+     "url": "https://cphpost.dk/2017-11-22/news/its-a-wrap-local-and-regional-election-delight-for-socialdemokratiet",
+     "published": "2017-11-22"
+    }
+   ]
+  },
+  {
+   "id": "2017-127",
+   "date": "2017-11-22",
+   "end_date": "2017-11-26",
+   "type": "royal_duty",
+   "title": "Queen's state visit to Ghana",
+   "description": "The Queen pays her 53rd state visit, to Ghana, heading a business delegation of 39 companies and visiting sites linked to the Danish colonial past.",
+   "people": [
+    "Margrethe II",
+    "Nana Akufo-Addo"
+   ],
+   "places": [
+    "Accra",
+    "Ghana"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningen-paa-statsbesoeg-i-ghana",
+     "published": "2017-08-30"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-statsbesoeg-i-ghana",
+     "published": "2017-11-20"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/dansk-erhvervsfremstoed-i-ghana-med-39-virksomheder",
+     "published": "2017-11-20"
+    }
+   ]
+  },
+  {
+   "id": "2017-128",
+   "date": "2017-11-25",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Prince Joachim visits Danish troops in Iraq",
+   "description": "Prince Joachim, with Speaker Pia Kjærsgaard, visits Danish soldiers training Iraqi forces at Al Asad base.",
+   "people": [
+    "Prince Joachim",
+    "Pia Kjærsgaard"
+   ],
+   "places": [
+    "Al Asad",
+    "Iraq"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/besoeg-hos-de-danske-soldater-i-irak",
+     "published": "2017-11-26"
+    }
+   ]
+  },
+  {
+   "id": "2017-129",
+   "date": "2017-11-29",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "More of Kim Wall's remains found",
+   "description": "Police divers find further remains of Kim Wall in Køge Bay as the investigation continues.",
+   "people": [
+    "Kim Wall"
+   ],
+   "places": [
+    "Køge Bay"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171129/denmark-sweden-police-divers-find-second-arm-in-kge-bay",
+     "published": "2017-11-29"
+    }
+   ]
+  },
+  {
+   "id": "2017-130",
+   "date": "2017-12-01",
+   "end_date": null,
+   "type": "sport",
+   "title": "World Cup draw: France, Australia, Peru",
+   "description": "Denmark are drawn with France, Australia and Peru at the 2018 World Cup in Russia.",
+   "people": [],
+   "places": [
+    "Moscow"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171201/denmark-to-meet-france-australia-peru-at-2018-world-cup",
+     "published": "2017-12-01"
+    }
+   ]
+  },
+  {
+   "id": "2017-131",
+   "date": "2017-12-01",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Crown Prince opens Arctic conference",
+   "description": "Crown Prince Frederik opens a conference on the Sustainable Development Goals in the Arctic.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-kronprinsen-deltog-ved-aabning-af-konference-om-arktis",
+     "published": "2017-12-01"
+    }
+   ]
+  },
+  {
+   "id": "2017-132",
+   "date": "2017-12-05",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Nationwide anti-gang operation",
+   "description": "Police arrest 15 in a large-scale nationwide operation against gang crime.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171205/denmark-arrests-15-in-large-scale-anti-gang-operation",
+     "published": "2017-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2017-133",
+   "date": "2017-12-06",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "US recognises Jerusalem as Israel's capital",
+   "description": "Trump recognises Jerusalem as Israel's capital; Denmark says its embassy stays in Tel Aviv.",
+   "people": [
+    "Donald Trump",
+    "Anders Samuelsen"
+   ],
+   "places": [
+    "Jerusalem"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171207/denmarks-embassy-to-stay-in-tel-aviv-foreign-minister",
+     "published": "2017-12-07"
+    }
+   ]
+  },
+  {
+   "id": "2017-134",
+   "date": "2017-12-06",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Finland's 100 years of independence",
+   "description": "Crown Princess Mary attends the gala in Helsinki marking Finland's centenary of independence.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Helsinki"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hkh-kronprinsessen-deltog-i-gallafest-i-anledning-af-finlands-100-aars-selvstaendighed",
+     "published": "2017-12-06"
+    }
+   ]
+  },
+  {
+   "id": "2017-135",
+   "date": "2017-12-08",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Finance act 2018 agreed; tax deal deferred",
+   "description": "The government and the Danish People's Party agree the 2018 budget, but tax cuts and asylum rules are postponed to the new year amid Liberal Alliance threats.",
+   "people": [
+    "Lars Løkke Rasmussen",
+    "Anders Samuelsen",
+    "Kristian Thulesen Dahl"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171209/denmark-gets-budget-but-coalition-party-leaves-room-for-doubt",
+     "published": "2017-12-09"
+    },
+    {
+     "url": "https://www.thelocal.dk/20171220/denmark-tax-asylum-bills-to-be-settled-in-new-year-as-coalition-party-gives-ground",
+     "published": "2017-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2017-136",
+   "date": "2017-12-13",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "Crown Prince family to visit Faroes in 2018",
+   "description": "The palace announces the Crown Prince family will visit the Faroe Islands aboard Dannebrog in August 2018, their first family visit there.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Faroe Islands"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsparret-besoeger-faeroeerne",
+     "published": "2017-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2017-137",
+   "date": "2017-12-14",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Henrik's head of court resigns",
+   "description": "Michael Bjørn Nellemann resigns as head of Prince Henrik's court, saying the basis for the post no longer exists given the prince's few duties.",
+   "people": [
+    "Prince Henrik",
+    "Michael Bjørn Nellemann"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/artikel/prins-henrik-mister-sin-hofchef",
+     "published": "2017-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2017-138",
+   "date": "2017-12-14",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Queen at meeting on Danish colonial history",
+   "description": "In the centenary year of the sale of the Danish West Indies, the Queen attends the Royal Geographical Society's meeting on colonial history at the National Museum.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/hm-dronningen-deltog-i-det-kongelige-danske-geografiske-selskabs-moede-om-danmarks-kolonihistorie",
+     "published": "2017-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2017-139",
+   "date": "2017-12-17",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Two Danes stabbed in Gabon",
+   "description": "A man shouting 'Allahu akbar' stabs two Danish tourists in Libreville, Gabon; both survive.",
+   "people": [],
+   "places": [
+    "Libreville"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171217/attacker-shouting-allahu-akbar-wounds-two-danes-in-gabon",
+     "published": "2017-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2017-140",
+   "date": "2017-12-18",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "New royal confessor appointed",
+   "description": "The Queen appoints Bishop Henrik Wigh-Poulsen of Aarhus as royal confessor from April 2018, succeeding Erik Norman Svendsen.",
+   "people": [
+    "Margrethe II",
+    "Henrik Wigh-Poulsen"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/nyudnaevnt-kongelig-konfessionarius",
+     "published": "2017-12-18"
+    }
+   ]
+  }
+ ],
+ "late_events": [
+  {
+   "id": "2017-L01",
+   "date": "2017-12-21",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Copenhagen stop-and-search zone lifted",
+   "description": "Copenhagen police lift the stop-and-search zone as the gang ceasefire holds.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171221/copenhagen-police-lift-stop-and-search-zone",
+     "published": "2017-12-21"
+    }
+   ]
+  },
+  {
+   "id": "2017-L02",
+   "date": "2017-12-21",
+   "end_date": null,
+   "type": "other",
+   "title": "Aarhus light rail to carry first passengers",
+   "description": "After repeated delays, Aarhus' light rail is cleared to carry its first passengers.",
+   "people": [],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171221/aarhus-light-rail-to-carry-first-passengers",
+     "published": "2017-12-21"
+    }
+   ]
+  },
+  {
+   "id": "2017-L03",
+   "date": "2017-12-23",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Syrian arrested over planned terror attack",
+   "description": "Police arrest a Syrian man suspected of planning a terror attack and of trying to obtain explosives.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20171223/danish-police-arrest-syrian-over-planned-terrorist-attack",
+     "published": "2017-12-23"
+    }
+   ]
+  },
+  {
+   "id": "2017-L04",
+   "date": "2017-12-24",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Royal Christmas at Marselisborg; Crown Prince family in Australia",
+   "description": "The Queen and Prince Henrik spend Christmas at Marselisborg in Aarhus, while the Crown Prince family celebrates in Australia.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik",
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Aarhus",
+    "Australia"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/den-kongelige-families-jul-2017",
+     "published": "2017-11-28"
+    }
+   ]
+  }
+ ],
+ "lookahead": [
+  {
+   "date": "2018-01-01",
+   "title": "New Year banquet (1 Jan) and New Year courts (3-4 Jan)",
+   "why_relevant": "Royal New Year traditions",
+   "source_url": "https://www.kongehuset.dk/nyheder/nytaarskure-2018",
+   "source_published": "2017-09-13"
+  },
+  {
+   "date": "2018-01-01",
+   "title": "Trial scheme for medicinal cannabis starts",
+   "why_relevant": "Health policy change taking effect",
+   "source_url": "https://www.thelocal.dk/20171031/danish-medicinal-cannabis-scheme-will-struggle-doctors-reluctant-to-prescribe-report",
+   "source_published": "2017-10-31"
+  },
+  {
+   "date": "2018-04-01",
+   "title": "Henrik Wigh-Poulsen becomes royal confessor",
+   "why_relevant": "Change at court",
+   "source_url": "https://www.kongehuset.dk/nyheder/nyudnaevnt-kongelig-konfessionarius",
+   "source_published": "2017-12-18"
+  },
+  {
+   "date": "2018-05",
+   "title": "Temporary border controls run until May 2018",
+   "why_relevant": "Possible further extension",
+   "source_url": "https://www.thelocal.dk/20171012/denmark-extends-border-control-until-may-2018",
+   "source_published": "2017-10-12"
+  },
+  {
+   "date": "2018-05",
+   "title": "IIHF ice hockey World Championship in Copenhagen and Herning",
+   "why_relevant": "Major event hosted in Denmark; Crown Prince is patron",
+   "source_url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsen-bliver-protektor-for-vm-i-ishockey-2018",
+   "source_published": "2017-05-14"
+  },
+  {
+   "date": "2018-05-21",
+   "title": "Royal Run in Aalborg, Aarhus, Esbjerg, Odense and Copenhagen",
+   "why_relevant": "Mass event marking the Crown Prince's 50th birthday",
+   "source_url": "https://www.kongehuset.dk/nyheder/royal-run",
+   "source_published": "2017-05-26"
+  },
+  {
+   "date": "2018-05-26",
+   "title": "Crown Prince Frederik turns 50",
+   "why_relevant": "Round royal birthday (born 26 May 1968), announced with Royal Run",
+   "source_url": "https://www.kongehuset.dk/nyheder/royal-run",
+   "source_published": "2017-05-26"
+  },
+  {
+   "date": "2018-06",
+   "title": "FIFA World Cup in Russia: Denmark vs Peru, Australia, France",
+   "why_relevant": "Men's national team qualified",
+   "source_url": "https://www.thelocal.dk/20171201/denmark-to-meet-france-australia-peru-at-2018-world-cup",
+   "source_published": "2017-12-01"
+  },
+  {
+   "date": "2018",
+   "title": "Tivoli turns 175",
+   "why_relevant": "Anniversary; special winter opening planned",
+   "source_url": "https://www.thelocal.dk/20170622/iconic-copenhagen-theme-park-to-celebrate-175th-birthday-with-winter-opening",
+   "source_published": "2017-06-22"
+  },
+  {
+   "date": "2018",
+   "title": "Aarhus is European Volunteering Capital; Crown Princess patron",
+   "why_relevant": "Royal patronage, civic year",
+   "source_url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsessen-bliver-protektor-for-europaeisk-frivillighovedstad-2018",
+   "source_published": "2017-10-24"
+  },
+  {
+   "date": "2018",
+   "title": "Faroese referendum on a new constitution planned",
+   "why_relevant": "Realm constitutional question",
+   "source_url": "https://www.thelocal.dk/20170212/faroes-to-hold-referendum-on-new-constitution-in-2018",
+   "source_published": "2017-02-12"
+  },
+  {
+   "date": "2018-08-23",
+   "title": "Crown Prince family visits the Faroe Islands with Dannebrog (23-26 Aug)",
+   "why_relevant": "Royal visit to the Realm",
+   "source_url": "https://www.kongehuset.dk/nyheder/kronprinsparret-besoeger-faeroeerne",
+   "source_published": "2017-12-13"
+  },
+  {
+   "date": "2018-12-01",
+   "title": "Centenary of the Danish-Icelandic Act of Union (Iceland sovereign 1918)",
+   "why_relevant": "Round anniversary, simple arithmetic from 1918",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2018-11-11",
+   "title": "Centenary of the end of the First World War",
+   "why_relevant": "Round anniversary, simple arithmetic from 1918; prelude to 2020 reunification centenary",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2019-06-17",
+   "title": "Latest date for next Folketing election",
+   "why_relevant": "Folketing elected 18 June 2015 for four years (arithmetic)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=815777658",
+   "source_published": "2017-12-17"
+  },
+  {
+   "date": "2021",
+   "title": "Copenhagen and Malmö host WorldPride and EuroGames",
+   "why_relevant": "Awarded in 2017",
+   "source_url": "https://www.thelocal.dk/20171009/copenhagen-awarded-worldpride-2021-event",
+   "source_published": "2017-10-09"
+  }
+ ],
+ "government": {
+  "prime_minister": "Lars Løkke Rasmussen",
+  "parties": [
+   "Venstre",
+   "Liberal Alliance",
+   "Det Konservative Folkeparti"
+  ],
+  "election_date": null,
+  "changes_at_pm_office_or_court": [
+   "Michael Bjørn Nellemann resigns as head of Prince Henrik's court (Dec 2017) after the prince's dementia diagnosis",
+   "Bishop Henrik Wigh-Poulsen appointed royal confessor from 1 April 2018",
+   "Local and regional elections 21 Nov 2017; Social Democrats largest party",
+   "Greenland: Kim Kielsen remains premier; Faroes: Aksel V. Johannesen remains premier"
+  ],
+  "source_urls": [
+   "https://en.wikipedia.org/w/index.php?oldid=815777658",
+   "https://www.altinget.dk/artikel/prins-henrik-mister-sin-hofchef",
+   "https://www.kongehuset.dk/nyheder/nyudnaevnt-kongelig-konfessionarius",
+   "https://www.thelocal.dk/20171122/social-democrats-make-gains-as-liberals-df-lose-ground-in-denmarks-municipal-elections"
+  ]
+ },
+ "tone": {
+  "crisis_level": 1,
+  "dominant_kinds": [
+   "security_threat",
+   "political_division",
+   "uncertainty",
+   "national_celebration",
+   "royal_transition"
+  ],
+  "valence": 0,
+  "rationale": "No national crisis, but a dark crime year: Kim Wall murder, Copenhagen gang war, terror in neighbouring capitals. Politics split over tax, immigration and Støjberg. Royal golden wedding overshadowed by Prince Henrik's burial row and dementia. Bright spots: Aarhus 2017, women's Euro silver, World Cup qualification, Axelsen."
+ },
+ "open_questions": [
+  "Centenary of the sale of the Danish West Indies (31 March 2017) not found as a dated event: web search budget ran out before it could be sourced",
+  "Jakob Fuglsang's Critérium du Dauphiné win (June) and DONG Energy's renaming to Ørsted (autumn 2017) not included for lack of a fetched pre-cutoff source",
+  "Housing tax agreement (spring 2017) and defence agreement negotiations (autumn 2017) not captured",
+  "Greenlandic and Faroese domestic politics thinly covered; sermitsiaq.ag and kvf.fo reachable but not searched",
+  "Women's handball World Championship: Denmark's result not captured",
+  "Portal:Current events citations are dated by the portal day, not checked against the article's own date"
+ ]
+}

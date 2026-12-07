@@ -1,0 +1,3818 @@
+{
+ "year": 2012,
+ "cutoff": "2012-12-20",
+ "collected_at": "2026-12-07",
+ "wikipedia_asof": {
+  "da_revision_id": 6641387,
+  "da_revision_timestamp": "2012-12-18T16:14:00Z",
+  "en_page": "2012 in Denmark",
+  "en_revision_id": 528022544,
+  "en_revision_timestamp": "2012-12-14T15:27:59Z"
+ },
+ "events": [
+  {
+   "id": "2012-001",
+   "date": "2012-01-01",
+   "end_date": "2012-06-30",
+   "type": "politics_international",
+   "title": "Denmark takes over the EU Council presidency",
+   "description": "Denmark begins a six-month presidency of the Council of the EU amid the euro debt crisis; formal launch on 11 January.",
+   "people": [
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Copenhagen",
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    },
+    {
+     "url": "https://cphpost.dk/2012-01-06/general/presidency-ready-to-work",
+     "published": "2012-01-06"
+    }
+   ]
+  },
+  {
+   "id": "2012-002",
+   "date": "2012-01-01",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "New Year court and banquet",
+   "description": "The royal couple holds the traditional New Year banquet at Amalienborg, opening the Queen's jubilee year.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/gasteliste-ved-nytarkur-og-taffel-1-januar-2012",
+     "published": "2012-01-01"
+    }
+   ]
+  },
+  {
+   "id": "2012-003",
+   "date": "2012-01-01",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Singer and TV host Anders Frandsen dies",
+   "description": "Anders Frandsen, Eurovision singer of 1991 and popular TV presenter, dies aged 51.",
+   "people": [
+    "Anders Frandsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-004",
+   "date": "2012-01-10",
+   "end_date": "2012-03-02",
+   "type": "politics_international",
+   "title": "Denmark joins the EU fiscal compact",
+   "description": "Thorning-Schmidt backs joining the euro-zone budget-discipline treaty with broad support; the Justice Ministry rules no referendum is needed; Denmark signs in Brussels on 2 March.",
+   "people": [
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-01-10/general/pm-denmark-should-participate-in-euro-financial-pact",
+     "published": "2012-01-10"
+    },
+    {
+     "url": "https://cphpost.dk/2012-01-31/news/eu/denmark-signs-up-to-historic-financial-treaty",
+     "published": "2012-01-31"
+    },
+    {
+     "url": "https://cphpost.dk/2012-02-23/news/eu/no-referendum-on-joining-eu-fiscal-union",
+     "published": "2012-02-23"
+    }
+   ]
+  },
+  {
+   "id": "2012-005",
+   "date": "2012-01-11",
+   "end_date": null,
+   "type": "culture",
+   "title": "Berlingske closes free daily Urban",
+   "description": "Berlingske Media decides to shut down the free newspaper Urban.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-006",
+   "date": "2012-01-12",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal lunch for the European Commission",
+   "description": "The Queen and Prince Henrik host the European Commission at the start of the Danish EU presidency.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/frokost-for-eu-kommisionen",
+     "published": "2012-01-12"
+    }
+   ]
+  },
+  {
+   "id": "2012-007",
+   "date": "2012-01-13",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Costa Concordia runs aground off Giglio",
+   "description": "The cruise ship Costa Concordia capsizes off the Italian island of Giglio, killing dozens.",
+   "people": [],
+   "places": [
+    "Giglio",
+    "Italy"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-008",
+   "date": "2012-01-14",
+   "end_date": "2012-01-15",
+   "type": "royal_duty",
+   "title": "Queen Margrethe's 40th jubilee as monarch",
+   "description": "Carriage ride through Copenhagen, City Hall reception, wreath at Roskilde Cathedral and DR gala; on 15 January a service, Council of State no. 500 and gala banquet at Christiansborg with speeches by Queen and PM.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik",
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Copenhagen",
+    "Roskilde",
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/statsrad-nr-500",
+     "published": "2012-01-13"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/karetturen-ved-40-ars-regeringsjubilaum",
+     "published": "2012-01-14"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/dronningens-tale-ved-gallataflet",
+     "published": "2012-01-15"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/statsministerens-tale-ved-gallataflet",
+     "published": "2012-01-15"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-009",
+   "date": "2012-01-15",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Illustrator Ib Spang Olsen dies",
+   "description": "Ib Spang Olsen, beloved illustrator and children's author, dies aged 90.",
+   "people": [
+    "Ib Spang Olsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-010",
+   "date": "2012-01-20",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "2012 Finance Act adopted",
+   "description": "Parliament passes the new government's first budget for 2012.",
+   "people": [
+    "Bjarne Corydon"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-01-20/news/politics/2012-budget-approved",
+     "published": "2012-01-20"
+    }
+   ]
+  },
+  {
+   "id": "2012-011",
+   "date": "2012-01-21",
+   "end_date": null,
+   "type": "culture",
+   "title": "Soluna Samay wins Danish Melodi Grand Prix",
+   "description": "Soluna Samay wins the Danish Eurovision selection in Aalborg with 'Should've Known Better'.",
+   "people": [
+    "Soluna Samay"
+   ],
+   "places": [
+    "Aalborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-012",
+   "date": "2012-01-24",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Princess Athena born",
+   "description": "Princess Marie gives birth to a daughter, Prince Joachim's fourth child, at Rigshospitalet; mother and child leave hospital on 27 January.",
+   "people": [
+    "Prince Joachim",
+    "Princess Marie",
+    "Princess Athena"
+   ],
+   "places": [
+    "Rigshospitalet",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/pressemeddelelse-det-blev-en-prinsesse",
+     "published": "2012-01-24"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/prins-joachim-og-prinsesse-marie-forlader-rigshospitalet-27-januar",
+     "published": "2012-01-27"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-013",
+   "date": "2012-01-26",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown couple visit Brussels",
+   "description": "Crown Prince Frederik and Crown Princess Mary visit Brussels during the Danish EU presidency.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/kronprinsparret-besoger-bruxelles-26-januar",
+     "published": "2012-01-26"
+    }
+   ]
+  },
+  {
+   "id": "2012-014",
+   "date": "2012-01-29",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark wins men's European handball title",
+   "description": "Denmark beats hosts Serbia 21-19 in Belgrade to become European champions and qualify for the London Olympics.",
+   "people": [
+    "Mikkel Hansen",
+    "Ulrik Wilbek"
+   ],
+   "places": [
+    "Belgrade",
+    "Serbia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-01-29/news/sport/denmark-european-champion",
+     "published": "2012-01-29"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-015",
+   "date": "2012-01-29",
+   "end_date": null,
+   "type": "culture",
+   "title": "Danish wins at Sundance",
+   "description": "Mads Matthiesen wins the World Cinema directing award for 'Teddy Bear' at Sundance.",
+   "people": [
+    "Mads Matthiesen"
+   ],
+   "places": [
+    "Sundance",
+    "USA"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-016",
+   "date": "2012-02-01",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Dinner for the diplomatic corps",
+   "description": "The royal couple hosts the annual dinner for the diplomatic corps at Christiansborg.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/regentparrets-middag-for-det-diplomatiske-korps-1-februar",
+     "published": "2012-02-01"
+    }
+   ]
+  },
+  {
+   "id": "2012-017",
+   "date": "2012-02-01",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Port Said stadium riot",
+   "description": "More than 70 people die in riots after a football match in Port Said, Egypt.",
+   "people": [],
+   "places": [
+    "Port Said",
+    "Egypt"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-018",
+   "date": "2012-02-05",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Crown Princess Mary turns 40",
+   "description": "Crown Princess Mary celebrates her 40th birthday.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsessen-fylder-40-aar",
+     "published": "2012-02-05"
+    }
+   ]
+  },
+  {
+   "id": "2012-019",
+   "date": "2012-02-07",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Armed forces mark the Queen's jubilee",
+   "description": "The Danish defence marks the Queen's 40 years on the throne with a celebration.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/forsvaret-markerer-40-aars-regeringsjubilaeum",
+     "published": "2012-02-07"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/forsvaret-fejrede-dronningen",
+     "published": "2012-02-08"
+    }
+   ]
+  },
+  {
+   "id": "2012-020",
+   "date": "2012-02-10",
+   "end_date": null,
+   "type": "culture",
+   "title": "World Press Photo award for Lærke Posselt",
+   "description": "Politiken-trained photographer Lærke Posselt wins best portrait at World Press Photo; Jyllands-Posten's Jan Dagø also wins a prize.",
+   "people": [
+    "Lærke Posselt",
+    "Jan Dagø"
+   ],
+   "places": [
+    "Amsterdam"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-021",
+   "date": "2012-02-17",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "German President Wulff resigns",
+   "description": "Christian Wulff resigns as German federal president over corruption allegations.",
+   "people": [
+    "Christian Wulff"
+   ],
+   "places": [
+    "Germany"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-022",
+   "date": "2012-02-18",
+   "end_date": null,
+   "type": "culture",
+   "title": "'En kongelig affære' wins two Silver Bears",
+   "description": "The Struensee drama 'A Royal Affair' wins Silver Bears in Berlin for screenplay and for actor Mikkel Boe Følsgaard.",
+   "people": [
+    "Nikolaj Arcel",
+    "Mikkel Boe Følsgaard"
+   ],
+   "places": [
+    "Berlin"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-023",
+   "date": "2012-02-20",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Bishop and hymn writer Johannes Johansen dies",
+   "description": "Johannes Johansen, former bishop and hymn writer, dies aged 86.",
+   "people": [
+    "Johannes Johansen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-024",
+   "date": "2012-02-23",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Princess Estelle of Sweden born",
+   "description": "Crown Princess Victoria of Sweden gives birth to Princess Estelle; the Danish royal house sends congratulations.",
+   "people": [
+    "Crown Princess Victoria",
+    "Princess Estelle"
+   ],
+   "places": [
+    "Stockholm"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/tillykke-med-prinsessen",
+     "published": "2012-02-23"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-025",
+   "date": "2012-02-23",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "'Per Kirkeby and Greenland' exhibition",
+   "description": "The Crown Prince opens an exhibition on painter Per Kirkeby's work in Greenland.",
+   "people": [
+    "Crown Prince Frederik",
+    "Per Kirkeby"
+   ],
+   "places": [
+    "Denmark",
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/kronprinsen-forestar-abning-af-udstillingen-per-kirkeby-og-gronland-23-februar",
+     "published": "2012-02-27"
+    }
+   ]
+  },
+  {
+   "id": "2012-026",
+   "date": "2012-02-27",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess Mary in Washington",
+   "description": "The Crown Princess attends the 2nd World Conference of Women's Shelters in Washington with the Mary Foundation.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Washington"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/kronprinsessen-besoger-konferencen-2nd-world-conference-of-womens-shelters-i-washington",
+     "published": "2012-02-06"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/kronprinsessen-deltager-i-2nd-world-conference-of-womens-shelters-i-washington",
+     "published": "2012-02-28"
+    }
+   ]
+  },
+  {
+   "id": "2012-027",
+   "date": "2012-03-01",
+   "end_date": null,
+   "type": "sport",
+   "title": "Mikkel Hansen named world handball player",
+   "description": "The IHF names Mikkel Hansen the world's best handball player of 2011.",
+   "people": [
+    "Mikkel Hansen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-028",
+   "date": "2012-03-03",
+   "end_date": null,
+   "type": "culture",
+   "title": "Melancholia wins Bodil for best Danish film",
+   "description": "Lars von Trier's 'Melancholia' is named best Danish film at the 65th Bodil Awards.",
+   "people": [
+    "Lars von Trier"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-029",
+   "date": "2012-03-04",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Prince skis the Vasaloppet",
+   "description": "Crown Prince Frederik completes the 90-km Vasaloppet ski race in Sweden.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Sweden"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsen-deltager-i-vasaloebet",
+     "published": "2012-02-29"
+    }
+   ]
+  },
+  {
+   "id": "2012-030",
+   "date": "2012-03-07",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "140 armed gang members arrested at Glostrup court",
+   "description": "Police arrest about 140 people outside Glostrup court during a gang-related attempted-murder trial.",
+   "people": [],
+   "places": [
+    "Glostrup"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-03-07/general/140-armed-gang-members-arrested-outside-court",
+     "published": "2012-03-07"
+    }
+   ]
+  },
+  {
+   "id": "2012-031",
+   "date": "2012-03-15",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Norwegian Hercules crashes on Kebnekaise",
+   "description": "A Norwegian military transport plane crashes on Sweden's highest mountain, killing all five aboard.",
+   "people": [],
+   "places": [
+    "Kebnekaise",
+    "Sweden"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-032",
+   "date": "2012-03-16",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Prince in Bangladesh with Save the Children",
+   "description": "Crown Prince Frederik visits Bangladesh with Save the Children, meeting child labourers.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Bangladesh"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsen-rejser-med-red-barnet-til-bangladesh",
+     "published": "2012-03-16"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/kronprinsens-tur-til-bangladesh",
+     "published": "2012-03-28"
+    }
+   ]
+  },
+  {
+   "id": "2012-033",
+   "date": "2012-03-16",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Danida 50 years",
+   "description": "The Crown Princess opens a travelling exhibition marking 50 years of Danish development aid (Danida).",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Bella Center"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/taler/speech-by-hrh-the-crown-princess-at-the-launch-of-danidas-50th-anniversary-exhibition-in-bella",
+     "published": "2012-03-16"
+    }
+   ]
+  },
+  {
+   "id": "2012-034",
+   "date": "2012-03-19",
+   "end_date": "2012-03-22",
+   "type": "terror_crime",
+   "title": "Toulouse shootings",
+   "description": "A gunman kills three children and a teacher at a Jewish school in Toulouse after killing three soldiers; he dies in a police shoot-out on 22 March.",
+   "people": [],
+   "places": [
+    "Toulouse",
+    "France"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-035",
+   "date": "2012-03-22",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Artist Tørk Haxthausen and actor Kirsten Passer die",
+   "description": "Multi-artist Tørk Haxthausen and actor Kirsten Passer die on the same day.",
+   "people": [
+    "Tørk Haxthausen",
+    "Kirsten Passer"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-036",
+   "date": "2012-03-24",
+   "end_date": "2012-03-27",
+   "type": "royal_duty",
+   "title": "Prince Charles and Duchess of Cornwall visit Denmark",
+   "description": "Official visit 24-27 March: dinner at Amalienborg, Kastellet, Helsingør, Avedøre power plant, the 'Forbrydelsen' set and Barritskov, hosted mainly by the Crown couple.",
+   "people": [
+    "Prince Charles",
+    "Duchess of Cornwall",
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen",
+    "Helsingør",
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-prinsen-af-wales-og-hertuginden-af-cornwalls-officielle-besog-i-danmark-marts",
+     "published": "2012-03-14"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/sidste-dag-med-prinsen-af-wales-og-hertuginden-af-cornwall-i-danmark",
+     "published": "2012-03-27"
+    }
+   ]
+  },
+  {
+   "id": "2012-037",
+   "date": "2012-03-28",
+   "end_date": null,
+   "type": "culture",
+   "title": "Gala premiere of 'En kongelig affære'",
+   "description": "Crown Princess Mary attends the gala premiere of the Struensee drama.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/kronprinsessen-overvarer-gallapremiere-pa-filmen-en-kongelig-affare",
+     "published": "2012-03-28"
+    }
+   ]
+  },
+  {
+   "id": "2012-038",
+   "date": "2012-03-31",
+   "end_date": null,
+   "type": "economy",
+   "title": "Sønderborg motorway opens early",
+   "description": "Denmark's first public-private-partnership state road opens a year ahead of schedule.",
+   "people": [],
+   "places": [
+    "Sønderborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-039",
+   "date": "2012-04-02",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Søvndal: 'I'm staying' after SF turmoil",
+   "description": "After a week of internal criticism, SF leader and foreign minister Villy Søvndal insists he will stay on.",
+   "people": [
+    "Villy Søvndal"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://test.cphpost.dk/2012-04-02/news/politics/vily-sovndal-im-staying",
+     "published": "2012-04-02"
+    }
+   ]
+  },
+  {
+   "id": "2012-040",
+   "date": "2012-04-11",
+   "end_date": "2012-04-14",
+   "type": "royal_duty",
+   "title": "Queen's visit to Italy",
+   "description": "The Queen and Prince Henrik visit Italy 11-14 April.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Italy"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/dronningen-besoger-italien-den-11-14-april-2012",
+     "published": "2012-03-08"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-dronningens-besog-i-italien-den-11-14-april-2012",
+     "published": "2012-04-10"
+    }
+   ]
+  },
+  {
+   "id": "2012-041",
+   "date": "2012-04-15",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Titanic centenary",
+   "description": "100 years since the Titanic sank in the North Atlantic.",
+   "people": [],
+   "places": [
+    "North Atlantic"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-042",
+   "date": "2012-04-16",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Mærsk Mc-Kinney Møller dies at 98",
+   "description": "The shipping magnate and long-time head of A.P. Møller-Mærsk dies; widely honoured, including by the PM.",
+   "people": [
+    "Mærsk Mc-Kinney Møller"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-04-16/news/business/maersk-mc-kinney-moller-dead-at-98/",
+     "published": "2012-04-16"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-043",
+   "date": "2012-04-16",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen's 72nd birthday",
+   "description": "The royal family greets crowds from the Marselisborg balcony; the royal couple also inaugurates the restored Marble Room at Rosenborg.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Aarhus",
+    "Rosenborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/dronningens-fodselsdag-den-16-april-2012",
+     "published": "2012-03-13"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/regentparret-overvaerer-indvielse-af-marmorgemakket-paa-rosenborg-slot",
+     "published": "2012-04-16"
+    }
+   ]
+  },
+  {
+   "id": "2012-044",
+   "date": "2012-04-16",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Breivik trial opens in Oslo",
+   "description": "The trial of Anders Behring Breivik for the 77 killings of July 2011 begins in Oslo.",
+   "people": [
+    "Anders Behring Breivik"
+   ],
+   "places": [
+    "Oslo",
+    "Norway"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-045",
+   "date": "2012-04-20",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Armadillo base criticism",
+   "description": "Former defence minister Søren Gade is criticised over the late closure of the Armadillo base in Helmand, where five Danes were killed.",
+   "people": [
+    "Søren Gade"
+   ],
+   "places": [
+    "Helmand",
+    "Afghanistan"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-04-20/general/former-defence-minister-under-fire-over-afghanistan-military-base/",
+     "published": "2012-04-20"
+    }
+   ]
+  },
+  {
+   "id": "2012-046",
+   "date": "2012-04-21",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Princess Isabella turns 5",
+   "description": "New photographs released for Princess Isabella's fifth birthday.",
+   "people": [
+    "Princess Isabella"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/billeder-af-prinsesse-isabella",
+     "published": "2012-04-21"
+    }
+   ]
+  },
+  {
+   "id": "2012-047",
+   "date": "2012-04-23",
+   "end_date": null,
+   "type": "health",
+   "title": "New smoking law criticised",
+   "description": "Proposed changes to the smoking law are attacked from both sides.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-04-23/general/new-smoking-law-attacked-from-both-sides/",
+     "published": "2012-04-23"
+    }
+   ]
+  },
+  {
+   "id": "2012-048",
+   "date": "2012-04-24",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Rehabilitation centre for wounded soldiers",
+   "description": "Crown Prince Frederik inaugurates training and rehabilitation facilities for injured soldiers at Høvelte barracks.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Høvelte"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsen-forestaar-indvielse-af-rehabiliteringscenter-paa-garderkasernen-i-hoevelte",
+     "published": "2012-04-24"
+    }
+   ]
+  },
+  {
+   "id": "2012-049",
+   "date": "2012-05-03",
+   "end_date": null,
+   "type": "economy",
+   "title": "Cimber Sterling goes bankrupt",
+   "description": "The Sønderborg-based airline files for bankruptcy after owners stop funding; around 600 jobs lost and passengers stranded.",
+   "people": [],
+   "places": [
+    "Sønderborg",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-05-03/news/business/cimber-sterling-goes-bankrupt",
+     "published": "2012-05-03"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-050",
+   "date": "2012-05-05",
+   "end_date": null,
+   "type": "sport",
+   "title": "Giro d'Italia starts in Herning",
+   "description": "The Giro d'Italia opens with three stages in Denmark from Herning.",
+   "people": [],
+   "places": [
+    "Herning",
+    "Horsens"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-051",
+   "date": "2012-05-06",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Horsens mayor Jan Trøjborg dies",
+   "description": "Former minister and KL chairman Jan Trøjborg dies of a heart attack during a Giro-linked recreational ride, aged 56.",
+   "people": [
+    "Jan Trøjborg"
+   ],
+   "places": [
+    "Horsens"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    },
+    {
+     "url": "https://ing.dk/artikel/jan-troejborg-blev-ingenioer-ved-et-tilfaelde",
+     "published": "2012-05-07"
+    }
+   ]
+  },
+  {
+   "id": "2012-052",
+   "date": "2012-05-10",
+   "end_date": "2012-05-15",
+   "type": "royal_duty",
+   "title": "Crown couple's official visit to South Korea",
+   "description": "Official visit focused on green growth and business, 10-15 May.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Seoul",
+    "South Korea"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/pressemeddelelse-kronprinsparret-pa-officielt-besog-i-sydkorea-den-10--15-maj-2012",
+     "published": "2012-02-08"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-kronprinsparrets-officielle-besog-i-sydkorea",
+     "published": "2012-05-09"
+    }
+   ]
+  },
+  {
+   "id": "2012-053",
+   "date": "2012-05-11",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "Queen presents The Brain Prize",
+   "description": "The Queen presents the Lundbeck Foundation's international Brain Prize.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningen-overraekker-the-brain-prize",
+     "published": "2012-05-11"
+    }
+   ]
+  },
+  {
+   "id": "2012-054",
+   "date": "2012-05-14",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Centenary of Frederik VIII's death and Christian X's accession",
+   "description": "The royal house marks 100 years since Frederik VIII died and Christian X was proclaimed king.",
+   "people": [
+    "Frederik VIII",
+    "Christian X"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/100-arsdagen-for-frederik-8s-dod-og-christian-10s-udrabelse-til-ny-konge",
+     "published": "2012-05-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-055",
+   "date": "2012-05-16",
+   "end_date": null,
+   "type": "sport",
+   "title": "Euro 2012 squad named",
+   "description": "National coach Morten Olsen names 23 players for the European Championship.",
+   "people": [
+    "Morten Olsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-056",
+   "date": "2012-05-17",
+   "end_date": null,
+   "type": "sport",
+   "title": "FC Copenhagen wins the Danish Cup",
+   "description": "FC Copenhagen beats AC Horsens 1-0 in the cup final; Lars Bak wins a Giro stage the same day.",
+   "people": [
+    "Lars Bak"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-057",
+   "date": "2012-05-18",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal couple visit Britain",
+   "description": "The Queen and Prince Henrik travel to Britain, linked to Queen Elizabeth II's Diamond Jubilee.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik",
+    "Elizabeth II"
+   ],
+   "places": [
+    "London"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/regentparret-aflaegger-besoeg-i-storbritannien",
+     "published": "2012-05-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-058",
+   "date": "2012-05-20",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Princess Athena christened at Møgeltønder",
+   "description": "Princess Athena is christened in Møgeltønder Church near Schackenborg.",
+   "people": [
+    "Princess Athena",
+    "Prince Joachim",
+    "Princess Marie"
+   ],
+   "places": [
+    "Møgeltønder"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-daben-i-mogeltonder-kirke-den-20-maj-2012",
+     "published": "2012-05-08"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/prinsesse-athenas-dab",
+     "published": "2012-05-20"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-059",
+   "date": "2012-05-23",
+   "end_date": null,
+   "type": "sport",
+   "title": "FC Nordsjælland wins first league title",
+   "description": "FC Nordsjælland clinches its first Danish championship by beating AC Horsens.",
+   "people": [],
+   "places": [
+    "Farum"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-060",
+   "date": "2012-05-25",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Royal yacht Dannebrog turns 80",
+   "description": "The royal yacht Dannebrog marks 80 years in service.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/dannebrog-fylder-80-ar",
+     "published": "2012-05-25"
+    }
+   ]
+  },
+  {
+   "id": "2012-061",
+   "date": "2012-05-26",
+   "end_date": null,
+   "type": "culture",
+   "title": "Sweden's Loreen wins Eurovision",
+   "description": "Sweden wins the Eurovision Song Contest in Baku; the 2013 contest will be in Sweden.",
+   "people": [
+    "Loreen"
+   ],
+   "places": [
+    "Baku"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-062",
+   "date": "2012-05-27",
+   "end_date": null,
+   "type": "culture",
+   "title": "Mads Mikkelsen best actor at Cannes; Borgen wins BAFTA",
+   "description": "Mads Mikkelsen wins best actor at Cannes for Vinterberg's 'Jagten'; the same day 'Borgen' wins the BAFTA for best international series.",
+   "people": [
+    "Mads Mikkelsen",
+    "Thomas Vinterberg"
+   ],
+   "places": [
+    "Cannes",
+    "London"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-063",
+   "date": "2012-05-31",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Queen receives Hillary Clinton",
+   "description": "The Queen receives US Secretary of State Hillary Clinton during her visit to Denmark.",
+   "people": [
+    "Margrethe II",
+    "Hillary Clinton"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/hm-dronningen-modtager-usas-udenrigsminister",
+     "published": "2012-05-31"
+    }
+   ]
+  },
+  {
+   "id": "2012-064",
+   "date": "2012-05-31",
+   "end_date": null,
+   "type": "sport",
+   "title": "Lars Christiansen retires",
+   "description": "Handball star Lars Christiansen ends his career with immediate effect.",
+   "people": [
+    "Lars Christiansen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-065",
+   "date": "2012-06-02",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Mubarak sentenced to life",
+   "description": "Egypt's former president Hosni Mubarak is sentenced to life imprisonment.",
+   "people": [
+    "Hosni Mubarak"
+   ],
+   "places": [
+    "Cairo"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-066",
+   "date": "2012-06-04",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Four convicted of Jyllands-Posten terror plot",
+   "description": "Glostrup court sentences four men to 12 years each for planning a massacre at Jyllands-Posten in 2010, with expulsion afterwards.",
+   "people": [],
+   "places": [
+    "Glostrup",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-06-04/news/national/terror-suspects-guilty-in-planned-jyllands-posten-attack",
+     "published": "2012-06-04"
+    }
+   ]
+  },
+  {
+   "id": "2012-067",
+   "date": "2012-06-05",
+   "end_date": "2012-06-09",
+   "type": "royal_duty",
+   "title": "Royal summer cruise on Dannebrog",
+   "description": "The royal couple sails Dannebrog to Stubbekøbing, Faaborg and Middelfart, 5-9 June.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Stubbekøbing",
+    "Faaborg",
+    "Middelfart"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-regentparrets-sommertogt-den-5-9-juni",
+     "published": "2012-06-01"
+    }
+   ]
+  },
+  {
+   "id": "2012-068",
+   "date": "2012-06-07",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Same-sex marriage law passed",
+   "description": "Parliament votes 85-24 to allow same-sex marriage including church weddings; priests may decline. The law takes effect 15 June.",
+   "people": [
+    "Manu Sareen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-06-07/general/gay-marriage-legalised",
+     "published": "2012-06-07"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-069",
+   "date": "2012-06-07",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Crown Princess Mary visits Greenland",
+   "description": "Crown Princess Mary makes an official visit to Greenland.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-kronprinsessens-besoeg-i-groenland",
+     "published": "2012-06-04"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/kronprinsessen-besoger-gronland",
+     "published": "2012-06-07"
+    }
+   ]
+  },
+  {
+   "id": "2012-070",
+   "date": "2012-06-07",
+   "end_date": null,
+   "type": "culture",
+   "title": "Silver hoard found on Møn",
+   "description": "The National Museum excavates a hoard of about 700 silver coins from the 1400s-1500s on Møn.",
+   "people": [],
+   "places": [
+    "Møn"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-071",
+   "date": "2012-06-09",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark beat the Netherlands at Euro 2012",
+   "description": "Michael Krohn-Dehli's goal gives Denmark a surprise 1-0 win over the Netherlands in Kharkiv; Denmark later fails to advance from the group.",
+   "people": [
+    "Michael Krohn-Dehli",
+    "Morten Olsen"
+   ],
+   "places": [
+    "Kharkiv",
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-06-09/news/eu/orange-surprise-denmark-1-netherlands-0",
+     "published": "2012-06-09"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-072",
+   "date": "2012-06-12",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Queen receives Greenlandic gold tiara",
+   "description": "The Queen receives a tiara of Greenlandic gold as a jubilee gift.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Greenland",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/dronningen-modtager-diadem-af-gronlandsk-guld",
+     "published": "2012-06-12"
+    }
+   ]
+  },
+  {
+   "id": "2012-073",
+   "date": "2012-06-14",
+   "end_date": "2012-06-16",
+   "type": "politics_international",
+   "title": "State visit by Chinese President Hu Jintao",
+   "description": "First state visit by a Chinese head of state; gala banquet at Christiansborg and business deals. Police handling of Tibet protesters draws criticism.",
+   "people": [
+    "Hu Jintao",
+    "Margrethe II",
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Copenhagen",
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/statsbesog-fra-kina",
+     "published": "2012-06-06"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/dronningens-tale-ved-gallataffel-pa-christiansborg-slot-kl-2000",
+     "published": "2012-06-15"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-074",
+   "date": "2012-06-15",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "First same-sex church weddings",
+   "description": "On the day the law takes effect, Stig Elling and Steen Andersen marry in Frederiksberg Church as the first couple.",
+   "people": [
+    "Stig Elling"
+   ],
+   "places": [
+    "Frederiksberg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-075",
+   "date": "2012-06-19",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Jubilee garden party at Fredensborg",
+   "description": "The royal couple hosts a large garden party at Fredensborg Palace in the jubilee year.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/regentparrets-haveselskab-pa-fredensborg-slot",
+     "published": "2012-06-19"
+    }
+   ]
+  },
+  {
+   "id": "2012-076",
+   "date": "2012-06-22",
+   "end_date": null,
+   "type": "economy",
+   "title": "Tax reform agreed with Venstre and Conservatives",
+   "description": "The S-R-SF government agrees a tax reform with Venstre and Konservative lowering tax on work, funded partly by slower growth in transfer payments; left wing critical.",
+   "people": [
+    "Helle Thorning-Schmidt",
+    "Bjarne Corydon"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.skm.dk/media/Skatteministeriet/Dokumenter/PDF'er/aftale-om-skattereform-2012.pdf",
+     "published": "2012-06-22"
+    }
+   ]
+  },
+  {
+   "id": "2012-077",
+   "date": "2012-06-28",
+   "end_date": "2012-06-29",
+   "type": "politics_international",
+   "title": "EU presidency ends with growth pact",
+   "description": "At the final summit of the Danish presidency EU leaders agree a growth and jobs pact of about EUR 120 billion; euro crisis still dominates.",
+   "people": [
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-06-28/general/denmark-wavers-as-the-eu-steams-ahead",
+     "published": "2012-06-28"
+    }
+   ]
+  },
+  {
+   "id": "2012-078",
+   "date": "2012-07-01",
+   "end_date": null,
+   "type": "sport",
+   "title": "Spain wins Euro 2012",
+   "description": "Spain beats Italy 4-0 in Kiev to win a third straight major title.",
+   "people": [],
+   "places": [
+    "Kiev"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-079",
+   "date": "2012-07-04",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "Higgs-like particle discovered at CERN",
+   "description": "CERN announces a particle consistent with the Higgs boson.",
+   "people": [],
+   "places": [
+    "Geneva"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-080",
+   "date": "2012-07-04",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Rebild Society centenary",
+   "description": "The Queen and Princess Benedikte attend the 100th anniversary of the Danish-American Rebild festival.",
+   "people": [
+    "Margrethe II",
+    "Princess Benedikte"
+   ],
+   "places": [
+    "Rebild"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/dronningen-og-prinsesse-benedikte-deltager-i-rebildselskabets-100-aars-jubilaeum",
+     "published": "2012-07-04"
+    }
+   ]
+  },
+  {
+   "id": "2012-081",
+   "date": "2012-07-05",
+   "end_date": null,
+   "type": "economy",
+   "title": "Nationalbanken introduces negative interest rate",
+   "description": "For the first time ever the central bank sets a negative deposit rate (-0.20%) to stem krone inflows as investors flee the euro crisis.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.rte.ie/news/business/2012/0705/328007-denmark-cuts-key-rate-by-0-25-points-to-0-2",
+     "published": "2012-07-05"
+    },
+    {
+     "url": "https://test.cphpost.dk/2012-07-09/news/business/banks-paying-to-deposit-money-in-central-bank",
+     "published": "2012-07-09"
+    }
+   ]
+  },
+  {
+   "id": "2012-082",
+   "date": "2012-07-07",
+   "end_date": null,
+   "type": "sport",
+   "title": "Frederik Løchte Nielsen wins Wimbledon doubles",
+   "description": "Frederik Løchte Nielsen wins the men's doubles at Wimbledon with Jonathan Marray.",
+   "people": [
+    "Frederik Løchte Nielsen"
+   ],
+   "places": [
+    "London"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-083",
+   "date": "2012-07-10",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal couple's summer residence at Gråsten",
+   "description": "The royal couple arrives at Aabenraa on Dannebrog and holds the local reception at Gråsten Palace.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Aabenraa",
+    "Gråsten"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/regentparret-ankommer-til-aabenraa-havn",
+     "published": "2012-07-10"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/omegnsreception-pa-grasten-slot",
+     "published": "2012-07-12"
+    }
+   ]
+  },
+  {
+   "id": "2012-084",
+   "date": "2012-07-11",
+   "end_date": null,
+   "type": "other",
+   "title": "IC4 trains return to passenger service",
+   "description": "DSB's troubled IC4 trains carry passengers between Aarhus and Esbjerg again after brake problems halted them in November 2011.",
+   "people": [],
+   "places": [
+    "Aarhus",
+    "Esbjerg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-085",
+   "date": "2012-07-15",
+   "end_date": null,
+   "type": "other",
+   "title": "Former state antiquary admits passing information to Soviets",
+   "description": "Olaf Olsen, ex-National Museum director, reveals he gave personal information to the Soviet Union as a young communist.",
+   "people": [
+    "Olaf Olsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-086",
+   "date": "2012-07-17",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Red Cross declares civil war in Syria",
+   "description": "The ICRC classifies the Syrian conflict as a civil war, triggering international humanitarian law.",
+   "people": [],
+   "places": [
+    "Syria"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-087",
+   "date": "2012-07-27",
+   "end_date": "2012-08-12",
+   "type": "sport",
+   "title": "London Olympics; royal family attends",
+   "description": "The Olympics open in London; the Crown Prince, an IOC member, carries the torch and royals follow Danish athletes, hosting receptions on Dannebrog.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Margrethe II"
+   ],
+   "places": [
+    "London"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/den-kongelige-familie-ved-de-olympiske-lege-i-london",
+     "published": "2012-07-20"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/ol-hkh-kronprinsen-med-den-olympiske-fakkel",
+     "published": "2012-07-26"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-088",
+   "date": "2012-07-29",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Footballer John Stampe dies",
+   "description": "Former footballer and coach John Stampe dies aged 55.",
+   "people": [
+    "John Stampe"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-089",
+   "date": "2012-07-31",
+   "end_date": null,
+   "type": "sport",
+   "title": "AG København goes bankrupt",
+   "description": "Champion handball club AG København files for bankruptcy after its main investor withdraws, leaving stars such as Mikkel Hansen in limbo.",
+   "people": [
+    "Mikkel Hansen",
+    "Jesper Nielsen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    },
+    {
+     "url": "https://cphpost.dk/2012-08-22/news/sport/a-new-giant-rises-from-the-rubble/",
+     "published": "2012-08-22"
+    }
+   ]
+  },
+  {
+   "id": "2012-090",
+   "date": "2012-08-05",
+   "end_date": null,
+   "type": "sport",
+   "title": "Danish Olympic gold medals",
+   "description": "Rowers Rasmus Quist Hansen and Mads Rasmussen and track cyclist Lasse Norman Hansen (omnium) win gold; the Crown Prince presents rowing medals.",
+   "people": [
+    "Lasse Norman Hansen",
+    "Rasmus Quist Hansen",
+    "Mads Rasmussen",
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "London"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://test.cphpost.dk/2012-08-05/news/sport/denmark-wins-another-trio-of-medals",
+     "published": "2012-08-05"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/ol-hkh-kronprinsen-overrakker-medaljer-ved-roning",
+     "published": "2012-08-02"
+    }
+   ]
+  },
+  {
+   "id": "2012-091",
+   "date": "2012-08-06",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "Curiosity lands on Mars",
+   "description": "NASA's rover Curiosity lands on Mars.",
+   "people": [],
+   "places": [
+    "Mars"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-092",
+   "date": "2012-08-07",
+   "end_date": "2012-09-16",
+   "type": "politics_domestic",
+   "title": "Pia Kjærsgaard to step down as DF leader",
+   "description": "After 17 years, Pia Kjærsgaard announces she will hand Dansk Folkeparti to Kristian Thulesen Dahl at the September annual meeting.",
+   "people": [
+    "Pia Kjærsgaard",
+    "Kristian Thulesen Dahl"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    },
+    {
+     "url": "http://cphpost.dk/news/politics/pia-k-to-stand-aside-as-dfs-leader.html",
+     "published": "2012-08-08"
+    }
+   ]
+  },
+  {
+   "id": "2012-093",
+   "date": "2012-08-11",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Actor Henning Moritzen dies",
+   "description": "Henning Moritzen, one of Denmark's great stage and film actors, dies aged 84.",
+   "people": [
+    "Henning Moritzen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-094",
+   "date": "2012-08-21",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Odense University Hospital 100 years",
+   "description": "Royal attendance at the centenary of Odense University Hospital.",
+   "people": [],
+   "places": [
+    "Odense"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/odense-universitetshospitals-100-ars-jubilaum",
+     "published": "2012-08-21"
+    }
+   ]
+  },
+  {
+   "id": "2012-095",
+   "date": "2012-08-24",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Breivik sentenced",
+   "description": "An Oslo court finds Breivik sane and sentences him to the maximum 21 years of preventive detention.",
+   "people": [
+    "Anders Behring Breivik"
+   ],
+   "places": [
+    "Oslo"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/features/2012/8/24/sane-verdict-for-norway-far-right-killer",
+     "published": "2012-08-24"
+    }
+   ]
+  },
+  {
+   "id": "2012-096",
+   "date": "2012-08-25",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess swims Christiansborg Rundt",
+   "description": "Crown Princess Mary takes part in the Christiansborg Rundt open-water swim.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/hkh-kronprinsessen-svommede-christiansborg-rundt",
+     "published": "2012-08-25"
+    }
+   ]
+  },
+  {
+   "id": "2012-097",
+   "date": "2012-08-27",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Draft 2013 budget presented",
+   "description": "The government's 2013 budget proposal prioritises research and education.",
+   "people": [
+    "Bjarne Corydon"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://test.cphpost.dk/2012-08-27/news/politics/research-and-education-focus-of-2013-budget",
+     "published": "2012-08-27"
+    }
+   ]
+  },
+  {
+   "id": "2012-098",
+   "date": "2012-08-28",
+   "end_date": null,
+   "type": "culture",
+   "title": "Crown Prince opens Danish pavilion in Venice",
+   "description": "Crown Prince Frederik opens the Danish pavilion at the 13th Architecture Biennale in Venice.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Venice"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsen-deltager-i-den-13-internationale-arkitekturbiennale",
+     "published": "2012-08-28"
+    }
+   ]
+  },
+  {
+   "id": "2012-099",
+   "date": "2012-08-29",
+   "end_date": null,
+   "type": "culture",
+   "title": "'A Queen and her family' exhibition at Trapholt",
+   "description": "The Queen attends the opening of an exhibition about her and her family at Trapholt, Kolding.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Kolding"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningen-deltager-i-aabningen-af-udstillingen-en-dronning-og-hendes-familie",
+     "published": "2012-08-29"
+    }
+   ]
+  },
+  {
+   "id": "2012-100",
+   "date": "2012-09-02",
+   "end_date": "2012-09-06",
+   "type": "royal_duty",
+   "title": "Autumn Dannebrog cruise",
+   "description": "The royal couple's second summer cruise on Dannebrog, 2-6 September.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-regentparrets-sommertog-den-2-6-september",
+     "published": "2012-08-31"
+    }
+   ]
+  },
+  {
+   "id": "2012-101",
+   "date": "2012-09-02",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Designer Le Klint dies",
+   "description": "Lamp designer Le Klint dies aged 92.",
+   "people": [
+    "Le Klint"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-102",
+   "date": "2012-09-03",
+   "end_date": "2012-11-06",
+   "type": "economy",
+   "title": "Emergency package for jobless losing benefits",
+   "description": "As tens of thousands face losing unemployment benefits under the halved benefit period, the government launches an emergency package; 12,500 jobs pledged in October and package passed 6 November.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-09-03/general/emergency-aid-for-the-unemployed",
+     "published": "2012-09-03"
+    },
+    {
+     "url": "https://cphpost.dk/2012-10-24/news/politics/12500-new-jobs-to-soften-blow-of-unemployment-cuts",
+     "published": "2012-10-24"
+    },
+    {
+     "url": "https://test.cphpost.dk/2012-11-06/news/politics/emergency-job-package-passes-despite-opposition-objections/",
+     "published": "2012-11-06"
+    }
+   ]
+  },
+  {
+   "id": "2012-103",
+   "date": "2012-09-04",
+   "end_date": null,
+   "type": "sport",
+   "title": "Royals at the London Paralympics",
+   "description": "Members of the royal family attend the Paralympic Games in London.",
+   "people": [],
+   "places": [
+    "London"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/de-paralympiske-lege-2012",
+     "published": "2012-09-04"
+    }
+   ]
+  },
+  {
+   "id": "2012-104",
+   "date": "2012-09-07",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Villy Søvndal to resign as SF leader",
+   "description": "Amid criticism of neglecting the party, Søvndal announces he will step down as SF chairman but remain foreign minister.",
+   "people": [
+    "Villy Søvndal",
+    "Astrid Krag"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://test.cphpost.dk/2012-09-07/news/politics/sovndal-to-resign-as-sf-leader",
+     "published": "2012-09-07"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-105",
+   "date": "2012-09-09",
+   "end_date": "2012-09-10",
+   "type": "realm_greenland",
+   "title": "Crown Prince accompanies South Korean president to Greenland",
+   "description": "Crown Prince Frederik escorts President Lee Myung-bak on a visit to Greenland, focused on minerals and Arctic cooperation.",
+   "people": [
+    "Crown Prince Frederik",
+    "Lee Myung-bak"
+   ],
+   "places": [
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/hkh-kronprinsen-ledsager-prasidenten-for-republikken-korea-ved-besog-i-gronland-den-9-",
+     "published": "2012-09-03"
+    }
+   ]
+  },
+  {
+   "id": "2012-106",
+   "date": "2012-09-10",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Prince Joachim visits Tanzania and Kenya",
+   "description": "Prince Joachim visits Danish-supported development projects in Tanzania and Kenya.",
+   "people": [
+    "Prince Joachim"
+   ],
+   "places": [
+    "Tanzania",
+    "Kenya"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hkh-prins-joachim-besoger-udviklingsprojekter-i-tanzania-og-kenya",
+     "published": "2012-08-24"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/besog-hos-udviklingsprojekter-i-tanzania-og-kenya",
+     "published": "2012-09-10"
+    }
+   ]
+  },
+  {
+   "id": "2012-107",
+   "date": "2012-09-11",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "German President Gauck visits",
+   "description": "The royal couple receives German President Joachim Gauck, with lunch at Fredensborg.",
+   "people": [
+    "Joachim Gauck",
+    "Margrethe II"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/privat-til-redaktionerne-frokost-for-tysklands-prasidentpar-pa-fredensborg-slot",
+     "published": "2012-09-06"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/modtagelse-af-tysklands-prasident",
+     "published": "2012-09-11"
+    }
+   ]
+  },
+  {
+   "id": "2012-108",
+   "date": "2012-09-11",
+   "end_date": "2012-09-22",
+   "type": "terror_crime",
+   "title": "Anti-film protests; US ambassador killed in Libya",
+   "description": "US ambassador Christopher Stevens is killed in Benghazi; protests over the film 'Innocence of Muslims' spread across Muslim countries, recalling the cartoon crisis.",
+   "people": [
+    "Christopher Stevens"
+   ],
+   "places": [
+    "Benghazi",
+    "Libya"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-109",
+   "date": "2012-09-12",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Danish school day shorter than international average",
+   "description": "A study shows Danish pupils get fewer teaching hours, feeding the coming school-reform debate.",
+   "people": [
+    "Christine Antorini"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-09-12/news/national/danish-school-day-falls-short-of-international-averages",
+     "published": "2012-09-12"
+    }
+   ]
+  },
+  {
+   "id": "2012-110",
+   "date": "2012-09-16",
+   "end_date": "2012-09-21",
+   "type": "royal_duty",
+   "title": "Crown couple's official visit to Brazil",
+   "description": "Business and culture promotion visit 16-21 September.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Brazil"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/kronprinsparret-aflagger-officielt-besog-i-brasilien-den-16--21-september",
+     "published": "2012-09-14"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/officielt-besog-i-brasilien",
+     "published": "2012-09-16"
+    }
+   ]
+  },
+  {
+   "id": "2012-111",
+   "date": "2012-09-21",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Author Sven Hazel dies",
+   "description": "War novelist Sven Hazel dies aged 95.",
+   "people": [
+    "Sven Hazel"
+   ],
+   "places": [
+    "Spain"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-112",
+   "date": "2012-09-28",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Princess Benedikte receives Greenlandic and Danish children",
+   "description": "Princess Benedikte hosts Greenlandic and Danish children at Christian VIII's Palace.",
+   "people": [
+    "Princess Benedikte"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/hkh-prinsesse-benedikte-modtager-gronlandske-og-danske-born",
+     "published": "2012-09-28"
+    }
+   ]
+  },
+  {
+   "id": "2012-113",
+   "date": "2012-10-01",
+   "end_date": null,
+   "type": "economy",
+   "title": "Liberalised shop opening hours take effect",
+   "description": "The new opening-hours law lets most shops open every day of the year.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-114",
+   "date": "2012-10-01",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess joins UN population task force",
+   "description": "Crown Princess Mary attends the launch of the High-Level Task Force for ICPD in New York.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "New York"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/forste-mode-i-high-level-task-force-for-icpd",
+     "published": "2012-10-02"
+    }
+   ]
+  },
+  {
+   "id": "2012-115",
+   "date": "2012-10-04",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Folketing opens with jobless benefits dominating",
+   "description": "The new parliamentary year opens; the benefit-period cut is the dominant issue.",
+   "people": [
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://test.cphpost.dk/2012-10-04/news/politics/unemployment-benefits-a-nagging-issue-as-parliament-opens/",
+     "published": "2012-10-04"
+    }
+   ]
+  },
+  {
+   "id": "2012-116",
+   "date": "2012-10-04",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Queen at Greenland research symposium",
+   "description": "The Queen attends a symposium on research in Greenland.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hm-dronningen-deltager-i-symposium-om-gronlandsforskning",
+     "published": "2012-10-04"
+    }
+   ]
+  },
+  {
+   "id": "2012-117",
+   "date": "2012-10-08",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Morten Storm revealed as PET agent",
+   "description": "Jyllands-Posten reports ex-biker Morten Storm infiltrated al-Qaeda for PET and the CIA and helped track Anwar al-Awlaki; PET will not confirm.",
+   "people": [
+    "Morten Storm",
+    "Anwar al-Awlaki"
+   ],
+   "places": [
+    "Denmark",
+    "Yemen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-10-08/general/former-biker-infiltrated-al-qaeda",
+     "published": "2012-10-08"
+    },
+    {
+     "url": "https://cphpost.dk/2012-10-15/general/morten-the-matchmaker-sent-a-wife-to-al-awlaki",
+     "published": "2012-10-15"
+    }
+   ]
+  },
+  {
+   "id": "2012-118",
+   "date": "2012-10-08",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Saxophonist John Tchicai dies",
+   "description": "Jazz saxophonist and composer John Tchicai dies aged 76.",
+   "people": [
+    "John Tchicai"
+   ],
+   "places": [
+    "France"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=528022544",
+     "published": "2012-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-119",
+   "date": "2012-10-09",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Conference on returning soldiers",
+   "description": "The Crown Prince opens a research conference on Danish veterans returning from war.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/abning-af-konferencen-danske-hjemvendte-soldater",
+     "published": "2012-10-09"
+    },
+    {
+     "url": "https://www.kongehuset.dk/taler/tale-ved-forskningskonferencen-danske-hjemvendte-soldater-den-9-oktober-2012",
+     "published": "2012-10-09"
+    }
+   ]
+  },
+  {
+   "id": "2012-120",
+   "date": "2012-10-13",
+   "end_date": "2012-10-16",
+   "type": "politics_domestic",
+   "title": "Annette Vilhelmsen elected SF leader",
+   "description": "Outsider Annette Vilhelmsen beats Astrid Krag with 66% of SF members' votes; she then becomes business and growth minister in a reshuffle replacing Ole Sohn.",
+   "people": [
+    "Annette Vilhelmsen",
+    "Astrid Krag",
+    "Ole Sohn"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-10-13/news/politics/with-vilhelmsen-victory-long-sf-circus-draws-to-close",
+     "published": "2012-10-13"
+    }
+   ]
+  },
+  {
+   "id": "2012-121",
+   "date": "2012-10-20",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Wedding in Luxembourg",
+   "description": "Danish royals attend the wedding of Hereditary Grand Duke Guillaume of Luxembourg.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Luxembourg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/bryllup-i-luxembourg",
+     "published": "2012-10-20"
+    }
+   ]
+  },
+  {
+   "id": "2012-122",
+   "date": "2012-10-23",
+   "end_date": "2012-10-24",
+   "type": "politics_international",
+   "title": "State visit from Slovakia",
+   "description": "Slovak President Ivan Gašparovič makes a state visit with a gala banquet at Fredensborg and a business forum.",
+   "people": [
+    "Ivan Gašparovič",
+    "Margrethe II"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/pressemeddelelse-statsbesog-fra-slovakiet",
+     "published": "2012-08-27"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hm-dronningens-tale-ved-gallataffel-i-forbindelse-med-statsbesog-fra-slovakiet",
+     "published": "2012-10-23"
+    }
+   ]
+  },
+  {
+   "id": "2012-123",
+   "date": "2012-10-29",
+   "end_date": null,
+   "type": "health",
+   "title": "Christmas seal launched",
+   "description": "The Christmas seal (Julemærket) for 2012 is launched with royal participation.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/lancering-af-arets-julemarke",
+     "published": "2012-10-29"
+    }
+   ]
+  },
+  {
+   "id": "2012-124",
+   "date": "2012-10-31",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Arctic Command inaugurated in Nuuk",
+   "description": "The new joint Arctic Command is inaugurated in Nuuk in the presence of the Crown Prince.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Nuuk",
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/indvielse-af-arktisk-kommando",
+     "published": "2012-10-30"
+    }
+   ]
+  },
+  {
+   "id": "2012-125",
+   "date": "2012-11-06",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Fredensborg concert for entrepreneurs",
+   "description": "The royal couple hosts a concert at Fredensborg honouring entrepreneurs.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/fredensborgkoncert-for-ivarksattere",
+     "published": "2012-11-06"
+    }
+   ]
+  },
+  {
+   "id": "2012-126",
+   "date": "2012-11-07",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Obama re-elected",
+   "description": "Barack Obama wins a second term; Danish leaders congratulate him, and polls had shown overwhelming Danish support for Obama.",
+   "people": [
+    "Barack Obama",
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "USA"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    },
+    {
+     "url": "https://cphpost.dk/2012-11-13/news/international/the-eu-is-our-present-china-our-future-so-why-do-we-only-care-about-america",
+     "published": "2012-11-13"
+    }
+   ]
+  },
+  {
+   "id": "2012-127",
+   "date": "2012-11-11",
+   "end_date": null,
+   "type": "economy",
+   "title": "2013 budget agreed with Enhedslisten",
+   "description": "The government and Enhedslisten agree the 2013 budget: deficit halved, fat tax scrapped and sugar tax dropped, and jobless benefits extended for some until July 2013.",
+   "people": [
+    "Bjarne Corydon",
+    "Johanne Schmidt-Nielsen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://test.cphpost.dk/2012-11-11/news/politics/2013-budget-in-place-but-allies-unhappy",
+     "published": "2012-11-11"
+    },
+    {
+     "url": "https://test.cphpost.dk/2012-11-12/news/politics/2013-budget-whats-included",
+     "published": "2012-11-12"
+    },
+    {
+     "url": "https://cphpost.dk/2012-11-14/news/politics/opposition-condemns-secret-tax-increase",
+     "published": "2012-11-14"
+    }
+   ]
+  },
+  {
+   "id": "2012-128",
+   "date": "2012-11-11",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Princess Mary in Mozambique",
+   "description": "The Crown Princess inaugurates a centre for victims of gender-based violence in Beira.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Beira",
+    "Mozambique"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-besog-i-mozambique",
+     "published": "2012-11-08"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/besog-i-mozambique",
+     "published": "2012-11-12"
+    }
+   ]
+  },
+  {
+   "id": "2012-129",
+   "date": "2012-11-22",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Mary Foundation 'Netwerk' project",
+   "description": "The Mary Foundation marks its Netwerk project against social isolation.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/mary-fondens-projekt-netwerk",
+     "published": "2012-11-22"
+    }
+   ]
+  },
+  {
+   "id": "2012-130",
+   "date": "2012-11-23",
+   "end_date": "2012-12-07",
+   "type": "realm_greenland",
+   "title": "Greenland debates large-scale mining law",
+   "description": "Concern grows over a bill letting large mining projects such as London Mining's iron project use cheaper foreign, including Chinese, labour; Inatsisartut passes it in December.",
+   "people": [],
+   "places": [
+    "Nuuk",
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-11-23/general/as-greenland-mineral-vote-looms-concerns-abound",
+     "published": "2012-11-23"
+    },
+    {
+     "url": "https://londonminingnetwork.org/2012/12/greenland-passes-mining-projects-bill-opens-for-cheap-labour/",
+     "published": "2012-12"
+    }
+   ]
+  },
+  {
+   "id": "2012-131",
+   "date": "2012-12-03",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Former minister Ebba Strange dies",
+   "description": "SF politician Ebba Strange dies aged 83.",
+   "people": [
+    "Ebba Strange"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+     "published": "2012-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2012-132",
+   "date": "2012-12-04",
+   "end_date": "2012-12-06",
+   "type": "politics_domestic",
+   "title": "Culture minister Uffe Elbæk resigns",
+   "description": "Elbæk steps down amid criticism over ministry events held at AFUK, where his husband worked; Marianne Jelved becomes culture minister on 6 December.",
+   "people": [
+    "Uffe Elbæk",
+    "Marianne Jelved"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://test.cphpost.dk/2012-12-06/news/politics/marianne-jelved-named-new-culture-minister/",
+     "published": "2012-12-06"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/hkh-prins-joachim-modtager-ny-minister",
+     "published": "2012-12-06"
+    }
+   ]
+  },
+  {
+   "id": "2012-133",
+   "date": "2012-12-06",
+   "end_date": "2012-12-08",
+   "type": "royal_duty",
+   "title": "Crown couple's official visit to China",
+   "description": "Crown Prince Frederik and Crown Princess Mary make an official visit to China, 6-8 December.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Beijing",
+    "China"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/pressemeddelelse-kronprinsparret-aflagger-officielt-besog-i-kina",
+     "published": "2012-10-31"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-kronprinsparrets-officielle-besog-i-kina-den-6-8-december",
+     "published": "2012-12-03"
+    }
+   ]
+  },
+  {
+   "id": "2012-134",
+   "date": "2012-12-08",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Early winter storm brings heavy snow",
+   "description": "Up to 20 cm of snow falls across much of Denmark over the weekend, straining council budgets; more stormy weather forecast before Christmas.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-12-11/news/national/early-snowfall-a-pain-in-the-municipal-wallet",
+     "published": "2012-12-11"
+    },
+    {
+     "url": "https://cphpost.dk/2012-12-20/general/stormy-build-up-to-a-whitish-christmas",
+     "published": "2012-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2012-135",
+   "date": "2012-12-10",
+   "end_date": null,
+   "type": "sport",
+   "title": "Reception for Paralympians",
+   "description": "The Crown couple hosts a reception for Danish participants in the 2012 Paralympics.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/presseinformation-vedrorende-kronprinsparrets-reception-den-10-december-2012",
+     "published": "2012-12-07"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/reception-for-de-danske-deltagere-fra-de-paralympiske-lege-2012",
+     "published": "2012-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2012-136",
+   "date": "2012-12-11",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "House of Disability Organisations opened",
+   "description": "Royal opening of the new joint headquarters of Danish disability organisations in Taastrup.",
+   "people": [],
+   "places": [
+    "Taastrup"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/abning-af-handicaporganisationernes-hus",
+     "published": "2012-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2012-137",
+   "date": "2012-12-13",
+   "end_date": null,
+   "type": "culture",
+   "title": "'En kongelig affære' nominated for Golden Globe",
+   "description": "The Struensee drama is nominated for best foreign-language film at the Golden Globes.",
+   "people": [
+    "Nikolaj Arcel"
+   ],
+   "places": [
+    "Los Angeles"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://dfi.dk/en/node/33097",
+     "published": "2012-12-13"
+    },
+    {
+     "url": "https://trustnordisk.com/content/a-royal-affair-is-nominated-for-a-golden-globear",
+     "published": "2012-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2012-138",
+   "date": "2012-12",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Government proposes school reform",
+   "description": "The government presents a primary-school reform with a longer, more varied school day; new PISA-type results question the need for more hours.",
+   "people": [
+    "Christine Antorini"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-12-12/news/national/education-improvement-undermines-call-for-longer-school-day",
+     "published": "2012-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2012-139",
+   "date": "2012-12-20",
+   "end_date": null,
+   "type": "health",
+   "title": "Crown Princess patron of twin registries",
+   "description": "Crown Princess Mary becomes patron of the Danish twin registries.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kronprinsessen-protektor-for-tvillingregistre",
+     "published": "2012-12-20"
+    }
+   ]
+  }
+ ],
+ "late_events": [
+  {
+   "id": "2012-L01",
+   "date": "2012-12-23",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Pre-Christmas snowstorm",
+   "description": "DMI had warned of treacherous winter driving conditions for Sunday 23 December as a snowstorm approached.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://cphpost.dk/2012-12-20/general/stormy-build-up-to-a-whitish-christmas",
+     "published": "2012-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2012-L02",
+   "date": "2012-12-27",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Henrik tastes the Rosenborg wine",
+   "description": "The royal house publishes pictures of Prince Henrik sampling wine from Rosenborg's cellar.",
+   "people": [
+    "Prince Henrik"
+   ],
+   "places": [
+    "Rosenborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/hkh-prinsgemalen-smager-pa-rosenborgvinen",
+     "published": "2012-12-27"
+    }
+   ]
+  }
+ ],
+ "lookahead": [
+  {
+   "date": "2013-01-01",
+   "title": "New Year banquet and New Year courts 2013",
+   "why_relevant": "Royal New Year programme announced",
+   "source_url": "https://www.kongehuset.dk/menu/presse/meddelelser/nytaarskure-2013",
+   "source_published": "2012-11-12"
+  },
+  {
+   "date": "2013-01-13",
+   "title": "Golden Globe ceremony with 'En kongelig affære' nominated",
+   "why_relevant": "Danish film about Struensee and the royal court up for an award",
+   "source_url": "https://dfi.dk/en/node/33097",
+   "source_published": "2012-12-13"
+  },
+  {
+   "date": "2013-05-05",
+   "title": "Bicentenary of Søren Kierkegaard's birth",
+   "why_relevant": "Arithmetic: born 5 May 1813",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2013-05",
+   "title": "Eurovision Song Contest in Sweden (Malmö)",
+   "why_relevant": "Follows from Loreen's 2012 win; next door to Denmark",
+   "source_url": "https://da.wikipedia.org/w/index.php?oldid=6641387",
+   "source_published": "2012-12-18"
+  },
+  {
+   "date": "2013-05-26",
+   "title": "Crown Prince Frederik turns 45",
+   "why_relevant": "Arithmetic: born 26 May 1968",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2013-07",
+   "title": "Extended unemployment benefits for some expire",
+   "why_relevant": "2013 budget extended benefits until July 2013",
+   "source_url": "https://test.cphpost.dk/2012-11-11/news/politics/2013-budget-in-place-but-allies-unhappy",
+   "source_published": "2012-11-11"
+  },
+  {
+   "date": "2013-10",
+   "title": "70 years since the rescue of the Danish Jews",
+   "why_relevant": "Arithmetic: October 1943",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2013-11-19",
+   "title": "Municipal and regional elections",
+   "why_relevant": "Arithmetic: four-year cycle after November 2009 elections",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2013",
+   "title": "Greenland parliamentary election due",
+   "why_relevant": "Arithmetic: Inatsisartut elected June 2009 for four years",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2013",
+   "title": "Planned state visit to Chile by the Queen and Prince Henrik",
+   "why_relevant": "Announced by the royal house; exact dates not confirmed here",
+   "source_url": "https://www.kongehuset.dk/nyheder/regentparret-aflaegger-statsbesoeg-i-chile",
+   "source_published": "2012-10-05"
+  },
+  {
+   "date": "2013",
+   "title": "Folkeskole reform negotiations",
+   "why_relevant": "Government proposal of December 2012 to be negotiated",
+   "source_url": "https://cphpost.dk/2012-12-12/news/national/education-improvement-undermines-call-for-longer-school-day",
+   "source_published": "2012-12-12"
+  }
+ ],
+ "government": {
+  "prime_minister": "Helle Thorning-Schmidt",
+  "parties": [
+   "Socialdemokratiet",
+   "Det Radikale Venstre",
+   "Socialistisk Folkeparti"
+  ],
+  "election_date": null,
+  "changes_at_pm_office_or_court": [
+   "Annette Vilhelmsen replaces Villy Søvndal as SF leader (13 Oct) and Ole Sohn as business and growth minister (16 Oct)",
+   "Marianne Jelved replaces Uffe Elbæk as culture minister (6 Dec)",
+   "Kristian Thulesen Dahl succeeds Pia Kjærsgaard as DF leader (Sept)",
+   "New master of ceremonies at court announced 27 June"
+  ],
+  "source_urls": [
+   "https://da.wikipedia.org/wiki/Regeringen_Helle_Thorning-Schmidt_I",
+   "https://cphpost.dk/2012-10-13/news/politics/with-vilhelmsen-victory-long-sf-circus-draws-to-close",
+   "https://test.cphpost.dk/2012-12-06/news/politics/marianne-jelved-named-new-culture-minister/",
+   "https://www.kongehuset.dk/nyheder/ny-ceremonimester"
+  ]
+ },
+ "tone": {
+  "crisis_level": 1,
+  "dominant_kinds": [
+   "national_celebration",
+   "economic_strain",
+   "political_division",
+   "uncertainty"
+  ],
+  "valence": 1,
+  "rationale": "Queen's 40th jubilee, Princess Athena's birth, handball European title and Olympic golds gave a celebratory frame. Against it: euro crisis during the Danish EU presidency, negative rates, Cimber Sterling collapse, tens of thousands losing jobless benefits, SF turmoil and a minister's resignation. No Danish combat deaths in Afghanistan."
+ },
+ "open_questions": [
+  "Exact dates of the announced royal state visit to Chile (press release 5 Oct 2012) not verified; kongehuset.dk unreachable",
+  "Which royal made the 25 Nov 2012 visit to Brunei is not identified",
+  "Thulesen Dahl's formal election date (12 or 15 Sept) not confirmed from a dated source",
+  "No dated source found for Danish women's handball EM result (Dec 2012) or for Sandy Hook/Hurricane Sandy/Gaza coverage in Danish media"
+ ]
+}

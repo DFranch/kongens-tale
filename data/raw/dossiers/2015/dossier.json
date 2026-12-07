@@ -1,0 +1,4070 @@
+{
+ "year": 2015,
+ "cutoff": "2015-12-20",
+ "collected_at": "2026-12-07",
+ "wikipedia_asof": {
+  "da_revision_id": 8374034,
+  "da_revision_timestamp": "2015-12-04T16:02:21Z",
+  "en_page": "2015 in Denmark",
+  "en_revision_id": 691671070,
+  "en_revision_timestamp": "2015-11-21T12:30:10Z"
+ },
+ "events": [
+  {
+   "id": "2015-001",
+   "date": "2015-01-01",
+   "end_date": "2015-01-07",
+   "type": "royal_duty",
+   "title": "New Year banquet and New Year courts",
+   "description": "The Queen and Prince Henrik hold the New Year banquet at Amalienborg, followed by courts on 6-7 January with the gold coach ride to Christiansborg.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Amalienborg",
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/gaesteliste-ved-nytaarstaffel-1-januar-2015",
+     "published": "2015-01-01"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/guldkaret",
+     "published": "2015-01-05"
+    }
+   ]
+  },
+  {
+   "id": "2015-002",
+   "date": "2015-01-01",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "PM Thorning-Schmidt's New Year address defends record",
+   "description": "In an election year, Prime Minister Helle Thorning-Schmidt uses her New Year address to defend her government's economic record.",
+   "people": [
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150101/pm-uses-new-years-speech-to-defend-her-record",
+     "published": "2015-01-01"
+    }
+   ]
+  },
+  {
+   "id": "2015-003",
+   "date": "2015-01-07",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Charlie Hebdo attack in Paris echoes in Denmark",
+   "description": "Gunmen kill 12 at the French satirical magazine Charlie Hebdo. Danish media link it to the 2005 Muhammad cartoons; Jyllands-Posten raises security and declines to reprint the drawings.",
+   "people": [
+    "Helle Thorning-Schmidt",
+    "Kurt Westergaard"
+   ],
+   "places": [
+    "Paris",
+    "Aarhus"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150107/danish-pm-condemns-brutal-attack-on-french-magazine",
+     "published": "2015-01-07"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150108/jyllands-posten-cites-safety-in-charlie-hebdo-decision",
+     "published": "2015-01-08"
+    }
+   ]
+  },
+  {
+   "id": "2015-004",
+   "date": "2015-01-10",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Storm Egon and a second storm hit Denmark",
+   "description": "Two storms in quick succession batter Denmark with gusts up to 35 m/s, closing bridges and disrupting traffic.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150111/double-storms-wallop-denmark",
+     "published": "2015-01-11"
+    }
+   ]
+  },
+  {
+   "id": "2015-005",
+   "date": "2015-01-11",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Thorning-Schmidt joins Paris unity march",
+   "description": "The Danish prime minister marches with European leaders in Paris after the attacks, saying France is not alone.",
+   "people": [
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Paris"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150111/danish-pm-to-join-european-leaders-at-paris-rally",
+     "published": "2015-01-11"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150112/thorning-paris-rally-france-not-alone",
+     "published": "2015-01-12"
+    }
+   ]
+  },
+  {
+   "id": "2015-006",
+   "date": "2015-01-12",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Crown Prince's trip over closed Great Belt Bridge criticised",
+   "description": "Crown Prince Frederik's car crossed the Great Belt Bridge and back while it was closed to other motorists in a storm, drawing sharp criticism; a bodyguard is later charged.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Great Belt Bridge"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150112/prince-frederiks-bridge-trip-creates-storm-of-controversy",
+     "published": "2015-01-12"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150413/agent-charged-for-prince-frederiks-infamous-bridge-trip",
+     "published": "2015-04-13"
+    }
+   ]
+  },
+  {
+   "id": "2015-007",
+   "date": "2015-01-19",
+   "end_date": "2015-02-05",
+   "type": "economy",
+   "title": "Nationalbank cuts rates repeatedly to defend krone peg",
+   "description": "After the Swiss franc shock, Danmarks Nationalbank cuts its deposit rate four times in three weeks, to minus 0.75 percent, and halts government bond issuance to defend the peg to the euro.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150119/danish-central-bank-cuts-deposit-rate-as-euro-weakens",
+     "published": "2015-01-19"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150129/danish-central-bank-slashes-deposit-rate-again",
+     "published": "2015-01-29"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150205/denmark-cuts-deposit-rate-further-below-zero",
+     "published": "2015-02-05"
+    }
+   ]
+  },
+  {
+   "id": "2015-008",
+   "date": "2015-01-23",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Asylum applications doubled in 2014",
+   "description": "Figures show asylum seekers in Denmark doubled in 2014, mainly Syrians and Eritreans, fuelling the immigration debate ahead of the election.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150123/denmark-asylum-seekers-refugee-double-2014",
+     "published": "2015-01-23"
+    }
+   ]
+  },
+  {
+   "id": "2015-009",
+   "date": "2015-01-27",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "70 years since the liberation of Auschwitz",
+   "description": "Denmark marks the 70th anniversary of the liberation of Auschwitz.",
+   "people": [],
+   "places": [
+    "Auschwitz"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/70-aaret-for-befrielsen-af-koncentrationslejren-auschwitz",
+     "published": "2015-01-27"
+    }
+   ]
+  },
+  {
+   "id": "2015-010",
+   "date": "2015-01-27",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Government adopts anti-radicalisation plan",
+   "description": "The government presents a plan against radicalisation and extremism, including exit programmes and prison measures.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150127/denmark-passes-new-anti-radicalisation-plan",
+     "published": "2015-01-27"
+    }
+   ]
+  },
+  {
+   "id": "2015-011",
+   "date": "2015-01-28",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark out of men's handball World Championship",
+   "description": "Denmark's men are knocked out in the quarterfinals of the World Championship in Qatar; France beat hosts Qatar in the final on 1 February.",
+   "people": [],
+   "places": [
+    "Qatar"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2015-012",
+   "date": "2015-01-28",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen's 75th birthday programme announced; Princess Nathalie has a daughter",
+   "description": "The court publishes the programme for the Queen's 75th birthday celebrations. The same day Princess Benedikte's daughter Nathalie gives birth to a girl in Bad Berleburg.",
+   "people": [
+    "Margrethe II",
+    "Princess Benedikte",
+    "Princess Nathalie"
+   ],
+   "places": [
+    "Bad Berleburg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/begivenheder-i-forbindelse-med-hendes-majestat-dronningens-75-ars-fodselsdag",
+     "published": "2015-01-28"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/hh-prinsesse-nathalie-har-fodt",
+     "published": "2015-01-29"
+    }
+   ]
+  },
+  {
+   "id": "2015-013",
+   "date": "2015-01-31",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Danmarks Indsamling with royal support",
+   "description": "The annual national TV fundraiser closes on DR1; the royal foundations donate 750,000 kroner and the Crown Prince couple attend.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/danmarks-indsamling-2015",
+     "published": "2015-01-31"
+    }
+   ]
+  },
+  {
+   "id": "2015-014",
+   "date": "2015-02-06",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Film director Kathrine Windfeld dies",
+   "description": "Director Kathrine Windfeld, known for 'Hamilton' and TV crime series, dies aged 48.",
+   "people": [
+    "Kathrine Windfeld"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=691671070",
+     "published": "2015-11-21"
+    }
+   ]
+  },
+  {
+   "id": "2015-015",
+   "date": "2015-02-07",
+   "end_date": null,
+   "type": "culture",
+   "title": "Anti Social Media wins Dansk Melodi Grand Prix",
+   "description": "Boy band Anti Social Media wins the national final with 'The Way You Are' and will represent Denmark at Eurovision in Vienna.",
+   "people": [
+    "Anti Social Media"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150208/denmark-to-send-boy-band-to-2015-eurovision",
+     "published": "2015-02-08"
+    }
+   ]
+  },
+  {
+   "id": "2015-016",
+   "date": "2015-02-10",
+   "end_date": null,
+   "type": "economy",
+   "title": "Denmark slips into deflation",
+   "description": "Falling oil prices push Danish consumer prices into negative territory for the first time in decades.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150210/denmark-slips-into-deflation-as-oil-prices-drop",
+     "published": "2015-02-10"
+    }
+   ]
+  },
+  {
+   "id": "2015-017",
+   "date": "2015-02-12",
+   "end_date": null,
+   "type": "culture",
+   "title": "Mads Nissen wins World Press Photo",
+   "description": "Politiken photographer Mads Nissen wins World Press Photo of the Year for his image of a gay couple in Russia.",
+   "people": [
+    "Mads Nissen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=691671070",
+     "published": "2015-11-21"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150212/danish-photographer-wins-world-press-photo",
+     "published": "2015-02-12"
+    }
+   ]
+  },
+  {
+   "id": "2015-018",
+   "date": "2015-02-14",
+   "end_date": "2015-02-15",
+   "type": "terror_crime",
+   "title": "Terror attacks in Copenhagen: Krudttønden and synagogue",
+   "description": "A gunman attacks a free-speech meeting at Krudttønden, killing filmmaker Finn Nørgaard, then kills volunteer guard Dan Uzan at the Great Synagogue. Police shoot the attacker, Omar El-Hussein, at Nørrebro.",
+   "people": [
+    "Finn Nørgaard",
+    "Dan Uzan",
+    "Lars Vilks",
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Østerbro",
+    "Krystalgade",
+    "Nørrebro"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=691671070",
+     "published": "2015-11-21"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150215/danish-pm-calls-copenhagen-shooting-terror-attack",
+     "published": "2015-02-15"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150215/man-killed-by-copenhagen-police-after-gun-attacks",
+     "published": "2015-02-15"
+    }
+   ]
+  },
+  {
+   "id": "2015-019",
+   "date": "2015-02-15",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen's statement after the Copenhagen attacks",
+   "description": "The Queen expresses grief for the two killed, sympathy to the wounded police officers, thanks to the police and urges Danes to stand together around shared values.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningens-udtalelser-i-forbindelse-med-weekendens-begivenheder",
+     "published": "2015-02-15"
+    }
+   ]
+  },
+  {
+   "id": "2015-020",
+   "date": "2015-02-16",
+   "end_date": "2015-02-18",
+   "type": "royal_duty",
+   "title": "Crown Princess Mary visits Ethiopia",
+   "description": "Mary travels with the development minister to Ethiopia, focusing on women's health in humanitarian crises and female genital mutilation, visiting a refugee camp in Gambella.",
+   "people": [
+    "Crown Princess Mary",
+    "Mogens Jensen"
+   ],
+   "places": [
+    "Ethiopia",
+    "Gambella",
+    "Addis Ababa"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hkh-kronprinsessen-besoger-etiopien",
+     "published": "2015-02-09"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hkh-kronprinsessen-besoger-flygtningelejr-i-gambella",
+     "published": "2015-02-16"
+    }
+   ]
+  },
+  {
+   "id": "2015-021",
+   "date": "2015-02-16",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Mass memorial gatherings after the shootings",
+   "description": "Tens of thousands attend memorial gatherings across Denmark; the Crown Prince couple and government attend the Copenhagen ceremony. Two men are detained for aiding the gunman.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150216/copenhagen-shooting-victims-remembered",
+     "published": "2015-02-16"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150216/two-detained-for-aiding-copenhagen-gunman",
+     "published": "2015-02-16"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/besoeg-ved-koebenhavns-politigaard",
+     "published": "2015-02-16"
+    }
+   ]
+  },
+  {
+   "id": "2015-022",
+   "date": "2015-02-19",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Government announces anti-terror package",
+   "description": "After the attacks the government presents nearly one billion kroner for intelligence services and police, and the debate on integration and free speech intensifies.",
+   "people": [
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150219/denmark-announces-new-anti-terror-initiatives",
+     "published": "2015-02-19"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150219/copenhagen-attacks-renew-integration-debate",
+     "published": "2015-02-19"
+    }
+   ]
+  },
+  {
+   "id": "2015-023",
+   "date": "2015-02-20",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Henrik says he should be king",
+   "description": "In a Dutch TV interview, the Prince Consort says he will never accept not being treated as the Queen's equal; the remarks stir debate.",
+   "people": [
+    "Prince Henrik"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150220/prince-henrik-i-should-be-king",
+     "published": "2015-02-20"
+    }
+   ]
+  },
+  {
+   "id": "2015-024",
+   "date": "2015-02-24",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Uffe Elbæk's Alternativet set to run",
+   "description": "The new green party Alternativet, founded by Uffe Elbæk, qualifies to stand in the coming general election.",
+   "people": [
+    "Uffe Elbæk"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150224/danes-to-have-an-alternative-at-upcoming-election",
+     "published": "2015-02-24"
+    }
+   ]
+  },
+  {
+   "id": "2015-025",
+   "date": "2015-02-25",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "Faroese journalists convicted in customs-case libel trial",
+   "description": "Four journalists are convicted of defaming Faroese finance minister Jørgen Niclasen in the so-called customs case.",
+   "people": [
+    "Jørgen Niclasen"
+   ],
+   "places": [
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2015-026",
+   "date": "2015-03-02",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Nurse arrested over deaths at Nykøbing Falster Hospital",
+   "description": "A 29-year-old nurse is detained after suspicious deaths of patients at Nykøbing Falster Hospital; she is later charged.",
+   "people": [],
+   "places": [
+    "Nykøbing Falster"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150302/mysterious-deaths-at-danish-hospital-lead-to-arrest",
+     "published": "2015-03-02"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150313/hospital-worker-charged-for-three-mysterious-deaths",
+     "published": "2015-03-13"
+    }
+   ]
+  },
+  {
+   "id": "2015-027",
+   "date": "2015-03-17",
+   "end_date": "2015-03-19",
+   "type": "royal_duty",
+   "title": "Dutch state visit",
+   "description": "King Willem-Alexander and Queen Máxima pay a state visit to Denmark focused on green innovative growth, with a gala banquet at Christiansborg and a visit to Samsø.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik",
+    "Willem-Alexander",
+    "Máxima"
+   ],
+   "places": [
+    "Copenhagen",
+    "Fredensborg",
+    "Samsø"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=691671070",
+     "published": "2015-11-21"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/statsbesog-fra-nederlandene-med-fokus-pa-innovativ-gron-vakst",
+     "published": "2015-02-20"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-statsbesog-fra-nederlandene",
+     "published": "2015-03-13"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/besog-pa-samso",
+     "published": "2015-03-18"
+    }
+   ]
+  },
+  {
+   "id": "2015-028",
+   "date": "2015-03-18",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Shots fired at Fisketorvet shopping centre",
+   "description": "Shots are fired in Copenhagen's Fisketorvet mall in a gang-related incident, causing panic weeks after the terror attack.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150318/breaking-shots-fired-at-copenhagen-shopping-mall",
+     "published": "2015-03-18"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150323/three-jailed-in-copenhagen-mall-shooting",
+     "published": "2015-03-23"
+    }
+   ]
+  },
+  {
+   "id": "2015-029",
+   "date": "2015-03-20",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "Partial solar eclipse over Denmark",
+   "description": "A total eclipse is seen in the Faroe Islands and about 84 percent of the sun is covered in Denmark; Danes fly to the Faroes to watch.",
+   "people": [],
+   "places": [
+    "Faroe Islands",
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150320/solar-eclipse-denmark-faroe-islands",
+     "published": "2015-03-20"
+    }
+   ]
+  },
+  {
+   "id": "2015-030",
+   "date": "2015-03-21",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Musician Jørgen Ingmann dies",
+   "description": "Guitarist Jørgen Ingmann, Eurovision winner of 1963 with Grethe Ingmann, dies aged 89.",
+   "people": [
+    "Jørgen Ingmann"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?oldid=691671070",
+     "published": "2015-11-21"
+    }
+   ]
+  },
+  {
+   "id": "2015-031",
+   "date": "2015-03-21",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Russian ambassador warns of nuclear targeting",
+   "description": "Russia's ambassador writes that Danish warships would become targets if Denmark joins NATO missile defence, prompting sharp Danish reactions.",
+   "people": [],
+   "places": [
+    "Denmark",
+    "Russia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150321/russia-threatens-denmark-with-nuclear-attack",
+     "published": "2015-03-21"
+    }
+   ]
+  },
+  {
+   "id": "2015-032",
+   "date": "2015-03-24",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Germanwings crash in the Alps; one Dane on board",
+   "description": "A Germanwings airliner is deliberately crashed in the French Alps by its co-pilot, killing all 150 aboard, including one Dane.",
+   "people": [],
+   "places": [
+    "French Alps"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150324/germanwings-one-dane-confirmed-on-board",
+     "published": "2015-03-24"
+    }
+   ]
+  },
+  {
+   "id": "2015-033",
+   "date": "2015-03-25",
+   "end_date": null,
+   "type": "economy",
+   "title": "DONG sale cost billions, report says",
+   "description": "A report finds the state lost billions on the 2014 sale of DONG shares to Goldman Sachs; criticism of the finance minister follows.",
+   "people": [
+    "Bjarne Corydon"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150325/denmark-lost-billions-on-goldman-sachs-dong-sale-report",
+     "published": "2015-03-25"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150508/finance-minister-rapped-over-goldman-sachs-deal",
+     "published": "2015-05-08"
+    }
+   ]
+  },
+  {
+   "id": "2015-034",
+   "date": "2015-03-25",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen's 75th: costume exhibition opens",
+   "description": "The exhibition 'Hendes Majestæt Dronningen 75 år - en dragtkavalkade' opens at Frederiksborg Castle.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Frederiksborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/begivenheder-i-forbindelse-med-hendes-majestat-dronningens-75-ars-fodselsdag",
+     "published": "2015-01-28"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hendes-majestat-dronningen-75-ar--en-dragtkavalkade",
+     "published": "2015-03-24"
+    }
+   ]
+  },
+  {
+   "id": "2015-035",
+   "date": "2015-03-26",
+   "end_date": "2015-03-28",
+   "type": "royal_duty",
+   "title": "Crown Prince couple lead Greenland promotion in Japan",
+   "description": "Frederik and Mary lead a Greenland trade promotion in Tokyo with Greenland premier Kim Kielsen.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Kim Kielsen"
+   ],
+   "places": [
+    "Tokyo"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/kronprinsparret-deltager-i-gronlandsfremstod-i-japan",
+     "published": "2015-02-06"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-gronlandsfremstod-i-japan",
+     "published": "2015-03-25"
+    }
+   ]
+  },
+  {
+   "id": "2015-036",
+   "date": "2015-03-26",
+   "end_date": null,
+   "type": "health",
+   "title": "TV 2 documentary on HPV vaccine side effects",
+   "description": "A TV 2 documentary on girls reporting illness after the HPV vaccine triggers debate and falling vaccination rates; the EU later reviews the vaccine.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150713/cancer-vaccines-under-investigation-by-eu",
+     "published": "2015-07-13"
+    }
+   ]
+  },
+  {
+   "id": "2015-037",
+   "date": "2015-04-04",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Author Klaus Rifbjerg dies",
+   "description": "Klaus Rifbjerg, one of Denmark's most prolific and influential writers, dies aged 83.",
+   "people": [
+    "Klaus Rifbjerg"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150407/major-danish-author-passes-away",
+     "published": "2015-04-07"
+    }
+   ]
+  },
+  {
+   "id": "2015-038",
+   "date": "2015-04-08",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen's 75th celebrated in Aarhus; princes promoted",
+   "description": "Gala evening in Musikhuset Aarhus with coach ride; at Marselisborg the Crown Prince is made rear admiral and major general and Prince Joachim colonel of the reserve.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik",
+    "Prince Joachim"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/foedselsdagsfejring-i-aarhus-den-8-april",
+     "published": "2015-04-08"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/militaere-udnaevnelser-til-dkh-kronprinsen-og-prins-joachim",
+     "published": "2015-04-09"
+    }
+   ]
+  },
+  {
+   "id": "2015-039",
+   "date": "2015-04-09",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "75 years since the German occupation",
+   "description": "Denmark marks 75 years since the German invasion of 9 April 1940; the Crown Princess attends a memorial in Aabenraa and the film '9. april' is in cinemas.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Aabenraa",
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/markering-af-75-aaret-for-besaettelsen-9-april-1940",
+     "published": "2015-04-09"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150409/denmark-remembers-75-years-since-nazi-germany-invasion",
+     "published": "2015-04-09"
+    }
+   ]
+  },
+  {
+   "id": "2015-040",
+   "date": "2015-04-12",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen speaks on immigration in birthday interview",
+   "description": "In a Berlingske interview ahead of her birthday, the Queen says Danes underestimated the challenges of integration, a rare comment on a political topic.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150412/queen-margrethe-wades-in-to-immigration-debate",
+     "published": "2015-04-12"
+    }
+   ]
+  },
+  {
+   "id": "2015-041",
+   "date": "2015-04-15",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Gala banquet at Christiansborg for the Queen's 75th",
+   "description": "Parliament and government hold a gala banquet at Christiansborg for the Queen's 75th birthday, with speeches by the Queen and the Crown Prince.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/gasteliste-ved-gallataffel-pa-christiansborg-slot",
+     "published": "2015-04-15"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hm-dronningens-tale-i-anledning-af-dronningens-75-ars-fodselsdag",
+     "published": "2015-04-15"
+    }
+   ]
+  },
+  {
+   "id": "2015-042",
+   "date": "2015-04-16",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Queen Margrethe turns 75",
+   "description": "Crowds fill Amalienborg Palace Square as the royal family appears on the balcony; coach ride to Copenhagen City Hall and dinner at Fredensborg. Prince Henrik's absence is noted.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik",
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Amalienborg",
+    "Copenhagen",
+    "Fredensborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-foedselsdagsfejring-den-16-april",
+     "published": "2015-04-16"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150415/queen-margrethe-has-danes-backing-as-she-hits-75",
+     "published": "2015-04-15"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150416/denmark-queen-margrethe-birthday-video",
+     "published": "2015-04-16"
+    }
+   ]
+  },
+  {
+   "id": "2015-043",
+   "date": "2015-04-20",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Mediterranean migrant drownings",
+   "description": "Some 800 migrants drown off Libya; Danish ministers say the EU must do more, and Denmark later sends a surveillance plane.",
+   "people": [],
+   "places": [
+    "Mediterranean"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150420/denmark-eu-needs-to-do-more-to-prevent-mass-drownings",
+     "published": "2015-04-20"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150518/denmark-to-send-surveillance-plane-over-mediterranean",
+     "published": "2015-05-18"
+    }
+   ]
+  },
+  {
+   "id": "2015-044",
+   "date": "2015-04-21",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Consort drops wine production in Cahors",
+   "description": "Prince Henrik leases out wine production at Château de Cayx after 40 years; his trip to Venice after the birthday draws comment.",
+   "people": [
+    "Prince Henrik"
+   ],
+   "places": [
+    "Cahors"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/chateau-de-cayx-salg-og-produktion-af-vin-bliver-bortforpagtet",
+     "published": "2015-04-21"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150422/prince-henrik-in-hot-water-following-queens-birthday",
+     "published": "2015-04-22"
+    }
+   ]
+  },
+  {
+   "id": "2015-045",
+   "date": "2015-04-23",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Prince opens Green Solution House on Bornholm",
+   "description": "The Crown Prince inaugurates the sustainable conference hotel Green Solution House in Rønne.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Rønne"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/indvielse-af-green-solution-house",
+     "published": "2015-04-23"
+    }
+   ]
+  },
+  {
+   "id": "2015-046",
+   "date": "2015-04-25",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Nepal earthquake; Danes missing",
+   "description": "A powerful earthquake kills thousands in Nepal; Denmark sends aid and works to locate missing Danish travellers.",
+   "people": [],
+   "places": [
+    "Nepal"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150426/denmark-sends-aid-to-nepal-following-earthquake",
+     "published": "2015-04-26"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150427/nepal-earthquake-danes-missing-un-communication-centre",
+     "published": "2015-04-27"
+    }
+   ]
+  },
+  {
+   "id": "2015-047",
+   "date": "2015-04-28",
+   "end_date": "2015-05-07",
+   "type": "economy",
+   "title": "Iran seizes Maersk-chartered cargo ship",
+   "description": "Iran seizes the Maersk Tigris in the Strait of Hormuz over a legal dispute; the ship and crew are released on 7 May.",
+   "people": [],
+   "places": [
+    "Strait of Hormuz"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150429/maersk-says-crew-safe-on-cargo-ship-seized-by-iran",
+     "published": "2015-04-29"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150507/iran-releases-seized-maersk-cargo-ship",
+     "published": "2015-05-07"
+    }
+   ]
+  },
+  {
+   "id": "2015-048",
+   "date": "2015-05-04",
+   "end_date": "2015-05-05",
+   "type": "anniversary",
+   "title": "70 years since Denmark's liberation",
+   "description": "The Queen attends the commemoration in Mindelunden on 4 May with the prime minister; the Crown Prince couple join the official events on 5 May.",
+   "people": [
+    "Margrethe II",
+    "Helle Thorning-Schmidt",
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Mindelunden",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/markering-af-70-aars-dagene-for-danmarks-befrielse",
+     "published": "2015-05-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150504/denmark-celebrates-70-years-of-freedom-ww2",
+     "published": "2015-05-04"
+    }
+   ]
+  },
+  {
+   "id": "2015-049",
+   "date": "2015-05-06",
+   "end_date": null,
+   "type": "war_security",
+   "title": "PET chief steps down",
+   "description": "The head of the security service PET, Jens Madsen, leaves his post after criticism following the February attacks.",
+   "people": [
+    "Jens Madsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150506/danish-security-agency-head-steps-down",
+     "published": "2015-05-06"
+    }
+   ]
+  },
+  {
+   "id": "2015-050",
+   "date": "2015-05-10",
+   "end_date": null,
+   "type": "culture",
+   "title": "Bridgewalking opens on old Little Belt Bridge",
+   "description": "Crown Princess Mary opens a guided walk atop the 1935 Little Belt Bridge.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Middelfart"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150511/crown-princess-mary-opens-denmarks-bridge-walking-attraction",
+     "published": "2015-05-11"
+    }
+   ]
+  },
+  {
+   "id": "2015-051",
+   "date": "2015-05-15",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Designer Jacob Jensen dies",
+   "description": "Industrial designer Jacob Jensen, known for Bang & Olufsen products, dies aged 88.",
+   "people": [
+    "Jacob Jensen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2015-052",
+   "date": "2015-05-19",
+   "end_date": "2015-05-21",
+   "type": "royal_duty",
+   "title": "Crown Prince couple lead trade mission to Germany",
+   "description": "Frederik and Mary head a business delegation under the theme 'Danish Living' in Hamburg and Munich.",
+   "people": [
+    "Crown Prince Frederik",
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "Hamburg",
+    "Munich"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/kronprinsparret-besoger-tyskland",
+     "published": "2015-03-09"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-erhvervsfremstod-i-tyskland",
+     "published": "2015-05-15"
+    }
+   ]
+  },
+  {
+   "id": "2015-053",
+   "date": "2015-05-21",
+   "end_date": null,
+   "type": "culture",
+   "title": "Denmark out of Eurovision semi-final",
+   "description": "Anti Social Media fail to qualify for the Eurovision final in Vienna; Sweden's Måns Zelmerlöw wins on 23 May.",
+   "people": [
+    "Anti Social Media"
+   ],
+   "places": [
+    "Vienna"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150519/6-things-to-know-about-denmarks-eurovision-entry",
+     "published": "2015-05-19"
+    }
+   ]
+  },
+  {
+   "id": "2015-054",
+   "date": "2015-05-26",
+   "end_date": null,
+   "type": "economy",
+   "title": "Government says Denmark is out of the crisis",
+   "description": "The prime minister declares the economy out of the crisis after seven quarters of growth, as the economic council presents its forecast.",
+   "people": [
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150526/denmark-is-out-of-the-crisis-pm-wise-men",
+     "published": "2015-05-26"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150529/denmark-goes-to-polls-on-seven-quarters-of-growth",
+     "published": "2015-05-29"
+    }
+   ]
+  },
+  {
+   "id": "2015-055",
+   "date": "2015-05-27",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "General election called for 18 June",
+   "description": "Prime Minister Helle Thorning-Schmidt calls a general election for 18 June; immigration and welfare dominate the campaign.",
+   "people": [
+    "Helle Thorning-Schmidt",
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2015_May_27",
+     "published": "2015-05-27"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150527/what-you-need-to-know-about-denmarks-election",
+     "published": "2015-05-27"
+    }
+   ]
+  },
+  {
+   "id": "2015-056",
+   "date": "2015-05-27",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Greenland approves same-sex marriage",
+   "description": "Greenland's parliament unanimously votes to introduce same-sex marriage from 1 October.",
+   "people": [],
+   "places": [
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2015_May_27",
+     "published": "2015-05-27"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150528/greenland-approves-same-sex-marriage",
+     "published": "2015-05-28"
+    }
+   ]
+  },
+  {
+   "id": "2015-057",
+   "date": "2015-06-04",
+   "end_date": "2015-06-05",
+   "type": "anniversary",
+   "title": "Centenary of 1915 constitution and women's vote",
+   "description": "The royal family joins Parliament and government in marking 100 years of the 1915 constitution, which gave women the vote, with a show and a jubilee session on 5 June.",
+   "people": [
+    "Margrethe II",
+    "Crown Prince Frederik",
+    "Crown Princess Mary",
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Christiansborg",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/markering-af-100-ars-dagen-for-1915-grundloven",
+     "published": "2015-06-05"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150604/denmark-marks-100-years-of-womens-right-to-vote",
+     "published": "2015-06-04"
+    }
+   ]
+  },
+  {
+   "id": "2015-058",
+   "date": "2015-06-06",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Muslim cemetery vandalised",
+   "description": "Dozens of graves at a Muslim cemetery in Brøndby are vandalised, prompting calls for unity.",
+   "people": [],
+   "places": [
+    "Brøndby"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150606/muslim-cemetery-vandalized-near-copenhagen",
+     "published": "2015-06-06"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150608/calls-for-unity-in-wake-of-muslim-cemetery-desecration",
+     "published": "2015-06-08"
+    }
+   ]
+  },
+  {
+   "id": "2015-059",
+   "date": "2015-06-09",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Carl Nielsen 150th anniversary gala",
+   "description": "A gala concert marks 150 years since composer Carl Nielsen's birth, attended by the royal family.",
+   "people": [
+    "Carl Nielsen",
+    "Margrethe II"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/gallakoncert-i-anledning-af-carl-nielsens-150-aars-dag",
+     "published": "2015-06-09"
+    }
+   ]
+  },
+  {
+   "id": "2015-060",
+   "date": "2015-06-10",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal visit to the Faroe Islands postponed",
+   "description": "The Queen's planned 15-18 June visit to the Faroe Islands aboard Dannebrog is postponed because of the general election.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Faroe Islands"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/akkreditering-regentparret-besoger-faroerne",
+     "published": "2015-04-24"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/regentparrets-besog-pa-faroerne-udsattes",
+     "published": "2015-06-10"
+    }
+   ]
+  },
+  {
+   "id": "2015-061",
+   "date": "2015-06-18",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "General election: blue bloc wins, DF second largest",
+   "description": "The blue bloc wins 90 seats. Danish People's Party gets a record 21 percent and becomes the second-largest party; Social Democrats remain largest. Thorning-Schmidt concedes and quits as party leader.",
+   "people": [
+    "Lars Løkke Rasmussen",
+    "Helle Thorning-Schmidt",
+    "Kristian Thulesen Dahl"
+   ],
+   "places": [
+    "Denmark",
+    "Greenland",
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2015_June_19",
+     "published": "2015-06-19"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150619/danish-far-right-secures-blue-bloc-win",
+     "published": "2015-06-19"
+    }
+   ]
+  },
+  {
+   "id": "2015-062",
+   "date": "2015-06-19",
+   "end_date": "2015-06-22",
+   "type": "royal_duty",
+   "title": "Queen leads government formation rounds",
+   "description": "The Queen receives Thorning-Schmidt's resignation and holds royal rounds; on 22 June Lars Løkke Rasmussen is appointed to lead negotiations.",
+   "people": [
+    "Margrethe II",
+    "Helle Thorning-Schmidt",
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/hendes-majestat-dronningen-modtog-statsminister-helle-thorning-schmidt",
+     "published": "2015-06-19"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/lars-lokke-rasmussen-udpeget-som-forhandlingsleder",
+     "published": "2015-06-22"
+    }
+   ]
+  },
+  {
+   "id": "2015-063",
+   "date": "2015-06-24",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "Sea Shepherd campaign against Faroese pilot-whale hunt",
+   "description": "Sea Shepherd launches a campaign against the grindadráp; Danish navy support for Faroese police draws criticism, and activists are arrested in July and convicted in August.",
+   "people": [],
+   "places": [
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150624/sea-shepherd-faroe-islands-denmark",
+     "published": "2015-06-24"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150722/anti-whaling-activists-arrested-in-faroe-islands",
+     "published": "2015-07-22"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150807/faroe-court-convicts-five-anti-whaling-activists",
+     "published": "2015-08-07"
+    }
+   ]
+  },
+  {
+   "id": "2015-064",
+   "date": "2015-06-25",
+   "end_date": null,
+   "type": "war_security",
+   "title": "New Special Operations Command established",
+   "description": "The Crown Prince attends the founding parade of a joint special forces command at Aalborg Air Station.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Aalborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/ny-faelleskommando-for-specialstyrkerne",
+     "published": "2015-06-25"
+    }
+   ]
+  },
+  {
+   "id": "2015-065",
+   "date": "2015-06-28",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Løkke Rasmussen forms one-party Venstre government",
+   "description": "Lars Løkke Rasmussen becomes prime minister of a Venstre minority government with 17 ministers, supported by DF, LA and the Conservatives; Mette Frederiksen takes over the Social Democrats.",
+   "people": [
+    "Lars Løkke Rasmussen",
+    "Kristian Jensen",
+    "Claus Hjort Frederiksen",
+    "Inger Støjberg",
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/forhandlinger-gennemfort-regeringsdannelse",
+     "published": "2015-06-27"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150628/here-is-denmarks-new-government",
+     "published": "2015-06-28"
+    }
+   ]
+  },
+  {
+   "id": "2015-066",
+   "date": "2015-06-29",
+   "end_date": null,
+   "type": "economy",
+   "title": "Greek crisis rattles Danish markets",
+   "description": "Greece's referendum call and capital controls send Copenhagen shares down; Denmark later contributes to the bridge loan, causing criticism.",
+   "people": [],
+   "places": [
+    "Greece"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150629/greece-grexit-danish-stocks-plummet",
+     "published": "2015-06-29"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150717/danish-bailout-loan-to-greece-meets-heavy-criticism",
+     "published": "2015-07-17"
+    }
+   ]
+  },
+  {
+   "id": "2015-067",
+   "date": "2015-07-01",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Government cuts benefits for refugees",
+   "description": "The new government proposes a lower 'integration benefit' for newcomers to reduce asylum numbers; it passes on 26 August despite UNHCR criticism.",
+   "people": [
+    "Inger Støjberg"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150701/denmark-government-to-reduce-asylum-seeker-benefits",
+     "published": "2015-07-01"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150826/denmark-passes-controversial-refugee-benefit-cuts",
+     "published": "2015-08-26"
+    }
+   ]
+  },
+  {
+   "id": "2015-068",
+   "date": "2015-07-02",
+   "end_date": "2015-07-04",
+   "type": "culture",
+   "title": "Roskilde Festival with Paul McCartney",
+   "description": "Roskilde Festival 2015 sells out, headlined by Paul McCartney.",
+   "people": [
+    "Paul McCartney"
+   ],
+   "places": [
+    "Roskilde"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150312/mccartney-gig-leads-to-saturday-sell-out-at-roskilde",
+     "published": "2015-03-12"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150705/best-concerts-roskilde-festival-2015",
+     "published": "2015-07-05"
+    }
+   ]
+  },
+  {
+   "id": "2015-069",
+   "date": "2015-07-03",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "New government closes Iraq war inquiry",
+   "description": "Debate on Denmark's entry into the Iraq war revives as the new government ends the Iraq-Afghanistan commission.",
+   "people": [
+    "Anders Fogh Rasmussen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150703/former-danish-pm-fogh-lied-about-iraq-war",
+     "published": "2015-07-03"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150706/denmarks-involvement-in-iraq-war-faces-new-questions",
+     "published": "2015-07-06"
+    }
+   ]
+  },
+  {
+   "id": "2015-070",
+   "date": "2015-07-03",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Pia Kjærsgaard elected Speaker of the Folketing",
+   "description": "DF founder Pia Kjærsgaard becomes Speaker of Parliament; some opponents protest.",
+   "people": [
+    "Pia Kjærsgaard"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150703/former-df-leader-speaker-of-danish-parliament",
+     "published": "2015-07-03"
+    }
+   ]
+  },
+  {
+   "id": "2015-071",
+   "date": "2015-07-06",
+   "end_date": null,
+   "type": "culture",
+   "title": "Christiansfeld and parforce landscape on UNESCO list",
+   "description": "The Moravian town Christiansfeld and the par force hunting landscape in North Zealand become World Heritage sites.",
+   "people": [],
+   "places": [
+    "Christiansfeld",
+    "North Zealand"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150706/denmark-gets-two-more-sites-on-unesco-list",
+     "published": "2015-07-06"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/markering-af-nordsjaellands-parforcejagtlandskabs-optagelse-paa-unescos-liste-over-verdens-kulturarv",
+     "published": "2015-08-23"
+    }
+   ]
+  },
+  {
+   "id": "2015-072",
+   "date": "2015-07-08",
+   "end_date": "2015-07-22",
+   "type": "realm_greenland",
+   "title": "Queen and Prince Henrik visit Greenland",
+   "description": "The Queen opens Villum Research Station at Station Nord and visits Northeast and North Greenland, then sails Dannebrog to Upernavik, Ilulissat, Sisimiut, Maniitsoq and Nuuk, ending with a Naalakkersuisut gala dinner.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik",
+    "Kim Kielsen"
+   ],
+   "places": [
+    "Station Nord",
+    "Ilulissat",
+    "Sisimiut",
+    "Nuuk"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/besog-i-gronland",
+     "published": "2015-07-02"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/besoeg-i-nordgroenland",
+     "published": "2015-07-08"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/besoeg-i-nuuk",
+     "published": "2015-07-21"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hendes-majestaet-dronningens-tale-ved-naalakkersuisuts-gallamiddag-i-nuuk-21-juli-2015",
+     "published": "2015-07-22"
+    }
+   ]
+  },
+  {
+   "id": "2015-073",
+   "date": "2015-07-14",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Greenland ice melting fast; cool Danish summer",
+   "description": "Reports show rapid ice melt in Greenland while Denmark has an unusually cool and wet summer.",
+   "people": [],
+   "places": [
+    "Greenland",
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150714/greenlands-ice-melting-at-rapid-pace",
+     "published": "2015-07-14"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150903/how-did-denmarks-summer-measure-up",
+     "published": "2015-09-03"
+    }
+   ]
+  },
+  {
+   "id": "2015-074",
+   "date": "2015-07-14",
+   "end_date": null,
+   "type": "economy",
+   "title": "Ryanair leaves Billund amid union conflict",
+   "description": "Facing union blockades, Ryanair moves its Copenhagen aircraft and closes its Billund base.",
+   "people": [],
+   "places": [
+    "Billund",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150714/ryanair-to-close-billund-airport-base",
+     "published": "2015-07-14"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150710/ryanair-to-relocate-cph-base-to-lithuania",
+     "published": "2015-07-10"
+    }
+   ]
+  },
+  {
+   "id": "2015-075",
+   "date": "2015-07-24",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Government plans anti-refugee advertisements",
+   "description": "The integration ministry plans adverts abroad telling refugees about tighter Danish rules, triggering backlash and counter-campaigns.",
+   "people": [
+    "Inger Støjberg"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150724/denmark-anti-refugee-advertisements-asylum",
+     "published": "2015-07-24"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150727/danish-govt-faces-backlash-over-anti-refugee-ads",
+     "published": "2015-07-27"
+    }
+   ]
+  },
+  {
+   "id": "2015-076",
+   "date": "2015-08-06",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Crown Prince attends Suez Canal expansion",
+   "description": "The Crown Prince attends the inauguration of the expanded Suez Canal in Egypt.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Egypt"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/indvielse-af-den-udvidede-suezkanal",
+     "published": "2015-08-06"
+    },
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2015-077",
+   "date": "2015-08-07",
+   "end_date": null,
+   "type": "sport",
+   "title": "Midtjylland and Brøndby in Europa League",
+   "description": "Danish champions FC Midtjylland and Brøndby advance in Europa League qualifying; Midtjylland later beat Southampton.",
+   "people": [],
+   "places": [
+    "Herning",
+    "Brøndby"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150807/europa-league-midtylland-southampton-broendby",
+     "published": "2015-08-07"
+    }
+   ]
+  },
+  {
+   "id": "2015-078",
+   "date": "2015-08-11",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Footballer Harald Nielsen dies",
+   "description": "Former national team striker Harald Nielsen, Olympic silver medallist in 1960, dies aged 73.",
+   "people": [
+    "Harald Nielsen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2015-079",
+   "date": "2015-08-14",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Henrik (Joachim's son) starts school",
+   "description": "Prince Joachim and Princess Marie's son Henrik starts school at Sct. Joseph Søstrenes Skole.",
+   "people": [
+    "Prince Henrik (b. 2009)",
+    "Prince Joachim",
+    "Princess Marie"
+   ],
+   "places": [
+    "Ordrup"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/privat-til-redaktionerne-hh-prins-henriks-forste-skoledag",
+     "published": "2015-08-10"
+    }
+   ]
+  },
+  {
+   "id": "2015-080",
+   "date": "2015-08-20",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Government signals lower climate ambitions",
+   "description": "The Venstre government signals it may lower Denmark's 2020 climate target and cut green support.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150820/denmark-looks-to-lower-its-climate-goals",
+     "published": "2015-08-20"
+    }
+   ]
+  },
+  {
+   "id": "2015-081",
+   "date": "2015-08-21",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Referendum on EU justice opt-out set for 3 December",
+   "description": "The prime minister announces a referendum on replacing Denmark's EU justice opt-out with an opt-in model, to be held on 3 December.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150820/danish-pm-to-move-up-eu-referendum-date-report",
+     "published": "2015-08-20"
+    }
+   ]
+  },
+  {
+   "id": "2015-082",
+   "date": "2015-08-24",
+   "end_date": null,
+   "type": "war_security",
+   "title": "F-16s withdrawn from Iraq mission",
+   "description": "Denmark brings home its seven F-16s after about 425 bombs on IS targets in Iraq, while keeping trainers and support; a return is expected in 2016.",
+   "people": [],
+   "places": [
+    "Iraq"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150824/denmark-to-pull-fighter-jets-home-from-iraq",
+     "published": "2015-08-24"
+    }
+   ]
+  },
+  {
+   "id": "2015-083",
+   "date": "2015-08-26",
+   "end_date": null,
+   "type": "economy",
+   "title": "Biggest tax fraud in Danish history uncovered",
+   "description": "SKAT reports that foreign companies drained about 6 billion kroner through bogus dividend-tax refund claims.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150826/denmark-biggest-tax-scam-ever-investigation",
+     "published": "2015-08-26"
+    }
+   ]
+  },
+  {
+   "id": "2015-084",
+   "date": "2015-09-01",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "Faroese election won by centre-left",
+   "description": "Javnaðarflokkurin wins the Løgting election; Aksel V. Johannesen forms a centre-left government, raising prospects for same-sex marriage.",
+   "people": [
+    "Aksel V. Johannesen",
+    "Kaj Leo Holm Johannesen"
+   ],
+   "places": [
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150902/faroe-islands-eyes-gay-unions-as-government-loses-election",
+     "published": "2015-09-02"
+    }
+   ]
+  },
+  {
+   "id": "2015-085",
+   "date": "2015-09-01",
+   "end_date": "2015-09-04",
+   "type": "royal_duty",
+   "title": "Summer cruise to Syddjurs, Vejle and Aabenraa",
+   "description": "The Queen and Prince Henrik sail Dannebrog to Syddjurs, Vejle and Aabenraa.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik"
+   ],
+   "places": [
+    "Ebeltoft",
+    "Vejle",
+    "Aabenraa"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/regentparrets-sommertogter-med-kongeskibet-dannebrog-i-2015",
+     "published": "2015-03-26"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-sommertogt-0",
+     "published": "2015-08-27"
+    }
+   ]
+  },
+  {
+   "id": "2015-086",
+   "date": "2015-09-02",
+   "end_date": "2015-09-12",
+   "type": "science_tech",
+   "title": "Andreas Mogensen becomes first Dane in space",
+   "description": "Andreas Mogensen launches on Soyuz TMA-18M to the International Space Station for a ten-day mission, landing on 12 September.",
+   "people": [
+    "Andreas Mogensen"
+   ],
+   "places": [
+    "Baikonur",
+    "ISS"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150902/danish-astronaut-launched-successfully-into-orbit",
+     "published": "2015-09-02"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150912/denmarks-first-astronaut-back-on-earth",
+     "published": "2015-09-12"
+    }
+   ]
+  },
+  {
+   "id": "2015-087",
+   "date": "2015-09-04",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Thorning-Schmidt candidate for UN refugee chief",
+   "description": "The former prime minister seeks to become UN High Commissioner for Refugees; she misses out in November.",
+   "people": [
+    "Helle Thorning-Schmidt"
+   ],
+   "places": [
+    "Geneva"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150904/former-danish-pm-thorning-schmidt-un-refugee-head",
+     "published": "2015-09-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151112/thorning-misses-out-on-top-un-position",
+     "published": "2015-11-12"
+    }
+   ]
+  },
+  {
+   "id": "2015-088",
+   "date": "2015-09-06",
+   "end_date": "2015-09-09",
+   "type": "politics_international",
+   "title": "Refugee crisis reaches Denmark",
+   "description": "Hundreds of refugees arrive from Germany heading for Sweden; many refuse registration, walk along the E45 motorway, and rail links to Germany are halted on 9 September.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Rødby",
+    "Padborg",
+    "E45"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 5,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150906/refugees-flee-from-police-in-danish-harbour-town",
+     "published": "2015-09-06"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150908/danish-police-close-motorway-as-refugees-march-to-sweden",
+     "published": "2015-09-08"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150909/denmark-cancels-german-trains-amid-migrant-influx",
+     "published": "2015-09-09"
+    }
+   ]
+  },
+  {
+   "id": "2015-089",
+   "date": "2015-09-07",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Anti-refugee adverts printed in Lebanese newspapers",
+   "description": "The government's adverts on stricter rules appear in Lebanese papers, drawing international attention.",
+   "people": [
+    "Inger Støjberg"
+   ],
+   "places": [
+    "Lebanon"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150907/denmarks-anti-refugee-ads-published-in-foreign-papers",
+     "published": "2015-09-07"
+    }
+   ]
+  },
+  {
+   "id": "2015-090",
+   "date": "2015-09-08",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Henrik's sister dies",
+   "description": "Prince Consort Henrik's sister Maurille Beauvillain de Monpezat dies in France after long illness.",
+   "people": [
+    "Prince Henrik"
+   ],
+   "places": [
+    "France"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/madame-maurille-beauvillain-de-monpezat-er-i-dag-dod",
+     "published": "2015-09-08"
+    }
+   ]
+  },
+  {
+   "id": "2015-091",
+   "date": "2015-09-10",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Police let refugees travel on to Sweden",
+   "description": "National police decide refugees who will not seek asylum may continue to Sweden; around 5,000 cross in a week.",
+   "people": [],
+   "places": [
+    "Denmark",
+    "Sweden"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150910/danish-police-allow-refugees-to-continue-on-to-sweden",
+     "published": "2015-09-10"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150914/5000-refugees-crossed-into-denmark-in-one-week",
+     "published": "2015-09-14"
+    }
+   ]
+  },
+  {
+   "id": "2015-092",
+   "date": "2015-09-12",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "30,000 rally for refugees in Copenhagen",
+   "description": "A large demonstration in Copenhagen urges Denmark to welcome refugees.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150912/30000-rally-for-refugees-in-copenhagen",
+     "published": "2015-09-12"
+    }
+   ]
+  },
+  {
+   "id": "2015-093",
+   "date": "2015-09-15",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Charges dropped against Crown Prince's bodyguard",
+   "description": "Prosecutors drop traffic charges against a bodyguard over the Crown Prince's January trip across the closed Great Belt Bridge.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Great Belt Bridge"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150915/crown-prince-frederik-bodyguard-bridge-gate-charges",
+     "published": "2015-09-15"
+    }
+   ]
+  },
+  {
+   "id": "2015-094",
+   "date": "2015-09-15",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Ombudsman criticises Eritrea report affair",
+   "description": "The parliamentary ombudsman finds no outright illegality but criticises the immigration service's Eritrea fact-finding report.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2015-095",
+   "date": "2015-09-16",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Girl who killed her mother was inspired by IS",
+   "description": "A 15-year-old girl who killed her mother was found to have consumed Islamic State propaganda.",
+   "people": [],
+   "places": [
+    "Kundby"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150916/danish-teen-who-killed-mum-inspired-by-isis",
+     "published": "2015-09-16"
+    }
+   ]
+  },
+  {
+   "id": "2015-096",
+   "date": "2015-09-16",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen awards medal to astronaut Mogensen",
+   "description": "The Queen receives Andreas Mogensen at Amalienborg and gives him the Royal Medal of Recompense in gold with crown.",
+   "people": [
+    "Margrethe II",
+    "Andreas Mogensen"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hm-dronningen-lykonsker-danmarks-forste-astronaut",
+     "published": "2015-09-12"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/astronaut-andreas-mogensen-modtager-den-kongelige-belonningsmedalje-i-guld-med-krone-og-in",
+     "published": "2015-09-16"
+    }
+   ]
+  },
+  {
+   "id": "2015-097",
+   "date": "2015-09-17",
+   "end_date": "2015-09-20",
+   "type": "royal_duty",
+   "title": "Crown Prince visits earthquake-hit Nepal",
+   "description": "Frederik sees Danish Red Cross relief work in earthquake-hit Nepal.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Nepal",
+    "Kathmandu"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-rejse-til-nepal",
+     "published": "2015-09-15"
+    }
+   ]
+  },
+  {
+   "id": "2015-098",
+   "date": "2015-09-20",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "'Hjælp Nu' Syria fundraiser",
+   "description": "DR and TV 2 hold a joint emergency collection for Syrian refugees; royal foundations give 400,000 kroner.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/kongelige-fonde-stoetter-syrien-indsamlingen",
+     "published": "2015-09-21"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150921/danes-donate-13-million-to-syrian-refugees",
+     "published": "2015-09-21"
+    }
+   ]
+  },
+  {
+   "id": "2015-099",
+   "date": "2015-09-27",
+   "end_date": "2015-09-29",
+   "type": "royal_duty",
+   "title": "Crown Princess Mary at UN in New York",
+   "description": "Mary takes part in UN General Assembly events on gender equality and women's health.",
+   "people": [
+    "Crown Princess Mary"
+   ],
+   "places": [
+    "New York"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/program-for-besog-i-new-york",
+     "published": "2015-09-18"
+    }
+   ]
+  },
+  {
+   "id": "2015-100",
+   "date": "2015-09-29",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Budget proposal cuts development aid",
+   "description": "The government's finance bill cuts development aid sharply, criticised by NGOs; a police officer is stabbed at an asylum centre the same day.",
+   "people": [
+    "Claus Hjort Frederiksen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150929/danish-ngos-slam-development-cuts-in-new-budget",
+     "published": "2015-09-29"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150929/danish-police-officer-stabbed-at-asylum-centre",
+     "published": "2015-09-29"
+    }
+   ]
+  },
+  {
+   "id": "2015-101",
+   "date": "2015-09-29",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Defence Minister Carl Holst resigns",
+   "description": "Carl Holst resigns after weeks of scandals over his past pay and use of staff; Peter Christensen becomes defence minister.",
+   "people": [
+    "Carl Holst",
+    "Peter Christensen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150929/danish-defence-minister-resigns-after-series-of-scandals",
+     "published": "2015-09-29"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150930/denmark-taps-former-mp-as-new-defence-minister",
+     "published": "2015-09-30"
+    }
+   ]
+  },
+  {
+   "id": "2015-102",
+   "date": "2015-09-30",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Russia joins Syrian war",
+   "description": "Russia launches air strikes in Syria in support of Assad; Denmark earlier signalled openness to sending jets to Syria.",
+   "people": [],
+   "places": [
+    "Syria"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20150921/denmark-open-to-sending-fighter-jets-to-syria",
+     "published": "2015-09-21"
+    }
+   ]
+  },
+  {
+   "id": "2015-103",
+   "date": "2015-09-30",
+   "end_date": null,
+   "type": "anniversary",
+   "title": "Ten years since the Muhammad cartoons",
+   "description": "Ten years after Jyllands-Posten published the cartoons, the anniversary is marked amid the year's terror attacks.",
+   "people": [
+    "Kurt Westergaard",
+    "Flemming Rose"
+   ],
+   "places": [
+    "Aarhus"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20150928/denmarks-mohammed-cartoons-a-decade-in-the-news",
+     "published": "2015-09-28"
+    }
+   ]
+  },
+  {
+   "id": "2015-104",
+   "date": "2015-10-05",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Henning Mankell dies; Danish politicians Fergo and Rold Andersen die",
+   "description": "Swedish crime writer Henning Mankell dies; former ministers Tove Fergo (4 Oct) and Bent Rold Andersen (7 Oct) also die.",
+   "people": [
+    "Henning Mankell",
+    "Tove Fergo",
+    "Bent Rold Andersen"
+   ],
+   "places": [
+    "Sweden",
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2015-105",
+   "date": "2015-10-05",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Stricter citizenship rules approved",
+   "description": "Parties agree harder language and self-support requirements for Danish citizenship.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151005/harder-danish-citizenship-requirements-approved",
+     "published": "2015-10-05"
+    }
+   ]
+  },
+  {
+   "id": "2015-106",
+   "date": "2015-10-13",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Weekly prints correction on Princess Marie story",
+   "description": "At the court's request HER&NU prints a correction to a false story about Princess Marie.",
+   "people": [
+    "Princess Marie"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/berigtigelse-i-ugebladet-hernu",
+     "published": "2015-10-13"
+    }
+   ]
+  },
+  {
+   "id": "2015-107",
+   "date": "2015-10-15",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Christian turns ten",
+   "description": "Prince Christian, second in line to the throne, celebrates his tenth birthday.",
+   "people": [
+    "Prince Christian"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151015/denmarks-prince-christian-celebrates-tenth-birthday",
+     "published": "2015-10-15"
+    }
+   ]
+  },
+  {
+   "id": "2015-108",
+   "date": "2015-10-16",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Henrik says Danes discriminate against him",
+   "description": "In a French interview, the Prince Consort says the refusal to call him king shows Denmark is less equal than it claims.",
+   "people": [
+    "Prince Henrik"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151016/queens-husband-feels-discriminated-by-danes",
+     "published": "2015-10-16"
+    }
+   ]
+  },
+  {
+   "id": "2015-109",
+   "date": "2015-10-21",
+   "end_date": "2015-10-24",
+   "type": "royal_duty",
+   "title": "State visit to Indonesia",
+   "description": "The Queen and Prince Henrik pay a state visit to Indonesia hosted by President Joko Widodo, focusing on maritime and lifestyle business, with visits to Jakarta and Surabaya.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik",
+    "Joko Widodo"
+   ],
+   "places": [
+    "Jakarta",
+    "Surabaya"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/statsbesog-i-indonesien",
+     "published": "2015-07-01"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-statsbesoeg-i-indonesien",
+     "published": "2015-10-16"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hm-dronningens-tale-i-anledning-af-statsbesog-i-indonesien",
+     "published": "2015-10-22"
+    }
+   ]
+  },
+  {
+   "id": "2015-110",
+   "date": "2015-10-28",
+   "end_date": "2015-11-05",
+   "type": "royal_duty",
+   "title": "Prince Henrik visits Vietnam for WWF",
+   "description": "As WWF president the Prince Consort visits conservation projects in Vietnam.",
+   "people": [
+    "Prince Henrik"
+   ],
+   "places": [
+    "Vietnam"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/rejse-til-vietnam",
+     "published": "2015-10-26"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/rejse-til-vietnam-med-wwf-verdensnaturfonden",
+     "published": "2015-11-09"
+    }
+   ]
+  },
+  {
+   "id": "2015-111",
+   "date": "2015-10-30",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Joachim takes defence post",
+   "description": "From 1 November Prince Joachim works in the Defence as special adviser on the total-force concept for reservists and Home Guard.",
+   "people": [
+    "Prince Joachim"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hkh-prins-joachim-tiltrader-stilling-i-forsvaret",
+     "published": "2015-10-30"
+    }
+   ]
+  },
+  {
+   "id": "2015-112",
+   "date": "2015-10-31",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen to create altar cloth for Wittenberg",
+   "description": "The Queen agrees to design an antependium for the Castle Church in Wittenberg for the 500th anniversary of the Reformation in 2017.",
+   "people": [
+    "Margrethe II"
+   ],
+   "places": [
+    "Wittenberg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/hm-dronningen-skaber-antependium-til-slotskirken-i-wittenberg",
+     "published": "2015-10-31"
+    }
+   ]
+  },
+  {
+   "id": "2015-113",
+   "date": "2015-11-02",
+   "end_date": "2015-11-04",
+   "type": "royal_duty",
+   "title": "Crown Prince leads trade mission to South Africa",
+   "description": "Frederik heads a business delegation on energy, water and agriculture to South Africa.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "South Africa"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/presse/meddelelser/hkh-kronprinsen-deltager-i-erhvervsfremstod-i-sydafrika",
+     "published": "2015-08-31"
+    },
+    {
+     "url": "https://www.kongehuset.dk/nyheder/program-for-erhvervsfremstoed-i-sydafrika",
+     "published": "2015-10-30"
+    }
+   ]
+  },
+  {
+   "id": "2015-114",
+   "date": "2015-11-04",
+   "end_date": "2015-11-05",
+   "type": "royal_duty",
+   "title": "Crown Princess at women's shelters conference",
+   "description": "Mary speaks at the World Conference of Women's Shelters in The Hague alongside Queen Máxima.",
+   "people": [
+    "Crown Princess Mary",
+    "Máxima"
+   ],
+   "places": [
+    "The Hague"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/besog-i-nederlandene",
+     "published": "2015-11-02"
+    }
+   ]
+  },
+  {
+   "id": "2015-115",
+   "date": "2015-11-04",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Record refugee arrivals",
+   "description": "October sets a record for asylum seekers; in one week in November 11,000 refugees enter Denmark, most heading for Sweden.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151104/denmark-had-record-number-of-refugees-in-october",
+     "published": "2015-11-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151110/11000-refugees-came-to-denmark-in-one-week",
+     "published": "2015-11-10"
+    }
+   ]
+  },
+  {
+   "id": "2015-116",
+   "date": "2015-11-12",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Sweden introduces border controls",
+   "description": "Sweden imposes temporary controls on the Øresund link, stopping trains from Denmark; Denmark initially does not follow.",
+   "people": [],
+   "places": [
+    "Øresund",
+    "Sweden"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2015_November_11",
+     "published": "2015-11-11"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151112/swedish-police-stop-trains-arriving-from-denmark",
+     "published": "2015-11-12"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151112/denmark-will-not-implement-border-controls",
+     "published": "2015-11-12"
+    }
+   ]
+  },
+  {
+   "id": "2015-117",
+   "date": "2015-11-13",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Government presents 34 asylum tightenings",
+   "description": "The government unveils a package of stricter asylum rules including tent camps and shorter permits; it is rushed through Parliament in late November.",
+   "people": [
+    "Inger Støjberg"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151113/denmark-to-erect-tents-shorten-permits-for-refugees",
+     "published": "2015-11-13"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151116/here-are-denmarks-proposed-asylum-changes",
+     "published": "2015-11-16"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151124/danish-government-criticized-for-urgently-pushing-through-strict-new-asylum-laws",
+     "published": "2015-11-24"
+    }
+   ]
+  },
+  {
+   "id": "2015-118",
+   "date": "2015-11-13",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Paris terror attacks",
+   "description": "Coordinated IS attacks in Paris kill 130. The Queen sends condolences and visits the French embassy; 20,000 hold a vigil in Copenhagen.",
+   "people": [
+    "Margrethe II",
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Paris",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hm-dronningen-sender-kondolence-til-den-franske-prasident",
+     "published": "2015-11-14"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151114/danish-pm-paris-attacks-a-dark-day-in-europe",
+     "published": "2015-11-14"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151115/20000-vigil-in-copenhagen-for-paris-victims",
+     "published": "2015-11-15"
+    }
+   ]
+  },
+  {
+   "id": "2015-119",
+   "date": "2015-11-17",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark lose Euro 2016 play-off to Sweden",
+   "description": "After a 2-1 defeat in Stockholm, a 2-2 draw in Copenhagen with two Zlatan Ibrahimović goals ends Denmark's Euro hopes; Morten Olsen leaves immediately.",
+   "people": [
+    "Morten Olsen",
+    "Zlatan Ibrahimović"
+   ],
+   "places": [
+    "Copenhagen",
+    "Stockholm"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151117/zlatan-ends-denmarks-euro-2016-hopes",
+     "published": "2015-11-17"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151118/olsen-out-following-denmarks-failed-euro-2016-bid",
+     "published": "2015-11-18"
+    }
+   ]
+  },
+  {
+   "id": "2015-120",
+   "date": "2015-11-18",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Terror threat level raised after Paris",
+   "description": "PET raises its assessment of the terror threat; police search for a suspect who is later caught in Sweden.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151118/danish-police-raise-national-alert-level-after-paris",
+     "published": "2015-11-18"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151120/swedes-nab-terror-suspect-hunted-by-danish-police",
+     "published": "2015-11-20"
+    }
+   ]
+  },
+  {
+   "id": "2015-121",
+   "date": "2015-11-19",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Archaeologist Olaf Olsen dies; Jan Monrad dies",
+   "description": "Former National Museum director Olaf Olsen dies at 87; singer and comedian Jan Monrad dies the next day at 64.",
+   "people": [
+    "Olaf Olsen",
+    "Jan Monrad"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2015-122",
+   "date": "2015-11-19",
+   "end_date": null,
+   "type": "economy",
+   "title": "First Venstre budget agreed",
+   "description": "The government agrees the 2016 budget with DF, LA and the Conservatives, boosting health and elderly care, cutting car tax, education, aid and green schemes.",
+   "people": [
+    "Claus Hjort Frederiksen"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151119/denmarks-new-budget-favours-elderly-and-car-buyers",
+     "published": "2015-11-19"
+    }
+   ]
+  },
+  {
+   "id": "2015-123",
+   "date": "2015-11-25",
+   "end_date": null,
+   "type": "sport",
+   "title": "Crown Prince patron of women's handball World Championship",
+   "description": "The Crown Prince becomes patron of the women's handball World Championship held in Denmark in December.",
+   "people": [
+    "Crown Prince Frederik"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hkh-kronprinsen-bliver-protektor-for-vm-i-handbold",
+     "published": "2015-11-25"
+    }
+   ]
+  },
+  {
+   "id": "2015-124",
+   "date": "2015-11-29",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Princess Marie cancels to be with ill grandmother",
+   "description": "Princess Marie cancels engagements to travel to France, where her grandmother is seriously ill.",
+   "people": [
+    "Princess Marie"
+   ],
+   "places": [
+    "France"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/afbud",
+     "published": "2015-11-29"
+    }
+   ]
+  },
+  {
+   "id": "2015-125",
+   "date": "2015-11-29",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Storm Gorm hits Denmark",
+   "description": "Storm Gorm brings hurricane-force gusts, power cuts and traffic disruption; Storm Helga follows on 4 December.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151129/storm-gorm-batters-denmark-with-hurricane-winds",
+     "published": "2015-11-29"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151204/after-storm-gorm-denmark-to-be-hit-by-helga",
+     "published": "2015-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2015-126",
+   "date": "2015-11-30",
+   "end_date": null,
+   "type": "economy",
+   "title": "Economy shrinks in third quarter",
+   "description": "Statistics Denmark reports the first contraction since 2013, though unemployment is at a six-year low.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151130/danish-economy-shrinks-for-first-time-in-years",
+     "published": "2015-11-30"
+    }
+   ]
+  },
+  {
+   "id": "2015-127",
+   "date": "2015-12-03",
+   "end_date": null,
+   "type": "culture",
+   "title": "'Under sandet' premieres",
+   "description": "Martin Zandvliet's film about German POWs clearing mines on the Danish west coast in 1945 premieres.",
+   "people": [
+    "Martin Zandvliet"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2015-128",
+   "date": "2015-12-03",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Danes vote No to replacing EU justice opt-out",
+   "description": "In a referendum, 53 percent reject replacing the justice opt-out with an opt-in, a defeat for the government and most parties, raising questions about Europol membership.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151203/danes-reject-eu-justice-rules-in-referendum-exit-polls",
+     "published": "2015-12-03"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151204/five-burning-questions-after-denmarks-no-to-eu",
+     "published": "2015-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2015-129",
+   "date": "2015-12-03",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Sweden considers closing Øresund Bridge",
+   "description": "Sweden's government seeks powers to close the bridge to Denmark if its refugee influx continues; it later drops the idea.",
+   "people": [],
+   "places": [
+    "Øresund Bridge"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2015_December_3",
+     "published": "2015-12-03"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151208/sweden-wont-close-bridge-to-denmark-after-all",
+     "published": "2015-12-08"
+    }
+   ]
+  },
+  {
+   "id": "2015-130",
+   "date": "2015-12-05",
+   "end_date": "2015-12-20",
+   "type": "sport",
+   "title": "Women's handball World Championship in Denmark",
+   "description": "Denmark hosts the women's handball World Championship from 5 to 20 December in Herning, Kolding and other cities.",
+   "people": [],
+   "places": [
+    "Herning",
+    "Kolding"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://da.wikipedia.org/w/index.php?oldid=8374034",
+     "published": "2015-12-04"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/hkh-kronprinsen-bliver-protektor-for-vm-i-handbold",
+     "published": "2015-11-25"
+    }
+   ]
+  },
+  {
+   "id": "2015-131",
+   "date": "2015-12-07",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Floods in Jutland after heavy rain",
+   "description": "Heavy rain floods parts of Jutland, with Holstebro hit hardest as Storåen bursts its banks.",
+   "people": [],
+   "places": [
+    "Holstebro",
+    "Jutland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151207/parts-of-denmark-underwater-after-heavy-rains",
+     "published": "2015-12-07"
+    }
+   ]
+  },
+  {
+   "id": "2015-132",
+   "date": "2015-12-08",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Astronaut Mogensen lectures for royals",
+   "description": "Andreas Mogensen gives a lecture about his space mission to members of the royal family.",
+   "people": [
+    "Andreas Mogensen"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/foredrag-ved-astronaut-andreas-mogensen",
+     "published": "2015-12-08"
+    }
+   ]
+  },
+  {
+   "id": "2015-133",
+   "date": "2015-12-09",
+   "end_date": null,
+   "type": "culture",
+   "title": "Dan Uzan named Dane of the Year",
+   "description": "Berlingske readers name Dan Uzan, killed guarding the synagogue in February, Dane of the Year.",
+   "people": [
+    "Dan Uzan"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151209/copenhagen-terror-victim-named-dane-of-the-year",
+     "published": "2015-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2015-134",
+   "date": "2015-12-10",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Bill to seize refugees' valuables",
+   "description": "The government's asylum bill lets police seize asylum seekers' valuables to cover costs, causing international outrage and comparisons with the Nazi era.",
+   "people": [
+    "Inger Støjberg"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151203/danish-politicians-want-to-confiscate-valuables-from-refugees",
+     "published": "2015-12-03"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151217/outrage-at-danish-plan-to-strip-refugee-valuables",
+     "published": "2015-12-17"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151218/danes-defend-plays-to-strip-refugee-valuables",
+     "published": "2015-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2015-135",
+   "date": "2015-12-10",
+   "end_date": null,
+   "type": "sport",
+   "title": "Åge Hareide named national coach",
+   "description": "Norwegian Åge Hareide is appointed head coach of Denmark's men's football team.",
+   "people": [
+    "Åge Hareide"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151210/norways-hariede-named-denmark-national-coach",
+     "published": "2015-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2015-136",
+   "date": "2015-12-11",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Denmark prepares possible border controls",
+   "description": "The government prepares legal grounds for border controls as Sweden plans ID checks on travellers from Denmark from January.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Denmark",
+    "Sweden"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151211/denmark-sets-stage-for-border-controls",
+     "published": "2015-12-11"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151214/danish-pm-slams-swedish-border-move",
+     "published": "2015-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2015-137",
+   "date": "2015-12-12",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Paris climate agreement",
+   "description": "COP21 adopts the Paris Agreement to limit global warming; Denmark's lowered ambitions had drawn mockery at the talks.",
+   "people": [],
+   "places": [
+    "Paris"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2015_December_12",
+     "published": "2015-12-12"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151204/lame-danes-ridiculed-at-paris-climate-talks",
+     "published": "2015-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2015-138",
+   "date": "2015-12-15",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Princess Benedikte visits Hamburg",
+   "description": "Princess Benedikte attends a Nordic Christmas concert and visits the Danish church in Hamburg.",
+   "people": [
+    "Princess Benedikte"
+   ],
+   "places": [
+    "Hamburg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/foto--video/besoeg-i-hamborg",
+     "published": "2015-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2015-139",
+   "date": "2015-12-20",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "MEP Jens Rohde quits Venstre over asylum policy",
+   "description": "Venstre MEP Jens Rohde leaves the party in protest at the government's asylum tightening, including the valuables proposal.",
+   "people": [
+    "Jens Rohde"
+   ],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151220/danish-mep-quits-party-over-asylum-policies",
+     "published": "2015-12-20"
+    }
+   ]
+  }
+ ],
+ "late_events": [
+  {
+   "id": "2015-L01",
+   "date": "2015-12-21",
+   "end_date": null,
+   "type": "culture",
+   "title": "'Krigen' stays in Oscar race",
+   "description": "Tobias Lindholm's 'Krigen' (A War) makes the Oscar shortlist for foreign-language film; 'flygtningestrøm' is named word of the year.",
+   "people": [
+    "Tobias Lindholm"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151221/krigen-still-in-oscar-hunt-after-field-narrowed-denmark-oscar",
+     "published": "2015-12-21"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151221/refugee-flow-is-danish-word-of-the-year",
+     "published": "2015-12-21"
+    }
+   ]
+  },
+  {
+   "id": "2015-L02",
+   "date": "2015-12-22",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Prince Christian helped from surf in Australia",
+   "description": "A lifeguard helps Prince Christian out of the sea at Mermaid Beach, Queensland; the court says he was never in serious danger.",
+   "people": [
+    "Prince Christian"
+   ],
+   "places": [
+    "Australia"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151222/danish-prince-christian-never-in-danger-in-australian-beach-drama",
+     "published": "2015-12-22"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/den-kongelige-families-jul-2015",
+     "published": "2015-11-27"
+    }
+   ]
+  },
+  {
+   "id": "2015-L03",
+   "date": "2015-12-22",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Øresund rail disruption ahead of Swedish ID checks",
+   "description": "A Swedish operator halts rail service on the bridge as ID checks planned from 4 January approach; a rail border fence is completed by 30 December.",
+   "people": [],
+   "places": [
+    "Øresund"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151222/swedish-operator-halts-rail-service-on-bridge",
+     "published": "2015-12-22"
+    },
+    {
+     "url": "https://www.thelocal.dk/20151230/sweden-denmark-rail-border-fence-completed",
+     "published": "2015-12-30"
+    }
+   ]
+  },
+  {
+   "id": "2015-L04",
+   "date": "2015-12-24",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Royal family Christmas",
+   "description": "The Queen and Prince Henrik spend Christmas at Marselisborg with Prince Joachim's family and attend service in Aarhus Cathedral; the Crown Prince family is in Australia.",
+   "people": [
+    "Margrethe II",
+    "Prince Henrik",
+    "Prince Joachim"
+   ],
+   "places": [
+    "Aarhus",
+    "Australia"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/menu/nyheder/den-kongelige-families-jul-2015",
+     "published": "2015-11-27"
+    },
+    {
+     "url": "https://www.kongehuset.dk/menu/foto-video/julegudstjeneste-i-aarhus-domkirke",
+     "published": "2015-12-24"
+    }
+   ]
+  },
+  {
+   "id": "2015-L05",
+   "date": "2015-12-27",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "PM seeks change to UN refugee convention",
+   "description": "Lars Løkke Rasmussen says the UN refugee convention may need revising given the scale of migration.",
+   "people": [
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.thelocal.dk/20151227/danish-pm-seeks-to-change-un-refugee-pact",
+     "published": "2015-12-27"
+    }
+   ]
+  }
+ ],
+ "lookahead": [
+  {
+   "date": "2016-01-01",
+   "title": "New Year banquet and courts on 1, 5 and 6 January",
+   "why_relevant": "Royal New Year programme",
+   "source_url": "https://www.kongehuset.dk/nyheder/nytaarstaffel-og-kure-2016",
+   "source_published": "2015-03-31"
+  },
+  {
+   "date": "2016-01-04",
+   "title": "Swedish ID checks on travel from Denmark begin",
+   "why_relevant": "Border control dispute with Sweden",
+   "source_url": "https://www.thelocal.dk/20151207/sweden-border-checks-to-extend-into-denmark",
+   "source_published": "2015-12-07"
+  },
+  {
+   "date": "2016-01",
+   "title": "Vote on the asylum bill including seizure of valuables",
+   "why_relevant": "Most controversial pending legislation",
+   "source_url": "https://www.thelocal.dk/20151207/denmark-set-to-implement-stricter-asylum-laws",
+   "source_published": "2015-12-07"
+  },
+  {
+   "date": "2016-02-06",
+   "title": "Princess Marie turns 40",
+   "why_relevant": "Royal round birthday (born 6 February 1976; arithmetic)",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2016-03",
+   "title": "Arctic Winter Games in Nuuk with Crown Prince as patron",
+   "why_relevant": "Realm event in Greenland",
+   "source_url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsen-bliver-protektor-for-arctic-winter-games-2016",
+   "source_published": "2015-09-08"
+  },
+  {
+   "date": "2016-05",
+   "title": "Women Deliver conference in Copenhagen, Crown Princess patron",
+   "why_relevant": "Major royal-backed international conference",
+   "source_url": "https://www.kongehuset.dk/nyheder/hkh-kronprinsessen-bliver-protektor-for-women-deliver-2016",
+   "source_published": "2015-02-25"
+  },
+  {
+   "date": "2016-06-10",
+   "title": "Euro 2016 in France without Denmark",
+   "why_relevant": "Failed qualification",
+   "source_url": "https://www.thelocal.dk/20151117/zlatan-ends-denmarks-euro-2016-hopes",
+   "source_published": "2015-11-17"
+  },
+  {
+   "date": "2016-06-11",
+   "title": "Prince Henrik turns 82",
+   "why_relevant": "Royal birthday (arithmetic)",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2016-08-05",
+   "title": "Rio Olympics",
+   "why_relevant": "Major sporting event; fixed date known in advance, no dated source collected",
+   "source_url": "",
+   "source_published": ""
+  },
+  {
+   "date": "2016-11-08",
+   "title": "US presidential election",
+   "why_relevant": "Scheduled; Danish politicians commented on candidates in December 2015",
+   "source_url": "https://www.thelocal.dk/20151209/danish-mps-line-up-to-slam-donald-trump",
+   "source_published": "2015-12-09"
+  },
+  {
+   "date": "2016",
+   "title": "Rescheduled royal visit to the Faroe Islands",
+   "why_relevant": "Visit postponed in June 2015, dates to be announced",
+   "source_url": "https://www.kongehuset.dk/menu/nyheder/regentparrets-besog-pa-faroerne-udsattes",
+   "source_published": "2015-06-10"
+  },
+  {
+   "date": "2016",
+   "title": "Danish F-16s expected back in the anti-IS campaign",
+   "why_relevant": "Jets withdrawn August 2015, return expected 2016",
+   "source_url": "https://www.thelocal.dk/20150824/denmark-to-pull-fighter-jets-home-from-iraq",
+   "source_published": "2015-08-24"
+  },
+  {
+   "date": "2017-10-31",
+   "title": "500th anniversary of the Reformation; Queen's antependium for Wittenberg",
+   "why_relevant": "Royal artistic contribution to Reformation jubilee",
+   "source_url": "https://www.kongehuset.dk/nyheder/hm-dronningen-skaber-antependium-til-slotskirken-i-wittenberg",
+   "source_published": "2015-10-31"
+  },
+  {
+   "date": "2016",
+   "title": "100 years since the 1916 treaty to sell the Danish West Indies",
+   "why_relevant": "Arithmetic: sale treaty signed 4 August 1916 and Danish referendum December 1916; transfer centenary follows in 2017",
+   "source_url": "",
+   "source_published": ""
+  }
+ ],
+ "government": {
+  "prime_minister": "Helle Thorning-Schmidt (until 28 June 2015); Lars Løkke Rasmussen (from 28 June 2015)",
+  "parties": [
+   "Venstre (one-party minority government from 28 June; supported by Danish People's Party, Liberal Alliance, Conservatives)",
+   "before 28 June: Social Democrats and Social Liberals"
+  ],
+  "election_date": "2015-06-18",
+  "changes_at_pm_office_or_court": [
+   "2015-06-28: Lars Løkke Rasmussen replaces Helle Thorning-Schmidt as PM",
+   "2015-07-03: Pia Kjærsgaard elected Speaker of the Folketing",
+   "2015-09-30: Peter Christensen replaces Carl Holst as defence minister",
+   "2015-05-01: Michael Bjørn Nellemann new head of the Prince Consort's court"
+  ],
+  "source_urls": [
+   "https://www.kongehuset.dk/menu/presse/meddelelser/forhandlinger-gennemfort-regeringsdannelse",
+   "https://www.thelocal.dk/20150628/here-is-denmarks-new-government",
+   "https://www.thelocal.dk/20150930/denmark-taps-former-mp-as-new-defence-minister",
+   "https://www.kongehuset.dk/menu/nyheder/ny-hofchef-i-hkh-prinsgemalens-hof",
+   "https://da.wikipedia.org/w/index.php?oldid=8374034"
+  ]
+ },
+ "tone": {
+  "crisis_level": 2,
+  "dominant_kinds": [
+   "security_threat",
+   "uncertainty",
+   "political_division",
+   "national_celebration"
+  ],
+  "valence": -1,
+  "rationale": "A year bracketed by terror: the February Copenhagen shootings and November Paris attacks. The refugee influx from September dominated, with tightening, border disputes with Sweden and a valuables bill. A change of government and a No in the EU referendum. Bright spots: Queen's 75th, first Danish astronaut, liberation and constitution anniversaries."
+ },
+ "open_questions": [
+  "Women's handball World Championship result for Denmark not confirmed from a dated source",
+  "FC Midtjylland's first league title (spring 2015) not sourced; only Europa League item included",
+  "Kongehuset items 'Statsbesøget fra Slovakiet' (2015-06-20) and the St Petersburg item resolve to 2012 content; excluded",
+  "Exact date Mette Frederiksen became Social Democrat leader not confirmed from a dated source"
+ ]
+}
