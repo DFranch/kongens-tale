@@ -1,0 +1,4354 @@
+{
+  "bookmaker": "Danske Spil",
+  "collected_at": "2026-12-07",
+  "offers_market": {
+    "2023": true,
+    "2024": true,
+    "2025": true,
+    "2026": true
+  },
+  "market_types": [
+    {
+      "type": "word_said",
+      "sides": "yes_only",
+      "description": "Outright market 'Vinder - Kongens Nytårstale <year>: Hvilke ord nævner Hans Majestæt i Nytårstalen?' (2023: Dronningens nytårstale). One price per word/name/phrase, paid if it is said; no 'no' side is listed on the market page. Some selections bundle forms, e.g. 'Folk/-et', 'Krig/-en'. 2026 list had 381 selections on 2026-12-07 (earlier years: 350+ in 2023 per Danske Spil release, 300+ per TV 2; 300+ in 2025).",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights"
+    },
+    {
+      "type": "count",
+      "sides": "yes_no",
+      "description": "'Over/Under - Over/under antal gange Hans Majestæt nævner ordene i Nytårstalen 2026': over/under lines on how many times a word is said (2026: DANMARK/-S 5.5 and 6.5, GRØNLAND/-S 3.5 and 4.5, FÆRØERNE 1.5 and 2.5, TAK/-KE 4.5, FAMILIE/-R 2.5, NYTÅRSHILSEN 0.5). Seen only for 2026; whether it existed in earlier years is not established.",
+      "years": [
+        2026
+      ],
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights"
+    },
+    {
+      "type": "other",
+      "sides": "yes_only",
+      "description": "Combination market 'Kombinationer: Hans Majestæt nævner ordene i Nytårstalen': three words that must all be said (e.g. 'ZELENSKYJ & ALLIEREDE & NATO nævnes alle i Nytårstalen' 7.00). Live in 2026; a Wayback snapshot shows a 2025 event page titled 'kombinationer-hans-majestaet-naevner-ordene-i-nytarstalen-2025' (its odds were not in the snapshot).",
+      "years": [
+        2025,
+        2026
+      ],
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights"
+    },
+    {
+      "type": "other",
+      "sides": "unknown",
+      "description": "Free-to-play 'Nytårstalebingo' (bingo cards of words, no stake) on danskespil.dk, linked to the odds market. Not a betting market.",
+      "years": [
+        2024
+      ],
+      "source_url": "https://web.archive.org/web/20240105005807/https://danskespil.dk/oddset/nytaarstalebingo"
+    }
+  ],
+  "settlement_rules": [
+    {
+      "rule": "Settled on the wording published on kongehuset.dk (the official text), and the word must have the exact wording to pay out.",
+      "quote_da": "Spillet resulteres ordret efter kongehuset.dk. Alle ord skal have den præcise ordlyd for udbetaling.",
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "source_date": "2026-12-07",
+      "confidence": "high"
+    },
+    {
+      "rule": "Some selections list two forms (written as 'Politi/-et'); either listed form counts. Forms not listed do not count.",
+      "quote_da": "Ved nogle udfald er der to ord, eksempelvis ved Politi/-et. Så hvis Politi eller Politiet nævnes i talen så tæller det.",
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "source_date": "2026-12-07",
+      "confidence": "high"
+    },
+    {
+      "rule": "Over/under count market: an inflected/longer form does not count for the base word (example: 'Nytåret' does not count as 'Nytår').",
+      "quote_da": "Eks. udbetales der ikke for ’Nytår’ hvis der i talen nævnes ’Nytåret’",
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "source_date": "2026-12-07",
+      "confidence": "high"
+    },
+    {
+      "rule": "Betting closes at 18:00 on 31 December (speech start).",
+      "quote_da": "Spilstop 31 december 2026 18:00",
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "source_date": "2026-12-07",
+      "confidence": "high"
+    },
+    {
+      "rule": "Precedent: in 2023 bets on 'abdicere' lost although the Queen announced her abdication, because she did not use that word. Shows the exact word, not the topic, decides.",
+      "quote_da": "Men selvom de fik ret i, at det var, hvad hun gjorde, fik de ikke gevinst. For dronningen brugte ikke selv ordet \"abdicere\".",
+      "source_url": "https://underholdning.tv2.dk/royale/2024-12-30-danske-spil-paa-bar-bund-foer-kongens-nytaarstale-her-er-danskernes-bud",
+      "source_date": "2024-12-30",
+      "confidence": "high"
+    },
+    {
+      "rule": "General Oddset rule for postponed non-sport events: bets stand whenever the event takes place, but are voided if it is postponed more than 30 days after the scheduled start. No speech-specific cancellation rule was found.",
+      "quote_da": "For så vidt angår udsatte væddekampe i non-sport [...] vil alle væddemål være gældende uanset, hvornår væddekampen afvikles. Væddemål annulleres dog, hvis væddekampen udsættes mere end 30 døgn efter det af Danske Licens Spil fastsatte tidspunkt for væddekampens start.",
+      "source_url": "https://danskespil.dk/regler_og_vilkaar/regler/spilleregler_dli",
+      "source_date": "2026-01-14",
+      "confidence": "medium"
+    },
+    {
+      "rule": "General Oddset rule: if Danske Licens Spil adds or removes selections, bets on other selections stand (stated for entertainment and politics).",
+      "quote_da": "Uanset at arrangørerne eller Danske Licens Spil tilføjer/fjerner deltagere i konkurrencen, vil væddemål placeret på øvrige deltagere fortsat være gældende.",
+      "source_url": "https://danskespil.dk/regler_og_vilkaar/regler/spilleregler_dli",
+      "source_date": "2026-01-14",
+      "confidence": "medium"
+    },
+    {
+      "rule": "'Gud bevare Danmark' was deliberately not offered in 2024 because the closing line is certain. It also does not appear in the 2026 word list (checked 2026-12-07).",
+      "quote_da": "”Gud bevare Danmark” er derfor ikke en del af det udvalg af ord",
+      "source_url": "https://danskespil.dk/nyheder/pressemeddelelse/2024/12/31/spaending-om-kongens-foerste-nytaarstale-disse-sae",
+      "source_date": "2024-12-31",
+      "confidence": "high"
+    }
+  ],
+  "word_form_rules": {
+    "inflections_count": false,
+    "compounds_count": false,
+    "decided_by": "manuscript",
+    "notes": "Settled 'ordret efter kongehuset.dk' (the published text on the royal house website), not the live broadcast. Exact wording required; only forms written into the selection count (e.g. 'Krig/-en' covers Krig and Krigen; 'Rigsfællesskab/-et' covers both). 'compounds_count: false' is inferred from the exact-wording rule and the Nytår/Nytåret example; no explicit Danske Spil statement on compounds (e.g. 'fællesskabet' inside 'rigsfællesskabet') was found. Unclear whether a word inside a longer phrase or a case-ending like genitive -s (when not listed) is ever accepted. If the spoken speech and kongehuset.dk text differ, the text decides by the rule's wording."
+  },
+  "limits": {
+    "max_stake": null,
+    "max_payout": 1500000,
+    "notes": "General Oddset rules (in force from 14 Jan 2026): max total payout per coupon 1,500,000 DKK; in shops the max stake per bet is 1,000 DKK (larger stake = several bets); online the operator 'can set' an upper stake limit per bet, and reserves the right to limit a player's max stake. No market-specific max stake for the speech was found. Online minimum stake 1 DKK, shop minimum 10 DKK.",
+    "source_url": "https://danskespil.dk/regler_og_vilkaar/regler/spilleregler_dli"
+  },
+  "timing": {
+    "opens": "2023: by 5 Dec 2023; 2024: about mid-December 2024 ('et par uger' before 31 Dec; exact date not found); 2025: 2 Dec 2025; 2026: 11 Nov 2026 (opened early because of Zelenskyj's state visit; ~200 words at opening, 381 on 7 Dec).",
+    "closes": "31 December at 18:00 (Spilstop 31 december 2026 18:00).",
+    "notes": "Most of the money comes in on 31 December just before 18:00 (odds setter quote). Odds are cut during the market when money comes in: in 2024 the price on 'Børsen' was lowered after heavy betting (DR, 31 Dec 2024). Between 11 Nov and 7 Dec 2026, Dronning Margrethe drifted 1.40 -> 1.75; 'Rasmus Wallbridge' (200) is not on the 7 Dec list. Online availability confirmed; whether the market can be bet in retail shops is not confirmed. 2023 release says it was the ninth year in a row Danske Spil offered the market."
+  },
+  "odds": [
+    {
+      "speech_year": 2023,
+      "selection": "Nytårshilsen",
+      "odds": 1.1,
+      "observed_date": "2023-12-05",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/13757661/woke-chatgpt-dumsmarte-kan-du-forudsige-hvad-dronningen-vil-sige-i-sin-nytarstale?publisherId=9291517&lang=da",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2023,
+      "selection": "Folk",
+      "odds": 1.2,
+      "observed_date": "2023-12-05",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/13757661/woke-chatgpt-dumsmarte-kan-du-forudsige-hvad-dronningen-vil-sige-i-sin-nytarstale?publisherId=9291517&lang=da",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2023,
+      "selection": "Atter",
+      "odds": 2.5,
+      "observed_date": "2023-12-05",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/13757661/woke-chatgpt-dumsmarte-kan-du-forudsige-hvad-dronningen-vil-sige-i-sin-nytarstale?publisherId=9291517&lang=da",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2023,
+      "selection": "Vejr/-et",
+      "odds": 4.0,
+      "observed_date": "2023-12-05",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/13757661/woke-chatgpt-dumsmarte-kan-du-forudsige-hvad-dronningen-vil-sige-i-sin-nytarstale?publisherId=9291517&lang=da",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2023,
+      "selection": "Facetime",
+      "odds": 25.0,
+      "observed_date": "2023-12-05",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/13757661/woke-chatgpt-dumsmarte-kan-du-forudsige-hvad-dronningen-vil-sige-i-sin-nytarstale?publisherId=9291517&lang=da",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2023,
+      "selection": "Woke",
+      "odds": 50.0,
+      "observed_date": "2023-12-05",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/13757661/woke-chatgpt-dumsmarte-kan-du-forudsige-hvad-dronningen-vil-sige-i-sin-nytarstale?publisherId=9291517&lang=da",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2023,
+      "selection": "ChatGPT",
+      "odds": 75.0,
+      "observed_date": "2023-12-05",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/13757661/woke-chatgpt-dumsmarte-kan-du-forudsige-hvad-dronningen-vil-sige-i-sin-nytarstale?publisherId=9291517&lang=da",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2023,
+      "selection": "Dumsmarte",
+      "odds": 75.0,
+      "observed_date": "2023-12-05",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/13757661/woke-chatgpt-dumsmarte-kan-du-forudsige-hvad-dronningen-vil-sige-i-sin-nytarstale?publisherId=9291517&lang=da",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2023,
+      "selection": "VAR ud af fodbold",
+      "odds": 250.0,
+      "observed_date": "2023-12-05",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/13757661/woke-chatgpt-dumsmarte-kan-du-forudsige-hvad-dronningen-vil-sige-i-sin-nytarstale?publisherId=9291517&lang=da",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2023,
+      "selection": "Søens folk",
+      "odds": 25.0,
+      "observed_date": "2023-12-05",
+      "result": "lost",
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/13757661/woke-chatgpt-dumsmarte-kan-du-forudsige-hvad-dronningen-vil-sige-i-sin-nytarstale?publisherId=9291517&lang=da",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2023,
+      "selection": "Fred/-en",
+      "odds": 2.0,
+      "observed_date": "2023-12-30",
+      "result": null,
+      "source_url": "https://nyheder.tv2.dk/samfund/2023-12-30-oddsspillere-tror-at-dronningen-naevner-tre-ord-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2023,
+      "selection": "Abdicere/-er",
+      "odds": 15.0,
+      "observed_date": null,
+      "result": "lost",
+      "source_url": "https://www.odds.dk/dronningens-nytaarstale-odds/",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2024,
+      "selection": "Tronskifte",
+      "odds": 4.0,
+      "observed_date": "2024-12-31",
+      "result": null,
+      "source_url": "https://danskespil.dk/nyheder/pressemeddelelse/2024/12/31/spaending-om-kongens-foerste-nytaarstale-disse-sae",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2024,
+      "selection": "Forpligtet",
+      "odds": 2.5,
+      "observed_date": "2024-12-31",
+      "result": null,
+      "source_url": "https://danskespil.dk/nyheder/pressemeddelelse/2024/12/31/spaending-om-kongens-foerste-nytaarstale-disse-sae",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2024,
+      "selection": "Preppe",
+      "odds": 15.0,
+      "observed_date": "2024-12-31",
+      "result": null,
+      "source_url": "https://danskespil.dk/nyheder/pressemeddelelse/2024/12/31/spaending-om-kongens-foerste-nytaarstale-disse-sae",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2024,
+      "selection": "Børsen",
+      "odds": 1.5,
+      "observed_date": "2024-12-31",
+      "result": null,
+      "source_url": "https://danskespil.dk/nyheder/pressemeddelelse/2024/12/31/spaending-om-kongens-foerste-nytaarstale-disse-sae",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2024,
+      "selection": "Søens Folk",
+      "odds": 10.0,
+      "observed_date": "2024-12-31",
+      "result": "lost",
+      "source_url": "https://danskespil.dk/nyheder/pressemeddelelse/2024/12/31/spaending-om-kongens-foerste-nytaarstale-disse-sae",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2024,
+      "selection": "Teenager/-e",
+      "odds": 10.0,
+      "observed_date": null,
+      "result": "won",
+      "source_url": "https://danskespil.dk/nyheder/pressemeddelelse/2025/12/2/nu-kan-du-gaette-med-paa-kongens-nytaarstale-hos-d",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Drone/-r",
+      "odds": 8.0,
+      "observed_date": "2025-12-02",
+      "result": null,
+      "source_url": "https://danskespil.dk/nyheder/pressemeddelelse/2025/12/2/nu-kan-du-gaette-med-paa-kongens-nytaarstale-hos-d",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Six-seven",
+      "odds": 67.0,
+      "observed_date": "2025-12-02",
+      "result": null,
+      "source_url": "https://danskespil.dk/nyheder/pressemeddelelse/2025/12/2/nu-kan-du-gaette-med-paa-kongens-nytaarstale-hos-d",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Bornholm",
+      "odds": 10.0,
+      "observed_date": "2025-12-02",
+      "result": null,
+      "source_url": "https://danskespil.dk/nyheder/pressemeddelelse/2025/12/2/nu-kan-du-gaette-med-paa-kongens-nytaarstale-hos-d",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Læger",
+      "odds": 10.0,
+      "observed_date": "2025-12-02",
+      "result": null,
+      "source_url": "https://danskespil.dk/nyheder/pressemeddelelse/2025/12/2/nu-kan-du-gaette-med-paa-kongens-nytaarstale-hos-d",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Samfundssind",
+      "odds": 10.0,
+      "observed_date": "2025-12-02",
+      "result": null,
+      "source_url": "https://danskespil.dk/nyheder/pressemeddelelse/2025/12/2/nu-kan-du-gaette-med-paa-kongens-nytaarstale-hos-d",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Grønland",
+      "odds": 1.03,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Færøerne",
+      "odds": 1.03,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Dronning Mary",
+      "odds": 1.05,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Kronprinsen",
+      "odds": 1.1,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Prins Joachim",
+      "odds": 1.2,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Christian",
+      "odds": 1.25,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Dronning Margrethe",
+      "odds": 1.25,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Vincent",
+      "odds": 3.0,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Josephine",
+      "odds": 3.0,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Velvilje",
+      "odds": 3.0,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Fredsaftale",
+      "odds": 3.0,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Værnepligt",
+      "odds": 3.0,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Kongeskibet",
+      "odds": 3.0,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Kunstig intelligens",
+      "odds": 4.0,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Palæstina",
+      "odds": 5.0,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Cyberangreb",
+      "odds": 6.0,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Den sidste viking",
+      "odds": 50.0,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Konklavet",
+      "odds": 50.0,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Jytte Abildstrøm",
+      "odds": 100.0,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Jørgen Leth",
+      "odds": 100.0,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Brian Riemer",
+      "odds": 200.0,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2025,
+      "selection": "Aphaca",
+      "odds": 200.0,
+      "observed_date": "2025-12-05",
+      "result": null,
+      "source_url": "https://www.seoghoer.dk/kongelige/oddsene-er-klar-siger-kong-frederik-ai-vaernepligt-eller-six-seven-i-sin-nytaarstale",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Dronning Mary",
+      "odds": 1.05,
+      "observed_date": "2026-11-11",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/15282712/vil-kong-frederik-naevne-zelenskyj-i-nytarstalen?publisherId=9291517",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Isabella",
+      "odds": 1.25,
+      "observed_date": "2026-11-11",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/15282712/vil-kong-frederik-naevne-zelenskyj-i-nytarstalen?publisherId=9291517",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Dronning Margrethe",
+      "odds": 1.4,
+      "observed_date": "2026-11-11",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/15282712/vil-kong-frederik-naevne-zelenskyj-i-nytarstalen?publisherId=9291517",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Christian",
+      "odds": 1.5,
+      "observed_date": "2026-11-11",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/15282712/vil-kong-frederik-naevne-zelenskyj-i-nytarstalen?publisherId=9291517",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Zelenskyj",
+      "odds": 1.5,
+      "observed_date": "2026-11-11",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/15282712/vil-kong-frederik-naevne-zelenskyj-i-nytarstalen?publisherId=9291517",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Prinsesse Marie",
+      "odds": 2.0,
+      "observed_date": "2026-11-11",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/15282712/vil-kong-frederik-naevne-zelenskyj-i-nytarstalen?publisherId=9291517",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Donald Trump",
+      "odds": 12.0,
+      "observed_date": "2026-11-11",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/15282712/vil-kong-frederik-naevne-zelenskyj-i-nytarstalen?publisherId=9291517",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Mette Frederiksen",
+      "odds": 12.0,
+      "observed_date": "2026-11-11",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/15282712/vil-kong-frederik-naevne-zelenskyj-i-nytarstalen?publisherId=9291517",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Søens folk",
+      "odds": 18.0,
+      "observed_date": "2026-11-11",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/15282712/vil-kong-frederik-naevne-zelenskyj-i-nytarstalen?publisherId=9291517",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Rasmus Wallbridge",
+      "odds": 200.0,
+      "observed_date": "2026-11-11",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/15282712/vil-kong-frederik-naevne-zelenskyj-i-nytarstalen?publisherId=9291517",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Lars Løkke Rasmussen",
+      "odds": 250.0,
+      "observed_date": "2026-11-11",
+      "result": null,
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/15282712/vil-kong-frederik-naevne-zelenskyj-i-nytarstalen?publisherId=9291517",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Dronning Mary",
+      "odds": 1.05,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Folk/-et",
+      "odds": 1.05,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Krig/-en",
+      "odds": 1.05,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Verden",
+      "odds": 1.05,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Europa",
+      "odds": 1.1,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Forsvaret",
+      "odds": 1.1,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Glæde/-r",
+      "odds": 1.1,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Kronprinsen",
+      "odds": 1.1,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Udsendte",
+      "odds": 1.1,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Børn",
+      "odds": 1.15,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Beredskabet",
+      "odds": 1.25,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Australien",
+      "odds": 1.25,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Fred/-en",
+      "odds": 1.25,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Isabella",
+      "odds": 1.25,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Politi/-et",
+      "odds": 1.25,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Stolt/-e",
+      "odds": 1.25,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Taknemmelig/-hed",
+      "odds": 1.25,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Ukraine",
+      "odds": 1.25,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Unge",
+      "odds": 1.25,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Nytårsaften",
+      "odds": 1.3,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Royal Run",
+      "odds": 1.4,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Soldater",
+      "odds": 1.4,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Nytårshilsen",
+      "odds": 1.45,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Zelenskyj",
+      "odds": 1.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Arbejde/-t",
+      "odds": 1.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Christian",
+      "odds": 1.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Frihed/-en",
+      "odds": 1.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Håb/-et",
+      "odds": 1.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Nærmeste",
+      "odds": 1.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Sikkerhed",
+      "odds": 1.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Sydslesvig",
+      "odds": 1.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Særlig/-t",
+      "odds": 1.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Uro/-en",
+      "odds": 1.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Dronning Margrethe",
+      "odds": 1.75,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Forpligtet",
+      "odds": 1.75,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Fællesskab/-et",
+      "odds": 1.75,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Generationer",
+      "odds": 1.75,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Mindretal",
+      "odds": 1.75,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Kongeriget Danmark",
+      "odds": 1.75,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "NATO",
+      "odds": 1.85,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Rigsfællesskab/-et",
+      "odds": 1.85,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Ansvar",
+      "odds": 1.85,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Forskellige",
+      "odds": 1.85,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Klima/-et",
+      "odds": 1.85,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Sommer/-en",
+      "odds": 1.85,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Traditioner",
+      "odds": 1.85,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Prins Joachim",
+      "odds": 2.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Ungdommen",
+      "odds": 2.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Forbundne",
+      "odds": 2.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Arktis",
+      "odds": 2.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Kærlighed",
+      "odds": 2.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Mellemøsten",
+      "odds": 2.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Mor",
+      "odds": 2.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Prinsesse Marie",
+      "odds": 2.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Tillid/-en",
+      "odds": 2.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Kunstig intelligens",
+      "odds": 2.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Baltikum/De baltiske lande",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Norden",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Norge",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Allierede",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Befolkning/-en",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Dagligdag/-en",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Demokrati/-et",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Forventning/-er",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Frankrig",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Frivillig/-e",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Fødselsdag/-e",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Jord/-en",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Muligheder",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Naturen/-s",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Omsorg",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Opgaver",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Respekt",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Student/-er",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Hybridkrig",
+      "odds": 2.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Far",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Løjtnantsuddannelse",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Dannebrog",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Gensyn/-et",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Gæstfrihed",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Samarbejde",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Skole/-r",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "EU",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Israel",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Josephine",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Konflikt/-en",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Medmennesker",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Nordatlanten",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Nytårsønsker",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Opmærksomhed/-en",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Samhørighed/-en",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Sociale Medier",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Vincent",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Værnepligt",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Ældre",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Forsvarssystem",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Drone/-r",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Stolthed",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Trusler/Truslen",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Harald",
+      "odds": 3.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Estland",
+      "odds": 3.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Letland",
+      "odds": 3.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Litauen",
+      "odds": 3.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Konfirmation",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Fredsaftale",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Trivsel",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Urolig/-e",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Historie/-r",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Sygdom",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "AI",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Danske værdier",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Hjemmeberedskab",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Hjerte/-t",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Afstand",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Medmenneskelighed/-en",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Nabo/-er",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Siriuspatruljen",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Statsministeren",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Minder",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Pårørende",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Tryghed/-en",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Alvor/-en",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Cyberangreb",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Atleter",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Civil/-e",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Ensom/-hed",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Global/-e",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Grænse/-n",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Jul/-en",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Klimaforandringer/-ne",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Kongeskibet",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Kultur/-en",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Livgarde/-n",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Medfølelse",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Skærm/-en",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Støtte",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Sundhedspersonale/-t",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Teknologi/-en",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Terror/-en",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Udsatte",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Odense",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Rigshospitalet/Riget",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Antisemetisme/-n",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Cybersikkerhed",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Foreningsliv/-et",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Optimisme/-n",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Sverige",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Teenager/-e",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Uddannelse",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Udvikle/-t",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Forskelligheder",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Jøder/jødisk",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Kongehuset",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Krise/-n",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Mangfoldighed",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Miljø/-et",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Mistrives",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Mistrivsel",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Online",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Tilbageblik",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "USA",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Økonomi/-en",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Flygtninge",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Nærvær",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Kriminel/-le",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Udlændinge",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Geopolitisk/-e",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Kong Harald",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Washington",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Stormagt/-er",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Grenaa",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Helbred/-et",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Holbæk",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Juleaften",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Klode/-n",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Konsekvenser",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Krisetid/-er",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Nytårsfest/-en",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Skive",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Succes",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Katastrofe/-r",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Miste/-t",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Positiv/-e",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Rådhusklokkerne",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Stunder",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Time/-r",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Amalienborg",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Energi",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Fejle",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Frivillighed",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Hensyn/-et",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Idræt",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Innovation",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "PISA-undersøgelse/-n",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Velvilje",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Vinder",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Atter",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "København",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Valdemar",
+      "odds": 6.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Freya/Freyja",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "H.C.Andersens hus",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Folketinget",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Skandinavien",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Digitalisering",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Klimaansvar",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Hygge/-r",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Beskytte/-r",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Bæredygtighed",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "ChatGPT",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Folkeskole/-n",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Grøn/-ne omstilling",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Herrelandsholdet",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Identitet",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Inflation/-en",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Klimakrise/-n",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Landbrug/-et",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Nytårsforsæt",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Paris",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Preppe",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Rekord",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Samfundssind",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Skolelærer/-e",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Sygeplejersker/-ne",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Tolerance",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Verdenssamfundet",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Værdig",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Læger",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Sønderjylland",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Sorg",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Sportsudøvere",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Afsavn",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Ekstremisme",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Slagelse",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Festlighed/-er",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Folkefest",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Gaza",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Guld",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Håndbold",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Institution/-er",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Mobning",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Vejr/-et",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Hackerangreb",
+      "odds": 8.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Norges kongehus",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Fredserklæring/-en",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Den amerikanske præsident",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Selvbestemmelse",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Aarhus",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Dialog",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Erhvervslivet",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Fattigdom",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Ferie/-r",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Hospital/-er",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Integration",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Julehjælp",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Kvindelandsholdet",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Lighed/-er",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Menneskerettigheder",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Myndig",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Skelsættende",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Sømænd",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Økonomiske",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Populær/-e",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Bornholm",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Elbil/-er",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Kyiv",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Penge/-ne",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Uanset hvad",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Mærkedag",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Palæstina",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Afkald",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Bevægende",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Folketingsvalg/-et",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Global/-e opvarmning",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Tyskland",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Landshold/-et",
+      "odds": 10.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Fodbold",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Helt sikker",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Influencer/-e",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Juletræ/-et",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Kreativitet",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Krone",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Negativ/-e",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Plejehjem/-mene",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Told",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Voksnes rækker",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Erhverv",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Eventyr/-et",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Flag/-et",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Ligestilling/-en",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Alderdom/-men",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Globalisering",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Likes",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Prisstigning/-er",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Verdensmesterskaber/-ne",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Vækst/-en",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Tronen",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Donald Trump",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Mette Frederiksen",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Fyrværkeri",
+      "odds": 12.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Cykling",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Folketingsvalg",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Hjemløs/-e",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Instagram",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Landmænd/-ene",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Luksus",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Nettet",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Scrolle/-r",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "TikTok",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Begavet",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Beskyttelsesrum",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Smartphone/-s",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Søfolk",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Nytårskur",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Erhvervsdrivende",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Kram",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Mærkeår",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Nordsøen",
+      "odds": 15.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Søens Folk",
+      "odds": 18.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Topmøde/-t",
+      "odds": 20.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Island",
+      "odds": 20.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Krænke/-t",
+      "odds": 20.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Krænkelseskultur",
+      "odds": 20.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Swipe/-r",
+      "odds": 20.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Verdensmålene",
+      "odds": 20.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Er du helt væk",
+      "odds": 20.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Ulve/-n",
+      "odds": 20.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "DNA",
+      "odds": 20.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Novo Nordisk",
+      "odds": 20.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Datacentre",
+      "odds": 20.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Herning",
+      "odds": 20.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Folketingets talerstol",
+      "odds": 20.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Pokémon kort",
+      "odds": 20.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Onkel",
+      "odds": 20.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Youtuber/-e",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Fake News",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Fodboldlandsholdet",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "VM i fodbold",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Det plejede mor at gøre",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Familier som vores",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Folkemøde/-t",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Jernmarker",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Julekalender",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "MeToo",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Skyggeflåde/-r",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Store Bededag",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Toldkrig",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Udkantsdanmark",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Vi er danskerne",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Økologi/-sk",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Det er typisk dansk",
+      "odds": 50.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Jonas Vingegaard",
+      "odds": 50.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Mors dreng",
+      "odds": 50.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Problemulv",
+      "odds": 50.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Deepfake",
+      "odds": 75.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Woke",
+      "odds": 75.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Six Seven",
+      "odds": 75.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Ged/Goat",
+      "odds": 75.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Rizz",
+      "odds": 75.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "GTA 6",
+      "odds": 75.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Skibidi",
+      "odds": 100.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "AI-slop",
+      "odds": 100.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Aura-farming",
+      "odds": 100.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Cooked",
+      "odds": 100.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Crash out",
+      "odds": 100.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Lock/-ed in",
+      "odds": 100.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Maxxing",
+      "odds": 100.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Mogging",
+      "odds": 100.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Unc",
+      "odds": 100.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Hydration break",
+      "odds": 100.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Alle elsker god stil",
+      "odds": 150.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Miraklet i Portugal",
+      "odds": 200.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Alle elsker Rasmus",
+      "odds": 200.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Sønderthon",
+      "odds": 200.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Brian Riemer",
+      "odds": 250.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Larven fra helvede",
+      "odds": 250.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Hr. Stig",
+      "odds": 250.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Lars Løkke Rasmussen",
+      "odds": 250.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Jørn Hjorting",
+      "odds": 250.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "Dolly Parton",
+      "odds": 250.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "2026",
+      "odds": 1.3,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "2027",
+      "odds": 1.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "word_said"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "DANMARK/-S nævnes over 5,5 gange",
+      "odds": 1.72,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "DANMARK/-S nævnes under 5,5 gange",
+      "odds": 2.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "DANMARK/-S nævnes over 6,5 gange",
+      "odds": 2.1,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "DANMARK/-S nævnes under 6,5 gange",
+      "odds": 1.65,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "GRØNLAND/-S nævnes over 3,5 gange",
+      "odds": 1.45,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "GRØNLAND/-S nævnes under 3,5 gange",
+      "odds": 2.55,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "GRØNLAND/-S nævnes over 4,5 gange",
+      "odds": 1.95,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "GRØNLAND/-S nævnes under 4,5 gange",
+      "odds": 1.75,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "FÆRØERNE nævnes over 1,5 gange",
+      "odds": 1.72,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "FÆRØERNE nævnes under 1,5 gange",
+      "odds": 2.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "FÆRØERNE nævnes over 2,5 gange",
+      "odds": 2.7,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "FÆRØERNE nævnes under 2,5 gange",
+      "odds": 1.4,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "TAK/-KE nævnes over 4,5 gange",
+      "odds": 1.9,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "TAK/-KE nævnes under 4,5 gange",
+      "odds": 1.8,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "FAMILIE/-R nævnes over 2,5 gange",
+      "odds": 1.95,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "FAMILIE/-R nævnes under 2,5 gange",
+      "odds": 1.75,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "NYTÅRSHILSEN nævnes over 0,5 gange",
+      "odds": 1.45,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "NYTÅRSHILSEN nævnes under 0,5 gange",
+      "odds": 2.55,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "count"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "ISABELLA & STUDENT & FORSVARET nævnes alle i Nytårstalen",
+      "odds": 3.5,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "combination"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "FORBUNDNE & FORPLIGTET & FOR KONGERIGET DANMARK nævnes alle i Nytårstalen",
+      "odds": 4.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "combination"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "BØRN & UNGE & ÆLDRE nævnes alle i Nytårstalen",
+      "odds": 4.25,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "combination"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "EUROPA & SIKKERHED & VÆRNEPLIGT nævnes alle i Nytårstalen",
+      "odds": 4.75,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "combination"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "ARKTIS & SIKKERHED & RIGSFÆLLESSKABET nævnes alle i Nytårstalen",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "combination"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "DRONNING MARGRETHE & PRINS JOACHIM & PRINSESSE MARIE nævnes alle i Nytårstalen",
+      "odds": 5.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "combination"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "ZELENSKYJ & ALLIEREDE & NATO nævnes alle i Nytårstalen",
+      "odds": 7.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "combination"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "KÆRLIGHED & ANSVAR & TRIVSEL nævnes alle i Nytårstalen",
+      "odds": 14.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "combination"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "ANSVAR & MULIGHEDER & MINDER nævnes alle i Nytårstalen",
+      "odds": 18.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "combination"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "NORGE & MEDFØLELSE & KÆRLIGHED nævnes alle i Nytårstalen",
+      "odds": 18.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "combination"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "CHRISTIAN & LØJTNANTSUDDANNELSE & LIVGARDE/-N nævnes alle i Nytårstalen",
+      "odds": 18.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "combination"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "ROYAL RUN & FRIVILLIG/-E & FOLKEFEST nævnes alle i Nytårstalen",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "combination"
+    },
+    {
+      "speech_year": 2026,
+      "selection": "UNGDOMMEN & SOCIALE MEDIER & ONLINE nævnes alle i Nytårstalen",
+      "odds": 25.0,
+      "observed_date": "2026-12-07",
+      "result": null,
+      "source_url": "https://danskespil.dk/oddset/sports/competition/25652/underholdning/danmark/danmark-kongens-nytarstale/outrights",
+      "market": "combination"
+    }
+  ],
+  "open_questions": [
+    "Is the speech market available in retail shops (forhandlere) or online only?",
+    "Is there a market-specific max stake or max payout for the speech (beyond the general 1,500,000 DKK per coupon cap)?",
+    "If the kongehuset.dk text and the spoken speech differ, is there any exception? The rule says settlement is 'ordret efter kongehuset.dk'.",
+    "Compounds: does 'Rigsfællesskabet' count for a plain 'Fællesskab' selection? Inferred no (exact wording), but no explicit example from Danske Spil.",
+    "What happens if the speech is cancelled entirely (not postponed)? Only the general 30-day postponement rule was found.",
+    "Full 2023, 2024 and 2025 selection lists and closing prices: Wayback snapshots of the Oddset pages exist (e.g. 2025-12-31) but are JavaScript shells without odds.",
+    "Results (won/lost) for most past selections are not reported by Danske Spil; they could be derived by checking the kongehuset.dk texts against each selection.",
+    "2025: Seoghoer says naming 'his daughter or twins Vincent and Josephine' pays 3x; whether Isabella was 3.00 in 2025 is unclear, so she was left out.",
+    "Was the over/under count market offered before 2026?",
+    "2023 'Abdicere/-er' 15.00 comes from odds.dk (secondary source), date of the price unknown.",
+    "Selections whose label omits a form slash (e.g. 'Verden', 'Europa') presumably require that exact form; not confirmed."
+  ]
+}

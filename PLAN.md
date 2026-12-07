@@ -1,6 +1,6 @@
 # Plan: predicting the words of the King's New Year's speech
 
-Status: **plan only, nothing built yet.** Target: the speech on 31 December 2026 at 18:00 (Frederik X's third).
+Status: **Phase 0 in progress.** Target: the speech on 31 December 2026 at 18:00 (Frederik X's third).
 
 ## 1. The question, stated so it can be tested
 
@@ -101,13 +101,12 @@ Two further checks: whether last year's headline theme is *less* likely to repea
 - **No historical odds** (decision: skip the ROI backtest). We can show prediction skill and calibration, not past profit. Profitability is judged against this year's live odds only.
 - **Free sources only**, with a design that lets a paid archive be added later.
 - **Market mechanics.** Usually only the "said" side can be bet, margins are hidden and high, stake limits are low, and bookmakers may void or change markets. The speech text exists before broadcast, so late odds moves can reflect better information than ours.
-- **This cloud environment currently blocks all the source websites** (only web search works). Phase 0 fixes that with a dedicated environment and an explicit host allowlist.
 
 ## 5. Phases and timeline
 
 | Phase | Dates (2026) | Output | PR |
 |---|---|---|---|
-| 0. Setup and market rules | 7–9 Dec | Environment with source hosts allowed; settlement rules, market types and current word lists per bookmaker | 1 |
+| 0. Setup and market rules | 7–9 Dec | Project skeleton; settlement rules, market types and current word lists per bookmaker | 2 |
 | 1. Data collection | 8–12 Dec | Speech corpus, upstream texts, year dossiers, past market word lists | 2–4 |
 | 2. Processing and annotation | 11–15 Dec | Word-by-year matrix, labelled speeches, theme lexicons, event-to-mention table | 5–6 |
 | 3. Experiment ladder and backtest | 14–19 Dec | Development results, then one locked run, then go/no-go | 7–8 |
@@ -307,6 +306,5 @@ One command reruns the whole backtest from `data/raw/`, with fixed random seeds.
 
 ## 13. Decisions still needed
 
-1. Approval to create a dedicated cloud environment for this repo with the source websites allowed.
-2. The exact set of bookmakers, once A0 has compared rules, limits and prices.
-3. Whether to store full speech texts in the repo or only links plus derived data (to be checked against the terms of the sources in Phase 1).
+1. The exact set of bookmakers, once A0 has compared rules, limits and prices.
+2. Whether to store full speech texts in the repo or only links plus derived data (to be checked against the terms of the sources in Phase 1).
