@@ -15,9 +15,10 @@ For test year Y, the model sees the speeches before Y and nothing later. One obs
 | B3 | A blend of B0 and B1, standing in for a sensible odds compiler. News volume (B2) is not in it yet |
 | E1U | E1 plus the government's own texts from the same year: whether the selection is in the Prime Minister's opening speech to the Folketing (October) and in the Prime Minister's New Year speech of 1 January, and how habitual it is in those texts |
 | E1N | E1U plus dated Danish news signals: whether the selection occurs on Danish Wikipedia's page for the year as it stood on 20 December (from 2004), and in the titles of what the royal house published that year up to 20 December (from 2011) |
+| E1T | E1N plus the kind of word (value, event, name, personal, ritual, everyday, joke), with a separate first-time rate for each kind |
 | E1 | B3 plus: the rate in the last ten speeches, a recency-weighted rate, years since last said, how many times it is said when it is said, the share of its uses that fall in ritual parts of the speech, and a never-said flag |
 
-B3, E1, E1U and E1N are regularised logistic models pooled over all selections and refitted for every test year.
+B3, E1, E1U, E1N and E1T are regularised logistic models pooled over all selections and refitted for every test year.
 
 ## Vocabulary: a stand-in
 
@@ -126,4 +127,30 @@ What this shows:
   1. The floor for never-said words must depend on the kind of word (joke, celebrity and brand names near zero).
   2. No bet is placed on a word whose probability comes only from that floor.
 - Favourites were overpriced in this sample (82% implied, 71% said), in line with the published finding that "yes" is usually overpriced in mention markets.
+
+## Run 5 (7 December 2026): kind of word
+
+Each selection was tagged by kind by two independent taggers (`data/processed/word_tags.csv`). How often a never-said word of each kind was said for the first time, test years 1990–2019:
+
+| Kind | Observations | Said for the first time | Rate | E1T's average probability |
+|---|---|---|---|---|
+| Ritual | 273 | 7 | 2.6% | 1.7% |
+| Value | 859 | 16 | 1.9% | 2.3% |
+| Everyday | 860 | 16 | 1.9% | 1.9% |
+| Personal | 509 | 5 | 1.0% | 1.0% |
+| Event | 3,980 | 30 | 0.8% | 0.5% |
+| Name | 4,205 | 18 | 0.4% | 0.4% |
+| Joke and novelty | 1,380 | 0 | 0.0% | 0.1% |
+
+| Segment | Skill of E1T over B3 | 95% interval | Skill of E1T over E1N | 95% interval |
+|---|---|---|---|---|
+| Test years 2008–2019, all | 0.040 | 0.014 to 0.062 | 0.004 | −0.004 to 0.012 |
+| Test years 2008–2019, base rate under 20% | 0.070 | 0.049 to 0.086 | 0.008 | −0.001 to 0.015 |
+| Test years 2008–2019, never said before | 0.004 | −0.007 to 0.011 | 0.002 | −0.008 to 0.008 |
+
+What this shows:
+
+- The kind of word sets the floor: a never-said value word or everyday word is about five times more likely to turn up than a never-said name, and joke entries never did. E1T reproduces these rates, which fixes the trap found in run 4.
+- The score gain over E1N is small and not yet distinguishable from zero. E1T is kept because it removes a known error, not because of its score.
+- The rates for events and names are understated here: the stand-in vocabulary puts 2026 names and events into years when they could not have been said.
 

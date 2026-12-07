@@ -28,6 +28,9 @@ FEATURES = ("logit_rate_all", "logit_rate_10", "logit_rate_recency", "last1", "l
 BASELINE_FEATURES = ("logit_rate_all", "last1", "last3")
 UPSTREAM_FEATURES = ("opening_said", "opening_log_count", "opening_prev_rate", "pm_said", "pm_prev_rate")
 NEWS_FEATURES = ("wiki_said", "wiki_log_count", "has_wiki", "royal_said", "royal_log_count", "royal_prev_rate", "has_royal")
+TYPES = ("value", "event", "name", "personal", "ritual", "function", "other")   # "forward" is the reference
+NEVER_TYPES = ("value", "event", "name", "function", "other")
+TYPE_FEATURES = tuple(f"type_{t}" for t in TYPES) + tuple(f"never_{t}" for t in NEVER_TYPES)
 GOV = ROOT / "data/raw/government-voice"
 WIKI = ROOT / "data/raw/wikipedia_asof"
 ROYAL = ROOT / "data/raw/royal_news"
@@ -94,6 +97,19 @@ def load_upstream(last_year: int) -> dict[tuple[str, int], list[str]]:
     return out
 
 
+def word_types() -> dict[str, dict[str, float]]:
+    """Selection -> weight per word type, each of the two taggers counting half."""
+    out: dict[str, dict[str, float]] = {}
+    path = PROCESSED / "word_tags.csv"
+    if path.exists():
+        with path.open(encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                weights = out.setdefault(row["selection"], {})
+                for t in (row["type_a"], row["type_b"]):
+                    weights[t] = weights.get(t, 0.0) + 0.5
+    return out
+
+
 def selections_from_2026_lists() -> list[str]:
     """Stand-in vocabulary: every distinct 2026 selection, one per set of accepted forms."""
     seen, out = set(), []
@@ -139,6 +155,7 @@ class History:
 
     def __init__(self, corpus: Corpus, selections: list[str]):
         self.corpus, self.selections = corpus, selections
+        self.types = word_types()
         self.count = {}    # (selection, year) -> occurrences
         self.ritual = {}   # (selection, year) -> occurrences inside ritual slots
         self.up = {}       # (selection, (kind, year)) -> occurrences in a government text
@@ -184,7 +201,11 @@ class History:
         pm, pm_prev = upstream("pm")
         wiki, _ = upstream("wiki")
         royal, royal_prev = upstream("royal")
+        types = self.types.get(sel, {})
+        typed = {f"type_{t}": types.get(t, 0.0) for t in TYPES}
+        typed.update({f"never_{t}": types.get(t, 0.0) * float(last is None) for t in NEVER_TYPES})
         return {
+            **typed,
             "opening_said": float(opening > 0), "opening_log_count": math.log1p(opening),
             "opening_prev_rate": opening_prev, "pm_said": float(pm > 0), "pm_prev_rate": pm_prev,
             "wiki_said": float(wiki > 0), "wiki_log_count": math.log1p(wiki),
@@ -271,7 +292,8 @@ def walk_forward(test_years: list[int], selections: list[str] | None = None,
             continue
         y = np.array([r.label for r in train], dtype=float)
         for name, cols in (("B3", BASELINE_FEATURES), ("E1", FEATURES), ("E1U", FEATURES + UPSTREAM_FEATURES),
-                           ("E1N", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES)):
+                           ("E1N", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES),
+                           ("E1T", FEATURES + UPSTREAM_FEATURES + NEWS_FEATURES + TYPE_FEATURES)):
             model = fit_logistic(np.array([[r.feats[c] for c in cols] for r in train]), y, l2)
             p = predict_logistic(model, np.array([[r.feats[c] for c in cols] for r in test]))
             for r, v in zip(test, p):
