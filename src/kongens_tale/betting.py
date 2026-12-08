@@ -54,11 +54,11 @@ def realistic_odds(p_baseline: float, never_said: float) -> float:
     return max(1.01, min(STAND_IN_CAP, 1 / implied))
 
 
-def real_prices(year: int) -> dict[frozenset, dict]:
-    """Best pre-speech price per selection for a speech year.
+def latest_prices(year: int) -> dict[tuple[str, frozenset], tuple[str, float, str]]:
+    """Every bookmaker's latest pre-speech price for a speech year.
 
-    Returns accepted forms -> {"selection", "odds" (best across bookmakers), "bookmaker", "n_books"}.
-    Per bookmaker the latest observed price is used; rows known to be published after the speech are skipped."""
+    Returns (bookmaker, accepted forms) -> (date observed, odds, selection as printed).
+    Rows known to be published after the speech are skipped."""
     latest: dict[tuple[str, frozenset], tuple[str, float, str]] = {}
 
     def add(bookmaker: str, o: dict) -> None:
@@ -80,12 +80,20 @@ def real_prices(year: int) -> dict[frozenset, dict]:
     if history.exists():
         for o in json.loads(history.read_text(encoding="utf-8"))["odds"]:
             add(o.get("bookmaker") or "unknown", o)
+    return latest
+
+
+def real_prices(year: int, bookmaker: str | None = None) -> dict[frozenset, dict]:
+    """Best pre-speech price per selection for a speech year, across bookmakers or at one of them.
+
+    Returns accepted forms -> {"selection", "odds" (best across bookmakers), "bookmaker", "n_books"}.
+    Per bookmaker the latest observed price is used; rows known to be published after the speech are skipped."""
     out: dict[frozenset, dict] = {}
-    for (bookmaker, forms), (_, odds, selection) in sorted(latest.items(), key=lambda kv: kv[0][0]):
-        if not forms:
+    for (book, forms), (_, odds, selection) in sorted(latest_prices(year).items(), key=lambda kv: kv[0][0]):
+        if not forms or (bookmaker and book != bookmaker):
             continue
-        cur = out.setdefault(forms, {"selection": selection, "odds": odds, "bookmaker": bookmaker, "n_books": 0})
+        cur = out.setdefault(forms, {"selection": selection, "odds": odds, "bookmaker": book, "n_books": 0})
         cur["n_books"] += 1
         if odds > cur["odds"]:
-            cur.update(odds=odds, bookmaker=bookmaker)
+            cur.update(odds=odds, bookmaker=book)
     return out

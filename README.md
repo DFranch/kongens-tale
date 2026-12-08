@@ -48,6 +48,7 @@ PYTHONPATH=src python scripts/monarch_change.py
 PYTHONPATH=src python scripts/forecast_version.py v2 2026
 PYTHONPATH=src python scripts/look_locked.py v2
 PYTHONPATH=src python scripts/edge_table.py 2026
+PYTHONPATH=src python scripts/simulate_year.py 2025
 ```
 
 ## Code
