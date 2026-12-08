@@ -184,6 +184,30 @@ At the prices collected on 7 December 2026 (594 priced selections, the same word
 - **X12, curved history terms on top of v2: no effect** (−0.1%, interval −0.2 to 0.0). The straight-line model is not what limits calibration.
 - The range of each forecast under resampled training years, and the two counts of own and predecessor use, are now columns of the edge table.
 
+## The 2025 speech replayed
+
+`scripts/simulate_year.py 2025` → `data/forecasts/simulations/2025/`. Every view is trained on speeches up to 2024 and applied to the 502 selections that had a collected pre-speech price for 2025; the fixed rule decides the bets, one unit each, the same word once. Six count-style entries that sat among the word bets are taken out. 2025 is a year already seen, so this is a description of what happened, not a test.
+
+| Prices | View | Bets | Won | Profit in units | Per unit staked |
+|---|---|---|---|---|---|
+| Best price across all bookmakers (496 selections, 63 said) | v1 | 12 | 3 | −1.25 | −10% |
+| | v2 | 11 | 2 | −2.00 | −18% |
+| | Change-of-monarch reference | 13 | 4 | −2.00 | −15% |
+| | All three agree | 2 | 1 | +1.00 | +50% |
+| | A bet on everything | 443 | 49 | −310.56 | −70% |
+| bet365 alone (132 selections, 26 said) | v1 | 4 | 1 | −1.00 | −25% |
+| | v2 | 3 | 1 | 0.00 | 0% |
+| | Change-of-monarch reference | 4 | 1 | −1.50 | −38% |
+| | A bet on everything | 132 | 26 | −68.46 | −52% |
+| Expekt alone (214 selections, 37 said) | v1 | 10 | 3 | +0.60 | +6% |
+| | v2 | 8 | 2 | +1.00 | +13% |
+| | Change-of-monarch reference | 7 | 4 | +4.00 | +57% |
+
+- **Every view ends close to zero, a little below.** A dozen bets at one unit each lose one or two units. Betting on everything loses 70 units in every 100.
+- **The winners were Historie/-r (6.0), Tillid/-en (3.0) and Frihed (1.75) for v1.** The losers were mostly Queen Margrethe's regular words that the King did not say (Kultur, Igen, Grænse, Hjerte, Sygdom) and long shots (Tour de France, Folketinget, Tyskland).
+- **Where the price is taken matters as much as the model.** Expekt's list alone gave a small profit, Unibet's and Betano's a loss, with the same probabilities.
+- The six count entries (for example "Tak: Over 4,5") all lost. The count model rated none of them a bet.
+
 ## Still open
 
 - The level of never-said words on a fresh list (above). The 2026 speech will show how large the gap is on a list in its own year.

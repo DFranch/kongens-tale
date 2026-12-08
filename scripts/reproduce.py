@@ -36,6 +36,7 @@ STEPS = [
     ("forecast 2026 from the later version", ["scripts/forecast_version.py", "v2", "2026"]),
     ("look at the later version on 2020-2025, recomputed and compared", ["scripts/look_locked.py", "v2"]),
     ("edge table at the collected prices", ["scripts/edge_table.py", "2026"]),
+    ("simulation of the betting rule on the 2025 speech", ["scripts/simulate_year.py", "2025"]),
 ]
 RESULTS = ["data/processed/word_counts_by_year.csv", "data/processed/selections_2026.csv",
            "data/processed/paragraph_labels.csv", "data/processed/speech_labels.csv",
@@ -47,7 +48,9 @@ RESULTS = ["data/processed/word_counts_by_year.csv", "data/processed/selections_
            "data/processed/word_properties.csv", "data/processed/related_words.csv",
            "results/combinations.csv", "results/monarch_change.csv", "results/monarch_change_words.csv",
            "data/forecasts/2026-v2/word_probabilities.csv", "data/forecasts/2026-v2/combinations.csv",
-           "data/forecasts/locked/look_v2.csv", "data/forecasts/locked/look_v2.txt"]
+           "data/forecasts/locked/look_v2.csv", "data/forecasts/locked/look_v2.txt",
+           "data/forecasts/simulations/2025/report.txt", "data/forecasts/simulations/2025/summary.csv",
+           "data/forecasts/simulations/2025/bets.csv"]
 
 
 def main() -> int:

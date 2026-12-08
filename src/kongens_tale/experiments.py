@@ -412,3 +412,33 @@ def change_of_monarch_relation(change: int = 1972, own_speeches: int = 2):
     model = bt.fit_logistic(np.array([design(c, o) for _, c, o, _ in data]),
                             np.array([y for *_, y in data], dtype=float), 1.0)
     return lambda c, o: float(bt.predict_logistic(model, np.array([design(c, o)]))[0])
+
+
+# ---------------------------------------------------------------- a past year's own list
+
+def predict_list(spec: dict, year: int, selections: list[str], look: bool = False) -> list[bt.Row]:
+    """One model specification on the list that was really on offer in a past year, trained on earlier speeches only.
+
+    `selections` is that year's list (usually joined with the stand-in vocabulary, as the locked run does, so the
+    model has enough words to learn from). Returns the year's rows with preds["raw"] and preds["p"].
+    Years from 2020 are refused unless `look` is set: they are years already seen, and a result on them is a
+    look, not a test (docs/experiments.md)."""
+    if year >= bt.LOCKED_FROM and not look:
+        raise ValueError("Years from 2020 have been seen; pass look=True and label the result as a look.")
+    corpus = bt.load_corpus(year, spec.get("first_year", bt.FIRST_YEAR))
+    history = bt.History(corpus, selections, year)
+    rows = bt.build_rows(history, corpus.years)
+    extra = Extra(history, year)
+    for r in rows:
+        r.feats.update(extra.features(r.selection, r.year, r.feats))
+    train, test = [r for r in rows if r.year < year], [r for r in rows if r.year == year]
+    cols, l2, half_life = columns(spec), float(spec.get("l2", 10.0)), spec.get("half_life")
+    raw_ps = _fit_predict(train, test, cols, l2, half_life)
+    final = raw_ps
+    if spec.get("calibrate"):
+        raw = _walk_forward(train, cols, l2, sorted({r.year for r in train}), half_life)
+        lookup = {(r.year, r.selection): r for r in train}
+        final = _calibrated([(p, lookup[k]) for k, p in raw.items()], list(zip(raw_ps, test)))
+    for r, raw_p, p in zip(test, raw_ps, final):
+        r.preds["raw"], r.preds["p"] = raw_p, p
+    return test
