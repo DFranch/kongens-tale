@@ -9,8 +9,8 @@ v1           12 bets,   3 won, staked   12, returned   10.75, profit   -1.25 uni
       Tyskland                     Betano       odds  10.00  p 0.136  lost
       Historie / Historier         Expekt       odds   6.00  p 0.546  WON
       Sygdom                       Expekt       odds   6.00  p 0.381  lost
-      Hjerte / Hjertet             Expekt       odds   4.00  p 0.346  lost
       Grænse / Grænsen             Expekt       odds   4.00  p 0.444  lost
+      Hjerte / Hjertet             Expekt       odds   4.00  p 0.346  lost
       Kultur                       Unibet       odds   3.25  p 0.845  lost
       Tillid / Tilliden            Expekt       odds   3.00  p 0.616  WON
       Igen                         Betano       odds   2.50  p 0.871  lost
@@ -22,23 +22,23 @@ v2           11 bets,   2 won, staked   11, returned    9.00, profit   -2.00 uni
       Tyskland                     Betano       odds  10.00  p 0.159  lost
       Historie / Historier         Expekt       odds   6.00  p 0.540  WON
       Sygdom                       Expekt       odds   6.00  p 0.451  lost
-      Hjerte / Hjertet             Expekt       odds   4.00  p 0.366  lost
       Grænse / Grænsen             Expekt       odds   4.00  p 0.419  lost
+      Hjerte / Hjertet             Expekt       odds   4.00  p 0.366  lost
       Kultur                       Unibet       odds   3.25  p 0.802  lost
       Tillid / Tilliden            Expekt       odds   3.00  p 0.577  WON
       Igen                         Betano       odds   2.50  p 0.791  lost
 change       13 bets,   4 won, staked   13, returned   11.00, profit   -2.00 units (-15.4% per unit staked)
       X                            Unibet       odds  25.00  p 0.210  lost
+      Antisemitisme                bet365       odds  20.00  p 0.074  lost
       Facebook                     Betano       odds  20.00  p 0.074  lost
       Tour de France               Expekt       odds  20.00  p 0.106  lost
-      Antisemitisme                bet365       odds  20.00  p 0.074  lost
       Sverige                      Betano       odds  10.00  p 0.200  lost
-      Tillid / Tilliden            Expekt       odds   3.00  p 0.453  WON
       Jord / Jorden                Expekt       odds   3.00  p 0.553  WON
+      Tillid / Tilliden            Expekt       odds   3.00  p 0.453  WON
+      Dagligdag / Dagligdagen      Expekt       odds   2.50  p 0.649  lost
       Forskellige                  Expekt       odds   2.50  p 0.553  WON
       Igen                         Betano       odds   2.50  p 0.902  lost
       Sikkerhed                    Betano       odds   2.50  p 0.553  WON
-      Dagligdag / Dagligdagen      Expekt       odds   2.50  p 0.649  lost
       Prinsesse Marie              Bet25        odds   1.75  p 0.734  lost
       Sommer                       Betano       odds   1.75  p 0.805  lost
 all views     2 bets,   1 won, staked    2, returned    3.00, profit   +1.00 units (+50.0% per unit staked)
@@ -72,27 +72,27 @@ v1           10 bets,   3 won, staked   10, returned   10.60, profit   +0.60 uni
       Tyskland                     Expekt       odds  10.00  p 0.136  lost
       Historie / Historier         Expekt       odds   6.00  p 0.546  WON
       Sygdom                       Expekt       odds   6.00  p 0.381  lost
-      Hjerte / Hjertet             Expekt       odds   4.00  p 0.346  lost
       Grænse / Grænsen             Expekt       odds   4.00  p 0.444  lost
-      Tillid / Tilliden            Expekt       odds   3.00  p 0.616  WON
+      Hjerte / Hjertet             Expekt       odds   4.00  p 0.346  lost
       Kultur / Kulturen            Expekt       odds   3.00  p 0.828  lost
+      Tillid / Tilliden            Expekt       odds   3.00  p 0.616  WON
       Frihed / Friheden            Expekt       odds   1.60  p 0.798  WON
 v2            8 bets,   2 won, staked    8, returned    9.00, profit   +1.00 units (+12.5% per unit staked)
       Folketinget                  Expekt       odds  12.00  p 0.131  lost
       Tyskland                     Expekt       odds  10.00  p 0.159  lost
       Historie / Historier         Expekt       odds   6.00  p 0.540  WON
       Sygdom                       Expekt       odds   6.00  p 0.451  lost
-      Hjerte / Hjertet             Expekt       odds   4.00  p 0.366  lost
       Grænse / Grænsen             Expekt       odds   4.00  p 0.419  lost
-      Tillid / Tilliden            Expekt       odds   3.00  p 0.577  WON
+      Hjerte / Hjertet             Expekt       odds   4.00  p 0.366  lost
       Kultur / Kulturen            Expekt       odds   3.00  p 0.781  lost
+      Tillid / Tilliden            Expekt       odds   3.00  p 0.577  WON
 change        7 bets,   4 won, staked    7, returned   11.00, profit   +4.00 units (+57.1% per unit staked)
       Tour de France               Expekt       odds  20.00  p 0.106  lost
-      Tillid / Tilliden            Expekt       odds   3.00  p 0.453  WON
       Jord / Jorden                Expekt       odds   3.00  p 0.553  WON
+      Tillid / Tilliden            Expekt       odds   3.00  p 0.453  WON
+      Dagligdag / Dagligdagen      Expekt       odds   2.50  p 0.649  lost
       Forskellige                  Expekt       odds   2.50  p 0.553  WON
       Sikkerhed                    Expekt       odds   2.50  p 0.553  WON
-      Dagligdag / Dagligdagen      Expekt       odds   2.50  p 0.649  lost
       Sommer / Sommeren            Expekt       odds   1.75  p 0.805  lost
 all views     1 bets,   1 won, staked    1, returned    3.00, profit   +2.00 units (+200.0% per unit staked)
       Tillid / Tilliden            Expekt       odds   3.00  WON
@@ -105,27 +105,27 @@ v1           10 bets,   3 won, staked   10, returned   10.60, profit   +0.60 uni
       Tyskland                     LeoVegas     odds  10.00  p 0.136  lost
       Historie / Historier         LeoVegas     odds   6.00  p 0.546  WON
       Sygdom                       LeoVegas     odds   6.00  p 0.381  lost
-      Hjerte / Hjertet             LeoVegas     odds   4.00  p 0.346  lost
       Grænse / Grænsen             LeoVegas     odds   4.00  p 0.444  lost
-      Tillid / Tilliden            LeoVegas     odds   3.00  p 0.616  WON
+      Hjerte / Hjertet             LeoVegas     odds   4.00  p 0.346  lost
       Kultur / Kulturen            LeoVegas     odds   3.00  p 0.828  lost
+      Tillid / Tilliden            LeoVegas     odds   3.00  p 0.616  WON
       Frihed / Friheden            LeoVegas     odds   1.60  p 0.798  WON
 v2            8 bets,   2 won, staked    8, returned    9.00, profit   +1.00 units (+12.5% per unit staked)
       Folketinget                  LeoVegas     odds  12.00  p 0.131  lost
       Tyskland                     LeoVegas     odds  10.00  p 0.159  lost
       Historie / Historier         LeoVegas     odds   6.00  p 0.540  WON
       Sygdom                       LeoVegas     odds   6.00  p 0.451  lost
-      Hjerte / Hjertet             LeoVegas     odds   4.00  p 0.366  lost
       Grænse / Grænsen             LeoVegas     odds   4.00  p 0.419  lost
-      Tillid / Tilliden            LeoVegas     odds   3.00  p 0.577  WON
+      Hjerte / Hjertet             LeoVegas     odds   4.00  p 0.366  lost
       Kultur / Kulturen            LeoVegas     odds   3.00  p 0.781  lost
+      Tillid / Tilliden            LeoVegas     odds   3.00  p 0.577  WON
 change        7 bets,   4 won, staked    7, returned   11.00, profit   +4.00 units (+57.1% per unit staked)
       Tour de France               LeoVegas     odds  20.00  p 0.106  lost
-      Tillid / Tilliden            LeoVegas     odds   3.00  p 0.453  WON
       Jord / Jorden                LeoVegas     odds   3.00  p 0.553  WON
+      Tillid / Tilliden            LeoVegas     odds   3.00  p 0.453  WON
+      Dagligdag / Dagligdagen      LeoVegas     odds   2.50  p 0.649  lost
       Forskellige                  LeoVegas     odds   2.50  p 0.553  WON
       Sikkerhed                    LeoVegas     odds   2.50  p 0.553  WON
-      Dagligdag / Dagligdagen      LeoVegas     odds   2.50  p 0.649  lost
       Sommer / Sommeren            LeoVegas     odds   1.75  p 0.805  lost
 all views     1 bets,   1 won, staked    1, returned    3.00, profit   +2.00 units (+200.0% per unit staked)
       Tillid / Tilliden            LeoVegas     odds   3.00  WON
@@ -154,9 +154,9 @@ v2            3 bets,   1 won, staked    3, returned    3.00, profit   +0.00 uni
       Grænsen                      bet365       odds   4.00  p 0.371  lost
       Tillid                       bet365       odds   3.00  p 0.468  WON
 change        4 bets,   1 won, staked    4, returned    2.50, profit   -1.50 units (-37.5% per unit staked)
-      Tour de France               bet365       odds  20.00  p 0.106  lost
-      Facebook                     bet365       odds  20.00  p 0.074  lost
       Antisemitisme                bet365       odds  20.00  p 0.074  lost
+      Facebook                     bet365       odds  20.00  p 0.074  lost
+      Tour de France               bet365       odds  20.00  p 0.106  lost
       Forskellige                  bet365       odds   2.50  p 0.553  WON
 all views     0 bets,   0 won, staked    0, returned    0.00, profit   +0.00 units
 everything  132 bets,  26 won, staked  132, returned   63.54, profit  -68.46 units (-51.9% per unit staked)

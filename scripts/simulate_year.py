@@ -143,7 +143,7 @@ def main() -> int:
                       f"{returned:7.2f}, profit {profit:+7.2f} units"
                       + (f" ({profit / len(placed):+.1%} per unit staked)" if placed else ""))
                 if view != "everything":
-                    for f in sorted(placed, key=lambda f: -prices[f]["odds"]):
+                    for f in sorted(placed, key=lambda f: (-prices[f]["odds"], prices[f]["selection"])):
                         p = probability(view, f) if view != "all views" else None
                         print(f"      {prices[f]['selection']:28s} {prices[f]['bookmaker']:12s} odds {prices[f]['odds']:6.2f}  "
                               + (f"p {p:.3f}  " if p is not None else "") + ("WON" if said[f] else "lost"))
