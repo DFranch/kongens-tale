@@ -5,7 +5,8 @@ with every item's date, title, link, type and the royal persons it is tagged wit
 Only this listing metadata is stored, not article text. It is the dated starting
 point for the royal-calendar part of each year dossier.
 
-Usage: python scripts/fetch_royal_news_index.py [FIRST_YEAR] [LAST_YEAR]
+Usage: python scripts/fetch_royal_news_index.py [FIRST_YEAR] [LAST_YEAR] [--refresh]
+--refresh fetches years that already have a file again (for the current year, as it grows).
 Output: data/raw/royal_news/<year>.json
 Standard library only.
 """
@@ -75,12 +76,14 @@ def fetch_year(year: int) -> list[dict]:
 
 
 def main() -> int:
-    first = int(sys.argv[1]) if len(sys.argv) > 1 else 2011
-    last = int(sys.argv[2]) if len(sys.argv) > 2 else 2026
+    refresh = "--refresh" in sys.argv
+    args = [a for a in sys.argv[1:] if a != "--refresh"]
+    first = int(args[0]) if len(args) > 0 else 2011
+    last = int(args[1]) if len(args) > 1 else 2026
     OUT.mkdir(parents=True, exist_ok=True)
     for year in range(first, last + 1):
         path = OUT / f"{year}.json"
-        if path.exists():
+        if path.exists() and not refresh:
             continue
         rows = fetch_year(year)
         path.write_text(json.dumps(rows, indent=1, ensure_ascii=False), encoding="utf-8")
