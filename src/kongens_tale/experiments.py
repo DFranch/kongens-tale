@@ -373,8 +373,9 @@ HEADER = ["experiment", "test_years", "segment", "observations", "said",
 
 
 def load_configs(ids: list[str] | None = None) -> list[dict]:
+    """Experiments the generic runner scores; one with its own "runner" script is left to that script."""
     configs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(CONFIGS.glob("*.json"))]
-    return [c for c in configs if not ids or c["id"] in ids]
+    return [c for c in configs if "runner" not in c and (not ids or c["id"] in ids)]
 
 
 def write(config: dict, table: list[list]) -> Path:
