@@ -1,0 +1,150 @@
+selection,p_panel,p_P1,p_P2,p_P3,reason_P1,reason_P2,reason_P3
+Sammen,0.9791,0.96,0.985,0.985,said 5 and 3 times; his 'stå sammen' motif across 2026 speeches,every speech; his 'stå sammen' formula across 2026,"every recent speech, 5x and 3x by King"
+Mod / Modet,0.9517,0.93,0.96,0.96,preposition; every speech of last ten and both own,preposition 'mod'; every speech of last ten,preposition 'mod' nearly always present
+Beredskab / Beredskabet,0.9211,0.9,0.93,0.93,"'politiet, beredskabet og forsvaret' thanks formula in both own speeches","fixed thanks 'politiet, beredskabet og forsvaret' both years","thanks formula 'politiet, beredskabet og forsvaret' both years"
+Kronprinsen / Christian,0.9211,0.9,0.93,0.93,Crown Prince officer and platoon leader; named both years,"Crown Prince commissioned officer, platoon leader; named both years","Kronprinsen both years; commissioned officer, platoon leader 2026"
+Værnepligtige / Værnepligt,0.6876,0.64,0.6,0.8,2025 greeting to conscripts 'som far'; Isabella now a conscript,greeted conscripts 2025 'as father'; Isabella serving now,"2025 conscript greeting; Isabella conscript, Crown Prince leads conscripts"
+Hverdag/Hverdagen,0.5835,0.55,0.6,0.6,"4-6/both row; King's favourite word, used both years",favoured word both own speeches,"King's favourite: 3x 2024, 2025 'freden har været hverdag'"
+Styrke / Styrken,0.5604,0.5,0.58,0.6,noun and verb; King's 'vores styrke er at stå sammen' repeated in 2026 speeches,both own speeches; 'vores styrke' formula and verb in 2026 speeches,King's motif 'største styrke' in 2025 and Baltic toasts; verb too
+Arktis/-ke,0.5503,0.5,0.55,0.6,"said 2025; Greenland core, Sirius trip, 14 Dec Arctic speech used Arktis six times",Greenland central; Sirius trip; 14 Dec Arctic speech used Arktis six times,"said 2025; Sirius trip, Arctic speech 14 Dec, Greenland year"
+Forståelse / Forståelsen,0.5400,0.52,0.55,0.55,4-6/both row; King uses it in both speeches and 2026 banquet speeches,both own speeches; 'fælles forståelse' twice in Lithuania speech,both King speeches; also Lithuania and Vietnam toasts
+Forældre,0.4097,0.4,0.45,0.38,"King's parent framing both years; aging parents, twins, Isabella's conscription",his family framed through parenthood both years; children's milestones 2026,both King speeches as father; family milestones year
+Gæstfrihed(en),0.2451,0.2,0.27,0.27,2025 use was Faroe visit; no Faroe visit in 2026,"said 2025 (Faroes); 2026 visits to Greenland, Australia, Baltics",said 2025 (Faroes); no realm visit thanks obvious in 2026
+Sorg/Sorgen,0.2076,0.2,0.17,0.26,Queen's father and King Harald died; 2025 used 'Sorger' (not counted),Mary's father died; 2025 'sorger' plural; 2018 death named without 'sorg',"year of family loss: Mary's father, Harald V; 2025 'sorger' motif"
+Tradition / Traditioner,0.2000,0.2,0.2,0.2,,Geographical Society speech used it twice,said 2024; used twice 14 Dec
+Naturen,0.1995,0.22,0.18,0.2,"4-6/neither row; Greenland nature, Sirius trip, climate","Margrethe 5 of last 10, King neither; Arctic nature possible",Arctic/Sirius nature passage plausible; King used 'naturens'
+Taknemmelighed,0.1830,0.18,0.2,0.17,,,said 2025; adjective 'taknemmelig' likelier
+AI / Kunstig Intelligens,0.1387,0.17,0.13,0.12,King gave whole AI speech 2026; govt texts full of it; 2025 alluded without naming,"King's own AI speech (patron, May), but avoided naming AI in 2025","King's Red Barnet AI speech, budget AI fund; 2025 hinted at AI without naming it"
+Håndværk / Håndværket,0.1190,0.14,0.12,0.1,2025 theme likely rotates; AI/menneskeskabt angle could bring craft back,2025 theme word; theme unlikely to repeat,2025 theme; unlikely repeated
+Venner,0.1163,0.11,0.11,0.13,,,common word; Norway/allies context possible
+Teknologi,0.1130,0.12,0.12,0.1,AI and drone-technology themes in King's 2026 speeches,AI theme possible; 2023 precedent,AI/drones topic; King neither year
+Konfirmation / Konfirmeret,0.1050,0.12,0.08,0.12,twins confirmed April; King reports children's milestones; Margrethe never did,twins confirmed April; past confirmations never mentioned,twins confirmed April; family milestones section likely
+Arktisk,0.0862,0.1,0.08,0.08,exact form rare; used 'arktisk grund' 14 Dec; Arctic theme strong,used 'arktisk grund' 14 Dec; narrow form,used 'arktisk grund' 14 Dec; adjective form rarer than arktiske
+Camp Valdemar,0.0840,0.12,0.07,0.07,named 2025; King revisited Latvia troops Nov 2026; repeat naming uncertain,"named 2025; Latvia troops visited again Nov, repeat of place name unlikely","named 2025; Latvia visit again Nov 2026, repetition of name less likely"
+Ufred,0.0784,0.08,0.06,0.1,said 2025 in hybrid-threat line; repeat of phrase unlikely,rare; one 2025 use,2025 'gråzonen mellem fred og ufred'; hybrid threats continue
+Finland,0.0696,0.06,0.08,0.07,said 2024 and 2025 but tied to NATO entry and visit; no Finland hook 2026,said 2024-25 for NATO and visit; no Finnish link in 2026,said 2024 and 2025 for NATO/visit; no Finland hook in 2026
+Hensyn,0.0696,0.08,0.07,0.06,,rare; 'af hensyn til' possible,
+Kangerlussuaq,0.0685,0.08,0.05,0.08,said 2025; visited Feb 2026; conscripts in Greenland; place naming uncertain,named 2025; visited Feb 2026 but list of places unlikely,named 2025; King visited Feb 2026; repeat uncertain
+Digital / Digitale,0.0682,0.09,0.07,0.05,"never said, but CPR attacks, screens, his digital-world AI speech; everyday word","common adjective; used in his AI speech (English); CPR leaks, AI theme possible",never said; King used 'digital' at AI event; CPR attacks
+Højtiden,0.0600,0.06,0.06,0.06,King has dropped Christmas references in both speeches,,
+Løjtnant/Sekondløjtnant,0.0560,0.07,0.05,0.05,Crown Prince commissioned second lieutenant; rank naming less likely than role,Crown Prince commissioned second lieutenant; 'officer' likelier,Crown Prince commissioned sekondløjtnant; 'officer' more likely
+Menneskeskabt/-e,0.0439,0.07,0.03,0.04,Word of Year 14 Dec; fits AI/human theme or 'menneskeskabte klimaforandringer',"word of the year 14 Dec, after drafting; climate/AI use possible",Word of the Year 14 Dec; possible AI/climate use
+Rusland,0.0417,0.06,0.03,0.04,never said by any monarch; King says 'truslen fra øst' in Danish,"monarch never says Rusland, not even 2022; King: 'truslen fra øst'",never named in 53 speeches incl. 2022; 'truslen fra øst' style
+Mangfoldig/-hed,0.0356,0.05,0.03,0.03,King said 'mangfoldigt' 2025 (form not counted),"2025 used 'mangfoldigt', not these forms",2025 used 'mangfoldigt' only
+Tunesien,0.0311,0.04,0.03,0.025,"King's latest trip, 9-10 Dec; he names visited countries, but minor trip",King's Tunisia visit 9 Dec; recent travel occasionally named,December embassy trip; occasion word
+Begravelse/Statsbegravelse,0.0289,0.03,0.02,0.04,Harald V state funeral attended; possible but indirect phrasing likelier,Harald V's state funeral; foreign monarch deaths not mentioned before,Harald V state funeral attended; 'tog afsked' more likely wording
+Århus/Aarhus,0.0247,0.02,0.025,0.03,"King's student city, used in 2026 Baltic speeches for occasion",said 2016 (culture capital); Aarhus University City opening minor,King recalls Aarhus student days in toasts
+Ambassade,0.0224,0.03,0.025,0.015,"opened Tunis embassy 9 Dec; small trip, said once (2008)",Tunisia embassy opening 9 Dec; unlikely to be told in the speech,Tunisia embassy opening was occasion-bound; exact indefinite form
+Slædehunde,0.0224,0.03,0.015,0.025,Sirius dog-sled trip possible anecdote; exact indefinite plural needed,Sirius sled trip; exact form narrow,Sirius sled trip April; 'hundeslæde' likelier wording
+Prinsesse Benedikte,0.0211,0.025,0.015,0.025,not named in either own speech; no milestone in 2026,Margrethe named sister on round birthdays; no occasion 2026,attended Harald's funeral; not named by this King
+Vietnam,0.0182,0.02,0.015,0.02,"hosted state visit, father's Hanoi link; incoming visits rarely mentioned","incoming state visit; father's link, but such visits not mentioned",state visit host; occasion word
+Biodiversitet,0.0178,0.025,0.015,0.015,nature passage possible; never said,never said; nature passage could use it,never said; nature passage possible
+Belgien,0.0122,0.02,0.006,0.015,"state visit postponed, no new date; possible forward-look line",Belgium visit postponed; no new date,"postponed state visit, no date"
+Jens-Frederik Nielsen,0.0092,0.012,0.008,0.008,"knighted 9 Dec, but King names no politicians","Greenland premier, knighted; King names no politicians","Greenland premier hugged King, knighted; King names no politicians"
+Chatbot/-s,0.0086,0.02,0.004,0.008,AI companions theme from his May speech; Danish word unlikely,buzzword; King avoids,AI subtheme only
+Polen,0.0086,0.008,0.008,0.01,,Kraków condolence only,Kraków condolences; never said
+37 grader,0.0074,0.02,0.004,0.005,"heat record 37.0 C possible in a climate line, but exact number phrase unlikely",heat record 37.0 C; exact phrase and weather details unlikely,event figure for heat record; exact phrase very unlikely
+Kyiv/Kiev,0.0073,0.008,0.006,0.008,"King refers to Ukraine generally, not cities","Ukraine named, capital not",capital never named
+Christiansborg Slot,0.0071,0.01,0.006,0.006,exact two-word form unlikely; 2024 said Christiansborg Slotsplads,"2024 said Christiansborg/Slotsplads, not this form",
+Kondisko / Kondiskoene,0.0064,0.008,0.004,0.008,,"possible Royal Run image, unlikely",Royal Run forward look possible
+Colombia,0.0063,0.005,0.005,0.01,"Queen Mary's trip, not the King's",Queen Mary's own visit; not King's speech material,Queen Mary's own visit
+Middelfart,0.0062,0.006,0.008,0.005,Royal Run host city; hosts not named in 2024,Royal Run host 2026; towns rarely named,Royal Run host town
+Ulv,0.0059,0.007,0.005,0.006,idiom 'ulv i fåreklæder' conceivable,problem-wolf story; idiom use rare,
+Niels Bohr,0.0054,0.004,0.005,0.008,occasion-driven mention at Vietnam banquet,Vietnam banquet mention only,"Vietnam toast only, occasion-bound"
+Storstrømsbroen,0.0053,0.005,0.006,0.005,bridge now named Dronning Margrethe II's Bro,bridge named Dronning Margrethe II's Bro instead,bridge renamed after Margrethe
+Vejle,0.0053,0.005,0.006,0.005,,700 years in 2027; towns rarely named,700 years in 2027
+Premierløjtnant / Premierløjtnanter,0.0050,0.008,0.004,0.004,,audience for new officers; not speech material,royal news only
+Tyrkiet,0.0050,0.005,0.005,0.005,,COP31/NATO summit hosts; not speech material,
+Iltsvind,0.0049,0.005,0.003,0.008,,never said,
+England,0.0043,0.004,0.005,0.004,never said; monarchs say Storbritannien,never said,
+Solformørkelse,0.0043,0.004,0.004,0.005,,eclipse Aug; trivial for speech,
+Amerikanske præsident,0.0042,0.006,0.004,0.003,King avoids referring to Trump; neutrality,King avoids naming US leadership even over Greenland,US never named; neutrality
+Fra studenterhue til stålhjelm,0.0042,0.004,0.003,0.006,,headline joke about Isabella,Isabella student then conscript; exact phrase unlikely
+Alle elsker,0.0040,0.004,0.004,0.004,,joke entry; ordinary phrase possible but rare,joke phrase; only incidental use possible
+Bruxelles,0.0036,0.004,0.004,0.003,,never said,
+Elefantordenen,0.0036,0.003,0.004,0.004,,never said,
+Ildebrande,0.0036,0.004,0.003,0.004,,no Danish fires of note,
+Kim Kielsen,0.0036,0.004,0.003,0.004,,politician,politician
+Kong Philippe,0.0036,0.005,0.003,0.003,,Belgium visit postponed,
+Landsstævne,0.0036,0.004,0.003,0.004,,no hook,
+Podcast,0.0036,0.004,0.003,0.004,,PM podcast remark; not royal register,
+Viktor Hald Thorup,0.0036,0.004,0.004,0.003,athlete; King congratulated him but names no athletes,"athlete; King congratulated, names none in speech",athlete congratulated; none named
+Attentatforsøg,0.0033,0.004,0.003,0.003,only in PM's opening speech; not royal register,only in PM opening speech,only in PM's opening speech
+Benzinpriser,0.0033,0.004,0.003,0.003,,policy word,
+Danske Mestre,0.0033,0.004,0.003,0.003,,AGF champions; sports detail unlikely,
+Mathias Gidsel,0.0033,0.004,0.003,0.003,athlete; King names no athletes,athlete; King names none,athlete; none named
+Mols Bjerge,0.0033,0.004,0.003,0.003,,no hook,
+Fødevarecheck,0.0030,0.003,0.003,0.003,political measure; not royal register,government policy word,policy word
+Normandiet,0.0030,0.003,0.003,0.003,,no hook,
+Næstved,0.0030,0.003,0.003,0.003,,no hook,
+Nørrebro,0.0030,0.003,0.003,0.003,,no hook,
+Østrig,0.0030,0.003,0.003,0.003,,no hook,
+Den sorte svane,0.0029,0.003,0.002,0.004,,joke,metaphor possible but improbable
+Holstebro,0.0029,0.004,0.002,0.003,,town; no hook,
+Kolonihaven,0.0029,0.003,0.002,0.004,,no hook,
+Ærø,0.0029,0.004,0.002,0.003,,no hook,
+Andreas Mogensen,0.0026,0.003,0.002,0.003,,astronaut; no 2026 hook,astronaut; no 2026 hook
+Assens,0.0026,0.003,0.002,0.003,,town; no hook,
+Bandekonflikt / Bandekonflikter,0.0026,0.003,0.003,0.002,,policy/crime word; not royal register,
+Dirch Passer,0.0026,0.003,0.002,0.003,,entertainer; centenary not a speech subject,"entertainer, centenary"
+Dubai,0.0026,0.003,0.003,0.002,,2023 COP28 mention only,
+Lønstigning,0.0026,0.003,0.002,0.003,,policy word,
+Mads Pedersen,0.0026,0.003,0.003,0.002,athlete; King names no athletes,athlete; King names none,athlete
+Nikolaj Jacobsen,0.0026,0.003,0.003,0.002,,coach; King names none,
+Robinson,0.0026,0.003,0.002,0.003,,TV show,
+Skattelettelser,0.0026,0.003,0.003,0.002,,policy word,policy word
+Tycho Brahe,0.0026,0.003,0.002,0.003,,no hook,
+UFO,0.0026,0.003,0.002,0.003,,joke,
+Andrea Vagn Jensen,0.0023,0.003,0.002,0.002,entertainer death; King names no entertainers,actress died; King names no entertainers,actress died; not named
+Forræder,0.0023,0.003,0.002,0.002,,joke,
+Gulddreng,0.0023,0.003,0.002,0.002,,slang,
+Mads Mikkelsen,0.0023,0.003,0.002,0.002,,entertainer,entertainer
+Padel,0.0023,0.003,0.002,0.002,,sport fad,
+Problemulv(e),0.0023,0.003,0.002,0.002,,joke,
+Tô Lâm,0.0023,0.003,0.002,0.002,,foreign leader,visiting head of state
+Aksel V. Johannesen,0.0020,0.002,0.002,0.002,foreign/Faroese politician name; King names no politicians,former Faroese PM; no 2026 role,Faroese politician; King names no politicians
+Anders Hemmingsen,0.0020,0.002,0.002,0.002,,name; no link to the speech,
+Anders Matthesen,0.0020,0.002,0.002,0.002,,entertainer,entertainer
+Aurafarming,0.0020,0.002,0.002,0.002,,slang,slang
+Bet25,0.0020,0.002,0.002,0.002,,bookmaker joke,joke
+Bette Lars,0.0020,0.002,0.002,0.002,,joke,joke
+Caroline Wozniacki,0.0020,0.002,0.002,0.002,,athlete,athlete
+Celine Dion,0.0020,0.002,0.002,0.002,,entertainer,entertainer
+Counter-Strike / Counter Strike,0.0020,0.002,0.002,0.002,,game title,game title
+Daglidag(en),0.0020,0.002,0.002,0.002,,slang,joke
+Derby John,0.0020,0.002,0.002,0.002,,joke,joke
+Dronning Camilla,0.0020,0.002,0.002,0.002,,foreign royal,
+Dåsemakrel,0.0020,0.002,0.002,0.002,,joke,joke
+Emmanuel Macron,0.0020,0.002,0.002,0.002,,foreign politician,foreign politician
+GTA / GTA6,0.0020,0.002,0.002,0.002,,game title,game title
+Greta Thunberg,0.0020,0.002,0.002,0.002,,foreign activist,
+Hooligans,0.0020,0.002,0.002,0.002,,no hook,
+Irina Draga,0.0020,0.002,0.002,0.002,,name,
+Jacob Poulsen,0.0020,0.002,0.002,0.002,,name,
+Jakob Nielsen,0.0020,0.002,0.002,0.002,,name,
+Jeg knepper din tvivl,0.0020,0.002,0.002,0.002,,joke,joke
+KSDH,0.0020,0.002,0.002,0.002,,joke,
+Kandidattest,0.0020,0.002,0.002,0.002,,joke,
+Kong Charles III,0.0020,0.002,0.002,0.002,,foreign royal,
+Martin Johannes Larsen,0.0020,0.002,0.002,0.002,,name,
+Michael Laudrup,0.0020,0.002,0.002,0.002,,athlete,
+Ministerrokade,0.0020,0.002,0.002,0.002,,political joke,
+Morten Messerschmidt,0.0020,0.002,0.002,0.002,,politician,politician
+Morten Münster,0.0020,0.002,0.002,0.002,,name,
+Oasis,0.0020,0.002,0.002,0.002,,band,
+Peter Falktoft,0.0020,0.002,0.002,0.002,,entertainer,
+Pokémon-kort,0.0020,0.002,0.002,0.002,,joke,
+Pusherstreet,0.0020,0.002,0.002,0.002,,no hook,
+Rasmus Brohave,0.0020,0.002,0.002,0.002,,entertainer,
+Røde Rita,0.0020,0.002,0.002,0.002,,joke,
+Skattemonster,0.0020,0.002,0.002,0.002,,joke,joke
+Slankekur / Slankekuren,0.0020,0.002,0.002,0.002,,joke,
+Snoop Dogg,0.0020,0.002,0.002,0.002,,entertainer,
+Sofie Linde,0.0020,0.002,0.002,0.002,,entertainer,
+Svinemælk,0.0020,0.002,0.002,0.002,,joke,joke
+Tarok,0.0020,0.002,0.002,0.002,,game,
+Taylor Swift,0.0020,0.002,0.002,0.002,,entertainer,
+Troels Mylenberg,0.0020,0.002,0.002,0.002,,name,
+Ursula von der Leyen,0.0020,0.002,0.002,0.002,,foreign politician,
+Wegovy,0.0020,0.002,0.002,0.002,,drug brand,
+X-Factor,0.0020,0.002,0.002,0.002,,TV show,

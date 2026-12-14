@@ -54,12 +54,18 @@ def other_markets(year: int) -> tuple[list[dict], list[dict]]:
 
 
 def load_panel(out: Path) -> dict[frozenset, float]:
-    """Latest panel answers, if any: accepted forms -> the panel's probability."""
-    files = sorted((out / "panel").glob("panel_*.csv"))
-    if not files:
-        return {}
-    with files[-1].open(encoding="utf-8") as fh:
-        return {frozenset(bt.accepted_forms(row["selection"])): float(row["p_panel"]) for row in csv.DictReader(fh)}
+    """Panel answers, if any: accepted forms -> the panel's probability.
+
+    The latest main round (panel_<DATE>.csv) gives the answers for the selections it rated; rounds on
+    selections priced after the lists (panel_added_<DATE>.csv, latest first) add the forms the main round
+    lacks. No round's file is edited afterwards."""
+    panel: dict[frozenset, float] = {}
+    rounds = sorted((out / "panel").glob("panel_2*.csv"))[-1:]
+    for path in rounds + sorted((out / "panel").glob("panel_added_*.csv"), reverse=True):
+        with path.open(encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                panel.setdefault(frozenset(bt.accepted_forms(row["selection"])), float(row["p_panel"]))
+    return panel
 
 
 def combine(p_model: float, p_panel: float | None) -> float:
