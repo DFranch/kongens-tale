@@ -70,9 +70,13 @@ def main() -> int:
     known = {frozenset(bt.accepted_forms(s)) for s in listed}
     selections = listed + [w for w in extra if frozenset(bt.accepted_forms(w)) not in known]
     panel = v1.load_panel(ROOT / f"data/forecasts/{year}")
+    # selections priced after the stand-in vocabulary was fixed: forecast, never trained on
+    taken = {frozenset(bt.accepted_forms(s)) for s in selections}
+    added = [s for s in bt.added_selections() if frozenset(bt.accepted_forms(s)) not in taken]
     rows = {name: {frozenset(bt.accepted_forms(r.selection)): r
-                   for r in ex.forecast(model["spec"], year, selections, resamples=RESAMPLES, seed=0)}
+                   for r in ex.forecast(model["spec"], year, selections, resamples=RESAMPLES, seed=0, added=added)}
             for name, model in versions.items()}
+    added_forms = {frozenset(bt.accepted_forms(s)) for s in added}
     corpus = bt.load_corpus(year)
     own_years = [y for y in corpus.years if y >= bt.FIRST_FREDERIK_YEAR]
     before_years = [y for y in corpus.years if y < bt.FIRST_FREDERIK_YEAR][-10:]
@@ -113,7 +117,7 @@ def main() -> int:
                 "said_in_kings_new_year_speeches": f"{said_in(price['selection'], own_years)} of {len(own_years)}",
                 "said_in_predecessors_last_ten": f"{said_in(price['selection'], before_years)} of {len(before_years)}",
                 "p_market": round(1 / odds, 4), "p_panel": "" if forms not in panel else round(panel[forms], 4),
-                "group": group_of[forms]}
+                "group": group_of[forms], "added_after_lists": int(forms in added_forms)}
         for name in versions:
             r = rows[name][forms]
             with_panel = v1.combine(r.preds["p"], panel.get(forms))

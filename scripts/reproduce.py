@@ -36,6 +36,7 @@ STEPS = [
     ("X13: v2 blended with the change-of-monarch relation, 1974-1981", ["scripts/x13_monarch_blend.py"]),
     ("forecast 2026 from the later version", ["scripts/forecast_version.py", "v2", "2026"]),
     ("look at the later version on 2020-2025, recomputed and compared", ["scripts/look_locked.py", "v2"]),
+    ("forecast 2026 for selections priced after the lists", ["scripts/forecast_added.py", "2026"]),
     ("edge table at the collected prices", ["scripts/edge_table.py", "2026"]),
     ("simulation of the betting rule on the 2025 speech", ["scripts/simulate_year.py", "2025"]),
 ]
@@ -44,7 +45,8 @@ RESULTS = ["data/processed/word_counts_by_year.csv", "data/processed/selections_
            "results/backtest_development.csv",
            "data/forecasts/dry-run/predictions.csv", "data/forecasts/dry-run/report.txt",
            "data/forecasts/2026/word_probabilities.csv", "data/forecasts/2026/count_markets.csv",
-           "data/forecasts/2026/combinations.csv",
+           "data/forecasts/2026/combinations.csv", "data/forecasts/2026/added_selections.csv",
+           "data/processed/word_properties_2026-12-14.csv", "data/processed/word_tags_2026-12-14.csv",
            "data/forecasts/locked/predictions.csv", "data/forecasts/locked/report.txt",
            "data/processed/word_properties.csv", "data/processed/related_words.csv",
            "results/combinations.csv", "results/monarch_change.csv", "results/monarch_change_words.csv",

@@ -39,3 +39,4 @@ What was decided, tried, kept and dropped, and why. Newest last.
 | 2026-12-14 | Experiments that cannot be scored on 1990–2019 carry their own runner script; the generic runner skips them | X13 needs the years after the change of 1972 |
 | 2026-12-14 | Prices go into dated snapshot files; a bookmaker read in full supersedes its older rows; the stand-in vocabulary is not rebuilt from snapshots | Keeps the locked run and the backtests reproducible while the edge table uses current prices |
 | 2026-12-14 | bet365's list is taken from affiliate pages and marked partial | bet365.dk redirects this environment to its US site; that block was not circumvented |
+| 2026-12-14 | Selections priced after the lists are tagged twice and forecast without being trained on | Lets the edge table cover Bet25's list and other new selections while leaving every tested probability unchanged (checked: largest difference 1e-18) |

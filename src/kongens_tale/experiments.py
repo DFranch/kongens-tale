@@ -48,12 +48,16 @@ EXTRA_GROUPS = {
 
 def word_properties() -> dict[frozenset, dict[str, float]]:
     """Accepted forms -> word properties rated by two taggers, averaged and scaled to 0..1 (polarity -1..1)."""
-    path = bt.PROCESSED / "word_properties.csv"
     out: dict[frozenset, dict[str, float]] = {}
-    if path.exists():
+    base = bt.PROCESSED / "word_properties.csv"
+    paths = ([base] if base.exists() else []) + sorted(bt.PROCESSED.glob("word_properties_*.csv"))
+    for n, path in enumerate(paths):
         with path.open(encoding="utf-8") as fh:
             for row in csv.DictReader(fh):
-                out[frozenset(bt.accepted_forms(row["selection"]))] = {
+                key = frozenset(bt.accepted_forms(row["selection"]))
+                if n and key in out:   # selections rated later never override an earlier rating
+                    continue
+                out[key] = {
                     "prop_register": (float(row["register"]) - 1) / 4,
                     "prop_specificity": (float(row["specificity"]) - 1) / 4,
                     "prop_polarity": float(row["polarity"]),
@@ -266,8 +270,10 @@ def predict(spec: dict, test_years: list[int]) -> dict[tuple[int, str], float]:
     return out
 
 
-def _forecast_rows(spec: dict, year: int, selections: list[str]) -> tuple[list[bt.Row], list[bt.Row]]:
-    """Training rows (every earlier speech) and the rows to predict, with all features, as backtest.forecast builds them."""
+def _forecast_rows(spec: dict, year: int, selections: list[str],
+                   added: list[str] | None = None) -> tuple[list[bt.Row], list[bt.Row]]:
+    """Training rows (every earlier speech) and the rows to predict, with all features, as backtest.forecast builds them.
+    `added` selections are predicted but not trained on (see backtest.forecast)."""
     corpus = bt.load_corpus(year, spec.get("first_year", bt.FIRST_YEAR))
     if year in corpus.years:
         raise ValueError(f"The {year} speech already exists.")
@@ -278,17 +284,25 @@ def _forecast_rows(spec: dict, year: int, selections: list[str]) -> tuple[list[b
     extra = Extra(history, year)
     for r in train + rows:
         r.feats.update(extra.features(r.selection, r.year, r.feats))
+    if added:
+        other = bt.History(corpus, added, year)
+        more = [bt.Row(year, sel, -1, other.features(sel, year, prior)) for sel in added]
+        other_extra = Extra(other, year)
+        for r in more:
+            r.feats.update(other_extra.features(r.selection, r.year, r.feats))
+        rows += more
     return train, rows
 
 
-def forecast(spec: dict, year: int, selections: list[str], resamples: int = 0, seed: int = 0) -> list[bt.Row]:
+def forecast(spec: dict, year: int, selections: list[str], resamples: int = 0, seed: int = 0,
+             added: list[str] | None = None) -> list[bt.Row]:
     """Probabilities for a speech that has not been given yet, from one model specification.
 
     Mirrors backtest.forecast: trained on every earlier speech, the selections read as that year's list.
     Returns one Row per selection with label -1 and preds["raw"] and preds["p"] (after calibration, if asked).
     With `resamples`, the model is also refitted that many times on training years drawn with replacement
     (the calibration step is kept as fitted on all years); each row then has preds["resampled"], a list."""
-    train, rows = _forecast_rows(spec, year, selections)
+    train, rows = _forecast_rows(spec, year, selections, added)
     cols, l2, half_life = columns(spec), float(spec.get("l2", 10.0)), spec.get("half_life")
     calibration = None
     if spec.get("calibrate"):

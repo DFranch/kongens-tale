@@ -7,6 +7,9 @@ Input:  data/processed/word_lists/selections.json   the 891 items the taggers we
         data/processed/related_words/{A,B}.json     two independent lists of ten related words (if present)
 Output: data/processed/word_properties.csv          mean of the two ratings, and each rating
         data/processed/related_words.csv            both lists per selection
+Later lists: data/processed/word_lists/selections_<DATE>.json with word_properties/{A,B}_<DATE>.json give
+        data/processed/word_properties_<DATE>.csv, in the same format (selections priced after the first lists),
+        and word_tags/{A,B}_<DATE>.json give data/processed/word_tags_<DATE>.csv in the format of word_tags.csv.
 The briefs are in docs/agent-briefs/ (rate-word-properties.md, list-related-words.md).
 """
 from __future__ import annotations
@@ -43,6 +46,39 @@ def main() -> int:
                 w.writerow([item["selection"], *[(a[p] + b[p]) / 2 for p in PROPERTIES],
                             *[a[p] for p in PROPERTIES], *[b[p] for p in PROPERTIES]])
         print(f"word_properties.csv: {len(items)} selections")
+    for later in sorted((PROCESSED / "word_lists").glob("selections_*.json")):
+        date = later.stem.removeprefix("selections_")
+        ratings = [PROCESSED / "word_properties" / f"{name}_{date}.json" for name in "AB"]
+        if not all(r.exists() for r in ratings):
+            continue
+        listed = json.loads(later.read_text(encoding="utf-8"))
+        a, b = (json.loads(r.read_text(encoding="utf-8")) for r in ratings)
+        assert [x["id"] for x in a] == [x["id"] for x in b] == [x["id"] for x in listed], f"{date}: ids do not match"
+        with (PROCESSED / f"word_properties_{date}.csv").open("w", newline="", encoding="utf-8") as fh:
+            w = csv.writer(fh)
+            w.writerow(["selection", *PROPERTIES, *[f"{p}_a" for p in PROPERTIES], *[f"{p}_b" for p in PROPERTIES]])
+            for item, x, y in zip(listed, a, b):
+                w.writerow([item["selection"], *[(x[p] + y[p]) / 2 for p in PROPERTIES],
+                            *[x[p] for p in PROPERTIES], *[y[p] for p in PROPERTIES]])
+        print(f"word_properties_{date}.csv: {len(listed)} selections")
+    for later in sorted((PROCESSED / "word_lists").glob("selections_*.json")):
+        date = later.stem.removeprefix("selections_")
+        tags = [PROCESSED / "word_tags" / f"{name}_{date}.json" for name in "AB"]
+        if not all(t.exists() for t in tags):
+            continue
+        listed = json.loads(later.read_text(encoding="utf-8"))
+        a, b = (json.loads(t.read_text(encoding="utf-8")) for t in tags)
+        assert [x["id"] for x in a] == [x["id"] for x in b] == [x["id"] for x in listed], f"{date}: ids do not match"
+        with (PROCESSED / f"word_tags_{date}.csv").open("w", newline="", encoding="utf-8") as fh:
+            w = csv.writer(fh)
+            w.writerow(["selection", "accepted_forms", "english", "type_a", "type_b", "topics_a", "topics_b",
+                        "themes_a", "themes_b", "entity_a", "entity_b"])
+            for item, x, y in zip(listed, a, b):
+                w.writerow([item["selection"], " | ".join(item["accepted_forms"]), x.get("english", ""),
+                            x["type"], y["type"], "|".join(x["topics"]), "|".join(y["topics"]),
+                            "|".join(x["themes"]), "|".join(y["themes"]), x.get("entity") or "", y.get("entity") or ""])
+        agree = sum(x["type"] == y["type"] for x, y in zip(a, b))
+        print(f"word_tags_{date}.csv: {len(listed)} selections, type agreement {agree} of {len(listed)}")
     passes = load("related_words", items)
     if passes:
         dropped = 0

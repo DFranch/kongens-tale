@@ -1,0 +1,962 @@
+[
+ {
+  "id": 0,
+  "selection": "37 grader",
+  "accepted_forms": [
+   "37 grader"
+  ]
+ },
+ {
+  "id": 1,
+  "selection": "Aksel V. Johannesen",
+  "accepted_forms": [
+   "aksel v johannesen"
+  ]
+ },
+ {
+  "id": 2,
+  "selection": "Alle elsker",
+  "accepted_forms": [
+   "alle elsker"
+  ]
+ },
+ {
+  "id": 3,
+  "selection": "Ambassade",
+  "accepted_forms": [
+   "ambassade"
+  ]
+ },
+ {
+  "id": 4,
+  "selection": "Amerikanske præsident",
+  "accepted_forms": [
+   "amerikanske præsident"
+  ]
+ },
+ {
+  "id": 5,
+  "selection": "Anders Hemmingsen",
+  "accepted_forms": [
+   "anders hemmingsen"
+  ]
+ },
+ {
+  "id": 6,
+  "selection": "Anders Matthesen",
+  "accepted_forms": [
+   "anders matthesen"
+  ]
+ },
+ {
+  "id": 7,
+  "selection": "Andrea Vagn Jensen",
+  "accepted_forms": [
+   "andrea vagn jensen"
+  ]
+ },
+ {
+  "id": 8,
+  "selection": "Andreas Mogensen",
+  "accepted_forms": [
+   "andreas mogensen"
+  ]
+ },
+ {
+  "id": 9,
+  "selection": "Arktis/-ke",
+  "accepted_forms": [
+   "arktis",
+   "arktiske"
+  ]
+ },
+ {
+  "id": 10,
+  "selection": "Assens",
+  "accepted_forms": [
+   "assens"
+  ]
+ },
+ {
+  "id": 11,
+  "selection": "Attentatforsøg",
+  "accepted_forms": [
+   "attentatforsøg"
+  ]
+ },
+ {
+  "id": 12,
+  "selection": "Aurafarming",
+  "accepted_forms": [
+   "aurafarming"
+  ]
+ },
+ {
+  "id": 13,
+  "selection": "Bandekonflikt / Bandekonflikter",
+  "accepted_forms": [
+   "bandekonflikt",
+   "bandekonflikter"
+  ]
+ },
+ {
+  "id": 14,
+  "selection": "Begravelse/Statsbegravelse",
+  "accepted_forms": [
+   "begravelse",
+   "statsbegravelse"
+  ]
+ },
+ {
+  "id": 15,
+  "selection": "Belgien",
+  "accepted_forms": [
+   "belgien"
+  ]
+ },
+ {
+  "id": 16,
+  "selection": "Benzinpriser",
+  "accepted_forms": [
+   "benzinpriser"
+  ]
+ },
+ {
+  "id": 17,
+  "selection": "Beredskab / Beredskabet",
+  "accepted_forms": [
+   "beredskab",
+   "beredskabet"
+  ]
+ },
+ {
+  "id": 18,
+  "selection": "Bet25",
+  "accepted_forms": [
+   "bet25"
+  ]
+ },
+ {
+  "id": 19,
+  "selection": "Bette Lars",
+  "accepted_forms": [
+   "bette lars"
+  ]
+ },
+ {
+  "id": 20,
+  "selection": "Biodiversitet",
+  "accepted_forms": [
+   "biodiversitet"
+  ]
+ },
+ {
+  "id": 21,
+  "selection": "Bruxelles",
+  "accepted_forms": [
+   "bruxelles"
+  ]
+ },
+ {
+  "id": 22,
+  "selection": "Camp Valdemar",
+  "accepted_forms": [
+   "camp valdemar"
+  ]
+ },
+ {
+  "id": 23,
+  "selection": "Caroline Wozniacki",
+  "accepted_forms": [
+   "caroline wozniacki"
+  ]
+ },
+ {
+  "id": 24,
+  "selection": "Celine Dion",
+  "accepted_forms": [
+   "celine dion"
+  ]
+ },
+ {
+  "id": 25,
+  "selection": "Chatbot/-s",
+  "accepted_forms": [
+   "chatbot",
+   "chatbots"
+  ]
+ },
+ {
+  "id": 26,
+  "selection": "Christiansborg Slot",
+  "accepted_forms": [
+   "christiansborg slot"
+  ]
+ },
+ {
+  "id": 27,
+  "selection": "Colombia",
+  "accepted_forms": [
+   "colombia"
+  ]
+ },
+ {
+  "id": 28,
+  "selection": "Counter-Strike / Counter Strike",
+  "accepted_forms": [
+   "counter-strike",
+   "counter strike"
+  ]
+ },
+ {
+  "id": 29,
+  "selection": "Daglidag(en)",
+  "accepted_forms": [
+   "daglidag",
+   "daglidagen"
+  ]
+ },
+ {
+  "id": 30,
+  "selection": "Danske Mestre",
+  "accepted_forms": [
+   "danske mestre"
+  ]
+ },
+ {
+  "id": 31,
+  "selection": "Den sorte svane",
+  "accepted_forms": [
+   "den sorte svane"
+  ]
+ },
+ {
+  "id": 32,
+  "selection": "Derby John",
+  "accepted_forms": [
+   "derby john"
+  ]
+ },
+ {
+  "id": 33,
+  "selection": "Digital / Digitale",
+  "accepted_forms": [
+   "digital",
+   "digitale"
+  ]
+ },
+ {
+  "id": 34,
+  "selection": "Dirch Passer",
+  "accepted_forms": [
+   "dirch passer"
+  ]
+ },
+ {
+  "id": 35,
+  "selection": "Dubai",
+  "accepted_forms": [
+   "dubai"
+  ]
+ },
+ {
+  "id": 36,
+  "selection": "Dåsemakrel",
+  "accepted_forms": [
+   "dåsemakrel"
+  ]
+ },
+ {
+  "id": 37,
+  "selection": "Elefantordenen",
+  "accepted_forms": [
+   "elefantordenen"
+  ]
+ },
+ {
+  "id": 38,
+  "selection": "Emmanuel Macron",
+  "accepted_forms": [
+   "emmanuel macron"
+  ]
+ },
+ {
+  "id": 39,
+  "selection": "England",
+  "accepted_forms": [
+   "england"
+  ]
+ },
+ {
+  "id": 40,
+  "selection": "Finland",
+  "accepted_forms": [
+   "finland"
+  ]
+ },
+ {
+  "id": 41,
+  "selection": "Forræder",
+  "accepted_forms": [
+   "forræder"
+  ]
+ },
+ {
+  "id": 42,
+  "selection": "Forståelse / Forståelsen",
+  "accepted_forms": [
+   "forståelse",
+   "forståelsen"
+  ]
+ },
+ {
+  "id": 43,
+  "selection": "Forældre",
+  "accepted_forms": [
+   "forældre"
+  ]
+ },
+ {
+  "id": 44,
+  "selection": "Fra studenterhue til stålhjelm",
+  "accepted_forms": [
+   "fra studenterhue til stålhjelm"
+  ]
+ },
+ {
+  "id": 45,
+  "selection": "Fødevarecheck",
+  "accepted_forms": [
+   "fødevarecheck"
+  ]
+ },
+ {
+  "id": 46,
+  "selection": "GTA / GTA6",
+  "accepted_forms": [
+   "gta",
+   "gta6"
+  ]
+ },
+ {
+  "id": 47,
+  "selection": "Gæstfrihed(en)",
+  "accepted_forms": [
+   "gæstfrihed",
+   "gæstfriheden"
+  ]
+ },
+ {
+  "id": 48,
+  "selection": "Holstebro",
+  "accepted_forms": [
+   "holstebro"
+  ]
+ },
+ {
+  "id": 49,
+  "selection": "Hooligans",
+  "accepted_forms": [
+   "hooligans"
+  ]
+ },
+ {
+  "id": 50,
+  "selection": "Hverdag/Hverdagen",
+  "accepted_forms": [
+   "hverdag",
+   "hverdagen"
+  ]
+ },
+ {
+  "id": 51,
+  "selection": "Håndværk / Håndværket",
+  "accepted_forms": [
+   "håndværk",
+   "håndværket"
+  ]
+ },
+ {
+  "id": 52,
+  "selection": "Højtiden",
+  "accepted_forms": [
+   "højtiden"
+  ]
+ },
+ {
+  "id": 53,
+  "selection": "Ildebrande",
+  "accepted_forms": [
+   "ildebrande"
+  ]
+ },
+ {
+  "id": 54,
+  "selection": "Iltsvind",
+  "accepted_forms": [
+   "iltsvind"
+  ]
+ },
+ {
+  "id": 55,
+  "selection": "Irina Draga",
+  "accepted_forms": [
+   "irina draga"
+  ]
+ },
+ {
+  "id": 56,
+  "selection": "Jacob Poulsen",
+  "accepted_forms": [
+   "jacob poulsen"
+  ]
+ },
+ {
+  "id": 57,
+  "selection": "Jakob Nielsen",
+  "accepted_forms": [
+   "jakob nielsen"
+  ]
+ },
+ {
+  "id": 58,
+  "selection": "Jeg knepper din tvivl",
+  "accepted_forms": [
+   "jeg knepper din tvivl"
+  ]
+ },
+ {
+  "id": 59,
+  "selection": "Jens-Frederik Nielsen",
+  "accepted_forms": [
+   "jens-frederik nielsen"
+  ]
+ },
+ {
+  "id": 60,
+  "selection": "Kandidattest",
+  "accepted_forms": [
+   "kandidattest"
+  ]
+ },
+ {
+  "id": 61,
+  "selection": "Kangerlussuaq",
+  "accepted_forms": [
+   "kangerlussuaq"
+  ]
+ },
+ {
+  "id": 62,
+  "selection": "Kim Kielsen",
+  "accepted_forms": [
+   "kim kielsen"
+  ]
+ },
+ {
+  "id": 63,
+  "selection": "Kolonihaven",
+  "accepted_forms": [
+   "kolonihaven"
+  ]
+ },
+ {
+  "id": 64,
+  "selection": "Kondisko / Kondiskoene",
+  "accepted_forms": [
+   "kondisko",
+   "kondiskoene"
+  ]
+ },
+ {
+  "id": 65,
+  "selection": "Konfirmation / Konfirmeret",
+  "accepted_forms": [
+   "konfirmation",
+   "konfirmeret"
+  ]
+ },
+ {
+  "id": 66,
+  "selection": "Kong Charles III",
+  "accepted_forms": [
+   "kong charles iii"
+  ]
+ },
+ {
+  "id": 67,
+  "selection": "Kong Philippe",
+  "accepted_forms": [
+   "kong philippe"
+  ]
+ },
+ {
+  "id": 68,
+  "selection": "Kronprinsen / Christian",
+  "accepted_forms": [
+   "kronprinsen",
+   "christian"
+  ]
+ },
+ {
+  "id": 69,
+  "selection": "KSDH",
+  "accepted_forms": [
+   "ksdh"
+  ]
+ },
+ {
+  "id": 70,
+  "selection": "Kyiv/Kiev",
+  "accepted_forms": [
+   "kyiv",
+   "kiev"
+  ]
+ },
+ {
+  "id": 71,
+  "selection": "Landsstævne",
+  "accepted_forms": [
+   "landsstævne"
+  ]
+ },
+ {
+  "id": 72,
+  "selection": "Løjtnant/Sekondløjtnant",
+  "accepted_forms": [
+   "løjtnant",
+   "sekondløjtnant"
+  ]
+ },
+ {
+  "id": 73,
+  "selection": "Lønstigning",
+  "accepted_forms": [
+   "lønstigning"
+  ]
+ },
+ {
+  "id": 74,
+  "selection": "Mads Mikkelsen",
+  "accepted_forms": [
+   "mads mikkelsen"
+  ]
+ },
+ {
+  "id": 75,
+  "selection": "Mads Pedersen",
+  "accepted_forms": [
+   "mads pedersen"
+  ]
+ },
+ {
+  "id": 76,
+  "selection": "Mangfoldig/-hed",
+  "accepted_forms": [
+   "mangfoldig",
+   "mangfoldighed"
+  ]
+ },
+ {
+  "id": 77,
+  "selection": "Martin Johannes Larsen",
+  "accepted_forms": [
+   "martin johannes larsen"
+  ]
+ },
+ {
+  "id": 78,
+  "selection": "Mathias Gidsel",
+  "accepted_forms": [
+   "mathias gidsel"
+  ]
+ },
+ {
+  "id": 79,
+  "selection": "Menneskeskabt/-e",
+  "accepted_forms": [
+   "menneskeskabt",
+   "menneskeskabte"
+  ]
+ },
+ {
+  "id": 80,
+  "selection": "Michael Laudrup",
+  "accepted_forms": [
+   "michael laudrup"
+  ]
+ },
+ {
+  "id": 81,
+  "selection": "Middelfart",
+  "accepted_forms": [
+   "middelfart"
+  ]
+ },
+ {
+  "id": 82,
+  "selection": "Ministerrokade",
+  "accepted_forms": [
+   "ministerrokade"
+  ]
+ },
+ {
+  "id": 83,
+  "selection": "Mod / Modet",
+  "accepted_forms": [
+   "mod",
+   "modet"
+  ]
+ },
+ {
+  "id": 84,
+  "selection": "Mols Bjerge",
+  "accepted_forms": [
+   "mols bjerge"
+  ]
+ },
+ {
+  "id": 85,
+  "selection": "Morten Messerschmidt",
+  "accepted_forms": [
+   "morten messerschmidt"
+  ]
+ },
+ {
+  "id": 86,
+  "selection": "Morten Münster",
+  "accepted_forms": [
+   "morten münster"
+  ]
+ },
+ {
+  "id": 87,
+  "selection": "Niels Bohr",
+  "accepted_forms": [
+   "niels bohr"
+  ]
+ },
+ {
+  "id": 88,
+  "selection": "Nikolaj Jacobsen",
+  "accepted_forms": [
+   "nikolaj jacobsen"
+  ]
+ },
+ {
+  "id": 89,
+  "selection": "Normandiet",
+  "accepted_forms": [
+   "normandiet"
+  ]
+ },
+ {
+  "id": 90,
+  "selection": "Næstved",
+  "accepted_forms": [
+   "næstved"
+  ]
+ },
+ {
+  "id": 91,
+  "selection": "Oasis",
+  "accepted_forms": [
+   "oasis"
+  ]
+ },
+ {
+  "id": 92,
+  "selection": "Padel",
+  "accepted_forms": [
+   "padel"
+  ]
+ },
+ {
+  "id": 93,
+  "selection": "Peter Falktoft",
+  "accepted_forms": [
+   "peter falktoft"
+  ]
+ },
+ {
+  "id": 94,
+  "selection": "Podcast",
+  "accepted_forms": [
+   "podcast"
+  ]
+ },
+ {
+  "id": 95,
+  "selection": "Pokémon-kort",
+  "accepted_forms": [
+   "pokémon-kort"
+  ]
+ },
+ {
+  "id": 96,
+  "selection": "Premierløjtnant / Premierløjtnanter",
+  "accepted_forms": [
+   "premierløjtnant",
+   "premierløjtnanter"
+  ]
+ },
+ {
+  "id": 97,
+  "selection": "Prinsesse Benedikte",
+  "accepted_forms": [
+   "prinsesse benedikte"
+  ]
+ },
+ {
+  "id": 98,
+  "selection": "Problemulv(e)",
+  "accepted_forms": [
+   "problemulv",
+   "problemulve"
+  ]
+ },
+ {
+  "id": 99,
+  "selection": "Pusherstreet",
+  "accepted_forms": [
+   "pusherstreet"
+  ]
+ },
+ {
+  "id": 100,
+  "selection": "Rasmus Brohave",
+  "accepted_forms": [
+   "rasmus brohave"
+  ]
+ },
+ {
+  "id": 101,
+  "selection": "Robinson",
+  "accepted_forms": [
+   "robinson"
+  ]
+ },
+ {
+  "id": 102,
+  "selection": "Røde Rita",
+  "accepted_forms": [
+   "røde rita"
+  ]
+ },
+ {
+  "id": 103,
+  "selection": "Sammen",
+  "accepted_forms": [
+   "sammen"
+  ]
+ },
+ {
+  "id": 104,
+  "selection": "Skattelettelser",
+  "accepted_forms": [
+   "skattelettelser"
+  ]
+ },
+ {
+  "id": 105,
+  "selection": "Skattemonster",
+  "accepted_forms": [
+   "skattemonster"
+  ]
+ },
+ {
+  "id": 106,
+  "selection": "Slankekur / Slankekuren",
+  "accepted_forms": [
+   "slankekur",
+   "slankekuren"
+  ]
+ },
+ {
+  "id": 107,
+  "selection": "Slædehunde",
+  "accepted_forms": [
+   "slædehunde"
+  ]
+ },
+ {
+  "id": 108,
+  "selection": "Snoop Dogg",
+  "accepted_forms": [
+   "snoop dogg"
+  ]
+ },
+ {
+  "id": 109,
+  "selection": "Solformørkelse",
+  "accepted_forms": [
+   "solformørkelse"
+  ]
+ },
+ {
+  "id": 110,
+  "selection": "Sorg/Sorgen",
+  "accepted_forms": [
+   "sorg",
+   "sorgen"
+  ]
+ },
+ {
+  "id": 111,
+  "selection": "Storstrømsbroen",
+  "accepted_forms": [
+   "storstrømsbroen"
+  ]
+ },
+ {
+  "id": 112,
+  "selection": "Styrke / Styrken",
+  "accepted_forms": [
+   "styrke",
+   "styrken"
+  ]
+ },
+ {
+  "id": 113,
+  "selection": "Svinemælk",
+  "accepted_forms": [
+   "svinemælk"
+  ]
+ },
+ {
+  "id": 114,
+  "selection": "Tarok",
+  "accepted_forms": [
+   "tarok"
+  ]
+ },
+ {
+  "id": 115,
+  "selection": "Tradition / Traditioner",
+  "accepted_forms": [
+   "tradition",
+   "traditioner"
+  ]
+ },
+ {
+  "id": 116,
+  "selection": "Troels Mylenberg",
+  "accepted_forms": [
+   "troels mylenberg"
+  ]
+ },
+ {
+  "id": 117,
+  "selection": "Tunesien",
+  "accepted_forms": [
+   "tunesien"
+  ]
+ },
+ {
+  "id": 118,
+  "selection": "Tycho Brahe",
+  "accepted_forms": [
+   "tycho brahe"
+  ]
+ },
+ {
+  "id": 119,
+  "selection": "Tô Lâm",
+  "accepted_forms": [
+   "tô lâm"
+  ]
+ },
+ {
+  "id": 120,
+  "selection": "UFO",
+  "accepted_forms": [
+   "ufo"
+  ]
+ },
+ {
+  "id": 121,
+  "selection": "Ulv",
+  "accepted_forms": [
+   "ulv"
+  ]
+ },
+ {
+  "id": 122,
+  "selection": "Ursula von der Leyen",
+  "accepted_forms": [
+   "ursula von der leyen"
+  ]
+ },
+ {
+  "id": 123,
+  "selection": "Vejle",
+  "accepted_forms": [
+   "vejle"
+  ]
+ },
+ {
+  "id": 124,
+  "selection": "Venner",
+  "accepted_forms": [
+   "venner"
+  ]
+ },
+ {
+  "id": 125,
+  "selection": "Vietnam",
+  "accepted_forms": [
+   "vietnam"
+  ]
+ },
+ {
+  "id": 126,
+  "selection": "Viktor Hald Thorup",
+  "accepted_forms": [
+   "viktor hald thorup"
+  ]
+ },
+ {
+  "id": 127,
+  "selection": "Værnepligtige / Værnepligt",
+  "accepted_forms": [
+   "værnepligtige",
+   "værnepligt"
+  ]
+ },
+ {
+  "id": 128,
+  "selection": "Wegovy",
+  "accepted_forms": [
+   "wegovy"
+  ]
+ },
+ {
+  "id": 129,
+  "selection": "X-Factor",
+  "accepted_forms": [
+   "x-factor"
+  ]
+ },
+ {
+  "id": 130,
+  "selection": "Århus/Aarhus",
+  "accepted_forms": [
+   "århus",
+   "aarhus"
+  ]
+ },
+ {
+  "id": 131,
+  "selection": "Ærø",
+  "accepted_forms": [
+   "ærø"
+  ]
+ },
+ {
+  "id": 132,
+  "selection": "Østrig",
+  "accepted_forms": [
+   "østrig"
+  ]
+ }
+]

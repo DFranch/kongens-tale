@@ -223,6 +223,10 @@ Two independent taggings of the 594 distinct 2026 selections by meaning: `type` 
 Agreement between the passes: type 0.91 (kappa 0.89); topics mean overlap 0.91; themes 0.87. Most type differences are between `function` and `event` or `value`.
 
 
+### `word_lists/added_2026.json`, `word_lists/selections_<date>.json`, `word_tags_<date>.csv`, `word_properties_<date>.csv`
+
+Selections priced after the stand-in vocabulary was fixed (`scripts/list_new_selections.py`). `added_2026.json` lists all of them. They are forecast (`scripts/forecast_added.py`, the edge table) but never trained on. `selections_<date>.json` holds those that had no tags from an earlier year's list; it is what the taggers were given. `word_tags/{A,B}_<date>.json` and `word_properties/{A,B}_<date>.json` hold the two passes, and `scripts/build_word_features.py` joins them into the dated CSV files in the format of the main ones. The loaders read the dated files after the main ones, and a dated file never overrides an earlier tagging.
+
 ### `word_tags/past.json`
 
 One tagging, in the same format, of the 297 selections that were on bookmaker lists in 2016–2025 but are not on the 2026 lists. Used only when a model is tested on an earlier year's real list.

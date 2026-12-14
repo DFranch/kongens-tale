@@ -1,0 +1,1584 @@
+[
+ {
+  "id": 0,
+  "selection": "37 grader",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "entity": null,
+  "english": "37 degrees",
+  "note": "Doubtful: heat record or body temperature/fever"
+ },
+ {
+  "id": 1,
+  "selection": "Aksel V. Johannesen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "faroe_islands",
+   "democracy_elections_politics"
+  ],
+  "entity": "politician",
+  "english": "Aksel V. Johannesen (Faroese premier)",
+  "note": ""
+ },
+ {
+  "id": 2,
+  "selection": "Alle elsker",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "everybody loves",
+  "note": "Fragment phrase, likely a title or novelty"
+ },
+ {
+  "id": 3,
+  "selection": "Ambassade",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "royal_travel_state_visits"
+  ],
+  "entity": null,
+  "english": "embassy",
+  "note": "Generic diplomatic noun"
+ },
+ {
+  "id": 4,
+  "selection": "Amerikanske præsident",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "usa_great_powers"
+  ],
+  "entity": null,
+  "english": "the American president",
+  "note": ""
+ },
+ {
+  "id": 5,
+  "selection": "Anders Hemmingsen",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "other_person",
+  "english": "Anders Hemmingsen",
+  "note": "Person not identified with certainty"
+ },
+ {
+  "id": 6,
+  "selection": "Anders Matthesen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Anders Matthesen (comedian)",
+  "note": ""
+ },
+ {
+  "id": 7,
+  "selection": "Andrea Vagn Jensen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Andrea Vagn Jensen (actress)",
+  "note": ""
+ },
+ {
+  "id": 8,
+  "selection": "Andreas Mogensen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "science_research"
+  ],
+  "entity": "other_person",
+  "english": "Andreas Mogensen (astronaut)",
+  "note": ""
+ },
+ {
+  "id": 9,
+  "selection": "Arktis/-ke",
+  "type": "name",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "greenland",
+   "defence_nato_conscription"
+  ],
+  "entity": "place",
+  "english": "the Arctic / Arctic",
+  "note": ""
+ },
+ {
+  "id": 10,
+  "selection": "Assens",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "place",
+  "english": "Assens (town)",
+  "note": ""
+ },
+ {
+  "id": 11,
+  "selection": "Attentatforsøg",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "terrorism",
+   "democracy_elections_politics"
+  ],
+  "entity": null,
+  "english": "assassination attempt",
+  "note": ""
+ },
+ {
+  "id": 12,
+  "selection": "Aurafarming",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai",
+   "youth_wellbeing"
+  ],
+  "entity": null,
+  "english": "aurafarming (internet slang)",
+  "note": "Slang"
+ },
+ {
+  "id": 13,
+  "selection": "Bandekonflikt / Bandekonflikter",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "police_emergency_services"
+  ],
+  "entity": null,
+  "english": "gang conflict(s)",
+  "note": "Crime has no own topic"
+ },
+ {
+  "id": 14,
+  "selection": "Begravelse/Statsbegravelse",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "royal_illness_death"
+  ],
+  "entity": null,
+  "english": "funeral / state funeral",
+  "note": ""
+ },
+ {
+  "id": 15,
+  "selection": "Belgien",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "eu_europe",
+   "royal_travel_state_visits"
+  ],
+  "entity": "country",
+  "english": "Belgium",
+  "note": ""
+ },
+ {
+  "id": 16,
+  "selection": "Benzinpriser",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "economy_jobs"
+  ],
+  "entity": null,
+  "english": "petrol prices",
+  "note": ""
+ },
+ {
+  "id": 17,
+  "selection": "Beredskab / Beredskabet",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "defence_nato_conscription",
+   "police_emergency_services"
+  ],
+  "entity": null,
+  "english": "preparedness / emergency services",
+  "note": ""
+ },
+ {
+  "id": 18,
+  "selection": "Bet25",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "brand",
+  "english": "Bet25 (bookmaker)",
+  "note": ""
+ },
+ {
+  "id": 19,
+  "selection": "Bette Lars",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "Bette Lars",
+  "note": "Unclear reference (nickname or character)"
+ },
+ {
+  "id": 20,
+  "selection": "Biodiversitet",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "climate_green_transition"
+  ],
+  "entity": null,
+  "english": "biodiversity",
+  "note": ""
+ },
+ {
+  "id": 21,
+  "selection": "Bruxelles",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "eu_europe"
+  ],
+  "entity": "place",
+  "english": "Brussels",
+  "note": ""
+ },
+ {
+  "id": 22,
+  "selection": "Camp Valdemar",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "deployed_personnel",
+   "defence_nato_conscription"
+  ],
+  "entity": "place",
+  "english": "Camp Valdemar (military camp)",
+  "note": "Assumed military camp"
+ },
+ {
+  "id": 23,
+  "selection": "Caroline Wozniacki",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "other_person",
+  "english": "Caroline Wozniacki (tennis)",
+  "note": ""
+ },
+ {
+  "id": 24,
+  "selection": "Celine Dion",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Celine Dion (singer)",
+  "note": ""
+ },
+ {
+  "id": 25,
+  "selection": "Chatbot/-s",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "chatbot(s)",
+  "note": ""
+ },
+ {
+  "id": 26,
+  "selection": "Christiansborg Slot",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "entity": "place",
+  "english": "Christiansborg Palace",
+  "note": ""
+ },
+ {
+  "id": 27,
+  "selection": "Colombia",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "country",
+  "english": "Colombia",
+  "note": ""
+ },
+ {
+  "id": 28,
+  "selection": "Counter-Strike / Counter Strike",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai",
+   "sport"
+  ],
+  "entity": "brand",
+  "english": "Counter-Strike (video game)",
+  "note": ""
+ },
+ {
+  "id": 29,
+  "selection": "Daglidag(en)",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "everyday life (variant spelling)",
+  "note": "Nonstandard form of 'dagligdag'"
+ },
+ {
+  "id": 30,
+  "selection": "Danske Mestre",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": null,
+  "english": "Danish champions",
+  "note": ""
+ },
+ {
+  "id": 31,
+  "selection": "Den sorte svane",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other",
+  "english": "The Black Swan (TV series)",
+  "note": "Assumed TV drama title"
+ },
+ {
+  "id": 32,
+  "selection": "Derby John",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "other_person",
+  "english": "Derby John",
+  "note": "Unclear person/nickname"
+ },
+ {
+  "id": 33,
+  "selection": "Digital / Digitale",
+  "type": "function",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "digital",
+  "note": ""
+ },
+ {
+  "id": 34,
+  "selection": "Dirch Passer",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language",
+   "history_anniversary"
+  ],
+  "entity": "other_person",
+  "english": "Dirch Passer (comedian)",
+  "note": ""
+ },
+ {
+  "id": 35,
+  "selection": "Dubai",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "place",
+  "english": "Dubai",
+  "note": ""
+ },
+ {
+  "id": 36,
+  "selection": "Dåsemakrel",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "tinned mackerel",
+  "note": "Novelty bet"
+ },
+ {
+  "id": 37,
+  "selection": "Elefantordenen",
+  "type": "name",
+  "themes": [
+   "royal_continuity"
+  ],
+  "topics": [],
+  "entity": "organisation",
+  "english": "Order of the Elephant",
+  "note": ""
+ },
+ {
+  "id": 38,
+  "selection": "Emmanuel Macron",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "eu_europe"
+  ],
+  "entity": "politician",
+  "english": "Emmanuel Macron",
+  "note": ""
+ },
+ {
+  "id": 39,
+  "selection": "England",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "country",
+  "english": "England",
+  "note": ""
+ },
+ {
+  "id": 40,
+  "selection": "Finland",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "nordic_neighbours"
+  ],
+  "entity": "country",
+  "english": "Finland",
+  "note": ""
+ },
+ {
+  "id": 41,
+  "selection": "Forræder",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "traitor",
+  "note": "Doubtful category"
+ },
+ {
+  "id": 42,
+  "selection": "Forståelse / Forståelsen",
+  "type": "value",
+  "themes": [
+   "trust"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "understanding",
+  "note": ""
+ },
+ {
+  "id": 43,
+  "selection": "Forældre",
+  "type": "function",
+  "themes": [
+   "youth"
+  ],
+  "topics": [
+   "children_school"
+  ],
+  "entity": null,
+  "english": "parents",
+  "note": ""
+ },
+ {
+  "id": 44,
+  "selection": "Fra studenterhue til stålhjelm",
+  "type": "event",
+  "themes": [
+   "youth",
+   "security"
+  ],
+  "topics": [
+   "defence_nato_conscription"
+  ],
+  "entity": null,
+  "english": "from student cap to steel helmet",
+  "note": "Slogan-like phrase"
+ },
+ {
+  "id": 45,
+  "selection": "Fødevarecheck",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "economy_jobs",
+   "welfare_elderly_health"
+  ],
+  "entity": null,
+  "english": "food cheque (subsidy)",
+  "note": ""
+ },
+ {
+  "id": 46,
+  "selection": "GTA / GTA6",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": "brand",
+  "english": "GTA / GTA 6 (video game)",
+  "note": ""
+ },
+ {
+  "id": 47,
+  "selection": "Gæstfrihed(en)",
+  "type": "value",
+  "themes": [
+   "trust"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "hospitality",
+  "note": ""
+ },
+ {
+  "id": 48,
+  "selection": "Holstebro",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "place",
+  "english": "Holstebro (town)",
+  "note": ""
+ },
+ {
+  "id": 49,
+  "selection": "Hooligans",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "sport",
+   "police_emergency_services"
+  ],
+  "entity": null,
+  "english": "hooligans",
+  "note": ""
+ },
+ {
+  "id": 50,
+  "selection": "Hverdag/Hverdagen",
+  "type": "function",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "everyday life",
+  "note": ""
+ },
+ {
+  "id": 51,
+  "selection": "Håndværk / Håndværket",
+  "type": "value",
+  "themes": [
+   "heritage_identity"
+  ],
+  "topics": [
+   "economy_jobs"
+  ],
+  "entity": null,
+  "english": "craft / craftsmanship",
+  "note": ""
+ },
+ {
+  "id": 52,
+  "selection": "Højtiden",
+  "type": "ritual",
+  "themes": [],
+  "topics": [
+   "church_faith_christmas",
+   "new_year_ritual"
+  ],
+  "entity": null,
+  "english": "the festive season",
+  "note": ""
+ },
+ {
+  "id": 53,
+  "selection": "Ildebrande",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "entity": null,
+  "english": "wildfires / fires",
+  "note": ""
+ },
+ {
+  "id": 54,
+  "selection": "Iltsvind",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "climate_green_transition",
+   "seafarers_fishing_farming"
+  ],
+  "entity": null,
+  "english": "oxygen depletion (in sea water)",
+  "note": ""
+ },
+ {
+  "id": 55,
+  "selection": "Irina Draga",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "other_person",
+  "english": "Irina Draga",
+  "note": "Person not identified with certainty"
+ },
+ {
+  "id": 56,
+  "selection": "Jacob Poulsen",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "other_person",
+  "english": "Jacob Poulsen",
+  "note": "Ambiguous common name"
+ },
+ {
+  "id": 57,
+  "selection": "Jakob Nielsen",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "other_person",
+  "english": "Jakob Nielsen",
+  "note": "Ambiguous common name"
+ },
+ {
+  "id": 58,
+  "selection": "Jeg knepper din tvivl",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "'I f*** your doubt' (meme)",
+  "note": "Vulgar slang meme"
+ },
+ {
+  "id": 59,
+  "selection": "Jens-Frederik Nielsen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "greenland",
+   "democracy_elections_politics"
+  ],
+  "entity": "politician",
+  "english": "Jens-Frederik Nielsen (Greenland premier)",
+  "note": ""
+ },
+ {
+  "id": 60,
+  "selection": "Kandidattest",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "entity": null,
+  "english": "voting advice test",
+  "note": ""
+ },
+ {
+  "id": 61,
+  "selection": "Kangerlussuaq",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "greenland"
+  ],
+  "entity": "place",
+  "english": "Kangerlussuaq",
+  "note": ""
+ },
+ {
+  "id": 62,
+  "selection": "Kim Kielsen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "greenland",
+   "democracy_elections_politics"
+  ],
+  "entity": "politician",
+  "english": "Kim Kielsen",
+  "note": ""
+ },
+ {
+  "id": 63,
+  "selection": "Kolonihaven",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "the allotment garden",
+  "note": ""
+ },
+ {
+  "id": 64,
+  "selection": "Kondisko / Kondiskoene",
+  "type": "personal",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": null,
+  "english": "running shoes",
+  "note": "The King's running hobby"
+ },
+ {
+  "id": 65,
+  "selection": "Konfirmation / Konfirmeret",
+  "type": "personal",
+  "themes": [],
+  "topics": [
+   "royal_births_weddings_children",
+   "church_faith_christmas"
+  ],
+  "entity": null,
+  "english": "confirmation / confirmed",
+  "note": ""
+ },
+ {
+  "id": 66,
+  "selection": "Kong Charles III",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "royal_travel_state_visits"
+  ],
+  "entity": "royal_person",
+  "english": "King Charles III",
+  "note": ""
+ },
+ {
+  "id": 67,
+  "selection": "Kong Philippe",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "royal_travel_state_visits",
+   "eu_europe"
+  ],
+  "entity": "royal_person",
+  "english": "King Philippe (Belgium)",
+  "note": ""
+ },
+ {
+  "id": 68,
+  "selection": "Kronprinsen / Christian",
+  "type": "name",
+  "themes": [
+   "royal_continuity"
+  ],
+  "topics": [
+   "royal_transition_jubilee"
+  ],
+  "entity": "royal_person",
+  "english": "the Crown Prince / Christian",
+  "note": "'Christian' is also a common name"
+ },
+ {
+  "id": 69,
+  "selection": "KSDH",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "KSDH (abbreviation)",
+  "note": "Unknown abbreviation"
+ },
+ {
+  "id": 70,
+  "selection": "Kyiv/Kiev",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "ukraine_war"
+  ],
+  "entity": "place",
+  "english": "Kyiv",
+  "note": ""
+ },
+ {
+  "id": 71,
+  "selection": "Landsstævne",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "sport",
+   "volunteering_civil_society"
+  ],
+  "entity": null,
+  "english": "national sports festival (DGI)",
+  "note": ""
+ },
+ {
+  "id": 72,
+  "selection": "Løjtnant/Sekondløjtnant",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "defence_nato_conscription"
+  ],
+  "entity": null,
+  "english": "lieutenant / second lieutenant",
+  "note": "Possibly about the Crown Prince's rank"
+ },
+ {
+  "id": 73,
+  "selection": "Lønstigning",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "economy_jobs"
+  ],
+  "entity": null,
+  "english": "pay rise",
+  "note": ""
+ },
+ {
+  "id": 74,
+  "selection": "Mads Mikkelsen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Mads Mikkelsen (actor)",
+  "note": ""
+ },
+ {
+  "id": 75,
+  "selection": "Mads Pedersen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "other_person",
+  "english": "Mads Pedersen (cyclist)",
+  "note": ""
+ },
+ {
+  "id": 76,
+  "selection": "Mangfoldig/-hed",
+  "type": "value",
+  "themes": [
+   "trust"
+  ],
+  "topics": [
+   "equality_minorities"
+  ],
+  "entity": null,
+  "english": "diverse / diversity",
+  "note": ""
+ },
+ {
+  "id": 77,
+  "selection": "Martin Johannes Larsen",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "other_person",
+  "english": "Martin Johannes Larsen",
+  "note": "Person not identified"
+ },
+ {
+  "id": 78,
+  "selection": "Mathias Gidsel",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "other_person",
+  "english": "Mathias Gidsel (handball)",
+  "note": ""
+ },
+ {
+  "id": 79,
+  "selection": "Menneskeskabt/-e",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "climate_green_transition"
+  ],
+  "entity": null,
+  "english": "man-made",
+  "note": ""
+ },
+ {
+  "id": 80,
+  "selection": "Michael Laudrup",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "other_person",
+  "english": "Michael Laudrup (football)",
+  "note": ""
+ },
+ {
+  "id": 81,
+  "selection": "Middelfart",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "place",
+  "english": "Middelfart (town)",
+  "note": ""
+ },
+ {
+  "id": 82,
+  "selection": "Ministerrokade",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "entity": null,
+  "english": "cabinet reshuffle",
+  "note": ""
+ },
+ {
+  "id": 83,
+  "selection": "Mod / Modet",
+  "type": "value",
+  "themes": [
+   "hope"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "courage",
+  "note": ""
+ },
+ {
+  "id": 84,
+  "selection": "Mols Bjerge",
+  "type": "name",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [],
+  "entity": "place",
+  "english": "Mols Bjerge (national park)",
+  "note": ""
+ },
+ {
+  "id": 85,
+  "selection": "Morten Messerschmidt",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "democracy_elections_politics"
+  ],
+  "entity": "politician",
+  "english": "Morten Messerschmidt",
+  "note": ""
+ },
+ {
+  "id": 86,
+  "selection": "Morten Münster",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "other_person",
+  "english": "Morten Münster (author)",
+  "note": ""
+ },
+ {
+  "id": 87,
+  "selection": "Niels Bohr",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "science_research",
+   "history_anniversary"
+  ],
+  "entity": "other_person",
+  "english": "Niels Bohr",
+  "note": ""
+ },
+ {
+  "id": 88,
+  "selection": "Nikolaj Jacobsen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "other_person",
+  "english": "Nikolaj Jacobsen (handball coach)",
+  "note": ""
+ },
+ {
+  "id": 89,
+  "selection": "Normandiet",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "history_anniversary",
+   "other_war_conflict"
+  ],
+  "entity": "place",
+  "english": "Normandy",
+  "note": ""
+ },
+ {
+  "id": 90,
+  "selection": "Næstved",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "place",
+  "english": "Næstved (town)",
+  "note": ""
+ },
+ {
+  "id": 91,
+  "selection": "Oasis",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "organisation",
+  "english": "Oasis (band)",
+  "note": ""
+ },
+ {
+  "id": 92,
+  "selection": "Padel",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": null,
+  "english": "padel (sport)",
+  "note": ""
+ },
+ {
+  "id": 93,
+  "selection": "Peter Falktoft",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Peter Falktoft (podcaster)",
+  "note": ""
+ },
+ {
+  "id": 94,
+  "selection": "Podcast",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "podcast",
+  "note": ""
+ },
+ {
+  "id": 95,
+  "selection": "Pokémon-kort",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "brand",
+  "english": "Pokémon cards",
+  "note": ""
+ },
+ {
+  "id": 96,
+  "selection": "Premierløjtnant / Premierløjtnanter",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "defence_nato_conscription"
+  ],
+  "entity": null,
+  "english": "first lieutenant(s)",
+  "note": "Possibly about the Crown Prince's rank"
+ },
+ {
+  "id": 97,
+  "selection": "Prinsesse Benedikte",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "royal_initiatives"
+  ],
+  "entity": "royal_person",
+  "english": "Princess Benedikte",
+  "note": "No obvious royal topic"
+ },
+ {
+  "id": 98,
+  "selection": "Problemulv(e)",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "seafarers_fishing_farming"
+  ],
+  "entity": null,
+  "english": "problem wolf/wolves",
+  "note": ""
+ },
+ {
+  "id": 99,
+  "selection": "Pusherstreet",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "police_emergency_services"
+  ],
+  "entity": "place",
+  "english": "Pusher Street (Christiania)",
+  "note": ""
+ },
+ {
+  "id": 100,
+  "selection": "Rasmus Brohave",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Rasmus Brohave (TV host)",
+  "note": ""
+ },
+ {
+  "id": 101,
+  "selection": "Robinson",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other",
+  "english": "Robinson (TV show)",
+  "note": "Could be the TV show or a person's name"
+ },
+ {
+  "id": 102,
+  "selection": "Røde Rita",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "Red Rita",
+  "note": "Unclear reference"
+ },
+ {
+  "id": 103,
+  "selection": "Sammen",
+  "type": "value",
+  "themes": [
+   "togetherness"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "together",
+  "note": ""
+ },
+ {
+  "id": 104,
+  "selection": "Skattelettelser",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "economy_jobs",
+   "democracy_elections_politics"
+  ],
+  "entity": null,
+  "english": "tax cuts",
+  "note": ""
+ },
+ {
+  "id": 105,
+  "selection": "Skattemonster",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "economy_jobs"
+  ],
+  "entity": null,
+  "english": "tax monster",
+  "note": "Slang/political nickname"
+ },
+ {
+  "id": 106,
+  "selection": "Slankekur / Slankekuren",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "welfare_elderly_health"
+  ],
+  "entity": null,
+  "english": "diet",
+  "note": ""
+ },
+ {
+  "id": 107,
+  "selection": "Slædehunde",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "greenland",
+   "defence_nato_conscription"
+  ],
+  "entity": null,
+  "english": "sled dogs",
+  "note": "Greenland / Sirius patrol"
+ },
+ {
+  "id": 108,
+  "selection": "Snoop Dogg",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": "other_person",
+  "english": "Snoop Dogg (rapper)",
+  "note": ""
+ },
+ {
+  "id": 109,
+  "selection": "Solformørkelse",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "science_research"
+  ],
+  "entity": null,
+  "english": "solar eclipse",
+  "note": ""
+ },
+ {
+  "id": 110,
+  "selection": "Sorg/Sorgen",
+  "type": "value",
+  "themes": [
+   "care"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "grief / sorrow",
+  "note": ""
+ },
+ {
+  "id": 111,
+  "selection": "Storstrømsbroen",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "place",
+  "english": "Storstrøm Bridge",
+  "note": ""
+ },
+ {
+  "id": 112,
+  "selection": "Styrke / Styrken",
+  "type": "value",
+  "themes": [
+   "togetherness"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "strength",
+  "note": ""
+ },
+ {
+  "id": 113,
+  "selection": "Svinemælk",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "pig milk",
+  "note": "Novelty/slang"
+ },
+ {
+  "id": 114,
+  "selection": "Tarok",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "tarot (card game)",
+  "note": "Unclear relevance; card game"
+ },
+ {
+  "id": 115,
+  "selection": "Tradition / Traditioner",
+  "type": "value",
+  "themes": [
+   "heritage_identity"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "tradition(s)",
+  "note": ""
+ },
+ {
+  "id": 116,
+  "selection": "Troels Mylenberg",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "other_person",
+  "english": "Troels Mylenberg (editor)",
+  "note": ""
+ },
+ {
+  "id": 117,
+  "selection": "Tunesien",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "country",
+  "english": "Tunisia",
+  "note": ""
+ },
+ {
+  "id": 118,
+  "selection": "Tycho Brahe",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "science_research",
+   "history_anniversary"
+  ],
+  "entity": "other_person",
+  "english": "Tycho Brahe",
+  "note": ""
+ },
+ {
+  "id": 119,
+  "selection": "Tô Lâm",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "royal_travel_state_visits"
+  ],
+  "entity": "politician",
+  "english": "Tô Lâm (Vietnamese leader)",
+  "note": "Possible state-visit link"
+ },
+ {
+  "id": 120,
+  "selection": "UFO",
+  "type": "other",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "UFO",
+  "note": "Novelty bet"
+ },
+ {
+  "id": 121,
+  "selection": "Ulv",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "seafarers_fishing_farming"
+  ],
+  "entity": null,
+  "english": "wolf",
+  "note": ""
+ },
+ {
+  "id": 122,
+  "selection": "Ursula von der Leyen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "eu_europe"
+  ],
+  "entity": "politician",
+  "english": "Ursula von der Leyen",
+  "note": ""
+ },
+ {
+  "id": 123,
+  "selection": "Vejle",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "place",
+  "english": "Vejle (town)",
+  "note": ""
+ },
+ {
+  "id": 124,
+  "selection": "Venner",
+  "type": "value",
+  "themes": [
+   "togetherness"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "friends",
+  "note": ""
+ },
+ {
+  "id": 125,
+  "selection": "Vietnam",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "country",
+  "english": "Vietnam",
+  "note": ""
+ },
+ {
+  "id": 126,
+  "selection": "Viktor Hald Thorup",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "sport"
+  ],
+  "entity": "other_person",
+  "english": "Viktor Hald Thorup (speed skater)",
+  "note": ""
+ },
+ {
+  "id": 127,
+  "selection": "Værnepligtige / Værnepligt",
+  "type": "event",
+  "themes": [
+   "security",
+   "youth"
+  ],
+  "topics": [
+   "defence_nato_conscription"
+  ],
+  "entity": null,
+  "english": "conscripts / conscription",
+  "note": ""
+ },
+ {
+  "id": 128,
+  "selection": "Wegovy",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "welfare_elderly_health",
+   "business_innovation"
+  ],
+  "entity": "brand",
+  "english": "Wegovy (weight-loss drug)",
+  "note": ""
+ },
+ {
+  "id": 129,
+  "selection": "X-Factor",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "culture_arts_language"
+  ],
+  "entity": null,
+  "english": "X Factor (TV show)",
+  "note": ""
+ },
+ {
+  "id": 130,
+  "selection": "Århus/Aarhus",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "place",
+  "english": "Aarhus",
+  "note": ""
+ },
+ {
+  "id": 131,
+  "selection": "Ærø",
+  "type": "name",
+  "themes": [],
+  "topics": [],
+  "entity": "place",
+  "english": "Ærø (island)",
+  "note": ""
+ },
+ {
+  "id": 132,
+  "selection": "Østrig",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "eu_europe"
+  ],
+  "entity": "country",
+  "english": "Austria",
+  "note": ""
+ }
+]

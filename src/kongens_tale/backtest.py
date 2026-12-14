@@ -138,6 +138,16 @@ def word_types() -> dict[frozenset, dict[str, float]]:
                     out[key] = {}
                 for t in (row["type_a"], row["type_b"]):
                     out[key][t] = out[key].get(t, 0.0) + 0.5
+    for added in sorted(PROCESSED.glob("word_tags_*.csv")):   # selections tagged later; never override the above
+        fresh: dict[frozenset, dict[str, float]] = {}
+        with added.open(encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                key = frozenset(accepted_forms(row["selection"]))
+                if key in out:
+                    continue
+                for t in (row["type_a"], row["type_b"]):
+                    fresh.setdefault(key, {})[t] = fresh.get(key, {}).get(t, 0.0) + 0.5
+        out.update(fresh)
     for key, weights in out.items():   # same forms listed under two spellings: keep weights summing to one
         total = sum(weights.values())
         for t in weights:
@@ -148,10 +158,12 @@ def word_types() -> dict[frozenset, dict[str, float]]:
 def word_subjects() -> dict[str, dict[str, dict[str, float]]]:
     """Selection -> {"themes": {theme: weight}, "topics": {topic: weight}}, each tagger counting half."""
     out: dict[str, dict[str, dict[str, float]]] = {}
-    path = PROCESSED / "word_tags.csv"
-    if path.exists():
+    paths = [p for p in [PROCESSED / "word_tags.csv"] if p.exists()] + sorted(PROCESSED.glob("word_tags_*.csv"))
+    for n, path in enumerate(paths):
         with path.open(encoding="utf-8") as fh:
             for row in csv.DictReader(fh):
+                if n and row["selection"] in out:   # a later file never overrides an earlier tagging
+                    continue
                 tags = out.setdefault(row["selection"], {"themes": {}, "topics": {}})
                 for kind in ("themes", "topics"):
                     for col in (f"{kind}_a", f"{kind}_b"):
@@ -169,6 +181,13 @@ def selections_from_2026_lists() -> list[str]:
                 seen.add(row["accepted_forms"])
                 out.append(row["selection"])
     return out
+
+
+def added_selections() -> list[str]:
+    """Selections priced after the stand-in vocabulary was fixed (data/processed/word_lists/added_2026.json).
+    They are forecast but never trained on, so they change no other probability."""
+    path = PROCESSED / "word_lists/added_2026.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
 
 
 # ---------------------------------------------------------------- features
@@ -442,10 +461,13 @@ def walk_forward(test_years: list[int], selections: list[str] | None = None,
 
 
 
-def forecast(year: int, selections: list[str], models: tuple[str, ...], l2: float = 10.0) -> list[Row]:
+def forecast(year: int, selections: list[str], models: tuple[str, ...], l2: float = 10.0,
+             extra: list[str] | None = None) -> list[Row]:
     """Probabilities for a speech that has not been given yet, trained on every earlier speech.
 
-    Returns one Row per selection with label -1 (unknown) and a prediction per model."""
+    Returns one Row per selection with label -1 (unknown) and a prediction per model. `extra` selections
+    are predicted too but not trained on, and their features use the training vocabulary's smoothing
+    prior, so adding them leaves every other probability unchanged."""
     corpus = load_corpus(year)
     if year in corpus.years:
         raise ValueError(f"The {year} speech already exists; use walk_forward to test on it.")
@@ -454,6 +476,9 @@ def forecast(year: int, selections: list[str], models: tuple[str, ...], l2: floa
     past = corpus.years
     prior = float(np.mean([history.said(s, y) for s in selections for y in past]))
     rows = [Row(year, sel, -1, history.features(sel, year, prior)) for sel in selections]
+    if extra:
+        added = History(corpus, extra, year)
+        rows += [Row(year, sel, -1, added.features(sel, year, prior)) for sel in extra]
     y = np.array([r.label for r in train], dtype=float)
     for name in models:
         cols = MODEL_FEATURES[name]
