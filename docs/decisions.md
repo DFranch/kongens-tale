@@ -37,3 +37,5 @@ What was decided, tried, kept and dropped, and why. Newest last.
 | 2026-12-14 | Gap noted for a later codebook: no topic for crime and cyber-security (CPR leaks, hacker attacks) | Found when tagging the new 2026 events |
 | 2026-12-14 | X13 (v2 blended with the change-of-monarch relation) met its rule on 1974–1981 and becomes an edge-table view, not a new version | +2.0% on the predecessor's words, better in 5 of 7 years, but the interval includes zero and it rests on one change of monarch |
 | 2026-12-14 | Experiments that cannot be scored on 1990–2019 carry their own runner script; the generic runner skips them | X13 needs the years after the change of 1972 |
+| 2026-12-14 | Prices go into dated snapshot files; a bookmaker read in full supersedes its older rows; the stand-in vocabulary is not rebuilt from snapshots | Keeps the locked run and the backtests reproducible while the edge table uses current prices |
+| 2026-12-14 | bet365's list is taken from affiliate pages and marked partial | bet365.dk redirects this environment to its US site; that block was not circumvented |

@@ -50,7 +50,7 @@ RESAMPLES = 200
 def collection_date(year: int) -> str:
     """Latest collection date among the market files that hold prices for the year."""
     dates = []
-    for path in sorted((ROOT / "data/markets").glob("*.json")):
+    for path in sorted((ROOT / "data/markets").glob("*.json")) + sorted((ROOT / "data/markets/snapshots").glob("*.json")):
         data = json.loads(path.read_text(encoding="utf-8"))
         for book in data.get("bookmakers") or [data]:
             if any(o.get("speech_year") == year for o in book.get("odds", [])):
@@ -79,7 +79,9 @@ def main() -> int:
     index = {y: (corpus.tokens(y), bt.index_tokens(corpus.tokens(y))) for y in own_years + before_years}
     relation = ex.change_of_monarch_relation(1972, len(own_years)) if 1 <= len(own_years) <= 4 else None
     # X13 (experiments/X13-change-of-monarch-blend.json): v2 blended with the share relation fitted on 1973-1981
-    share_relation = ex.share_relation(bt.load_corpus(1981, 1947), 1972, list(range(1973, 1982))) if own_years else None
+    seventies = bt.load_corpus(1981, 1947)
+    share_relation = (ex.share_relation(seventies, 1972, [y for y in seventies.years if 1972 < y <= 1981])
+                      if own_years else None)
 
     def said_in(selection: str, years: list[int]) -> int:
         return sum(bool(bt.fast_count(bt.forms_in_year(selection, y, year), *index[y])) for y in years)

@@ -6,6 +6,8 @@ Every table and file the project produces is described here. Add an entry in the
 
 One JSON file per bookmaker (`danske-spil.json`, `bet25.json`), plus `other-bookmakers.json` which holds a list under `bookmakers`. Check them with `python scripts/validate_markets.py`.
 
+`snapshots/prices_<date>.json` holds the prices observed on one day, as a list under `bookmakers`. Each row has `market` (`word_said`, `count`, `combination` or `other`), and count lines also have `line` and `side`. `complete: true` marks a bookmaker whose whole list was read from its own site or feed that day. For that year, its older rows in any file are then ignored by `betting.latest_prices`. `false` marks a partial list taken from affiliate pages. Each snapshot has a `_report.md` next to it. The stand-in vocabulary (`data/processed/selections_2026.csv`) is built from the main files only, so a snapshot does not change it.
+
 | Field | Meaning |
 |---|---|
 | `bookmaker` | Name of the bookmaker |
