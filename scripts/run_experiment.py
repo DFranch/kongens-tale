@@ -32,7 +32,8 @@ def main() -> int:
                   f"slope {line[15]} -> {line[16]}")
     # headline of every experiment that has results: first period, base rate under 20%
     lines = []
-    for path in sorted(ex.RESULTS.glob("X*.csv")):
+    generic = {c["id"] for c in ex.load_configs()}   # experiments with their own runner keep their own table
+    for path in sorted(p for p in ex.RESULTS.glob("X*.csv") if p.stem in generic):
         with path.open(encoding="utf-8") as fh:
             rows = list(csv.reader(fh))[1:]
         lines += [r for r in rows if r[1] == rows[0][1]]
