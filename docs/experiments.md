@@ -48,6 +48,7 @@ Log-loss skill of the candidate over v1, in percent, with 95% interval. Test yea
 | X10b | X02's earlier use, on top of X06 (against X06) | −0.1 (−0.3 to 0.1) | −0.2 (−0.5 to 0.1) | −0.6 (−1.8 to 0.6) | No |
 | X12 | Curved terms for the history rates (against v2) | −0.1 (−0.2 to 0.0) | −0.1 (−0.3 to 0.0) | +0.0 (−0.2 to 0.2) | No |
 | X11 | **v2 = v1 + word properties + calibration step** | **+2.2 (1.5 to 2.8)** | **+3.0 (2.2 to 3.8)** | **+8.0 (5.9 to 10.2)** | v2 |
+| X13 | v2 blended with the change-of-monarch relation (against v2; test years 1974–1981, see below) | +1.2 (−0.3 to 2.5) | | | Yes, as an edge-table view |
 
 
 ### Reading the results
@@ -207,6 +208,23 @@ At the prices collected on 7 December 2026 (594 priced selections, the same word
 - **The winners were Historie/-r (6.0), Tillid/-en (3.0) and Frihed (1.75) for v1.** The losers were mostly Queen Margrethe's regular words that the King did not say (Kultur, Igen, Grænse, Hjerte, Sygdom) and long shots (Tour de France, Folketinget, Tyskland).
 - **Where the price is taken matters as much as the model.** Expekt's list alone gave a small profit, Unibet's and Betano's a loss, with the same probabilities.
 - The six count entries (for example "Tak: Over 4,5") all lost. The count model rated none of them a bet.
+
+## X13: v2 blended with the change-of-monarch relation
+
+`experiments/X13-change-of-monarch-blend.json` (rule committed before the run), `scripts/x13_monarch_blend.py` → `results/experiments/X13-change-of-monarch-blend.csv`.
+
+The development years hold no change of monarch, so this is scored on Margrethe II's speeches 1974–1981 (her third to ninth; 1979 has no text). These years are older than every development year and were never used to choose a setting. v2 is trained on the speeches from 1947 up to the year before. The reference knows only two things per word: the share of Frederik IX's last ten speeches that had it, and the share of Margrethe II's own speeches so far that had it. It is fitted on every word of the speeches of 1973–1981 other than the test year (leave one speech out). The blend is the log-odds average of v2 and the reference (weight 0.5, fixed), only for selections the predecessor said at least once in his last ten speeches.
+
+| 1974–1981, log-loss skill of the blend over v2 | Selections (said) | v2 | Blend | Skill (95% interval) | Years better |
+|---|---|---|---|---|---|
+| Where the blend applies | 665 (187) | 0.5060 | 0.4959 | +2.0% (−0.5 to 3.9) | 5 of 7 |
+| All selections | 4,158 (239) | 0.1320 | 0.1304 | +1.2% (−0.3 to 2.5) | 5 of 7 |
+
+By year, where the blend applies: 1974 +4.6%, 1975 +4.1%, 1976 −4.1%, 1977 +4.3%, 1978 +2.7%, 1980 +2.9%, 1981 −1.8%.
+
+- **The rule is met** (lower pooled log loss, better in 5 of 7 years), so the blend is added to the edge table as a view, `p_v2_change`, with the relation fitted on all of 1973–1981. v1 and v2 are unchanged.
+- **The evidence is weak.** The interval includes zero. It is one change of monarch, seven speeches, and a word model that in the 1970s lacks most of its present inputs (no government texts or news signals then). Read the view as a second opinion on the predecessor's words. It is not a better model.
+- It adds the most at the third and fourth speech, which is where Frederik X is in 2026.
 
 ## Still open
 

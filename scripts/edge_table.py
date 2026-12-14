@@ -78,6 +78,8 @@ def main() -> int:
     before_years = [y for y in corpus.years if y < bt.FIRST_FREDERIK_YEAR][-10:]
     index = {y: (corpus.tokens(y), bt.index_tokens(corpus.tokens(y))) for y in own_years + before_years}
     relation = ex.change_of_monarch_relation(1972, len(own_years)) if 1 <= len(own_years) <= 4 else None
+    # X13 (experiments/X13-change-of-monarch-blend.json): v2 blended with the share relation fitted on 1973-1981
+    share_relation = ex.share_relation(bt.load_corpus(1981, 1947), 1972, list(range(1973, 1982))) if own_years else None
 
     def said_in(selection: str, years: list[int]) -> int:
         return sum(bool(bt.fast_count(bt.forms_in_year(selection, y, year), *index[y])) for y in years)
@@ -126,6 +128,14 @@ def main() -> int:
         line.update({"p_change_of_monarch": "" if p_change is None else round(p_change, 4),
                      "value_change_of_monarch": "" if p_change is None else round(betting.blended(p_change, odds) * odds, 3),
                      "passes_change_of_monarch": "" if p_change is None else int(betting.should_bet(p_change, odds, first.feats))})
+        if share_relation and "v2" in rows:
+            r2 = rows["v2"][forms]
+            p_x13 = (ex.x13_blend(r2.preds["p"], share_relation(earlier / len(before_years),
+                                                                said_in(price["selection"], own_years) / len(own_years)))
+                     if earlier else r2.preds["p"])
+            line.update({"p_v2_change": round(p_x13, 4),
+                         "value_v2_change": round(betting.blended(p_x13, odds) * odds, 3),
+                         "passes_v2_change": int(betting.should_bet(p_x13, odds, r2.feats))})
         table.append(line)
     best = {}
     for line in table:
@@ -149,6 +159,10 @@ def main() -> int:
               f"{len(firm)} still pass at the low end of the range: "
               + ", ".join(f"{l['selection']} ({l['odds']}; King's own speeches {l['said_in_kings_new_year_speeches']})"
                           for l in firm))
+    if table and "passes_v2_change" in table[0]:
+        passing = [l for l in table if l["passes_v2_change"] and l["best_in_group"]]
+        print(f"v2 + change of monarch (X13): the rule passes for {len(passing)}: "
+              + ", ".join(f"{l['selection']} ({l['odds']})" for l in passing))
     agreed = [l for l in table if l["best_in_group"] and all(l[f"passes_{name}"] for name in versions)
               and l["passes_change_of_monarch"] == 1]
     print("Pass for every version and for the change-of-monarch reference: "

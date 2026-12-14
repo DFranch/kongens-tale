@@ -415,6 +415,33 @@ def change_of_monarch_relation(change: int = 1972, own_speeches: int = 2):
     return lambda c, o: float(bt.predict_logistic(model, np.array([design(c, o)]))[0])
 
 
+def change_share_table(corpus: bt.Corpus, change: int, target: int) -> list[tuple[float, float, int]]:
+    """Every word of the predecessor's last ten speeches before `change`: (share of those ten with it, share of the
+    new monarch's own speeches before `target` with it, said in `target`: 1/0). Used by X13."""
+    said = {y: set(corpus.tokens(y)) for y in corpus.years}
+    before = [y for y in corpus.years if y < change][-10:]
+    own = [y for y in corpus.years if change <= y < target]
+    vocabulary = set().union(*[said[y] for y in before])
+    return [(sum(w in said[y] for y in before) / len(before), sum(w in said[y] for y in own) / len(own),
+             int(w in said[target])) for w in sorted(vocabulary)]
+
+
+def share_relation(corpus: bt.Corpus, change: int, targets: list[int]):
+    """X13's reference: logistic relation (predecessor share, own share) -> said, fitted on the given target years
+    after `change`. Returns a function (predecessor share, own share) -> probability."""
+    data = [t for y in targets for t in change_share_table(corpus, change, y)]
+    model = bt.fit_logistic(np.array([[c, o] for c, o, _ in data]), np.array([s for *_, s in data], dtype=float), 1.0)
+    return lambda c, o: float(bt.predict_logistic(model, np.array([[c, o]]))[0])
+
+
+X13_WEIGHT = 0.5   # weight of the reference against v2 in log-odds, fixed in experiments/X13-change-of-monarch-blend.json
+
+
+def x13_blend(p_model: float, p_reference: float) -> float:
+    z = (1 - X13_WEIGHT) * bt.logit(p_model) + X13_WEIGHT * bt.logit(p_reference)
+    return 1 / (1 + math.exp(-z))
+
+
 # ---------------------------------------------------------------- a past year's own list
 
 def predict_list(spec: dict, year: int, selections: list[str], look: bool = False) -> list[bt.Row]:

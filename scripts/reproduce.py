@@ -33,6 +33,7 @@ STEPS = [
     ("experiments after the locked run (development years)", ["scripts/run_experiment.py"]),
     ("combination bets on development years", ["scripts/combination_backtest.py"]),
     ("change of monarch, 1973-1981", ["scripts/monarch_change.py"]),
+    ("X13: v2 blended with the change-of-monarch relation, 1974-1981", ["scripts/x13_monarch_blend.py"]),
     ("forecast 2026 from the later version", ["scripts/forecast_version.py", "v2", "2026"]),
     ("look at the later version on 2020-2025, recomputed and compared", ["scripts/look_locked.py", "v2"]),
     ("edge table at the collected prices", ["scripts/edge_table.py", "2026"]),
