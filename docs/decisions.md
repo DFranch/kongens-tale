@@ -32,3 +32,6 @@ What was decided, tried, kept and dropped, and why. Newest last.
 | 2026-12-07 | A later version gets one labelled look at 2020–2025; what follows from it is written before it is made | The years have been seen once; a look must not turn into tuning |
 | 2026-12-07 | Combination bets are estimated as product^0.8 × smallest^0.2 | Words are said together more often than independence implies; the weight fitted on earlier years is 0.15–0.20 (`results/combinations.csv`) |
 | 2026-12-07 | The edge table is a dated reading aid per price collection and shows every version and the panel side by side; it is not a bet list | A final bet list is the project owner's decision after the last price refresh |
+| 2026-12-14 | Inputs for 2026 refreshed to 14 December (royal news index, the King's speeches, year record); forecasts and edge table recomputed with unchanged models and panel | The project owner asked for the year record to be brought up to date; the formal refreshes around 20 and 27 December stay |
+| 2026-12-14 | The fetch scripts take `--refresh` for the current year | Before, a year already fetched was always skipped |
+| 2026-12-14 | Gap noted for a later codebook: no topic for crime and cyber-security (CPR leaks, hacker attacks) | Found when tagging the new 2026 events |

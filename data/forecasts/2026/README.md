@@ -4,6 +4,17 @@
 
 `p_forecast` combines the final model (`p_E4`, weight two thirds) with the panel (`p_panel`, weight one third) in log-odds. The panel has no track record, so its weight is capped; the weight is a judgement fixed before the speech, and the 2026 speech is the first test of it.
 
+## Refresh of 14 December 2026
+
+Same models, same panel round (7 December); only the inputs were brought up to 14 December:
+
+- the royal house's news index for 2026 (416 items, 15 new) and two new speeches by the King (9 December in Tunisia, in French, so not used by the Danish word model; 14 December at the Royal Danish Geographical Society's 150th anniversary);
+- the year record (`data/raw/dossiers/2026/`): 62 new events, 48 lookahead items for 2027, checked by a separate verifier (`verification/report_2026-12-14.md`). The year record is read by the panel and the edge table's signals; the frozen models do not use it, and their numbers did not move because of it. The Wikipedia page had not been edited since 7 December.
+
+Largest moves in the final model (`p_E4`): Arktis 0.21 → 0.67, Christian 0.39 → 0.52, Hjerte/-t 0.37 → 0.50, Udvikle/-t 0.29 → 0.41, Særlig 0.63 → 0.74. Expected selections said: 63.9 → 65.4.
+
+**Caution.** These moves all come from one 364-word speech. Its symposium was about the Arctic and it opens with King Christian IX, so the occasion chose the words, not the King. The King's-own-speeches features cannot tell the two apart; they rest on two years and did not help in the locked run. "Arktis" now passes the betting rule at odds 2.0 on v1 and v2; read that as weak.
+
 | File | Content |
 |---|---|
 | `word_probabilities.csv` | One row per distinct selection on the 2026 lists: probability of being said from the baseline blend (`p_B3`), the model without the King's own speeches (`p_E1T`) and the final model (`p_E4`), with the signals behind it |

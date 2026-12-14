@@ -1,7 +1,7 @@
 {
  "year": 2026,
- "cutoff": "2026-12-07",
- "collected_at": "2026-12-07",
+ "cutoff": "2026-12-14",
+ "collected_at": "2026-12-14",
  "wikipedia_asof": {
   "da_revision_id": 12428460,
   "da_revision_timestamp": "2026-12-07T12:56",
@@ -3815,26 +3815,1666 @@
      "published": "2026-12"
     }
    ]
+  },
+  {
+   "id": "2026-151",
+   "date": "2026-06-07",
+   "end_date": null,
+   "type": "sport",
+   "title": "Christian Eriksen collapses during Denmark–Ukraine friendly",
+   "description": "Eriksen collapsed and received a shock from his implanted defibrillator during a friendly against Ukraine in Odense; the match was abandoned. He was taken to Odense University Hospital and recovered quickly.",
+   "people": [
+    "Christian Eriksen"
+   ],
+   "places": [
+    "Odense"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.beinsports.com/en-us/soccer/friendlies/articles/should-christian-eriksen-retire-after-a-second-collapse-during-a-match-2026-06-08",
+     "published": "2026-06-08"
+    },
+    {
+     "url": "https://www.aljazeera.com/sports/2026/12/9/denmarks-eriksen-who-collapsed-on-pitch-twice-retires-from-football",
+     "published": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-152",
+   "date": "2026-06-25",
+   "end_date": null,
+   "type": "disaster_accident",
+   "title": "Earthquakes in Venezuela kill thousands",
+   "description": "Two earthquakes of magnitude 7.2 and 7.5 struck northern Venezuela; the death toll passed 6,300 by August.",
+   "people": [],
+   "places": [
+    "Venezuela"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/doedstallet-efter-venezuela-jordskaelv-stiger-til-188/11217055",
+     "published": "2026-06-25"
+    },
+    {
+     "url": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/doedstal-efter-jordskaelv-i-venezuela-overstiger-6300/11254927",
+     "published": "2026-08-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-153",
+   "date": "2026-07-01",
+   "end_date": "2026-08",
+   "type": "other",
+   "title": "'Larven fra helvede': toxic caterpillar invasion",
+   "description": "Oak processionary caterpillars spread from Odense across Funen and Jutland and reached Copenhagen on 8 July; the minister launched a joint national effort. 'Larven fra helvede' entered the slang dictionary.",
+   "people": [],
+   "places": [
+    "Odense",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/minister-blaeser-til-kamp-mod-forhadt-larve/11221672",
+     "published": "2026-07-01"
+    },
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/larven-fra-helvede-er-kommet-til-sjaelland-fundet-tre-steder-paa-amager/11228942",
+     "published": "2026-07-08"
+    },
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/larven-fra-helvede-optages-i-slangordbog/11260491",
+     "published": "2026-08-17"
+    }
+   ]
+  },
+  {
+   "id": "2026-154",
+   "date": "2026-07-02",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Criticism of the royal couple's flight costs",
+   "description": "Figures showed the armed forces spent DKK 3.4 million on flights for the King and Queen in 2025, several of them back-up aircraft, prompting criticism of the use of taxpayers' money.",
+   "people": [
+    "King Frederik X",
+    "Queen Mary"
+   ],
+   "places": [],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/vanvidsbeloeb-kongeparret-floej-for-over-tre-millioner-i-2025/11223127",
+     "published": "2026-07-02"
+    }
+   ]
+  },
+  {
+   "id": "2026-155",
+   "date": "2026-07-03",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "King receives Chinese foreign minister Wang Yi",
+   "description": "Wang Yi, on an official visit, was received by the King at Amalienborg together with Lars Løkke Rasmussen; Tibet supporters demonstrated outside the palace.",
+   "people": [
+    "King Frederik X",
+    "Wang Yi",
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-kongen-modtog-h-e-kinas-udenrigsminister-wang-yi",
+     "published": "2026-07-03"
+    },
+    {
+     "url": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/kinesisk-topbesoeg-demonstranter-foran-amalienborg/11224059",
+     "published": "2026-07-03"
+    }
+   ]
+  },
+  {
+   "id": "2026-156",
+   "date": "2026-07-04",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "No US officials invited to Rebild 4th of July",
+   "description": "For the first time no official US representatives were invited to the Rebild celebration of Danish-American friendship; Aalborg's mayor said it would have been inappropriate given Trump's Greenland threats.",
+   "people": [
+    "Lasse Frimand Jensen"
+   ],
+   "places": [
+    "Rebild Bakker"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/artikel/trumps-groenlands-trusler-spoegte-i-kulissen-da-danmark-og-usa-fejrede-sit-venskab-i-rebild",
+     "published": "2026-07-07"
+    }
+   ]
+  },
+  {
+   "id": "2026-157",
+   "date": "2026-07-06",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Royal summer stay at Graasten begins",
+   "description": "The King and Queen, with the Crown Prince, Prince Vincent and Princess Josephine, were officially welcomed on Gråsten square at the start of the summer residence.",
+   "people": [
+    "King Frederik X",
+    "Queen Mary",
+    "Crown Prince Christian"
+   ],
+   "places": [
+    "Gråsten"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/kongeparrets-modtagelse-paa-graasten-torv-2026",
+     "published": "2026-07-06"
+    }
+   ]
+  },
+  {
+   "id": "2026-158",
+   "date": "2026-07-07",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Denmark buys P-8A patrol aircraft; joint use with Germany",
+   "description": "The defence parties agreed to buy two Boeing P-8A Poseidon maritime patrol aircraft for the Arctic and North Atlantic; Denmark then agreed with Germany on joint maintenance and use to help secure Greenland.",
+   "people": [
+    "Michael Hyldgaard"
+   ],
+   "places": [
+    "Greenland",
+    "Arctic"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/artikel/danmark-koeber-amerikanske-antiubaadsfly",
+     "published": "2026-07-07"
+    },
+    {
+     "url": "https://www.altinget.dk/artikel/tyskland-vil-patruljere-groenland-sammen-med-danmark-i-avancerede-nye-militaerfly",
+     "published": "2026-07-08"
+    }
+   ]
+  },
+  {
+   "id": "2026-159",
+   "date": "2026-07-08",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "State visit to Belgium announced for September",
+   "description": "The court announced a state visit by the King and Queen to Belgium on 8-10 September at the invitation of King Philippe and Queen Mathilde (later postponed).",
+   "people": [
+    "King Frederik X",
+    "Queen Mary",
+    "King Philippe"
+   ],
+   "places": [
+    "Brussels",
+    "Wallonia"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/nyheder/statsbesoeg-til-belgien",
+     "published": "2026-07-08"
+    }
+   ]
+  },
+  {
+   "id": "2026-160",
+   "date": "2026-06",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Danish sea drone meets dark Russian warship off Bornholm",
+   "description": "A Danish naval sea drone testing equipment off Bornholm met a Russian corvette sailing with its position signal off, which launched a drone of its own; reported on 12 July as having happened about two weeks earlier.",
+   "people": [],
+   "places": [
+    "Bornholm",
+    "Baltic Sea"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/dansk-havdrone-i-naerkontakt-med-russisk-krigsskib/11231518",
+     "published": "2026-07-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-161",
+   "date": "2026-07-14",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Denmark in new ten-nation missile-defence coalition",
+   "description": "At a summit in Paris, Mette Frederiksen and Emmanuel Macron presented a 'defensive coalition' in which Denmark and nine other European countries will build missile defence together.",
+   "people": [
+    "Mette Frederiksen",
+    "Emmanuel Macron"
+   ],
+   "places": [
+    "Paris"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/artikel/to-ting-goer-at-danmark-og-ni-europaeiske-lande-er-gaaet-sammen-om-nyt-luftforsvar",
+     "published": "2026-07-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-162",
+   "date": "2026-07-15",
+   "end_date": "2026-07-17",
+   "type": "climate_weather",
+   "title": "Heatwave in Jutland",
+   "description": "DMI issued a heatwave warning for large parts of Jutland from 15 to 17 July, defined as three days in a row averaging at least 28 degrees.",
+   "people": [],
+   "places": [
+    "Jutland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/trafikogvejr/dmi-varsler-hedeboelge/11232260",
+     "published": "2026-07-13"
+    }
+   ]
+  },
+  {
+   "id": "2026-163",
+   "date": "2026-07-29",
+   "end_date": null,
+   "type": "realm_faroe",
+   "title": "Royal couple greets the Faroes on Ólavsøka",
+   "description": "For the Faroese national festival the King and Queen posted a greeting with photos from their June 2025 visit. No royal visit to the Faroe Islands took place in 2026.",
+   "people": [
+    "King Frederik X",
+    "Queen Mary"
+   ],
+   "places": [
+    "Faroe Islands"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.hola.com/us/royals/20260729915457/king-frederik-queen-mary-revisit-memorable-royal-tour/",
+     "published": "2026-07-29"
+    }
+   ]
+  },
+  {
+   "id": "2026-164",
+   "date": "2026-07-31",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Frederiksen: EU should consider suspending Spain from Schengen",
+   "description": "After thousands of migrants crossed from Morocco into the Spanish exclave of Ceuta, Mette Frederiksen said the EU should consider suspending Schengen cooperation with Spain.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Ceuta",
+    "Spain"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/artikel/mette-frederiksen-foreslaar-at-suspendere-schengen-samarbejdet",
+     "published": "2026-07-31"
+    }
+   ]
+  },
+  {
+   "id": "2026-165",
+   "date": "2026-08-01",
+   "end_date": null,
+   "type": "health",
+   "title": "Ransomware attack on Hvidovre Hospital",
+   "description": "A ransomware attack on Hvidovre Hospital was stopped on 1 August; Region Hovedstaden later said personal data of up to 7,600 employees may have been exposed.",
+   "people": [],
+   "places": [
+    "Hvidovre"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/forbrug/Teknologi/hvidovre-hospital-ramt-af-hackerangreb/11251348",
+     "published": "2026-08-06"
+    },
+    {
+     "url": "https://ekstrabladet.dk/forbrug/Teknologi/hvidovre-hospital-melder-ud-tusindvis-af-ansatte-kan-vaere-ramt-i-hackerangreb/11261191",
+     "published": "2026-08-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-166",
+   "date": "2026-08-12",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "Deepest solar eclipse over Denmark since 2015",
+   "description": "The Moon covered about 80-88 per cent of the Sun over Denmark, the strongest eclipse until 2048. The same day the King reopened the restored public observatory in the Round Tower.",
+   "people": [
+    "King Frederik X"
+   ],
+   "places": [
+    "Rundetaarn",
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/kraftig-solformoerkelse-rammer-danmark-onsdag-aften/11254154",
+     "published": "2026-08-10"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/genindvielse-af-folkeobservatoriet-i-rundetaarn",
+     "published": "2026-08-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-167",
+   "date": "2026-08-13",
+   "end_date": null,
+   "type": "other",
+   "title": "'Problem wolf' shot in West Jutland",
+   "description": "Naturstyrelsen shot a wolf that had approached people in gardens in Nørre Nebel after a week-long hunt with thermal drones; minister Christian Rabjerg Madsen welcomed it, critics called it a show.",
+   "people": [
+    "Christian Rabjerg Madsen"
+   ],
+   "places": [
+    "Nørre Nebel"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/problemulv-er-blevet-skudt-i-vestjylland/11257994",
+     "published": "2026-08-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-168",
+   "date": "2026-08-17",
+   "end_date": null,
+   "type": "health",
+   "title": "Psychiatric emergency line opens nationwide via 112",
+   "description": "A psychiatric emergency phone integrated with 112 and the out-of-hours doctor service opened in all five regions, giving one entry point for acute physical and mental illness.",
+   "people": [],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/efter-tre-aar-aabner-psykiatrisk-hjaelp-via-112-og-laegevagt-i-hele-landet/11260206",
+     "published": "2026-08-17"
+    }
+   ]
+  },
+  {
+   "id": "2026-169",
+   "date": "2026-08-18",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "First conscripts operational in Greenland",
+   "description": "For the first time a team of conscripts, from the Schleswig Foot Regiment's first 11-month intake, was deployed to Greenland to train in Arctic terrain.",
+   "people": [],
+   "places": [
+    "Nuuk",
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/foerste-hold-vaernepligtige-er-operative-i-groenland/11261274",
+     "published": "2026-08-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-170",
+   "date": "2026-08-20",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Nordic summit at Høvelte barracks",
+   "description": "Nordic prime ministers met at Høvelte barracks; Mette Frederiksen and the Faroese prime minister (lagmand) pushed for Greenland and the Faroes to join Nordic security-policy discussions.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [
+    "Høvelte"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/artikel/mette-frederiksen-starter-topmoede-paa-kaserne-for-at-skaere-tingene-ud-i-pap-i-konflikt-med-naboland",
+     "published": "2026-08-20"
+    }
+   ]
+  },
+  {
+   "id": "2026-171",
+   "date": "2026-08-23",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Frederiksen visits Ukraine with Nordic-Baltic leaders",
+   "description": "On Ukraine's flag day, amid heavy Russian missile attacks, Mette Frederiksen travelled to Ukraine with Nordic and Baltic leaders to meet Volodymyr Zelensky and discuss air defence.",
+   "people": [
+    "Mette Frederiksen",
+    "Volodymyr Zelensky"
+   ],
+   "places": [
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/midt-i-missilregn-mette-frederiksen-er-rejst-til-ukraine/11265814",
+     "published": "2026-08-23"
+    }
+   ]
+  },
+  {
+   "id": "2026-172",
+   "date": "2026-08-28",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Siumut and Naleraq want Denmark before the ICJ",
+   "description": "After two reports on the IUD case could not establish whether genocide had occurred, Siumut and Naleraq called for the question to be brought before the International Court of Justice.",
+   "people": [
+    "Pele Broberg"
+   ],
+   "places": [
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/groenlandske-partier-vil-have-danmark-for-en-domstol/11271607",
+     "published": "2026-08-28"
+    }
+   ]
+  },
+  {
+   "id": "2026-173",
+   "date": "2026-09-25",
+   "end_date": null,
+   "type": "health",
+   "title": "Emergency plan for child and adolescent psychiatry",
+   "description": "Health minister Ida Auken, Danish Regions and Local Government Denmark presented a plan to cut waiting times in child and adolescent psychiatry with longer opening hours and more private providers.",
+   "people": [
+    "Ida Auken"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/nu-er-den-paa-plads-her-er-akutplanen-for-boerne-og-ungdomspsykiatrien/11300726",
+     "published": "2026-09-25"
+    }
+   ]
+  },
+  {
+   "id": "2026-174",
+   "date": "2026-10-05",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "CPR data on 8.8 million people leaked",
+   "description": "Misuse of a Danish firm's legitimate access to the CPR register exposed names, addresses and CPR numbers of about 8.8 million people; over 700,000 set up credit alerts. The breach ran through Funen firm Pays ApS.",
+   "people": [
+    "Christina Egelund"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/forbrug/Teknologi/88-millioner-borgeres-cpr-oplysninger-laekket-dybt-alvorligt/11310198",
+     "published": "2026-10-05"
+    },
+    {
+     "url": "https://ekstrabladet.dk/forbrug/Teknologi/efter-cpr-laek-over-700.000-danskere-har-oprettet-kreditadvarsel/11313744",
+     "published": "2026-10-08"
+    },
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/virksomhed-bekraefter-cpr-laek-skete-gennem-os/11315597",
+     "published": "2026-10-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-175",
+   "date": "2026-10-09",
+   "end_date": "2026-11-20",
+   "type": "health",
+   "title": "Staff crisis at Rigshospitalet's transplant unit",
+   "description": "Three chief physicians who warned about patient safety were sent home; it later emerged that Rigshospitalet had rejected donor livers for lack of capacity, which Ida Auken called deeply unsatisfactory.",
+   "people": [
+    "Ida Auken"
+   ],
+   "places": [
+    "Rigshospitalet",
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/overlaeger-hjemsendt-fra-rigshospitalet/11315647",
+     "published": "2026-10-09"
+    },
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/ida-auken-rystet-over-krise-paa-riget-dybt-utilfredsstillende/11337238",
+     "published": "2026-10-29"
+    }
+   ]
+  },
+  {
+   "id": "2026-176",
+   "date": "2026-11-12",
+   "end_date": null,
+   "type": "economy",
+   "title": "Tax deal abolishes middle and top-top tax, cuts fuel duty",
+   "description": "The government and Dansk Folkeparti agreed DKK 11bn in tax cuts by 2030: middle tax and top-top tax abolished, corporate tax cut to 19%, fuel duty down DKK 2 a litre. DF also backed cutting SU for some home-living students.",
+   "people": [
+    "Jakob Engel-Schmidt",
+    "Anders Vistisen"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/toptopskat-og-mellemskat-bliver-afskaffet-i-ny-skatteaftale/11351944",
+     "published": "2026-11-12"
+    },
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/tordnede-mod-regeringen-df-binder-sig-til-su-forringelser/11351815",
+     "published": "2026-11-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-177",
+   "date": "2026-11-17",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Frederiksen's 'befolkningsudskiftning' remark sparks row",
+   "description": "In a B.T. podcast the PM said she opposed 'a big population replacement'; critics noted the term's far-right origins. A headscarf-ban debate followed; a December poll showed majority support for her remark.",
+   "people": [
+    "Mette Frederiksen"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 4,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/artikel/er-mette-frederiksen-sprunget-ud-som-hoejreradikal-konspirationsteoretiker",
+     "published": "2026-11-20"
+    },
+    {
+     "url": "https://pov.international/mette-frederiksen-under-pres-for-befolkningsudskiftning/",
+     "published": "2026-11-25"
+    },
+    {
+     "url": "https://midtjyllandsavis.dk/artikel/da12aa9e-9d7f-4f12-801e-5e0b247c645b",
+     "published": "2026-11-18"
+    },
+    {
+     "url": "https://www.altinget.dk/artikel/politisk-redaktoer-om-ny-maaling-nu-faar-intern-frustration-over-mette-frederiksen-nyt-liv",
+     "published": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-178",
+   "date": "2026-11-19",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Folketing approves Greenland defence agreement unanimously",
+   "description": "The Folketing adopted B 36 on the US–Denmark–Greenland security and defence agreement by 109 votes to none, after Inatsisartut's approval. It allows new US defence areas at Narsarsuaq and Mestersvig.",
+   "people": [
+    "Naaja H. Nathanielsen",
+    "Qarsoq Høegh-Dam",
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Folketinget",
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.sermitsiaq.ag/samfund/forsvarsaftale-vedtaget-i-folketinget-1/2449578",
+     "published": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "id": "2026-179",
+   "date": "2026-11-23",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "New CPR leak: 11,000 numbers, 18-year-old charged",
+   "description": "An 18-year-old was charged after obtaining 11,000 CPR numbers from the CPR register on 23 November, the second breach of the register in two months.",
+   "people": [],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/krimi/11.000-cpr-numre-laekket-18-aarig-anholdt/11365911",
+     "published": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "2026-180",
+   "date": "2026-11-27",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "EU budget summit collapses; Denmark among blockers",
+   "description": "Talks on the 2028-2034 EU budget broke down after the Nordic countries and Germany led a blockade; on 10 December the negotiation was postponed to a January summit.",
+   "people": [
+    "Mette Frederiksen",
+    "António Costa"
+   ],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/artikel/dramatisk-oproer-fra-danmark-og-andre-sparelande-faar-eus-milliardforhandling-til-at-bryde-sammen",
+     "published": "2026-11-27"
+    },
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/eu-udskyder-budgetforhandling-til-januar/11380923",
+     "published": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-181",
+   "date": "2026-12-01",
+   "end_date": null,
+   "type": "economy",
+   "title": "Fuel duty cut empties petrol stations",
+   "description": "The DKK 2 per litre cut in petrol and diesel duty took effect on 1 December; the next day many stations ran dry, which FDM said it had never seen before.",
+   "people": [],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/forslag-vedtaget-benzin-og-dieselafgift-saenkes-fra-paa-tirsdag/11365999",
+     "published": "2026-11-26"
+    },
+    {
+     "url": "https://ekstrabladet.dk/penge/benzinchok-rammer-flere-steder-fdm-har-aldrig-oplevet-det-foer/11372133",
+     "published": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "2026-182",
+   "date": "2026-12-01",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Michael Caine and Warren Buffett die",
+   "description": "British actor Michael Caine (93) and US investor Warren Buffett (96) died on 1 December.",
+   "people": [
+    "Michael Caine",
+    "Warren Buffett"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/underholdning/udlandkendte/skuespilleren-michael-caine-er-doed/11371757",
+     "published": "2026-12-01"
+    },
+    {
+     "url": "https://ekstrabladet.dk/penge/warren-buffett-er-doed/11371949",
+     "published": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "2026-183",
+   "date": "2026-12-03",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Bereavement-leave law from citizens' proposal passed",
+   "description": "A unanimous Folketing gave parents 12 weeks' bereavement leave with parental benefits if the child's other parent dies; the law stems from Therese Raabo Fischer's citizens' proposal.",
+   "people": [
+    "Therese Raabo Fischer"
+   ],
+   "places": [
+    "Folketinget"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/ny-lov-om-sorgorlov-stemt-igennem/11374061",
+     "published": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "2026-184",
+   "date": "2026-12-03",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Hacker attack on JP/Politikens Hus",
+   "description": "Media group JP/Politikens Hus said a hacker attack had compromised readers' names, email addresses and addresses.",
+   "people": [],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/jppolitikens-hus-ramt-af-stort-hackerangreb/11373790",
+     "published": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "2026-185",
+   "date": "2026-12-04",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Former Progress Party MP Kristen Poulsgaard dies",
+   "description": "Kristen Poulsgaard, a Folketing member for the Progress Party, died aged 91.",
+   "people": [
+    "Kristen Poulsgaard"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/tidligere-folketingsmedlem-for-fremskridtspartiet-kristen-poulsgaard-er-doed/11375541",
+     "published": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2026-186",
+   "date": "2026-12-04",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Trump: US has 'total control' over Greenland",
+   "description": "At the Reagan National Defense Forum, Trump claimed the US now has 'total control' over Greenland and thanked Denmark. The agreement ratified in November gives the US new defence areas.",
+   "people": [
+    "Donald Trump"
+   ],
+   "places": [
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/trump-takker-danmark-vi-har-total-kontrol-over-groenland/11375525",
+     "published": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2026-187",
+   "date": "2026-12-05",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "King opens water culture house KAI",
+   "description": "The King opened Copenhagen's new water culture house KAI on Papirøen.",
+   "people": [
+    "King Frederik X"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-kongen-indviede-vandkulturhuset-kai",
+     "published": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2026-188",
+   "date": "2026-12-06",
+   "end_date": null,
+   "type": "science_tech",
+   "title": "Danish social network Theta launches",
+   "description": "Theta, a foundation-backed Danish alternative to Facebook developed with over 40 civil-society organisations and several media, went live; the digitalisation minister urged everyone to join, and early sign-ups beat its two-year goal.",
+   "people": [
+    "Christina Egelund"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/dansk-socialt-medie-er-gaaet-i-luften/11376865",
+     "published": "2026-12-06"
+    },
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/dansk-facebook-rival-faar-flyvende-start-spraenger-sit-toaarsmaal/11378028",
+     "published": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "2026-189",
+   "date": "2026-12-06",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Støjberg: Denmark should leave the ECHR",
+   "description": "Danmarksdemokraterne leader Inger Støjberg said Denmark should withdraw from the European Convention on Human Rights altogether, going further than her party's earlier proposals.",
+   "people": [
+    "Inger Støjberg"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/stoejberg-danmark-skal-helt-ud-af-menneskerettighedskonventionen/11376805",
+     "published": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "2026-190",
+   "date": "2026-12-08",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "'Børneoprøret': parents keep children home from daycare",
+   "description": "Parents across the country kept children home from nurseries and kindergartens and demonstrated at Christiansborg for better daycare, in a parents' movement that had grown since mid-November.",
+   "people": [],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/artikel/sidst-fik-de-minimumsnormeringer-tirsdag-gaar-vrede-foraeldre-paa-gaden-igen",
+     "published": "2026-12-08"
+    },
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/har-faaet-nok-holder-boern-hjemme-fra-institution/11377016",
+     "published": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "2026-191",
+   "date": "2026-12-08",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Swedish PM Ulf Kristersson visits Copenhagen",
+   "description": "Mette Frederiksen received Ulf Kristersson for talks on Ukraine, defence and the EU budget, stressing closer Danish-Swedish ties.",
+   "people": [
+    "Mette Frederiksen",
+    "Ulf Kristersson"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/sveriges-statsminister-besoeger-danmark/11377976",
+     "published": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "2026-192",
+   "date": "2026-12-08",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Defence review shifts purchases to drones",
+   "description": "Defence minister Jeppe Bruus, the defence parties and the chief of defence presented a review shifting procurement from heavy armour to drones; on 10 December an expert panel led by Søren Skou said the DKK 365bn build-up lacked a strategy.",
+   "people": [
+    "Jeppe Bruus",
+    "Michael Hyldgaard",
+    "Søren Skou"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/medie-forsvarsministeriet-praesenterer-stor-aendring/11378316",
+     "published": "2026-12-08"
+    },
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/365-milliarder-til-forsvaret-eksperter-advarer-om-oprustning-uden-strategi/11380688",
+     "published": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-193",
+   "date": "2026-12-08",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Folketing debates the Realm; defence-deal committee meets",
+   "description": "Mette Frederiksen took part in an interpellation debate on the Realm, with a vote on 10 December. The permanent US–Denmark–Greenland committee met the same day; Jens-Frederik Nielsen said US plans for the new bases remain unclear.",
+   "people": [
+    "Mette Frederiksen",
+    "Jens-Frederik Nielsen"
+   ],
+   "places": [
+    "Folketinget",
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.sermitsiaq.ag/samfund/jens-frederik-nielsen-vi-kender-ikke-omfanget-af-de-amerikanske-intentioner-for-/2457063",
+     "published": "2026-12-10"
+    },
+    {
+     "url": "https://www.sermitsiaq.ag/samfund/qarsoq-hoegh-dam-i-hardt-angreb-pa-naaja-h-nathanielsen-efter-afstemning-i-folke/2457325",
+     "published": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-194",
+   "date": "2026-12-09",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "King knights Greenland's premier and parliament speaker",
+   "description": "The King received Naalakkersuisut chair Jens-Frederik Nielsen and Inatsisartut chair Kim Kielsen in separate audiences at Amalienborg; both were made Knights First Class of the Order of the Dannebrog.",
+   "people": [
+    "King Frederik X",
+    "Jens-Frederik Nielsen",
+    "Kim Kielsen"
+   ],
+   "places": [
+    "Amalienborg",
+    "Greenland"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-kongen-modtog-formanden-for-naalakkersuisut-og-formanden-for-inatsisartut",
+     "published": "2026-12-09"
+    },
+    {
+     "url": "https://www.sermitsiaq.ag/samfund/formaendene-for-naalakkersuisut-og-inatsisartut-far-ridderkors-af-kongen/2456798",
+     "published": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-195",
+   "date": "2026-12-09",
+   "end_date": "2026-12-10",
+   "type": "royal_duty",
+   "title": "King opens Danish embassy in Tunisia",
+   "description": "On an official visit with Lars Løkke Rasmussen, the King met President Kais Saied, opened the embassy in Tunis with a French speech recalling the 1751 treaty, and visited the medina and a Novo-backed children's diabetes centre.",
+   "people": [
+    "King Frederik X",
+    "Kais Saied",
+    "Lars Løkke Rasmussen"
+   ],
+   "places": [
+    "Tunis",
+    "Carthage"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-kongens-officielle-besoeg-i-tunesien---dag-1",
+     "published": "2026-12-09"
+    },
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-kongens-officielle-besoeg-i-tunesien---dag-2",
+     "published": "2026-12-10"
+    },
+    {
+     "url": "https://www.kongehuset.dk/taler/h-m-kongens-tale-i-anledning-af-den-officielle-aabning-af-danmarks-ambassade-i-tunesien-den-9-december-2026",
+     "published": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-196",
+   "date": "2026-12-09",
+   "end_date": null,
+   "type": "economy",
+   "title": "New pension supplement for 261,000 pensioners",
+   "description": "The government, Enhedslisten and Alternativet agreed a DKK 2.1bn supplement from 2027 giving 151,000 pensioners at least DKK 1,000 more a month; S and SF dropped part of their election pledge on the elderly cheque.",
+   "people": [
+    "Ane Halsboe-Jørgensen"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/ny-aftale-261.000-pensionister-faar-flere-penge-i-2027/11379664",
+     "published": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-197",
+   "date": "2026-12-09",
+   "end_date": null,
+   "type": "sport",
+   "title": "Christian Eriksen retires",
+   "description": "Christian Eriksen, Denmark's record international with 151 caps, announced his retirement at 34, six months after his second on-pitch collapse.",
+   "people": [
+    "Christian Eriksen"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/sports/2026/12/9/denmarks-eriksen-who-collapsed-on-pitch-twice-retires-from-football",
+     "published": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-198",
+   "date": "2026-12-09",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Frederiksen visits Danish troops in Latvia",
+   "description": "Mette Frederiksen visited the roughly 800 Danish soldiers at Camp Valdemar in Ādaži and met Latvian prime minister Andris Kulbergs.",
+   "people": [
+    "Mette Frederiksen",
+    "Andris Kulbergs"
+   ],
+   "places": [
+    "Ādaži",
+    "Latvia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/mette-frederiksen-rejser-til-letland-skal-besoege-danske-styrker/11379455",
+     "published": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "2026-199",
+   "date": "2026-12-10",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Eisenkot replaces Netanyahu as Israel's prime minister",
+   "description": "A Knesset majority backed Gadi Eisenkot's new government, making him Israel's prime minister and ending Benjamin Netanyahu's tenure.",
+   "people": [
+    "Gadi Eisenkot",
+    "Benjamin Netanyahu"
+   ],
+   "places": [
+    "Israel"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/benjamin-netanyahu-vippet-af-pinden-gadi-eisenkot-valgt-som-ny-premierminister-i-israel/11381488",
+     "published": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-200",
+   "date": "2026-12-11",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Trump and Putin agree New Year ceasefires in Ukraine",
+   "description": "Trump said he and Putin had agreed ceasefires from 31 December to 2 January and 6 to 8 January, and the completion of a prisoner exchange; Zelensky backed the arrangement.",
+   "people": [
+    "Donald Trump",
+    "Vladimir Putin",
+    "Volodymyr Zelensky"
+   ],
+   "places": [
+    "Ukraine",
+    "Russia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/trump-enig-med-putin-kortvarig-vaabenhvile-fra-31.-december/11382230",
+     "published": "2026-12-11"
+    },
+    {
+     "url": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/zelenskyj-reagerer-paa-vaabenhvile-stoetter-aftalen/11382378",
+     "published": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-201",
+   "date": "2026-12-11",
+   "end_date": null,
+   "type": "health",
+   "title": "Rigshospitalet may have registered wrong sperm donors",
+   "description": "Health minister Ida Auken said women treated at Rigshospitalet's fertility clinic before 2017 may have been registered with the wrong sperm donor because of a 2017 data-migration error.",
+   "people": [
+    "Ida Auken"
+   ],
+   "places": [
+    "Rigshospitalet"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/sundhedsminister-kvinder-kan-have-faaet-registreret-forkert-saeddonor/11382339",
+     "published": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-202",
+   "date": "2026-12-11",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Princess Isabella to attend the New Year banquet for the first time",
+   "description": "The court's New Year programme showed Princess Isabella will attend the New Year banquet on 1 January 2027 for the first time; Prince Joachim and Princess Marie will also attend.",
+   "people": [
+    "Princess Isabella",
+    "Prince Joachim",
+    "Princess Marie"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/presse/presseakkreditering-til-h-m-kongens-nytaarstale-2026-samt-kongeparrets-nytaarstaffel-og-nytaarskure-2027",
+     "published": "2026-12-11"
+    },
+    {
+     "url": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/kommentator-om-prinsesses-debut-hun-ender-paa-finansloven/11382302",
+     "published": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-203",
+   "date": "2026-12-12",
+   "end_date": null,
+   "type": "sport",
+   "title": "Women's EURO: Denmark lose to Norway in main round",
+   "description": "After beating Romania 35-29 on 10 December, Denmark lost 28-34 to Norway in Cluj-Napoca, with Henny Reistad scoring 13; Denmark, Hungary and Montenegro stood on four points behind Norway.",
+   "people": [
+    "Henny Reistad"
+   ],
+   "places": [
+    "Cluj-Napoca"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/sport/haandbold/danmark-vender-svag-start-til-sikker-sejr-mod-rumaenske-vaerter/11381346",
+     "published": "2026-12-10"
+    },
+    {
+     "url": "https://ekstrabladet.dk/sport/haandbold/danmark-taber-med-28-34-til-norge-i-mellemrunden-ved-em/11382960",
+     "published": "2026-12-12"
+    },
+    {
+     "url": "https://www.eurohandball.com/women/2026/news/en/womens-ehf-euro-2026-morning-briefing-monday-14-december/",
+     "published": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-204",
+   "date": "2026-12-12",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Officer's anecdote about the King's speeding",
+   "description": "Traffic officer Christian Berthelsen admitted breaching confidentiality by recounting how he once stopped then-Crown Prince Frederik for speeding.",
+   "people": [
+    "King Frederik X",
+    "Christian Berthelsen"
+   ],
+   "places": [],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/politibetjent-erkender-brud-paa-tavshedspligt-efter-anekdote-om-kongen/11382857",
+     "published": "2026-12-12"
+    },
+    {
+     "url": "https://vafo.dk/alarm112/politibetjent-erkender-brud-paa-tavshedspligt-efter-anekdote-om-kongen",
+     "published": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-205",
+   "date": "2026-12-12",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Belgian government resigns",
+   "description": "Belgian prime minister Bart De Wever resigned after failed budget talks. The Danish state visit to Belgium, postponed in August, still had no new date.",
+   "people": [
+    "Bart De Wever",
+    "King Philippe"
+   ],
+   "places": [
+    "Belgium"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/forhandlinger-slaar-fejl-belgisk-regering-traeder-af/11382692",
+     "published": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-206",
+   "date": "2026-12-12",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Third massive attack on CPR register stopped",
+   "description": "A third massive attack on the CPR register in four months was stopped overnight but gave outsiders data on 250 people; minister Christina Egelund said a CPR modernisation plan is expected during 2027.",
+   "people": [
+    "Christina Egelund"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/nyt-massivt-angreb-paa-cpr-stoppet/11383078",
+     "published": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2026-207",
+   "date": "2026-12-13",
+   "end_date": null,
+   "type": "sport",
+   "title": "Anders Antonsen wins badminton season finale",
+   "description": "Anders Antonsen won the BWF World Tour Finals in China after losing his first two group matches, and rose to world number one for the first time.",
+   "people": [
+    "Anders Antonsen"
+   ],
+   "places": [
+    "China"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/sport/anden_sport/badminton/anders-antonsen-vinder-saesonfinalen/11383188",
+     "published": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2026-208",
+   "date": "2026-12-13",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "DMI forecasts the winter's first snow",
+   "description": "DMI forecast the winter's first proper snowfall reaching Denmark from the south-west around midnight into Sunday 13 December.",
+   "people": [],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/trafikogvejr/dmi-sneen-rammer-danmark-ved-midnatstid/11382982",
+     "published": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-209",
+   "date": "2026-12-14",
+   "end_date": null,
+   "type": "culture",
+   "title": "'Menneskeskabt' is Word of the Year 2026",
+   "description": "A jury from DR and Dansk Sprognævn, including culture minister Zenia Stampe, chose 'menneskeskabt' (human-made) as Word of the Year 2026.",
+   "people": [
+    "Zenia Stampe"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/artikel/her-er-aarets-ord-2026",
+     "published": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-210",
+   "date": "2026-12-14",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Over one million immigrants and descendants",
+   "description": "Statistics Denmark counted 1,011,036 immigrants and descendants in 2026 and projected 1,541,167 by 2070.",
+   "people": [],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/samfund/dugfriske-tal-over-15-mio.-indvandrere-og-efterkommere-i-danmark-i-2070/11383845",
+     "published": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-211",
+   "date": "2026-12-14",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "King speaks at Geographical Society's 150th anniversary",
+   "description": "At the Royal Danish Geographical Society's jubilee symposium on the Arctic, the King recalled his 2000 Sirius expedition and called the Arctic a mirror of and warning about climate change.",
+   "people": [
+    "King Frederik X",
+    "Queen Margrethe II"
+   ],
+   "places": [
+    "Copenhagen",
+    "Arctic"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/taler/h-m-kongens-tale-ved-det-kgl-danske-geografiske-selskabs-150-aars-jubilaeum-den-14-december-2026",
+     "published": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-212",
+   "date": "2026-12-14",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "EU's 22nd Russia sanctions; Danish visa-ban push fails",
+   "description": "EU foreign ministers agreed a 22nd sanctions package on Russian energy, banks and crypto, but not Lars Løkke Rasmussen's demand for a ban on tourist visas for Russians.",
+   "people": [
+    "Lars Løkke Rasmussen",
+    "Kaja Kallas"
+   ],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/loekke-kraever-forbud-det-bringer-vores-borgeres-sikkerhed-i-fare/11383836",
+     "published": "2026-12-14"
+    },
+    {
+     "url": "https://ekstrabladet.dk/nyheder/politik/eu-lande-enige-rammer-rusland-igen/11384371",
+     "published": "2026-12-14"
+    }
+   ]
   }
  ],
  "lookahead": [
   {
-   "date": "2026-12-09",
-   "title": "King opens Danish embassy in Tunisia",
-   "why_relevant": "Royal working visit abroad with the foreign minister just before the New Year speech (9-10 Dec).",
-   "source_url": "https://www.kongehuset.dk/nyheder/h-m-kongen-aabner-ny-dansk-ambassade-i-tunesien"
-  },
-  {
    "date": "2026-12-20",
    "title": "Women's handball EURO final",
-   "why_relevant": "Denmark competing in the women's European championship (3-20 Dec); result unknown at cutoff.",
-   "source_url": "https://www.flashscore.com/news/handball-ehf-euro-women-all-you-need-to-know-about-denmark-s-participation-in-the-women-s-handball-euro/67jxLfll/"
+   "why_relevant": "Denmark in the main round (beat Romania 35-29, lost 28-34 to Norway); Hungary game 14 Dec, main round ends 16 Dec, final 20 Dec.",
+   "source_url": "https://www.eurohandball.com/women/2026/news/en/womens-ehf-euro-2026-morning-briefing-monday-14-december/"
   },
   {
-   "date": "2027-01-01",
-   "title": "New Year banquet and levees 2027",
-   "why_relevant": "New Year banquet 1 January and levees 4-5 January 2027.",
-   "source_url": "https://www.kongehuset.dk/nyheder/nytaarstaffel-og--kure-2027"
+   "date": "2026-12-31",
+   "title": "Trump–Putin ceasefire windows in Ukraine",
+   "why_relevant": "Agreed ceasefires 31 Dec-2 Jan and 6-8 Jan 2027 plus a prisoner exchange; whether they hold is open.",
+   "source_url": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/trump-enig-med-putin-kortvarig-vaabenhvile-fra-31.-december/11382230"
+  },
+  {
+   "date": "2027",
+   "title": "Trains begin running on Queen Margrethe II's Bridge",
+   "why_relevant": "Rail opening on the new Storstrøm bridge named after Queen Margrethe.",
+   "source_url": "https://www.visitdenmark.com/travel-trade/news-traveltrade/what-is-new-in-denmark-for-2027"
+  },
+  {
+   "date": "2027",
+   "title": "Postponed state visit to Belgium",
+   "why_relevant": "State visit postponed after King Harald V's death; new date not announced.",
+   "source_url": "https://www.kongehuset.dk/nyheder/udskydelse-af-statsbesoeg-til-belgien"
+  },
+  {
+   "date": "2027",
+   "title": "Store Bededag reinstatement",
+   "why_relevant": "Government plans to reinstate the abolished public holiday, announced in the Folketing opening programme.",
+   "source_url": "https://www.altinget.dk/etik/artikel/regeringen-vil-genindfoere-store-bededag-men-faar-blandet-modtagelse-hos-biskopper"
+  },
+  {
+   "date": "2027",
+   "title": "European Road Cycling Championships in Silkeborg and Herning",
+   "why_relevant": "Held in late summer 2027 in Central Jutland, ahead of the 2029 world championships in Denmark.",
+   "source_url": "https://www.cyklingdanmark.dk/nyheder-1/vis/nyhed/silkeborg-og-herning-skal-vaere-vaerter-for-em-i-landevejscykling-i-2027"
+  },
+  {
+   "date": "2027",
+   "title": "Nordic Council 75 years",
+   "why_relevant": "Founded in 1952; no anniversary programme found (unconfirmed).",
+   "source_url": "https://en.wikipedia.org/wiki/Nordic_Council"
+  },
+  {
+   "date": "2027",
+   "title": "CPR register modernisation plan",
+   "why_relevant": "Plan expected during 2027 after three massive attacks on the CPR register in four months.",
+   "source_url": "https://ekstrabladet.dk/nyheder/samfund/nyt-massivt-angreb-paa-cpr-stoppet/11383078"
+  },
+  {
+   "date": "2027",
+   "title": "SU cut for students living at home",
+   "why_relevant": "Proposal: 14,000 home-living students lose all SU, 8,000 get less; DF committed to vote for it in the tax deal.",
+   "source_url": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/14.000-hjemmeboende-paa-videregaaende-uddannelser-kan-miste-al-su/11326915"
+  },
+  {
+   "date": "2027",
+   "title": "US defence areas at Narsarsuaq and Mestersvig",
+   "why_relevant": "Implementation of the ratified Greenland defence agreement; US intentions still unclear in December 2026.",
+   "source_url": "https://www.sermitsiaq.ag/samfund/jens-frederik-nielsen-vi-kender-ikke-omfanget-af-de-amerikanske-intentioner-for-/2457063"
+  },
+  {
+   "date": "2027",
+   "title": "Hillerød motorway extension opens",
+   "why_relevant": "Allerød-Hillerød stretch upgraded to motorway, due to open in 2027.",
+   "source_url": "https://da.wikipedia.org/wiki/2027"
   },
   {
    "date": "2027-01",
@@ -3843,10 +5483,70 @@
    "source_url": "https://www.esmmagazine.com/supply-chain/nordzucker-plans-to-end-sugar-production-at-denmarks-nakskov-factory-320065"
   },
   {
+   "date": "2027-01",
+   "title": "New monthly pension supplement takes effect",
+   "why_relevant": "DKK 2.1bn supplement for 261,000 pensioners from 2027 replaces part of the elderly-cheque pledge.",
+   "source_url": "https://ekstrabladet.dk/nyheder/politik/ny-aftale-261.000-pensionister-faar-flere-penge-i-2027/11379664"
+  },
+  {
+   "date": "2027-01",
+   "title": "EU budget summit resumes",
+   "why_relevant": "Talks on the 2028-2034 EU budget, blocked by Denmark and other frugal states, postponed to January.",
+   "source_url": "https://ekstrabladet.dk/nyheder/politik/eu-udskyder-budgetforhandling-til-januar/11380923"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "New Year banquet and levees 2027",
+   "why_relevant": "New Year banquet 1 January and levees 4-5 January 2027.",
+   "source_url": "https://www.kongehuset.dk/nyheder/nytaarstaffel-og--kure-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Princess Isabella's first New Year banquet",
+   "why_relevant": "Isabella attends the New Year banquet for the first time; Prince Joachim and Princess Marie also attend.",
+   "source_url": "https://www.kongehuset.dk/presse/presseakkreditering-til-h-m-kongens-nytaarstale-2026-samt-kongeparrets-nytaarstaffel-og-nytaarskure-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Region Østdanmark is formed",
+   "why_relevant": "Region Sjælland and Region Hovedstaden merge into Region Østdanmark under the health reform.",
+   "source_url": "https://da.wikipedia.org/wiki/2027"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "Author Thorkild Hansen born 100 years ago",
+   "why_relevant": "Centenary of the author of the slave-trade trilogy and 'Jens Munk' (unconfirmed list: gravsted.dk only).",
+   "source_url": "https://www.gravsted.dk/index.php?side=markantedage&year=2027"
+  },
+  {
+   "date": "2027-01-13",
+   "title": "Men's Handball World Championship in Germany",
+   "why_relevant": "Men's world championship 13-31 January; final in Cologne on 31 January.",
+   "source_url": "https://en.wikipedia.org/wiki/2027_World_Men%27s_Handball_Championship"
+  },
+  {
    "date": "2027-01-14",
    "title": "Third anniversary of King Frederik's accession; 55 years since Margrethe II's accession",
    "why_relevant": "Reign anniversaries fall two weeks after the speech.",
    "source_url": "https://en.wikipedia.org/wiki/Frederik_X"
+  },
+  {
+   "date": "2027-01-20",
+   "title": "Direct trains Copenhagen–Stockholm resume",
+   "why_relevant": "Direct rail link between the two capitals returns from 20 January 2027.",
+   "source_url": "https://ekstrabladet.dk/nyheder/samfund/nu-bliver-det-igen-muligt-direkte-tog-fra-koebenhavn-til-stockholm/11384016"
+  },
+  {
+   "date": "2027-02-05",
+   "title": "Queen Mary turns 55",
+   "why_relevant": "Round-number birthday of the Queen.",
+   "source_url": "https://en.wikipedia.org/wiki/Queen_Mary_of_Denmark"
+  },
+  {
+   "date": "2027-02-19",
+   "title": "Georg Brandes died 100 years ago",
+   "why_relevant": "Centenary of the death of the critic behind the 'Modern Breakthrough' (unconfirmed list: gravsted.dk only).",
+   "source_url": "https://www.gravsted.dk/index.php?side=markantedage&year=2027"
   },
   {
    "date": "2027-02-26",
@@ -3861,28 +5561,28 @@
    "source_url": "https://www.visitdenmark.com/travel-trade/news-traveltrade/what-is-new-in-denmark-for-2027"
   },
   {
-   "date": "2027",
-   "title": "Trains begin running on Queen Margrethe II's Bridge",
-   "why_relevant": "Rail opening on the new Storstrøm bridge named after Queen Margrethe.",
-   "source_url": "https://www.visitdenmark.com/travel-trade/news-traveltrade/what-is-new-in-denmark-for-2027"
+   "date": "2027-03-07",
+   "title": "Estonian parliamentary election",
+   "why_relevant": "Election in a Baltic NATO ally bordering Russia.",
+   "source_url": "https://en.wikipedia.org/wiki/2027"
   },
   {
-   "date": "2027-05-23",
-   "title": "Rønne 700-year anniversary with royal visit on Dannebrog",
-   "why_relevant": "Royal yacht visit to Bornholm for the town's 700th anniversary.",
-   "source_url": "https://www.visitdenmark.com/travel-trade/news-traveltrade/what-is-new-in-denmark-for-2027"
+   "date": "2027-03-28",
+   "title": "Easter Sunday",
+   "why_relevant": "Easter falls on 28 March 2027, which also sets the date of Store Bededag if it is reinstated.",
+   "source_url": "https://da.wikipedia.org/wiki/2027"
   },
   {
-   "date": "2027",
-   "title": "Royal Run 2027",
-   "why_relevant": "The King's annual running event; host cities announced September 2026.",
-   "source_url": "https://www.kongehuset.dk/nyheder/vaertsbyer-royal-run-2027"
+   "date": "2027-04-12",
+   "title": "Christian IV born 450 years ago",
+   "why_relevant": "450th anniversary of the birth of the builder-king (unconfirmed list: gravsted.dk only).",
+   "source_url": "https://www.gravsted.dk/index.php?side=markantedage&year=2027"
   },
   {
-   "date": "2027",
-   "title": "Postponed state visit to Belgium",
-   "why_relevant": "State visit postponed after King Harald V's death; new date not announced.",
-   "source_url": "https://www.kongehuset.dk/nyheder/udskydelse-af-statsbesoeg-til-belgien"
+   "date": "2027-04-18",
+   "title": "French presidential election (first round) and Finnish parliamentary election",
+   "why_relevant": "Leadership changes possible in France and Nordic neighbour Finland.",
+   "source_url": "https://en.wikipedia.org/wiki/2027"
   },
   {
    "date": "2027-04-21",
@@ -3891,16 +5591,112 @@
    "source_url": "https://www.kongehuset.dk/foto-video/h-k-h-prinsesse-isabellas-foedselsdag-2026"
   },
   {
+   "date": "2027-05-11",
+   "title": "Eurovision Song Contest in Burgas, Bulgaria",
+   "why_relevant": "Semi-finals 11 and 13 May, final 15 May.",
+   "source_url": "https://en.wikipedia.org/wiki/2027"
+  },
+  {
+   "date": "2027-05-14",
+   "title": "Ice Hockey World Championship in Germany",
+   "why_relevant": "14-30 May in Düsseldorf and Mannheim.",
+   "source_url": "https://en.wikipedia.org/wiki/2027"
+  },
+  {
+   "date": "2027-05-15",
+   "title": "Expo 2027 in Belgrade",
+   "why_relevant": "World expo 15 May-15 August 2027.",
+   "source_url": "https://en.wikipedia.org/wiki/2027"
+  },
+  {
+   "date": "2027-05-17",
+   "title": "Royal Run 2027",
+   "why_relevant": "The King's annual running event on 17 May 2027 in Thisted, Silkeborg, Haderslev, Vordingborg and Copenhagen/Frederiksberg.",
+   "source_url": "https://www.kongehuset.dk/nyheder/vaertsbyer-royal-run-2027"
+  },
+  {
+   "date": "2027-05-23",
+   "title": "Rønne 700-year anniversary with royal visit on Dannebrog",
+   "why_relevant": "Royal yacht visit to Bornholm for the town's 700th anniversary.",
+   "source_url": "https://www.visitdenmark.com/travel-trade/news-traveltrade/what-is-new-in-denmark-for-2027"
+  },
+  {
+   "date": "2027-06-10",
+   "title": "60 years since Queen Margrethe and Prince Henrik's wedding",
+   "why_relevant": "Diamond wedding anniversary of the late Prince Henrik and Queen Margrethe (married 10 June 1967).",
+   "source_url": "https://foreningsforedrag.dk/foredrag/et-dobbelt-jubilaeum-prins-henrik-dronning-margrethe/"
+  },
+  {
+   "date": "2027-06-11",
+   "title": "Natalie Zahle born 200 years ago",
+   "why_relevant": "Bicentenary of the pioneer of girls' education (unconfirmed list: gravsted.dk only).",
+   "source_url": "https://www.gravsted.dk/index.php?side=markantedage&year=2027"
+  },
+  {
+   "date": "2027-06-13",
+   "title": "Erik Scavenius born 150 years ago",
+   "why_relevant": "150th anniversary of the wartime prime minister and foreign minister (unconfirmed list: gravsted.dk only).",
+   "source_url": "https://www.gravsted.dk/index.php?side=markantedage&year=2027"
+  },
+  {
+   "date": "2027-06-24",
+   "title": "FIFA Women's World Cup in Brazil",
+   "why_relevant": "24 June-25 July 2027.",
+   "source_url": "https://en.wikipedia.org/wiki/2027"
+  },
+  {
    "date": "2027-07",
    "title": "Princess Isabella completes 11-month conscription",
    "why_relevant": "Service began 3 August 2026 at the Guard Hussar Regiment, Slagelse.",
    "source_url": "https://www.canberratimes.com.au/story/9323191/queen-marys-daughter-begins-danish-military-service/"
   },
   {
-   "date": "2027",
-   "title": "Store Bededag reinstatement",
-   "why_relevant": "Government plans to reinstate the abolished public holiday, announced in the Folketing opening programme.",
-   "source_url": "https://www.altinget.dk/etik/artikel/regeringen-vil-genindfoere-store-bededag-men-faar-blandet-modtagelse-hos-biskopper"
+   "date": "2027-07-02",
+   "title": "Tour de France starts in Edinburgh",
+   "why_relevant": "2-25 July 2027; Danish riders Vingegaard and Pedersen are major figures.",
+   "source_url": "https://en.wikipedia.org/wiki/2027_Tour_de_France"
+  },
+  {
+   "date": "2027-08-14",
+   "title": "H.C. Ørsted born 250 years ago",
+   "why_relevant": "250th anniversary of the discoverer of electromagnetism (unconfirmed list: gravsted.dk only).",
+   "source_url": "https://www.gravsted.dk/index.php?side=markantedage&year=2027"
+  },
+  {
+   "date": "2027-08-14",
+   "title": "Vejle celebrates 700 years as a market town",
+   "why_relevant": "Event year with a jubilee week 14-21 August, including a Tour of Denmark stage.",
+   "source_url": "https://avisen.nu/vejle-fejrer-700-aar-som-koebstad-med-et-helt-eventaar-i-2027"
+  },
+  {
+   "date": "2027-08-17",
+   "title": "European Dressage Championships in Denmark",
+   "why_relevant": "Championships held in Denmark in August 2027.",
+   "source_url": "https://rideforbund.dk/nyheder-2026/september/em-i-dressur-kommer-til-danmark-i-2027"
+  },
+  {
+   "date": "2027-10-05",
+   "title": "Opening of the Folketing",
+   "why_relevant": "Constitutionally the first Tuesday of October; the PM's opening speech.",
+   "source_url": "https://en.wikipedia.org/wiki/Folketing"
+  },
+  {
+   "date": "2027-10-19",
+   "title": "Copenhagen Metro 25 years",
+   "why_relevant": "The metro opened on 19 October 2002; no commemoration announced (unconfirmed).",
+   "source_url": "https://en.wikipedia.org/wiki/Copenhagen_Metro"
+  },
+  {
+   "date": "2027-11-30",
+   "title": "Women's Handball World Championship in Hungary",
+   "why_relevant": "30 November-19 December 2027.",
+   "source_url": "https://en.wikipedia.org/wiki/2027_World_Women%27s_Handball_Championship"
+  },
+  {
+   "date": "2027-12-14",
+   "title": "Jørgen Brønlund born 150 years ago",
+   "why_relevant": "150th anniversary of the Greenlandic polar explorer of the Danmark Expedition (unconfirmed list: gravsted.dk only).",
+   "source_url": "https://www.gravsted.dk/index.php?side=markantedage&year=2027"
   }
  ],
  "government": {
@@ -3935,19 +5731,20 @@
    "war",
    "uncertainty",
    "political_division",
+   "cyber_threat",
    "mourning",
    "national_celebration"
   ],
   "valence": -1,
-  "rationale": "Year dominated by the US pressure on Greenland (threats Jan, deal Sep), Iran war and energy prices, Russian hybrid threats and sabotage, and a long election and government formation. Mourning for King Harald V and Queen Margrethe's hospital stays; bright spots: handball EURO gold, Venice Golden Lion, Isabella's conscription."
+  "rationale": "US pressure on Greenland (threats, deal ratified 19 Nov, Trump claiming 'total control'), Iran war, Russian hybrid threats and three attacks on the CPR register, a long government formation and a polarised migration debate. Mourning for King Harald V; bright spots in sport and culture."
  },
  "open_questions": [
-  "Women's handball EURO 2026 results (tournament ongoing to 20 Dec).",
-  "Outcome of the King's Tunisia visit (9-10 Dec) and any December events after cutoff.",
-  "Status of Folketing ratification of the September Greenland agreement.",
-  "New date for the postponed state visit to Belgium.",
-  "Final shape of SU student-grant reform after November protests.",
-  "Whether the King made any 2026 visit to the Faroe Islands (none found).",
-  "Health-related national stories (epidemics, healthcare reform) are thinly covered."
+  "Women's handball EURO: Hungary game 14 Dec, main round ends 16 Dec, final 20 Dec.",
+  "New date for the postponed Belgium state visit, now complicated by the Belgian government's resignation on 12 Dec.",
+  "Final passage of the SU cut for home-living students.",
+  "Implementation of US defence areas at Narsarsuaq and Mestersvig under the Greenland agreement.",
+  "Whether the Trump–Putin New Year ceasefires (31 Dec-2 Jan, 6-8 Jan) hold.",
+  "EU budget summit in January after the November collapse.",
+  "Royal and national events from 15 to 31 December, after the cutoff."
  ]
 }
