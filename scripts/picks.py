@@ -1,6 +1,6 @@
 """The pre-registered pick list: which selections to bet, at which price, before the speech. No stakes.
 
-Usage: PYTHONPATH=src python scripts/picks.py DATE --books BOOK [BOOK ...] [--edge EDGE_CSV] [--force]
+Usage: PYTHONPATH=src python scripts/picks.py DATE --books BOOK [BOOK ...] [--edge EDGE_CSV] [--own-view] [--force]
 
 Reads the probabilities of an edge table (default: the latest data/forecasts/2026/edge/edge_*.csv) and the
 latest price of each selection at the named bookmakers (the first named wins a tie). A selection is picked when,
@@ -8,10 +8,14 @@ at that price,
   1. the betting rule (docs/locked-run-protocol.md) passes on v1 and v2, both alone and with the panel mixed in;
   2. the panel on its own is above the market's 1/odds, or the X13 view and the change-of-monarch reference pass as
      well (all six views agree);
-  3. at the low end of v2's resampled range (10th percentile) the bet still breaks even: blended value above 1.
+  3. at the low end of v2's resampled range (10th percentile) the bet still breaks even: blended value above 1;
+  4. with --own-view: the rule also passes on the view of the King's own speeches (X13, `p_v2_change`). The owner
+     asked on 15 December 2026 for the King's speeches to weigh above Margrethe II's; X14 found no support for a
+     larger weight in the blend itself (experiments/X14-own-speeches-weight.json), so the steer is applied here,
+     from the list of 27 December on.
 Selections that share an accepted wording are picked once, at the higher value. Every selection that meets rule 1
 is written, with `picked` = 1 or 0 and the rule it fails, so the list can be checked against what was left out.
-`min_odds` is the lowest price at which rule 1 still passes: below it, do not bet.
+`min_odds` is the lowest price at which rule 1 (and rule 4, with --own-view) still passes: below it, do not bet.
 
 Writes predictions/2026/picks_<DATE>.csv and a run record. An existing pick file is never overwritten (it is a
 pre-registration) unless --force is given. Prices change, so a rerun on later prices gives that day's list,
@@ -35,9 +39,9 @@ ROOT = Path(__file__).resolve().parent.parent
 FOUR = ("v1", "v2", "v1_panel", "v2_panel")
 
 
-def min_odds(views: dict[str, float], feats: dict[str, float]) -> float | None:
+def min_odds(views: dict[str, float], feats: dict[str, float], names: tuple[str, ...] = FOUR) -> float | None:
     for hundredths in range(101, int(betting.MAX_ODDS * 100) + 1):
-        if all(betting.should_bet(views[v], hundredths / 100, feats) for v in FOUR):
+        if all(betting.should_bet(views[v], hundredths / 100, feats) for v in names):
             return hundredths / 100
     return None
 
@@ -47,6 +51,7 @@ def main() -> int:
     ap.add_argument("date")
     ap.add_argument("--books", nargs="+", required=True)
     ap.add_argument("--edge")
+    ap.add_argument("--own-view", action="store_true")
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
     started_from = provenance.git_state()
@@ -82,11 +87,14 @@ def main() -> int:
         panel_above = panel is not None and panel > 1 / odds
         blended = min(betting.blended(views["v1_panel"], odds), betting.blended(views["v2_panel"], odds))
         value_low = betting.blended(float(r["p_low_v2"]), odds) * odds
+        own_view = x13 is not None and betting.should_bet(x13, odds, feats)
         fails = ([] if panel_above or all_six else ["panel below market and not all six views"]) + \
-                ([] if value_low > 1 else ["below break-even at the low end of v2's range"])
+                ([] if value_low > 1 else ["below break-even at the low end of v2's range"]) + \
+                ([] if own_view or not args.own_view else ["fails the view of the King's own speeches"])
         lines.append({
             "selection": printed, "bookmaker": book, "odds": odds, "price_date": date,
-            "min_odds": min_odds(views, feats),
+            "min_odds": min_odds({**views, "own": x13 if x13 is not None else 0.0}, feats,
+                                 FOUR + (("own",) if args.own_view else ())),
             "accepted_forms": " | ".join(" ".join(f) for f in sorted(forms)),
             "said_in_kings_new_year_speeches": r["said_in_kings_new_year_speeches"],
             "said_in_predecessors_last_ten": r["said_in_predecessors_last_ten"],
@@ -114,7 +122,8 @@ def main() -> int:
         w.writerows(lines)
     provenance.write_run_record(out.with_suffix(".run.json"),
                                 shlex.join(["scripts/picks.py", args.date, "--books", *args.books,
-                                            "--edge", str(edge.relative_to(ROOT))]),
+                                            "--edge", str(edge.relative_to(ROOT))]
+                                           + (["--own-view"] if args.own_view else [])),
                                 [out], git=started_from)
     picked = [l for l in lines if l["picked"]]
     print(f"{len(picked)} picks of {len(lines)} selections passing the rule on all four views: "

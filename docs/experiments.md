@@ -49,6 +49,7 @@ Log-loss skill of the candidate over v1, in percent, with 95% interval. Test yea
 | X12 | Curved terms for the history rates (against v2) | −0.1 (−0.2 to 0.0) | −0.1 (−0.3 to 0.0) | +0.0 (−0.2 to 0.2) | No |
 | X11 | **v2 = v1 + word properties + calibration step** | **+2.2 (1.5 to 2.8)** | **+3.0 (2.2 to 3.8)** | **+8.0 (5.9 to 10.2)** | v2 |
 | X13 | v2 blended with the change-of-monarch relation (against v2; test years 1974–1981, see below) | +1.2 (−0.3 to 2.5) | | | Yes, as an edge-table view |
+| X14 | A larger weight on the new monarch's own speeches in X13's blend (against X13; test years 1974–1981, see below) | 0.0: the weight chosen is always 0.5 | | | No; the owner's steer goes into the pick rule |
 
 
 ### Reading the results
@@ -225,6 +226,26 @@ By year, where the blend applies: 1974 +4.6%, 1975 +4.1%, 1976 −4.1%, 1977 +4.
 - **The rule is met** (lower pooled log loss, better in 5 of 7 years), so the blend is added to the edge table as a view, `p_v2_change`, with the relation fitted on all of 1973–1981. v1 and v2 are unchanged.
 - **The evidence is weak.** The interval includes zero. It is one change of monarch, seven speeches, and a word model that in the 1970s lacks most of its present inputs (no government texts or news signals then). Read the view as a second opinion on the predecessor's words. It is not a better model.
 - It adds the most at the third and fourth speech, which is where Frederik X is in 2026.
+
+## X14: a larger weight on the King's own speeches
+
+`experiments/X14-own-speeches-weight.json` (rule committed before the run), `scripts/x14_own_speeches_weight.py` → `results/experiments/X14-own-speeches-weight.csv`.
+
+The owner asked on 15 December 2026 for the King's speeches to weigh above Margrethe II's, since the King need not choose her words. X13 already blends v2 half and half with a relation that knows only the predecessor's and the new monarch's own use of a word. X14 asks whether the relation should weigh more: 0.75, or 1.0 (the relation alone). Each test year is scored with the weight chosen on the other six test years, so no year is scored with a weight chosen on itself. The test years, v2 and the relation are X13's.
+
+| 1974–1981, where the blend applies (665 selections, 187 said) | Log loss | Against X13 |
+|---|---|---|
+| v2 | 0.5060 | |
+| X13, weight 0.5 | 0.4959 | |
+| Weight 0.75 | 0.5026 | −1.3% |
+| Weight 1.0 (the relation alone) | 0.5165 | −4.2% |
+| X14, weight chosen on the other years | 0.4959 | 0.0%: 0.5 was chosen for every year |
+
+For information only, the King's own second speech (2025, a year already seen): v2 0.4273, weight 0.5 0.4227, weight 0.75 0.4469 (−5.7% against 0.5), weight 1.0 0.4870 (−15.2%). It did not enter the decision.
+
+- **The rule is not met**, so the view of the King's own speeches keeps weight 0.5.
+- **What it means:** the new monarch's own speeches already carry the right weight in X13. Leaning further on them loses the predecessor's words that do come back. At a change of monarch those return far more often than never (the every-word table above: about one in four even when the new monarch has not used them yet). It held in the 1970s, and more clearly in the King's own 2025 speech.
+- **The owner's steer is applied in the pick rule instead.** From the list of 27 December on, a pick must also pass the view of the King's own speeches (`scripts/picks.py --own-view`). At the prices of 14 December this removes Arbejde/-t at 1.5 (it needs 1.53). The other five picks of 15 December pass.
 
 ## Still open
 

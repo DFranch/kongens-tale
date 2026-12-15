@@ -34,6 +34,7 @@ STEPS = [
     ("combination bets on development years", ["scripts/combination_backtest.py"]),
     ("change of monarch, 1973-1981", ["scripts/monarch_change.py"]),
     ("X13: v2 blended with the change-of-monarch relation, 1974-1981", ["scripts/x13_monarch_blend.py"]),
+    ("X14: a larger weight on the King's own speeches, 1974-1981", ["scripts/x14_own_speeches_weight.py"]),
     ("forecast 2026 from the later version", ["scripts/forecast_version.py", "v2", "2026"]),
     ("look at the later version on 2020-2025, recomputed and compared", ["scripts/look_locked.py", "v2"]),
     ("forecast 2026 for selections priced after the lists", ["scripts/forecast_added.py", "2026"]),
