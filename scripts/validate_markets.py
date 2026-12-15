@@ -55,6 +55,23 @@ def main() -> int:
             errs += check_book(book, f"{path.name}[{name}]")
             n = len(book.get("odds") or [])
             print(f"{path.name:28s} {name:20s} odds rows: {n}")
+    # dated price snapshots: only the price rows are checked
+    for path in sorted((MARKETS / "snapshots").glob("*.json")):
+        files.append(path)
+        try:
+            doc = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            errs.append(f"snapshots/{path.name}: not valid JSON ({exc})")
+            continue
+        for book in doc.get("bookmakers", []):
+            name = book.get("bookmaker", "?")
+            errs += [e for e in check_book(book, f"snapshots/{path.name}[{name}]") if "missing key" not in e]
+            if not isinstance(book.get("complete"), bool):
+                errs.append(f"snapshots/{path.name}[{name}]: 'complete' must be true or false")
+            bad = [i for i, o in enumerate(book.get("odds") or [])
+                   if o.get("market") not in ("word_said", "count", "combination", "other")]
+            errs += [f"snapshots/{path.name}[{name}]: odds[{i}] has no valid market type" for i in bad]
+            print(f"snapshots/{path.name:18s} {name:20s} odds rows: {len(book.get('odds') or [])}")
     for e in errs:
         print("ERROR", e)
     print(f"{len(files)} file(s), {len(errs)} error(s)")

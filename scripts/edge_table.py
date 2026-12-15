@@ -50,7 +50,7 @@ RESAMPLES = 200
 def collection_date(year: int) -> str:
     """Latest collection date among the market files that hold prices for the year."""
     dates = []
-    for path in sorted((ROOT / "data/markets").glob("*.json")):
+    for path in sorted((ROOT / "data/markets").glob("*.json")) + sorted((ROOT / "data/markets/snapshots").glob("*.json")):
         data = json.loads(path.read_text(encoding="utf-8"))
         for book in data.get("bookmakers") or [data]:
             if any(o.get("speech_year") == year for o in book.get("odds", [])):
@@ -70,14 +70,22 @@ def main() -> int:
     known = {frozenset(bt.accepted_forms(s)) for s in listed}
     selections = listed + [w for w in extra if frozenset(bt.accepted_forms(w)) not in known]
     panel = v1.load_panel(ROOT / f"data/forecasts/{year}")
+    # selections priced after the stand-in vocabulary was fixed: forecast, never trained on
+    taken = {frozenset(bt.accepted_forms(s)) for s in selections}
+    added = [s for s in bt.added_selections() if frozenset(bt.accepted_forms(s)) not in taken]
     rows = {name: {frozenset(bt.accepted_forms(r.selection)): r
-                   for r in ex.forecast(model["spec"], year, selections, resamples=RESAMPLES, seed=0)}
+                   for r in ex.forecast(model["spec"], year, selections, resamples=RESAMPLES, seed=0, added=added)}
             for name, model in versions.items()}
+    added_forms = {frozenset(bt.accepted_forms(s)) for s in added}
     corpus = bt.load_corpus(year)
     own_years = [y for y in corpus.years if y >= bt.FIRST_FREDERIK_YEAR]
     before_years = [y for y in corpus.years if y < bt.FIRST_FREDERIK_YEAR][-10:]
     index = {y: (corpus.tokens(y), bt.index_tokens(corpus.tokens(y))) for y in own_years + before_years}
     relation = ex.change_of_monarch_relation(1972, len(own_years)) if 1 <= len(own_years) <= 4 else None
+    # X13 (experiments/X13-change-of-monarch-blend.json): v2 blended with the share relation fitted on 1973-1981
+    seventies = bt.load_corpus(1981, 1947)
+    share_relation = (ex.share_relation(seventies, 1972, [y for y in seventies.years if 1972 < y <= 1981])
+                      if own_years else None)
 
     def said_in(selection: str, years: list[int]) -> int:
         return sum(bool(bt.fast_count(bt.forms_in_year(selection, y, year), *index[y])) for y in years)
@@ -109,7 +117,7 @@ def main() -> int:
                 "said_in_kings_new_year_speeches": f"{said_in(price['selection'], own_years)} of {len(own_years)}",
                 "said_in_predecessors_last_ten": f"{said_in(price['selection'], before_years)} of {len(before_years)}",
                 "p_market": round(1 / odds, 4), "p_panel": "" if forms not in panel else round(panel[forms], 4),
-                "group": group_of[forms]}
+                "group": group_of[forms], "added_after_lists": int(forms in added_forms)}
         for name in versions:
             r = rows[name][forms]
             with_panel = v1.combine(r.preds["p"], panel.get(forms))
@@ -126,6 +134,14 @@ def main() -> int:
         line.update({"p_change_of_monarch": "" if p_change is None else round(p_change, 4),
                      "value_change_of_monarch": "" if p_change is None else round(betting.blended(p_change, odds) * odds, 3),
                      "passes_change_of_monarch": "" if p_change is None else int(betting.should_bet(p_change, odds, first.feats))})
+        if share_relation and "v2" in rows:
+            r2 = rows["v2"][forms]
+            p_x13 = (ex.x13_blend(r2.preds["p"], share_relation(earlier / len(before_years),
+                                                                said_in(price["selection"], own_years) / len(own_years)))
+                     if earlier else r2.preds["p"])
+            line.update({"p_v2_change": round(p_x13, 4),
+                         "value_v2_change": round(betting.blended(p_x13, odds) * odds, 3),
+                         "passes_v2_change": int(betting.should_bet(p_x13, odds, r2.feats))})
         table.append(line)
     best = {}
     for line in table:
@@ -149,6 +165,10 @@ def main() -> int:
               f"{len(firm)} still pass at the low end of the range: "
               + ", ".join(f"{l['selection']} ({l['odds']}; King's own speeches {l['said_in_kings_new_year_speeches']})"
                           for l in firm))
+    if table and "passes_v2_change" in table[0]:
+        passing = [l for l in table if l["passes_v2_change"] and l["best_in_group"]]
+        print(f"v2 + change of monarch (X13): the rule passes for {len(passing)}: "
+              + ", ".join(f"{l['selection']} ({l['odds']})" for l in passing))
     agreed = [l for l in table if l["best_in_group"] and all(l[f"passes_{name}"] for name in versions)
               and l["passes_change_of_monarch"] == 1]
     print("Pass for every version and for the change-of-monarch reference: "

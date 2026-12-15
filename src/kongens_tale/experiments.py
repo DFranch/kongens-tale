@@ -48,12 +48,16 @@ EXTRA_GROUPS = {
 
 def word_properties() -> dict[frozenset, dict[str, float]]:
     """Accepted forms -> word properties rated by two taggers, averaged and scaled to 0..1 (polarity -1..1)."""
-    path = bt.PROCESSED / "word_properties.csv"
     out: dict[frozenset, dict[str, float]] = {}
-    if path.exists():
+    base = bt.PROCESSED / "word_properties.csv"
+    paths = ([base] if base.exists() else []) + sorted(bt.PROCESSED.glob("word_properties_*.csv"))
+    for n, path in enumerate(paths):
         with path.open(encoding="utf-8") as fh:
             for row in csv.DictReader(fh):
-                out[frozenset(bt.accepted_forms(row["selection"]))] = {
+                key = frozenset(bt.accepted_forms(row["selection"]))
+                if n and key in out:   # selections rated later never override an earlier rating
+                    continue
+                out[key] = {
                     "prop_register": (float(row["register"]) - 1) / 4,
                     "prop_specificity": (float(row["specificity"]) - 1) / 4,
                     "prop_polarity": float(row["polarity"]),
@@ -266,8 +270,10 @@ def predict(spec: dict, test_years: list[int]) -> dict[tuple[int, str], float]:
     return out
 
 
-def _forecast_rows(spec: dict, year: int, selections: list[str]) -> tuple[list[bt.Row], list[bt.Row]]:
-    """Training rows (every earlier speech) and the rows to predict, with all features, as backtest.forecast builds them."""
+def _forecast_rows(spec: dict, year: int, selections: list[str],
+                   added: list[str] | None = None) -> tuple[list[bt.Row], list[bt.Row]]:
+    """Training rows (every earlier speech) and the rows to predict, with all features, as backtest.forecast builds them.
+    `added` selections are predicted but not trained on (see backtest.forecast)."""
     corpus = bt.load_corpus(year, spec.get("first_year", bt.FIRST_YEAR))
     if year in corpus.years:
         raise ValueError(f"The {year} speech already exists.")
@@ -278,17 +284,25 @@ def _forecast_rows(spec: dict, year: int, selections: list[str]) -> tuple[list[b
     extra = Extra(history, year)
     for r in train + rows:
         r.feats.update(extra.features(r.selection, r.year, r.feats))
+    if added:
+        other = bt.History(corpus, added, year)
+        more = [bt.Row(year, sel, -1, other.features(sel, year, prior)) for sel in added]
+        other_extra = Extra(other, year)
+        for r in more:
+            r.feats.update(other_extra.features(r.selection, r.year, r.feats))
+        rows += more
     return train, rows
 
 
-def forecast(spec: dict, year: int, selections: list[str], resamples: int = 0, seed: int = 0) -> list[bt.Row]:
+def forecast(spec: dict, year: int, selections: list[str], resamples: int = 0, seed: int = 0,
+             added: list[str] | None = None) -> list[bt.Row]:
     """Probabilities for a speech that has not been given yet, from one model specification.
 
     Mirrors backtest.forecast: trained on every earlier speech, the selections read as that year's list.
     Returns one Row per selection with label -1 and preds["raw"] and preds["p"] (after calibration, if asked).
     With `resamples`, the model is also refitted that many times on training years drawn with replacement
     (the calibration step is kept as fitted on all years); each row then has preds["resampled"], a list."""
-    train, rows = _forecast_rows(spec, year, selections)
+    train, rows = _forecast_rows(spec, year, selections, added)
     cols, l2, half_life = columns(spec), float(spec.get("l2", 10.0)), spec.get("half_life")
     calibration = None
     if spec.get("calibrate"):
@@ -373,8 +387,9 @@ HEADER = ["experiment", "test_years", "segment", "observations", "said",
 
 
 def load_configs(ids: list[str] | None = None) -> list[dict]:
+    """Experiments the generic runner scores; one with its own "runner" script is left to that script."""
     configs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(CONFIGS.glob("*.json"))]
-    return [c for c in configs if not ids or c["id"] in ids]
+    return [c for c in configs if "runner" not in c and (not ids or c["id"] in ids)]
 
 
 def write(config: dict, table: list[list]) -> Path:
@@ -412,6 +427,33 @@ def change_of_monarch_relation(change: int = 1972, own_speeches: int = 2):
     model = bt.fit_logistic(np.array([design(c, o) for _, c, o, _ in data]),
                             np.array([y for *_, y in data], dtype=float), 1.0)
     return lambda c, o: float(bt.predict_logistic(model, np.array([design(c, o)]))[0])
+
+
+def change_share_table(corpus: bt.Corpus, change: int, target: int) -> list[tuple[float, float, int]]:
+    """Every word of the predecessor's last ten speeches before `change`: (share of those ten with it, share of the
+    new monarch's own speeches before `target` with it, said in `target`: 1/0). Used by X13."""
+    said = {y: set(corpus.tokens(y)) for y in corpus.years}
+    before = [y for y in corpus.years if y < change][-10:]
+    own = [y for y in corpus.years if change <= y < target]
+    vocabulary = set().union(*[said[y] for y in before])
+    return [(sum(w in said[y] for y in before) / len(before), sum(w in said[y] for y in own) / len(own),
+             int(w in said[target])) for w in sorted(vocabulary)]
+
+
+def share_relation(corpus: bt.Corpus, change: int, targets: list[int]):
+    """X13's reference: logistic relation (predecessor share, own share) -> said, fitted on the given target years
+    after `change`. Returns a function (predecessor share, own share) -> probability."""
+    data = [t for y in targets for t in change_share_table(corpus, change, y)]
+    model = bt.fit_logistic(np.array([[c, o] for c, o, _ in data]), np.array([s for *_, s in data], dtype=float), 1.0)
+    return lambda c, o: float(bt.predict_logistic(model, np.array([[c, o]]))[0])
+
+
+X13_WEIGHT = 0.5   # weight of the reference against v2 in log-odds, fixed in experiments/X13-change-of-monarch-blend.json
+
+
+def x13_blend(p_model: float, p_reference: float) -> float:
+    z = (1 - X13_WEIGHT) * bt.logit(p_model) + X13_WEIGHT * bt.logit(p_reference)
+    return 1 / (1 + math.exp(-z))
 
 
 # ---------------------------------------------------------------- a past year's own list

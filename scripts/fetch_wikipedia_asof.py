@@ -4,7 +4,8 @@ For each year, saves the wikitext of the Danish page "<year>" and the English pa
 "<year> in Denmark" at the last revision on or before the cutoff, so that year
 dossiers for past years can be built without hindsight.
 
-Usage: python scripts/fetch_wikipedia_asof.py [FIRST_YEAR] [LAST_YEAR]
+Usage: python scripts/fetch_wikipedia_asof.py [FIRST_YEAR] [LAST_YEAR] [--refresh]
+--refresh fetches years already in the index again (for the current year, before its cutoff).
 Output: data/raw/wikipedia_asof/<year>/{da,en}.wikitext and index.json
 Wikipedia text is licensed CC BY-SA 4.0; revision ids are recorded for attribution.
 Standard library only.
@@ -63,15 +64,17 @@ def fetch(year: int, lang: str) -> dict:
 
 
 def main() -> int:
-    first = int(sys.argv[1]) if len(sys.argv) > 1 else 2004
-    last = int(sys.argv[2]) if len(sys.argv) > 2 else 2025
+    refresh = "--refresh" in sys.argv
+    args = [a for a in sys.argv[1:] if a != "--refresh"]
+    first = int(args[0]) if len(args) > 0 else 2004
+    last = int(args[1]) if len(args) > 1 else 2025
     index_path = OUT / "index.json"
     OUT.mkdir(parents=True, exist_ok=True)
     index = json.loads(index_path.read_text()) if index_path.exists() else {}
     for year in range(first, last + 1):
         entry = index.get(str(year), {})
         for lang in PAGES:
-            if entry.get(lang, {}).get("revision_id"):
+            if entry.get(lang, {}).get("revision_id") and not refresh:
                 continue
             entry[lang] = fetch(year, lang)
             print(year, lang, entry[lang], flush=True)

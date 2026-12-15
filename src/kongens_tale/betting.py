@@ -80,7 +80,19 @@ def latest_prices(year: int) -> dict[tuple[str, frozenset], tuple[str, float, st
     if history.exists():
         for o in json.loads(history.read_text(encoding="utf-8"))["odds"]:
             add(o.get("bookmaker") or "unknown", o)
-    return latest
+    # dated price snapshots; a bookmaker read in full ("complete") supersedes its older rows for the year
+    superseded: dict[str, str] = {}
+    for path in sorted((MARKETS / "snapshots").glob("*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        for book in data.get("bookmakers", []):
+            rows = [o for o in book.get("odds", []) if o.get("speech_year") == year]
+            for o in rows:
+                add(book["bookmaker"], o)
+            if book.get("complete") and rows:
+                date = max(o.get("observed_date") or "" for o in rows)
+                superseded[book["bookmaker"]] = max(superseded.get(book["bookmaker"], ""), date)
+    return {key: value for key, value in latest.items()
+            if key[0] not in superseded or value[0] >= superseded[key[0]]}
 
 
 def real_prices(year: int, bookmaker: str | None = None) -> dict[frozenset, dict]:

@@ -1,0 +1,16 @@
+{
+  "id": "X13-change-of-monarch-blend",
+  "date": "2026-12-14",
+  "runner": "scripts/x13_monarch_blend.py",
+  "hypothesis": "In the first years after a change of monarch, the word model leans too much on the predecessor's long record. Blending it with a relation that knows only how often the predecessor and the new monarch have said a word (the change-of-monarch reference) predicts the new monarch's speeches better.",
+  "source_of_idea": "The 2025 replay: most losing bets were Margrethe II's regular words that Frederik X had not used (Kultur, Igen, Grænse, Hjerte, Sygdom). The every-word table in docs/experiments.md shows such words come back about one time in four at the third speech.",
+  "why_not_development_years": "1990-2019 hold no change of monarch, so the idea cannot be scored there. The only change in the collection that is not a locked year is 1972. The test uses Margrethe II's speeches 1974-1981 (her third to ninth; 1979 has no text), which are older than every development year and have never been used to choose a model setting. 2025 and the 2026 speech are not used.",
+  "test_years": [1974, 1981],
+  "design": {
+    "word_model": "v2 (models/v2.json) trained walk-forward on the speeches from 1947 up to the year before the test year, on the stand-in vocabulary (the 2026 lists).",
+    "reference": "A logistic relation on every word of the predecessor's last ten speeches before 1972: features = share of those ten speeches with the word, and share of the new monarch's own speeches before the test year with it. Fitted on the other test years only (leave one speech out), so the reference never sees the year it predicts. Applied to selections with the settlement matcher's accepted forms.",
+    "blend": "Log-odds average, weight 0.5 on each, fixed in advance and not tuned. Applied only to selections the predecessor said in at least one of his last ten speeches; other selections keep v2.",
+    "scores": "Log loss of v2 and of the blend, pooled over the seven test years, on the selections where the blend applies and on all selections; per-year log loss; 95% interval from 2,000 resamples of whole years, seed 0."
+  },
+  "decision_rule": "Use the blend in the 2026 edge table as a new view (v2 + change of monarch) if, on the selections where it applies, pooled log loss is lower than v2's and it is lower in at least 5 of the 7 test years. Otherwise drop it. Either way v1 and v2 stay unchanged. Written before the run."
+}

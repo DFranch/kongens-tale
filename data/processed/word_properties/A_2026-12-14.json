@@ -1,0 +1,1066 @@
+[
+ {
+  "id": 0,
+  "register": 2,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 2,
+  "note": "fever/heat temperature"
+ },
+ {
+  "id": 1,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 2,
+  "register": 3,
+  "specificity": 1,
+  "polarity": 1,
+  "everyday": 4,
+  "note": ""
+ },
+ {
+  "id": 3,
+  "register": 4,
+  "specificity": 3,
+  "polarity": 0,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 4,
+  "register": 4,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 5,
+  "register": 2,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 6,
+  "register": 2,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 7,
+  "register": 2,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 8,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 9,
+  "register": 5,
+  "specificity": 3,
+  "polarity": 0,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 10,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 11,
+  "register": 3,
+  "specificity": 4,
+  "polarity": -1,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 12,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 13,
+  "register": 2,
+  "specificity": 4,
+  "polarity": -1,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 14,
+  "register": 4,
+  "specificity": 3,
+  "polarity": -1,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 15,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 16,
+  "register": 2,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 17,
+  "register": 5,
+  "specificity": 3,
+  "polarity": 0,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 18,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 19,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": "unknown reference, probably a TV/online persona"
+ },
+ {
+  "id": 20,
+  "register": 4,
+  "specificity": 3,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 21,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 22,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": "unsure of reference (camp/event name)"
+ },
+ {
+  "id": 23,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 24,
+  "register": 2,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 25,
+  "register": 2,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 26,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 27,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 28,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 29,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": "slang coinage, meaning uncertain"
+ },
+ {
+  "id": 30,
+  "register": 3,
+  "specificity": 3,
+  "polarity": 1,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 31,
+  "register": 2,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 32,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": "nickname, reference uncertain"
+ },
+ {
+  "id": 33,
+  "register": 4,
+  "specificity": 2,
+  "polarity": 0,
+  "everyday": 5,
+  "note": ""
+ },
+ {
+  "id": 34,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 35,
+  "register": 2,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 36,
+  "register": 1,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 37,
+  "register": 5,
+  "specificity": 5,
+  "polarity": 1,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 38,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 39,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 4,
+  "note": ""
+ },
+ {
+  "id": 40,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 41,
+  "register": 2,
+  "specificity": 3,
+  "polarity": -1,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 42,
+  "register": 5,
+  "specificity": 1,
+  "polarity": 1,
+  "everyday": 4,
+  "note": ""
+ },
+ {
+  "id": 43,
+  "register": 5,
+  "specificity": 2,
+  "polarity": 0,
+  "everyday": 5,
+  "note": ""
+ },
+ {
+  "id": 44,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": "title of a work; reference uncertain"
+ },
+ {
+  "id": 45,
+  "register": 3,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 46,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 47,
+  "register": 5,
+  "specificity": 2,
+  "polarity": 1,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 48,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 49,
+  "register": 1,
+  "specificity": 4,
+  "polarity": -1,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 50,
+  "register": 5,
+  "specificity": 1,
+  "polarity": 0,
+  "everyday": 4,
+  "note": ""
+ },
+ {
+  "id": 51,
+  "register": 5,
+  "specificity": 3,
+  "polarity": 1,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 52,
+  "register": 5,
+  "specificity": 3,
+  "polarity": 1,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 53,
+  "register": 4,
+  "specificity": 3,
+  "polarity": -1,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 54,
+  "register": 4,
+  "specificity": 4,
+  "polarity": -1,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 55,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": "reference unknown (fictional/TV character?)"
+ },
+ {
+  "id": 56,
+  "register": 2,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": "common name, several people"
+ },
+ {
+  "id": 57,
+  "register": 2,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": "very common name, several people"
+ },
+ {
+  "id": 58,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": "crude phrase"
+ },
+ {
+  "id": 59,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 60,
+  "register": 1,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 61,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 62,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 63,
+  "register": 3,
+  "specificity": 3,
+  "polarity": 1,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 64,
+  "register": 2,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 65,
+  "register": 4,
+  "specificity": 3,
+  "polarity": 1,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 66,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 67,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 68,
+  "register": 5,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 3,
+  "note": "'christian' also common first name"
+ },
+ {
+  "id": 69,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": "unknown acronym"
+ },
+ {
+  "id": 70,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 71,
+  "register": 3,
+  "specificity": 4,
+  "polarity": 1,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 72,
+  "register": 3,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 73,
+  "register": 2,
+  "specificity": 3,
+  "polarity": 1,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 74,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 75,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 76,
+  "register": 4,
+  "specificity": 2,
+  "polarity": 1,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 77,
+  "register": 2,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": "reference uncertain"
+ },
+ {
+  "id": 78,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 79,
+  "register": 3,
+  "specificity": 3,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 80,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 81,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 82,
+  "register": 2,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 83,
+  "register": 5,
+  "specificity": 1,
+  "polarity": 1,
+  "everyday": 5,
+  "note": "'mod' is also the very common preposition"
+ },
+ {
+  "id": 84,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 1,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 85,
+  "register": 2,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 86,
+  "register": 2,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 87,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 88,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 89,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 90,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 91,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 92,
+  "register": 2,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 93,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 94,
+  "register": 2,
+  "specificity": 3,
+  "polarity": 0,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 95,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 96,
+  "register": 3,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 97,
+  "register": 5,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 98,
+  "register": 2,
+  "specificity": 4,
+  "polarity": -1,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 99,
+  "register": 1,
+  "specificity": 5,
+  "polarity": -1,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 100,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 101,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": "TV show; also a surname"
+ },
+ {
+  "id": 102,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": "reference uncertain"
+ },
+ {
+  "id": 103,
+  "register": 5,
+  "specificity": 1,
+  "polarity": 1,
+  "everyday": 5,
+  "note": ""
+ },
+ {
+  "id": 104,
+  "register": 2,
+  "specificity": 3,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 105,
+  "register": 1,
+  "specificity": 5,
+  "polarity": -1,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 106,
+  "register": 1,
+  "specificity": 3,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 107,
+  "register": 4,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 108,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 109,
+  "register": 3,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 110,
+  "register": 5,
+  "specificity": 2,
+  "polarity": -1,
+  "everyday": 4,
+  "note": ""
+ },
+ {
+  "id": 111,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 112,
+  "register": 5,
+  "specificity": 1,
+  "polarity": 1,
+  "everyday": 4,
+  "note": ""
+ },
+ {
+  "id": 113,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": "unclear coinage"
+ },
+ {
+  "id": 114,
+  "register": 1,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 115,
+  "register": 5,
+  "specificity": 2,
+  "polarity": 1,
+  "everyday": 4,
+  "note": ""
+ },
+ {
+  "id": 116,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 117,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 118,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 119,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 120,
+  "register": 1,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 121,
+  "register": 3,
+  "specificity": 3,
+  "polarity": 0,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 122,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 123,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 124,
+  "register": 4,
+  "specificity": 1,
+  "polarity": 1,
+  "everyday": 5,
+  "note": ""
+ },
+ {
+  "id": 125,
+  "register": 3,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 126,
+  "register": 2,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 127,
+  "register": 5,
+  "specificity": 3,
+  "polarity": 0,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 128,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 129,
+  "register": 1,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 130,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 4,
+  "note": ""
+ },
+ {
+  "id": 131,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 132,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 3,
+  "note": ""
+ }
+]

@@ -1,6 +1,6 @@
 # King's voice corpus – coverage report
 
-Retrieved 2026-12-07. 118 speeches, 66,372 words. Files: `manifest.json`, `text/<id>.txt`,
+Retrieved 2026-12-07; two speeches added on 2026-12-14 (see the end of the 2026 table). 120 speeches, 67,722 words. Files: `manifest.json`, `text/<id>.txt`,
 `fetch_kings_voice.py`. The New Year's speeches of 31 Dec 2024 and 31 Dec 2025 are excluded on purpose;
 kongehuset.dk keeps them on a separate page and they are not in the speech archive.
 
@@ -8,16 +8,16 @@ kongehuset.dk keeps them on a separate page and they are not in the speech archi
 
 | Speaker | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | Total | Words |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Frederik X | 0 | 0 | 0 | 0 | 0 | 0 | 25 | 16 | 10 | 51 | 28,489 |
+| Frederik X | 0 | 0 | 0 | 0 | 0 | 0 | 25 | 16 | 12 | 53 | 29,839 |
 | Dronning Mary | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 7 | 4 | 18 | 11,972 |
 | Kronprins Frederik | 8 | 5 | 4 | 7 | 14 | 11 | 0 | 0 | 0 | 49 | 25,911 |
-| **All** | 8 | 5 | 4 | 7 | 14 | 11 | 32 | 23 | 14 | 118 | 66,372 |
+| **All** | 8 | 5 | 4 | 7 | 14 | 11 | 32 | 23 | 16 | 120 | 67,722 |
 
 ## Counts by speaker and type
 
 | Speaker | state_banquet | official_visit | birthday_jubilee | award | opening | realm_visit | greeting | memorial | other |
 |---|---|---|---|---|---|---|---|---|---|
-| Frederik X | 15 | 9 | 2 | 3 | 4 | 2 | 0 | 1 | 15 |
+| Frederik X | 15 | 10 | 3 | 3 | 4 | 2 | 0 | 1 | 15 |
 | Dronning Mary | 1 | 3 | 4 | 0 | 5 | 0 | 0 | 0 | 5 |
 | Kronprins Frederik | 0 | 12 | 4 | 4 | 10 | 0 | 0 | 1 | 18 |
 
@@ -29,7 +29,7 @@ official visits abroad are also `official_visit`.
 
 | Speaker | da | en | other |
 |---|---|---|---|
-| Frederik X | 25 | 23 | 3 |
+| Frederik X | 26 | 23 | 4 |
 | Dronning Mary | 10 | 8 | 0 |
 | Kronprins Frederik | 15 | 32 | 2 |
 
@@ -57,8 +57,12 @@ Each affected speech says this in its `notes` field. Kiel 2024-10-22 begins in G
 | 2026-11-09 | `2026-11-09-dronning-mary-cop31` | COP31 klimatopmødet | en | 1012 |
 | 2026-11-11 | `2026-11-11-frederik-x-kastellet-ukraine` | Tale på Kastellet ved arrangement med Ukraines præsident Zelenskyj og danske forsvarsvirksomheder | en | 306 |
 | 2026-11-24 | `2026-11-24-dronning-mary-bogota-reception` | Reception i Bogotás botaniske have under besøg i Colombia | en | 766 |
+| 2026-12-09 | `2026-12-09-frederik-x-ambassade-tunesien` | Officiel åbning af Danmarks ambassade i Tunesien (added 2026-12-14) | other (French) | 986 |
+| 2026-12-14 | `2026-12-14-frederik-x-geografiske-selskab-150` | Det Kgl. Danske Geografiske Selskabs 150-års jubilæum (added 2026-12-14) | da | 364 |
 
 The King has no published speech between 22 May and 18 October 2026.
+
+On 2026-12-14 every item of type "Tale" in `data/raw/royal_news/2026.json` (refreshed that day) was checked against this manifest: all 2026 speeches up to 14 December are in it.
 
 ## How the listing was confirmed to be complete
 

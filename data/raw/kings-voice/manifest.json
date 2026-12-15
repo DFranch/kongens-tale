@@ -1768,5 +1768,35 @@
   "sha256": "6421d78c98dc31d7804a118fc706d4166f4a2579b3bdc965dede7f6d8fbe3cf8",
   "n_words": 413,
   "notes": ""
+ },
+ {
+  "id": "2026-12-09-frederik-x-ambassade-tunesien",
+  "date": "2026-12-09",
+  "speaker": "Frederik X",
+  "occasion": "Officiel åbning af Danmarks ambassade i Tunesien",
+  "type": "official_visit",
+  "place": "Tunis, Tunesien",
+  "language": "other",
+  "url": "https://www.kongehuset.dk/taler/h-m-kongens-tale-i-anledning-af-den-officielle-aabning-af-danmarks-ambassade-i-tunesien-den-9-december-2026",
+  "retrieved_at": "2026-12-14",
+  "text_file": "text/2026-12-09-frederik-x-ambassade-tunesien.txt",
+  "sha256": "fa9cf0dd4c987ce890d3215584d5876e70e07d70815aa9bb545811eae750cc36",
+  "n_words": 986,
+  "notes": "French"
+ },
+ {
+  "id": "2026-12-14-frederik-x-geografiske-selskab-150",
+  "date": "2026-12-14",
+  "speaker": "Frederik X",
+  "occasion": "Det Kgl. Danske Geografiske Selskabs 150-års jubilæum",
+  "type": "birthday_jubilee",
+  "place": "København",
+  "language": "da",
+  "url": "https://www.kongehuset.dk/taler/h-m-kongens-tale-ved-det-kgl-danske-geografiske-selskabs-150-aars-jubilaeum-den-14-december-2026",
+  "retrieved_at": "2026-12-14",
+  "text_file": "text/2026-12-14-frederik-x-geografiske-selskab-150.txt",
+  "sha256": "7328a4ead87fc5b0c291acccdcf2742735e3846b917f82540a0b42723e094937",
+  "n_words": 364,
+  "notes": ""
  }
 ]

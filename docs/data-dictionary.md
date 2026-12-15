@@ -6,6 +6,8 @@ Every table and file the project produces is described here. Add an entry in the
 
 One JSON file per bookmaker (`danske-spil.json`, `bet25.json`), plus `other-bookmakers.json` which holds a list under `bookmakers`. Check them with `python scripts/validate_markets.py`.
 
+`snapshots/prices_<date>.json` holds the prices observed on one day, as a list under `bookmakers`. Each row has `market` (`word_said`, `count`, `combination` or `other`), and count lines also have `line` and `side`. `complete: true` marks a bookmaker whose whole list was read from its own site or feed that day. For that year, its older rows in any file are then ignored by `betting.latest_prices`. `false` marks a partial list taken from affiliate pages. Each snapshot has a `_report.md` next to it. The stand-in vocabulary (`data/processed/selections_2026.csv`) is built from the main files only, so a snapshot does not change it.
+
 | Field | Meaning |
 |---|---|
 | `bookmaker` | Name of the bookmaker |
@@ -220,6 +222,10 @@ Two independent taggings of the 594 distinct 2026 selections by meaning: `type` 
 
 Agreement between the passes: type 0.91 (kappa 0.89); topics mean overlap 0.91; themes 0.87. Most type differences are between `function` and `event` or `value`.
 
+
+### `word_lists/added_2026.json`, `word_lists/selections_<date>.json`, `word_tags_<date>.csv`, `word_properties_<date>.csv`
+
+Selections priced after the stand-in vocabulary was fixed (`scripts/list_new_selections.py`). `added_2026.json` lists all of them. They are forecast (`scripts/forecast_added.py`, the edge table) but never trained on. `selections_<date>.json` holds those that had no tags from an earlier year's list; it is what the taggers were given. `word_tags/{A,B}_<date>.json` and `word_properties/{A,B}_<date>.json` hold the two passes, and `scripts/build_word_features.py` joins them into the dated CSV files in the format of the main ones. The loaders read the dated files after the main ones, and a dated file never overrides an earlier tagging.
 
 ### `word_tags/past.json`
 
