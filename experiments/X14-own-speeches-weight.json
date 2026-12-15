@@ -1,0 +1,16 @@
+{
+  "id": "X14-own-speeches-weight",
+  "date": "2026-12-15",
+  "runner": "scripts/x14_own_speeches_weight.py",
+  "hypothesis": "After a change of monarch the new monarch's own speeches should count for more than X13 gives them. X13 blends v2 half and half with a relation that knows only the predecessor's and the new monarch's own use of a word; a larger weight on that relation predicts the new monarch's speeches better.",
+  "source_of_idea": "The owner's steer of 15 December 2026: weigh the King's speeches above the Queen's, since the King need not choose the words she chose. X13 (weight 0.5, fixed in advance) is the existing test of the same idea.",
+  "why_not_development_years": "As X13: 1990-2019 hold no change of monarch. The test uses the same years as X13, Margrethe II's speeches 1974-1981 (1979 has no text), and the same v2 and relation. 2025 is a year already seen; it is reported for information only, labelled a look, and is not used for the decision.",
+  "test_years": [1974, 1981],
+  "design": {
+    "word_model": "v2, trained walk-forward from 1947 as in X13.",
+    "reference": "X13's relation (predecessor share of his last ten speeches, own share so far), fitted leaving the test year out, as in X13.",
+    "weights": "The weight on the reference, in log-odds, is chosen from 0.5 (X13), 0.75 and 1.0 (the relation alone). For each test year the weight is chosen on the other six test years (lowest pooled log loss there; a tie goes to the smaller weight) and then applied to the test year, so no year is scored with a weight chosen on itself. The blend applies, as in X13, only to selections the predecessor said in at least one of his last ten speeches.",
+    "scores": "Log loss on the selections where the blend applies and on all selections: v2, X13 (weight 0.5) and X14 (weight chosen as above), pooled and per year; 95% interval of X14's skill over X13 from 2,000 resamples of whole years, seed 0. Also reported: each fixed weight's pooled log loss, the weight chosen on all seven years, and, for information, the 2025 speech (v2 trained up to 2024, own speeches = 2024)."
+  },
+  "decision_rule": "Keep X14 if, on the selections where the blend applies, its pooled log loss is lower than X13's and it is at least as good as X13 in at least 5 of the 7 test years. If kept, the weight chosen on all seven years replaces 0.5 in the edge table's view of the King's own speeches (p_v2_change). If not, that view keeps weight 0.5. In both cases, following the owner's steer, a pick from the 27 December list on must also pass that view. v1 and v2 stay unchanged. Written before the run."
+}
