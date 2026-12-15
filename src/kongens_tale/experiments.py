@@ -451,9 +451,14 @@ def share_relation(corpus: bt.Corpus, change: int, targets: list[int]):
 X13_WEIGHT = 0.5   # weight of the reference against v2 in log-odds, fixed in experiments/X13-change-of-monarch-blend.json
 
 
-def x13_blend(p_model: float, p_reference: float) -> float:
-    z = (1 - X13_WEIGHT) * bt.logit(p_model) + X13_WEIGHT * bt.logit(p_reference)
+def monarch_blend(p_model: float, p_reference: float, weight: float) -> float:
+    """Log-odds blend of a word model with the change-of-monarch relation; `weight` is the relation's share."""
+    z = (1 - weight) * bt.logit(p_model) + weight * bt.logit(p_reference)
     return 1 / (1 + math.exp(-z))
+
+
+def x13_blend(p_model: float, p_reference: float) -> float:
+    return monarch_blend(p_model, p_reference, X13_WEIGHT)
 
 
 # ---------------------------------------------------------------- a past year's own list
