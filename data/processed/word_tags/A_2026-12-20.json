@@ -1,0 +1,146 @@
+[
+ {
+  "id": 0,
+  "selection": "Datalæk",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "data leak / data breach",
+  "note": ""
+ },
+ {
+  "id": 1,
+  "selection": "Dronningen",
+  "type": "personal",
+  "themes": [
+   "royal_continuity"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "the Queen",
+  "note": "Title, not a proper name; could mean Queen Mary or Queen Margrethe, so tagged personal rather than name."
+ },
+ {
+  "id": 2,
+  "selection": "Egeprocessionsspinder",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "entity": null,
+  "english": "oak processionary moth",
+  "note": "Invasive pest caterpillar; tagged as a year-bound nature event."
+ },
+ {
+  "id": 3,
+  "selection": "Fibernet",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "fibre broadband",
+  "note": "Infrastructure word rather than a dated event; event vs other is doubtful."
+ },
+ {
+  "id": 4,
+  "selection": "Håndværk",
+  "type": "value",
+  "themes": [
+   "heritage_identity"
+  ],
+  "topics": [
+   "culture_arts_language",
+   "economy_jobs"
+  ],
+  "entity": null,
+  "english": "craft, craftsmanship / the trades",
+  "note": "Subject noun more than a virtue; value vs other is doubtful."
+ },
+ {
+  "id": 5,
+  "selection": "Medmenneske / Medmennesket / Medmennesker",
+  "type": "value",
+  "themes": [
+   "care",
+   "togetherness"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "fellow human being(s)",
+  "note": ""
+ },
+ {
+  "id": 6,
+  "selection": "Militær/-et",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "defence_nato_conscription"
+  ],
+  "entity": null,
+  "english": "military / the armed forces",
+  "note": ""
+ },
+ {
+  "id": 7,
+  "selection": "Nysgerrig/-e",
+  "type": "value",
+  "themes": [
+   "trust"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "curious",
+  "note": "Attitude word; theme could also be change or youth."
+ },
+ {
+  "id": 8,
+  "selection": "Tømmermænd",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "new_year_ritual"
+  ],
+  "entity": null,
+  "english": "hangover",
+  "note": "Novelty bet; New Year's Day hangover joke."
+ },
+ {
+  "id": 9,
+  "selection": "Våbenhvile",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "ukraine_war",
+   "other_war_conflict"
+  ],
+  "entity": null,
+  "english": "ceasefire",
+  "note": ""
+ },
+ {
+  "id": 10,
+  "selection": "Østersøregionen",
+  "type": "name",
+  "themes": [],
+  "topics": [
+   "nordic_neighbours",
+   "eu_europe"
+  ],
+  "entity": "place",
+  "english": "the Baltic Sea region",
+  "note": ""
+ }
+]

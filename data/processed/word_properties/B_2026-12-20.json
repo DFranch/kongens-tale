@@ -1,0 +1,90 @@
+[
+ {
+  "id": 0,
+  "register": 3,
+  "specificity": 4,
+  "polarity": -1,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 1,
+  "register": 5,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 4,
+  "note": "Specific in context (a particular queen) but which queen is ambiguous."
+ },
+ {
+  "id": 2,
+  "register": 1,
+  "specificity": 5,
+  "polarity": -1,
+  "everyday": 1,
+  "note": "Technical entomological name."
+ },
+ {
+  "id": 3,
+  "register": 2,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 4,
+  "register": 4,
+  "specificity": 3,
+  "polarity": 0,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 5,
+  "register": 5,
+  "specificity": 1,
+  "polarity": 1,
+  "everyday": 3,
+  "note": "Rated 'medmennesker'."
+ },
+ {
+  "id": 6,
+  "register": 3,
+  "specificity": 3,
+  "polarity": 0,
+  "everyday": 4,
+  "note": "Rated 'militæret'; formal address would more often say 'forsvaret'."
+ },
+ {
+  "id": 7,
+  "register": 4,
+  "specificity": 1,
+  "polarity": 1,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 8,
+  "register": 1,
+  "specificity": 3,
+  "polarity": -1,
+  "everyday": 2,
+  "note": "Colloquial."
+ },
+ {
+  "id": 9,
+  "register": 4,
+  "specificity": 3,
+  "polarity": 1,
+  "everyday": 2,
+  "note": "Good in itself but implies war; polarity doubtful."
+ },
+ {
+  "id": 10,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 1,
+  "note": ""
+ }
+]

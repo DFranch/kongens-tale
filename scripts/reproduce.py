@@ -48,6 +48,7 @@ RESULTS = ["data/processed/word_counts_by_year.csv", "data/processed/selections_
            "data/forecasts/2026/word_probabilities.csv", "data/forecasts/2026/count_markets.csv",
            "data/forecasts/2026/combinations.csv", "data/forecasts/2026/added_selections.csv",
            "data/processed/word_properties_2026-12-14.csv", "data/processed/word_tags_2026-12-14.csv",
+           "data/processed/word_properties_2026-12-20.csv", "data/processed/word_tags_2026-12-20.csv",
            "data/forecasts/locked/predictions.csv", "data/forecasts/locked/report.txt",
            "data/processed/word_properties.csv", "data/processed/related_words.csv",
            "results/combinations.csv", "results/monarch_change.csv", "results/monarch_change_words.csv",

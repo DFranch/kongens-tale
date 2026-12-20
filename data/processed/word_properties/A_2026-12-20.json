@@ -1,0 +1,90 @@
+[
+ {
+  "id": 0,
+  "register": 2,
+  "specificity": 4,
+  "polarity": -1,
+  "everyday": 2,
+  "note": ""
+ },
+ {
+  "id": 1,
+  "register": 5,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 4,
+  "note": "Specific person, though which queen depends on context."
+ },
+ {
+  "id": 2,
+  "register": 1,
+  "specificity": 5,
+  "polarity": -1,
+  "everyday": 1,
+  "note": ""
+ },
+ {
+  "id": 3,
+  "register": 2,
+  "specificity": 4,
+  "polarity": 0,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 4,
+  "register": 4,
+  "specificity": 3,
+  "polarity": 0,
+  "everyday": 3,
+  "note": "Polarity 0 vs 1: positively connoted but names a neutral thing."
+ },
+ {
+  "id": 5,
+  "register": 5,
+  "specificity": 1,
+  "polarity": 1,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 6,
+  "register": 4,
+  "specificity": 3,
+  "polarity": 0,
+  "everyday": 4,
+  "note": ""
+ },
+ {
+  "id": 7,
+  "register": 4,
+  "specificity": 1,
+  "polarity": 1,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 8,
+  "register": 1,
+  "specificity": 3,
+  "polarity": -1,
+  "everyday": 3,
+  "note": ""
+ },
+ {
+  "id": 9,
+  "register": 5,
+  "specificity": 3,
+  "polarity": 1,
+  "everyday": 3,
+  "note": "Polarity: names something good, but always in the context of war."
+ },
+ {
+  "id": 10,
+  "register": 4,
+  "specificity": 5,
+  "polarity": 0,
+  "everyday": 2,
+  "note": ""
+ }
+]

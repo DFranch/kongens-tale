@@ -1,0 +1,146 @@
+[
+ {
+  "id": 0,
+  "selection": "Datalæk",
+  "type": "event",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "data leak",
+  "note": ""
+ },
+ {
+  "id": 1,
+  "selection": "Dronningen",
+  "type": "personal",
+  "themes": [
+   "royal_continuity"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "the Queen",
+  "note": "Common noun 'the queen'; could mean Queen Mary or Queen Margrethe, so tagged personal not name."
+ },
+ {
+  "id": 2,
+  "selection": "Egeprocessionsspinder",
+  "type": "event",
+  "themes": [
+   "nature_climate"
+  ],
+  "topics": [
+   "nature_weather_disaster"
+  ],
+  "entity": null,
+  "english": "oak processionary moth",
+  "note": "Invasive pest insect; tagged as an event word for a particular year's news."
+ },
+ {
+  "id": 3,
+  "selection": "Fibernet",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "technology_social_media_ai"
+  ],
+  "entity": null,
+  "english": "fibre-optic broadband",
+  "note": "Technical infrastructure word; no clear type."
+ },
+ {
+  "id": 4,
+  "selection": "Håndværk",
+  "type": "other",
+  "themes": [
+   "heritage_identity"
+  ],
+  "topics": [
+   "culture_arts_language",
+   "economy_jobs"
+  ],
+  "entity": null,
+  "english": "craft, craftsmanship, the trades",
+  "note": "Between value (craftsmanship) and a trade/economy subject word."
+ },
+ {
+  "id": 5,
+  "selection": "Medmenneske / Medmennesket / Medmennesker",
+  "type": "value",
+  "themes": [
+   "care",
+   "togetherness"
+  ],
+  "topics": [],
+  "entity": null,
+  "english": "fellow human being(s)",
+  "note": ""
+ },
+ {
+  "id": 6,
+  "selection": "Militær/-et",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "defence_nato_conscription"
+  ],
+  "entity": null,
+  "english": "the military, armed forces",
+  "note": "Defence subject word; ritual greetings usually say 'forsvaret', so not tagged ritual."
+ },
+ {
+  "id": 7,
+  "selection": "Nysgerrig/-e",
+  "type": "value",
+  "themes": [],
+  "topics": [],
+  "entity": null,
+  "english": "curious",
+  "note": "Attitude word; no codebook theme fits well."
+ },
+ {
+  "id": 8,
+  "selection": "Tømmermænd",
+  "type": "other",
+  "themes": [],
+  "topics": [
+   "new_year_ritual"
+  ],
+  "entity": null,
+  "english": "hangover",
+  "note": "Novelty bet tied to New Year's Day."
+ },
+ {
+  "id": 9,
+  "selection": "Våbenhvile",
+  "type": "event",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "other_war_conflict",
+   "ukraine_war"
+  ],
+  "entity": null,
+  "english": "ceasefire",
+  "note": ""
+ },
+ {
+  "id": 10,
+  "selection": "Østersøregionen",
+  "type": "name",
+  "themes": [
+   "security"
+  ],
+  "topics": [
+   "nordic_neighbours",
+   "eu_europe"
+  ],
+  "entity": "place",
+  "english": "the Baltic Sea region",
+  "note": ""
+ }
+]

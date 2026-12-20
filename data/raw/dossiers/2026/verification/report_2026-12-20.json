@@ -1,0 +1,450 @@
+[
+ {
+  "id": "2026-204",
+  "verdict": "ok",
+  "fix": null,
+  "note": "Added EB source (rigspolitiet-behandler-brud-paa-tavshedspligt-som-personalesag/11384242, published 2026-12-14) NOT fetched: ekstrabladet.dk robots.txt forbids AI crawlers. The URL and date match the 14 Dec verification report, which read the page then; a web search found no other outlet repeating the personnel-case detail.",
+  "checked_url": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/rigspolitiet-behandler-brud-paa-tavshedspligt-som-personalesag/11384242"
+ },
+ {
+  "id": "2026-209",
+  "verdict": "ok",
+  "fix": null,
+  "note": "sproget.dk (article:published_time 2026-12-14T14:02Z) and dsn.dk (dated 15.12.2026) both confirm 'menneskeskabt', the jury incl. Zenia Stampe, and the live K-Live/DR P1 announcement. Minor: sproget.dk lists eight runners-up (datalæk, problemulv, dunkelflaute, gødskning, datacenter, staldblind, egeprocessionsspinder), not 'ten finalists' as changes.md says.",
+  "checked_url": "https://sproget.dk/aarets-ord-2026-er-fundet-menneskeskabt/"
+ },
+ {
+  "id": "2026-213",
+  "verdict": "ok",
+  "fix": null,
+  "note": "Altinget article NOT fetched: altinget.dk robots.txt disallows ClaudeBot/Claude-Web/anthropic-ai on /artikel. Web search (lex.dk, Altinget snippet, en.wikipedia) confirms: died Tue 28 Apr 2026 at a hospice in Esbjerg, aged 84; transport minister 1993-94; MP 1984-2005; statsrevisor 1994/95-2006.",
+  "checked_url": "https://www.altinget.dk/transport/artikel/tidligere-trafikminister-helge-mortensen-er-doed"
+ },
+ {
+  "id": "2026-214",
+  "verdict": "ok",
+  "fix": "Optional precision: date 2026-06-14.",
+  "note": "DIF release (16.12.2026 07:00 CET) confirms Carolina 4-2 vs Vegas, Ehlers and Andersen 2nd and 3rd Danes to lift the Cup, but says only 'in 2026'. Web search (TSN, NBC Sports, NHL.com recap): Carolina won Game 6 3-0 at T-Mobile Arena, Las Vegas, on Sunday 14 June 2026. Month June is right.",
+  "checked_url": "https://via.ritzau.dk/pressemeddelelse/15352040/nhl-stjerner-fuldender-feltet-til-arets-sportsnavn-2026?publisherId=1874227"
+ },
+ {
+  "id": "2026-215",
+  "verdict": "ok",
+  "fix": null,
+  "note": "Altinget article NOT fetched (robots.txt). Web search: lex.dk gives death 11 Jun 2026 at home in Hørsholm, shortly after his 100th birthday; EU Council secretary-general 1980-94; Altinget published 12 Jun. Supported.",
+  "checked_url": "https://www.altinget.dk/eu/artikel/tidligere-generalsekretaer-i-eus-ministerraad-niels-ersboell-er-doed"
+ },
+ {
+  "id": "2026-216",
+  "verdict": "date_wrong",
+  "fix": "date 2026-06-21 (keep source published 2026-06-26).",
+  "note": "familiejournal.dk NOT fetched: its robots.txt disallows ClaudeBot and anthropic-ai. Web search: Store norske leksikon gives born 20 Dec 1925 Copenhagen, died 21 June 2026 in Mijas, Spain. 26 Jun is the date of the Familie Journal obituary, not the death. Age 100 and Mijas confirmed. Only one independent source (SNL) gives the death date.",
+  "checked_url": "https://www.familiejournal.dk/livshistorier/artikler/kurt-ard-er-doed-forsidernes-konge-blev-100-aar"
+ },
+ {
+  "id": "2026-217",
+  "verdict": "ok",
+  "fix": null,
+  "note": "19hul.dk reprint of the DIF release (published 2026-12-12T07:43Z): VM i banecykling in Shanghai in October; Norman Leth/Bévort madison gold; team pursuit gold over Italy, 'fourth year running'. Supported.",
+  "checked_url": "https://www.19hul.dk/dansk-cykelduo-er-anden-finalist-til-aarets-sportsnavn-2026/"
+ },
+ {
+  "id": "2026-218",
+  "verdict": "ok",
+  "fix": null,
+  "note": "TV 2 release 31.10.2026 15:30 CET: Dorthe Thirstrup apologises unreservedly; programme no longer on TV 2 Play/Echo. '149 people for four months' is confirmed in the tidende.dk copies of 15 and 18 Dec. Supported. Context not in dossier: Thirstrup and Ulla Pors left TV 2 on 20 Nov, CEO Anne Engdal Stig Christensen on 4 Dec (tidende 18 Dec).",
+  "checked_url": "https://via.ritzau.dk/pressemeddelelse/15260934/tv-2-undskylder-for-alle-elsker-rasmus?lang=da"
+ },
+ {
+  "id": "2026-219",
+  "verdict": "ok",
+  "fix": null,
+  "note": "ICC ASP results page (updated 01/12/2026): Mette Lyster Knudsen (Denmark) elected in first round, 30 Nov 2026, 93 votes. Supported.",
+  "checked_url": "https://asp.icc-cpi.int/elections/judges/2026/Results"
+ },
+ {
+  "id": "2026-220",
+  "verdict": "ok",
+  "fix": null,
+  "note": "TV 2 release 10.12.2026: serious errors and failures; acting CEO Jakob Fink promises sharper ethics rules. tidende 15 Dec 22:34: Kasper Fredshavn steps down as Producentforeningen chair. tidende 18 Dec 13:14: Nordisk Film asks Drive Studios' CEO and creative director to step down. Supported.",
+  "checked_url": "https://via.ritzau.dk/pressemeddelelse/15341441/intern-undersogelse-af-alle-elsker-rasmus-viser-alvorlige-fejl-fra-tv-2?lang=da"
+ },
+ {
+  "id": "2026-221",
+  "verdict": "ok",
+  "fix": null,
+  "note": "EHF (14 Dec 2026 22:00) and tidende (14 Dec 21:39): Hungary 31-27 Denmark in Cluj; Denmark out of the semi-final race. 'First time since 2018' is consistent with EHF's 18 Dec note that fifth place is the worst since eighth in 2018.",
+  "checked_url": "https://ehfeuro.eurohandball.com/news/en/hungary-stun-denmark-to-take-crucial-points-for-the-semi-final-race/"
+ },
+ {
+  "id": "2026-222",
+  "verdict": "ok",
+  "fix": null,
+  "note": "kongehuset.dk: last council of state on 15 Dec 2026, 96 matters, Crown Prince took part; afterwards the King invited the government to a small Christmas gathering, the Queen present, and the King thanked them for the year. Supported.",
+  "checked_url": "https://www.kongehuset.dk/foto-video/årets-sidste-statsraad-2026"
+ },
+ {
+  "id": "2026-223",
+  "verdict": "ok",
+  "fix": null,
+  "note": "kongehuset.dk: Princess Benedikte received Årets Æresrummelpot on 15 Dec 2026 at Folkehjem, Aabenraa; Queen Ingrid received it in 1995. Supported.",
+  "checked_url": "https://www.kongehuset.dk/foto-video/h-k-h-prinsesse-benedikte-modtog-årets-æresrummelpot-2026"
+ },
+ {
+  "id": "2026-224",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 14 Dec 21:58 (leak, growth 4.2%) and 15 Dec 12:15 (survey presented Tuesday: public consumption +5.8% in 2027, largest in almost 50 years, defence a major driver). Supported.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/regeringen-venter-markant-vaekst-i-det-offentlige-forbrug-naeste-aar/411195"
+ },
+ {
+  "id": "2026-225",
+  "verdict": "ok",
+  "fix": null,
+  "note": "Sermitsiaq/Ritzau (published 2026-12-16T08:19Z): Trump at the G20 closing press conference on Tuesday: 'Vi har Grønland nu, for evigt', thanked Denmark and Rutte. Sermitsiaq 16 Dec: Nielsen says the agreement contains 'INTET om ejerskab eller kontrol'. Independent search: Kurdistan24, Republic World, IBTimes and Moscow Times (16 Dec) report the 'forever' remark at the G20 close in Doral (Miami), 15 Dec. tidende 17 Dec also calls it 'G20-mødet i Miami'.",
+  "checked_url": "https://www.sermitsiaq.ag/samfund/trump-pa-g20-topmode-vi-har-gronland-for-evigt/2459222"
+ },
+ {
+  "id": "2026-226",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 15 Dec 18:54: Defence Ministry release, Skyfall to produce in Denmark, second after Fire Point. Sermitsiaq/Ritzau 16 Dec: ambassador Barbin calls it a 'bevidst provokation' and warns the war could spread. Supported.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/endnu-en-ukrainsk-vaabenproducent-kommer-til-danmark/411218"
+ },
+ {
+  "id": "2026-227",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 15 Dec 19:18: about 40 staff and volunteers from Beredskabsstyrelsen to western Ukraine for two months. Minor: the deployment runs from late January 2027, not from now.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/dansk-redningsberedskab-sendes-til-ukraine-over-vinteren/411222"
+ },
+ {
+  "id": "2026-228",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 15 Dec 14:59: EU Court of Justice appeal judgment annuls the Commission's 2020 finding that Danish Femern co-financing was state aid. Supported.",
+  "checked_url": "https://tidende.dk/ind-og-udland/udland/danmark-faar-medhold-i-eu-dom-om-statsstoette/411205"
+ },
+ {
+  "id": "2026-229",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 15 Dec 17:53: Russian justice ministry adds Dignity to its undesirable list; reason unknown. Supported.",
+  "checked_url": "https://tidende.dk/ind-og-udland/indland-kriminal/rusland-foejer-danske-dignity-til-liste-over-uoenskede-organisationer/411212"
+ },
+ {
+  "id": "2026-230",
+  "verdict": "ok",
+  "fix": null,
+  "note": "kongehuset.dk: on 16 Dec 2026 the King received Admiral Pierre Vandier in Frederik VIII's Palace, accompanied by Chief of Defence Michael Hyldgaard. Supported.",
+  "checked_url": "https://www.kongehuset.dk/foto-video/h-m-kongen-modtog-natos-supreme-allied-commander-transformation"
+ },
+ {
+  "id": "2026-231",
+  "verdict": "ok",
+  "fix": null,
+  "note": "kongehuset.dk 16 Dec 2026, Opera: Into Innovation Award (DKK 2.2m) to Engelholm and Behrendt; Into Change Award (DKK 8m) to Beyond EPICA; received by minister Christina Egelund. Supported.",
+  "checked_url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-deltog-i-into-change-awards-2026"
+ },
+ {
+  "id": "2026-232",
+  "verdict": "ok",
+  "fix": null,
+  "note": "kongehuset.dk 16 Dec 2026: Queen as patron since 2006 at DRC HQ, received by Charlotte Slente; topics forced displacement, crises, early warning; 70th anniversary. Supported.",
+  "checked_url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-deltog-i-moede-med-drc-dansk-flygtningehjaelp"
+ },
+ {
+  "id": "2026-233",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 16 Dec 11:41: FE annual report 'De ydre trusler mod Kongeriget Danmark', Russia the biggest threat, hybrid war to intensify. Sermitsiaq 16 Dec: 'USA's strategiske interesse i Grønland vil fortsætte, også under en ny administration'. Independent search: Dansk Industri (Dec 2026) and MENAFN report the same assessment.",
+  "checked_url": "https://tidende.dk/ind-og-udland/indland-kriminal/fe-vurderer-fortsat-rusland-som-den-stoerste-trussel-mod-nato/411267"
+ },
+ {
+  "id": "2026-234",
+  "verdict": "date_wrong",
+  "fix": "date 2026-12-15, end_date 2026-12-16. Description: 'Russia and Ukraine exchanged about 1,000 prisoners each over 15-16 December, the largest swap of the war; US envoy Kushner spoke of 3,404 prisoners in all.'",
+  "note": "tidende 15 Dec 20:59: first stage on Tuesday 15 Dec (500 each way). tidende/AFP 16 Dec: Kushner in Gomel calls the 3,404-prisoner exchange a breakthrough. Independent search (Al Jazeera 15 Dec, AP via Siasat/ADN 16 Dec, Anadolu): two-day swap of 500 + 502 per side (about 2,004 in all), the largest of the war. 3,404 is Kushner's stated total, not the number exchanged on 15-16 Dec.",
+  "checked_url": "https://tidende.dk/ind-og-udland/udland/usa-udsending-udveksling-af-3404-fanger-er-stort-gennembrud/411266"
+ },
+ {
+  "id": "2026-235",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 16 Dec 07:41: Løkke to JP, 'no problem with a headscarf'; Frederiksen repeated her view at Tuesday's (15 Dec) question time. tidende 20 Dec 06:00: Voxmeter 44% vs 28.2% in Aug 2022. Altinget Welling article NOT fetched (robots.txt); a search confirms the headline 'Københavns overborgmester går imod partifælle: Afviser forbud mod tørklæder', but not its date.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/loekke-er-uenig-med-mette-frederiksen-i-toerklaededebat/411252"
+ },
+ {
+  "id": "2026-236",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 16 Dec (EU-India FTA signed in Brussels with Modi, Costa, von der Leyen; Frederiksen expects hard budget talks in January), 17 Dec 00:04 (leaders agree to open last clusters), 18 Dec 13:46 (all six clusters opened at the intergovernmental conference). Supported.",
+  "checked_url": "https://tidende.dk/ind-og-udland/udland/eu-ledere-siger-ja-til-at-aabne-sidste-omraader-i-ukraines-eu-forhandlinger/411307"
+ },
+ {
+  "id": "2026-237",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 16, 17 and 18 Dec: SSI says influenza is high and rising; COVID-19 cases rising but rated 'middel' in SSI surveillance; wastewater high in four of five regions (18 Dec). Minor: the title 'COVID-19 at high levels' holds only for wastewater.",
+  "checked_url": "https://tidende.dk/ind-og-udland/indland-kriminal/coronasmitten-er-paa-et-hoejt-niveau-blandt-danskerne/411426"
+ },
+ {
+  "id": "2026-238",
+  "verdict": "date_wrong",
+  "fix": "date 2026-12-15 (source published 2026-12-16 stays).",
+  "note": "tidende 16 Dec 16:25 says the Academy published the shortlist 'tirsdag aften dansk tid' (Tuesday 15 Dec). Independent search: shortlists announced 15 Dec 2026 (Screen Daily, Korea Times 16 Dec). 15 films, May el-Toukhy confirmed.",
+  "checked_url": "https://tidende.dk/ind-og-udland/indland-kriminal/danmarks-oscarhaab-er-taettere-paa-en-nominering/411225"
+ },
+ {
+  "id": "2026-239",
+  "verdict": "date_wrong",
+  "fix": "date 2026-12-15 (filing); reported 16 Dec.",
+  "note": "tidende 16 Dec 21:52 (citing Politiken): the 15-year-old 'har tirsdag stævnet' Meta at Københavns Byret, i.e. filed on Tuesday 15 Dec; Red Barnet and Dreyers Fond back the case. Content supported.",
+  "checked_url": "https://tidende.dk/ind-og-udland/indland-kriminal/15-aarig-dansk-pige-traekker-meta-i-retten/411300"
+ },
+ {
+  "id": "2026-240",
+  "verdict": "ok",
+  "fix": null,
+  "note": "fm.dk 17.12.2026: Finance Act third reading passed; free public transport for young people, +DKK 1,000/month for the poorest pensioners, better early retirement; Hummelgaard quote 'et stærkere forsvar af Danmark'. tidende 17 Dec 10:51: 89 for, 22 against, 1 abstention. Web search found no third outlet with the count (not yet indexed); the official fm.dk page confirms the passage and date.",
+  "checked_url": "https://fm.dk/nyheder/nyhedsarkiv/2026/december/regeringens-foerste-finanslov-er-nu-stemt-igennem-i-folketinget"
+ },
+ {
+  "id": "2026-241",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 17 Dec: media ombudsman 67-49; mediation councils criminalised from 1 Jan, up to four years (109 for); M5 construction act passed; new Statsadvokaten authority. tidende 19 Dec: openness in future war inquiries adopted by all parties on Friday. Supported.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/trods-kras-kritik-og-modstand-ser-en-medieombudsmand-dagens-lys/411340"
+ },
+ {
+  "id": "2026-242",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 17 Dec: ECB +0.25 pp to 2.75% (third hike of the year); Nationalbanken follows, indskudsbevisrente 2.35%. Independent search: ECB press release/Banco de España mp261217 and Lovguiden 17 Dec confirm ECB deposit rate 2.75%; the 2.35% Nationalbank rate matches the unchanged -40 bp spread.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/nationalbanken-foelger-ecb-og-haever-rente/411356"
+ },
+ {
+  "id": "2026-243",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 17 Dec 13:21: nine-member Arbejds- og Familielivskommission chaired by former chief economic adviser Carl-Johan Dalgaard, basis for tripartite talks / welfare settlement 2.0. Supported.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/ni-eksperter-skal-udarbejde-modeller-for-fremtidens-velfaerdssamfund/411331"
+ },
+ {
+  "id": "2026-244",
+  "verdict": "ok",
+  "fix": null,
+  "note": "Sermitsiaq 17 Dec 13:32: Justice Ministry order; civil realm authorities incl. police will fly Erfalasorput and Merkið on selected flag days; quote by justice minister Nicolai Wammen. Supported.",
+  "checked_url": "https://www.sermitsiaq.ag/samfund/rigsmyndigheder-vil-fremover-flage-mere-med-erfalasorput/2459830"
+ },
+ {
+  "id": "2026-245",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 17 Dec 05:30: Skattestyrelsen requires MitID from Thursday 17 Dec for personal tax enquiries after the CPR leaks. tidende 15 Dec: 900,500 notified of the late-November breach at SMS supplier OnlineCity.io. Supported.",
+  "checked_url": "https://tidende.dk/ind-og-udland/indland-kriminal/skat-indfoerer-skaerpet-identitetstjek-efter-cpr-laek/411313"
+ },
+ {
+  "id": "2026-246",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 18 Dec 00:49: Novo company announcement Thursday evening (17 Dec), FDA approval, brand Glemway, US launch early January. tidende 18 Dec 09:31: share up 2.4%. Supported.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/novos-naeste-vaegttabshaab-faar-groent-lys-i-usa/411371"
+ },
+ {
+  "id": "2026-247",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 18 Dec 12:53: Bruus and Vautrin at a joint press conference; DKK 8bn for SAMP/T with missiles, costs to 2035; pre-study for missile production in Denmark. Independent search: ing.dk (18 Dec 12:46) and informat.ro confirm. Note: ing.dk describes it as one additional SAMP/T system that makes the 2025 package (DKK 58.2bn) DKK 8bn dearer, not a first purchase.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/danmark-faar-jordbaseret-luftforsvar-for-otte-milliarder/411405"
+ },
+ {
+  "id": "2026-248",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 18 Dec: AI disclosure and limits for subsidised media, stricter rules for DR and TV 2 regions; Radio IIII to be put out to tender from 2028. Altinget article NOT fetched (robots.txt). Search: Altinget and Dansk Erhverv (18 Dec) confirm the deal of all parties except DD and LA, 'freder DR'. The DKK 4bn DR figure was not confirmed.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/medieforlig-begraenser-brug-af-kunstig-intelligens-hos-stoettede-medier/411406"
+ },
+ {
+  "id": "2026-249",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 18 Dec 13:12: Statsministeriet announces Hummelgaard's leave 19 Dec-15 Jan; Morten Bødskov acting finance minister. Altinget not fetched (robots.txt). Supported.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/finansminister-peter-hummelgaard-gaar-paa-foraeldreorlov/411412"
+ },
+ {
+  "id": "2026-250",
+  "verdict": "ok",
+  "fix": null,
+  "note": "landbrugsavisen 18 Nov 2026 (police report and fine claim, Dalmose); tidende 18 Dec 11:20 (report: then director Nikolaj Veje removed specialists from the grain inspection) and 15:44 (Lidegaard: 'en af de største og værste fødevareskandaler'; party meeting after New Year). Independent: landbrugsavisen 18 Dec carries the same Ritzau story.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/minister-kalder-sag-om-rottebefaengt-korn-en-foedevareskandale/411419"
+ },
+ {
+  "id": "2026-251",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 18 Dec 13:49: Østre Landsret ruled on Friday that Holck must not be extradited (risk of torture); former ambassador Freddy Svane expects no damage to relations. Supported.",
+  "checked_url": "https://tidende.dk/ind-og-udland/udland/eks-ambassadoer-forventer-ikke-svaekket-forhold-til-indien-efter-holck-afgoerelse/411414"
+ },
+ {
+  "id": "2026-252",
+  "verdict": "ok",
+  "fix": null,
+  "note": "Sermitsiaq/Ritzau (published 2026-12-18T18:03Z): Zelensky on Friday sees a 'good chance'; three 48-hour ceasefires 24-26 Dec, 31 Dec-2 Jan, 6-8 Jan; discussed extension with Trump. Supported.",
+  "checked_url": "https://www.sermitsiaq.ag/samfund/zelenskyj-ser-god-chance-for-permanent-vabenhvile-med-rusland/2460464"
+ },
+ {
+  "id": "2026-253",
+  "verdict": "ok",
+  "fix": null,
+  "note": "dmi.dk 18 Dec: about 7% statistical chance of a nationwide white Christmas, this year even lower. tidende 18 Dec: grey weather, about 10 degrees on Christmas Eve. Supported.",
+  "checked_url": "https://www.dmi.dk/nyheder/2026/faar-danmark-hvid-jul-i-2026-chancen-er-minimal"
+ },
+ {
+  "id": "2026-254",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 18 Dec 06:15: 775,000 electric cars, the 2030 expectation of the 2020 agreement reached 'tre år før tid' (777,000 on 16 Dec). Supported.",
+  "checked_url": "https://tidende.dk/ind-og-udland/indland-kriminal/antallet-af-elbiler-overhaler-forventninger-med-tre-aar/411381"
+ },
+ {
+  "id": "2026-255",
+  "verdict": "ok",
+  "fix": null,
+  "note": "EHF 18 Dec 16:40 and tidende 18 Dec: Denmark 29-28 Netherlands, Østergaard nine goals; worst EURO result since eighth in 2018. Supported.",
+  "checked_url": "https://ehfeuro.eurohandball.com/news/en/denmark-edge-the-netherlands-to-place-fifth-at-ehf-euro/"
+ },
+ {
+  "id": "2026-256",
+  "verdict": "ok",
+  "fix": null,
+  "note": "Sermitsiaq (published 2026-12-20T10:10Z): semi-final Friday evening (18 Dec, Montréal) Greenland 27-26 Canada, Ivalu Cecilie Bjerge 14 goals; final vs USA, winner goes to the 2027 WC. Supported. The final (20 Dec 18.30 local) ends after the cutoff in Danish time; correctly left as an open question.",
+  "checked_url": "https://www.sermitsiaq.ag/samfund/handboldlandsholdet-er-klar-til-finalen/2460616"
+ },
+ {
+  "id": "2026-257",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 20 Dec 11:09 (Ritzau, citing his son to DR): died 18 Dec aged 83. Not independently confirmed (no other indexed outlet yet; dr.dk not fetched). Minor: '48 years at DR' copies the Ritzau lead, but the body says he covered politics for 48 years until April 2013 and joined DR in 1978. Suggest 'covered politics for 48 years, at DR from 1978'.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/tidligere-dr-journalist-bent-stuckert-er-doed-83-aar/411481"
+ },
+ {
+  "id": "2026-258",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 20 Dec 19:06 and 19:40: Hungary beat Norway 41-38 after extra time for bronze (Norway had won the last three EUROs); France beat Germany 28-18, Laura Glauser decisive. Supported; published on 20 Dec, within the cutoff.",
+  "checked_url": "https://tidende.dk/ind-og-udland/sport/sublim-keeper-sikrer-frankrig-suveraen-em-titel/411497"
+ },
+ {
+  "id": "LA 2026-12-21 Queen Margrethe arrives at Marselisborg",
+  "verdict": "ok",
+  "fix": null,
+  "note": "Court page: Queen Margrethe stays at Marselisborg 21-30 Dec; Christmas in Aarhus together. The page body is undated; the HTML contains '19. november 2026', consistent with source_published 2026-11-19.",
+  "checked_url": "https://www.kongehuset.dk/nyheder/den-kongelige-families-jul-2026"
+ },
+ {
+  "id": "LA 2026-12-22 Royal residence moves to Marselisborg",
+  "verdict": "ok",
+  "fix": null,
+  "note": "Court page: residence from 22 Dec, changing of the guard daily at 12.00; Joachim and Marie with the Princess's family. The court calendar API lists 'Residensforlæggelse til Marselisborg Slot' on 22 Dec.",
+  "checked_url": "https://www.kongehuset.dk/nyheder/den-kongelige-families-jul-2026"
+ },
+ {
+  "id": "LA 2026-12-24 Christmas Eve service, Aarhus Cathedral",
+  "verdict": "ok",
+  "fix": null,
+  "note": "Court page and calendar (24 Dec): King, Queen, four children and Queen Margrethe.",
+  "checked_url": "https://www.kongehuset.dk/nyheder/den-kongelige-families-jul-2026"
+ },
+ {
+  "id": "LA 2026-12-24 Christmas ceasefire in Ukraine",
+  "verdict": "ok",
+  "fix": null,
+  "note": "Sermitsiaq 18 Dec: first window 24-26 Dec. Holding is open.",
+  "checked_url": "https://www.sermitsiaq.ag/samfund/zelenskyj-ser-god-chance-for-permanent-vabenhvile-med-rusland/2460464"
+ },
+ {
+  "id": "LA 2026-12-25 Christmas Day high mass, Aarhus Cathedral",
+  "verdict": "ok",
+  "fix": null,
+  "note": "Court page and calendar (25 Dec).",
+  "checked_url": "https://www.kongehuset.dk/nyheder/den-kongelige-families-jul-2026"
+ },
+ {
+  "id": "LA 2026-12-28 Residence back to Frederik VIII's Palace",
+  "verdict": "ok",
+  "fix": null,
+  "note": "source_url redirects to /menu/kalender, which loads by script; the court calendar JSON (umbraco/api/calendarapi/getmonthschedule, Dec 2026) lists 'Residensforlæggelse til Frederik VIII's Palæ' on 28 Dec. source_published 2026-12-20 is the access date (calendar entries are undated).",
+  "checked_url": "https://www.kongehuset.dk/officielle-programpunkter"
+ },
+ {
+  "id": "LA 2026-12-31 King's New Year speech, 18.00",
+  "verdict": "ok",
+  "fix": null,
+  "note": "Court page: Thursday 31 Dec, from Frederik VIII's Palace, 18.00; calendar lists 'H.M. Kongens nytårstale' 18.00. Schedule only, no content.",
+  "checked_url": "https://www.kongehuset.dk/nyheder/den-kongelige-families-jul-2026"
+ },
+ {
+  "id": "LA 2026-12-31 National strategy for data centres",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 18 Dec 10:08: Lolland pauses plans; Lidegaard has announced a national data-centre strategy 'inden nytår'.",
+  "checked_url": "https://tidende.dk/ind-og-udland/indland-kriminal/lolland-pauser-planerne-om-datacentre-paa-oeen/411396"
+ },
+ {
+  "id": "LA 2027-01-01 Ban on mediation councils",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 17 Dec: law passed Thursday, criminalises mediation councils from 1 January, fine or up to four years.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/fremover-kan-deltagelse-i-maeglingsraad-koste-op-til-fire-aars-faengsel/411333"
+ },
+ {
+  "id": "LA 2027-01-09 Sports Name of the Year at SPORT 2026",
+  "verdict": "ok",
+  "fix": null,
+  "note": "DIF release 16 Dec: finalists Emil Nielsen, Norman Leth/Bévort, Ehlers/Andersen; SPORT 2026 on Sat 9 Jan 2027 in Jyske Bank Boxen, Herning, live on DR1.",
+  "checked_url": "https://via.ritzau.dk/pressemeddelelse/15352040/nhl-stjerner-fuldender-feltet-til-arets-sportsnavn-2026?publisherId=1874227"
+ },
+ {
+  "id": "LA 2027-01-15 Cavling Prize 2026",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 17 Dec: four nominees (Flextrafik/TV 2 Fyn, 'Flæsk', 'En ven af familien', 'Flået af Skat'); awarded 15 Jan 2027 at Arbejdermuseet.",
+  "checked_url": "https://tidende.dk/ind-og-udland/indland-kriminal/bog-fra-svinestald-og-systemsvigt-i-flextrafik-kaemper-om-cavlingprisen/411336"
+ },
+ {
+  "id": "LA 2027-01 Party meeting on the grain scandal",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 18 Dec: Lidegaard will call the parties 'umiddelbart efter nytår', incl. whether an independent inquiry is needed.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/minister-kalder-sag-om-rottebefaengt-korn-en-foedevareskandale/411419"
+ },
+ {
+  "id": "LA 2027-02 Construction of M5 begins",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 17 Dec: first spadework from February 2027; nine stations København H-Lynetteholm.",
+  "checked_url": "https://tidende.dk/ind-og-udland/indland-kriminal/arbejdet-med-ny-metrolinje-i-koebenhavn-begynder-fra-februar/411339"
+ },
+ {
+  "id": "LA 2027-02 Possible strike at almost 70 theatres",
+  "verdict": "ok",
+  "fix": null,
+  "note": "tidende 18 Dec: Teknisk Landsforbund members rejected the settlement (78.8% no), conflict notice could hit almost 70 theatres. Minor: the article's headline says February; the body gives no start date.",
+  "checked_url": "https://tidende.dk/ind-og-udland/erhverv-politik/teatre-landet-over-kan-lammes-af-konflikt-i-februar/411416"
+ },
+ {
+  "id": "LA (changed) 2026-12-31 Trump-Putin ceasefire windows",
+  "verdict": "ok",
+  "fix": null,
+  "note": "Added text (third window 24-26 Dec, Zelensky 18 Dec) is supported by Sermitsiaq 18 Dec. The item's own source (EB) was not refetched. Minor: the item lacks source_published although it was edited.",
+  "checked_url": "https://www.sermitsiaq.ag/samfund/zelenskyj-ser-god-chance-for-permanent-vabenhvile-med-rusland/2460464"
+ },
+ {
+  "id": "LA (changed) 2027 SU cut for students living at home",
+  "verdict": "ok",
+  "fix": "Add the su.dk page (19 Nov) as a second source, with its published date.",
+  "note": "The added claims (agreed with DF on 19 Nov; from January 2028; no passed law) come from su.dk per changes.md, but source_url still points only to EB 20 Oct. A search found the DF tax-deal context (Ritzau/DM release) but not the date or the 2028 start.",
+  "checked_url": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/14.000-hjemmeboende-paa-videregaaende-uddannelser-kan-miste-al-su/11326915"
+ }
+]
