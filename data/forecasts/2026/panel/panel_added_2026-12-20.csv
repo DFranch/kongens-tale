@@ -1,0 +1,162 @@
+selection,p_panel,p_P1,p_P2,p_P3,reason_P1,reason_P2,reason_P3
+Sammen,0.9762,0.97,0.985,0.97,"said in every recent speech, 5 and 3 times",in every speech; 'stå sammen' is a pet phrase,said every year; his 'stå sammen' line
+Mod / Modet,0.9561,0.96,0.97,0.93,preposition 'mod' nearly unavoidable,preposition 'mod'; in every speech,preposition 'mod' nearly always present
+Beredskab / Beredskabet,0.9268,0.93,0.93,0.92,"fixed thanks to police, beredskabet, forsvaret in both his speeches","fixed thanks line 'politiet, beredskabet og forsvaret' both years","fixed thanks to 'politiet, beredskabet og forsvaret' both years"
+Kronprinsen / Christian,0.9190,0.92,0.95,0.87,Kronprinsen both speeches; officer and conscript platoon leader,every year; Crown Prince now leads conscripts,said both years; officer and conscript platoon leader in 2026
+Værnepligtige / Værnepligt,0.6753,0.7,0.6,0.72,"2025 conscript greeting; Isabella conscript, Crown Prince conscript platoon leader",Isabella serving now; 2025 greeted conscripts 'som far',"conscripts thanked 2025; Isabella serving, Crown Prince leads conscripts"
+Hverdag/Hverdagen,0.5903,0.6,0.55,0.62,"both his speeches, 3 times in 2024",both King speeches; Margrethe 6 of last 10,"King favourite, both speeches"
+Styrke / Styrken,0.5737,0.52,0.6,0.6,both his speeches and Baltic toasts; verb infinitive also counts,King's recurring 'vores største styrke er at stå sammen',his 'største styrke' line in 2025 and Baltic toasts; verb also counts
+Arktis/-ke,0.5715,0.66,0.5,0.55,"said 2025; King's own 14 Dec Arctic speech, Sirius trip, Greenland centre of year","said 2025; Arctic dominant in 2026: Sirius trip, Geographic Society speech, Greenland deal",Arctic core topic; Geographical Society speech 14 Dec; used twice in 2025
+Forståelse / Forståelsen,0.5400,0.55,0.55,0.52,both his speeches; used twice in Lithuania toast,both King speeches; Margrethe 5 of last 10,"King uses it 2024, 2025 and in 2026 toasts"
+Forældre,0.4000,0.4,0.4,0.4,both his speeches; parent framing likely again with children's milestones,"'som far' theme; Isabella conscription, twins confirmed",King's family framing 'som forældre' both years; children milestones 2026
+Medmenneske / Medmennesket / Medmennesker,0.2866,0.3,0.28,0.28,said 2024; Red Cross 150 speech stressed medmennesker,2024 'medmennesket'; Red Cross 150 speech used 'medmennesker',King said medmennesket 2024; Red Cross speech theme
+Gæstfrihed(en),0.2364,0.24,0.25,0.22,2025 tied to Faroe visit; no Faroe visit 2026,2025 Faroese hospitality; Greenland welcome possible,2025 hit was Faroes visit; no comparable welcome visit in 2026
+Tradition / Traditioner,0.2132,0.22,0.2,0.22,,said 2024; also used in 2026 speeches,said 2024; Geographical Society speech
+Taknemmelighed,0.1944,0.22,0.15,0.22,,said 2025 as the closing theme; unlikely to be repeated,2025 close; possible in thanks for sympathy
+Naturen,0.1921,0.2,0.16,0.22,,"Margrethe 5 of last 10; King uses 'naturens', not 'naturen'",Arctic/climate warning may bring 'naturen'
+AI / Kunstig Intelligens,0.1766,0.17,0.18,0.18,"own Save the Children AI speech, government emphasis; Margrethe 2023 precedent",King gave AI speeches 2024/2026; avoided the word in 2025,King's own AI speech in May; AI topical; avoided the term in 2025
+Sorg/Sorgen,0.1710,0.22,0.15,0.15,"year of loss (Mary's father, Harald V); 2025 used 'sorger' only","family deaths, but Margrethe skipped 'sorg' in 2018; King's form was 'Sorger'",Donaldson and Harald deaths; Margrethe avoided 'sorg' in 2018
+Håndværk / Håndværket,0.1425,0.15,0.16,0.12,2025 craft section a one-year theme,2025 theme; unlikely to be repeated,2025 craft theme was one-off (EuroSkills)
+Håndværk,0.1362,0.14,0.15,0.12,2025 craft section a one-year theme,2025 theme; unlikely to be repeated,2025 craft theme was one-off (EuroSkills)
+Teknologi,0.1358,0.12,0.16,0.13,,"King's AI/technology interest; Margrethe 2018, 2023",AI and drones topical; used in Vietnam toast
+Venner,0.1298,0.13,0.12,0.14,,"'venner og allierede' possible; Margrethe 2018, 2020",allies and friends amid US pressure
+Arktisk,0.1063,0.13,0.07,0.13,King used 'arktisk grund' 14 Dec; adjective form competes with arktiske,only exact form 'arktisk'; used once in December 2026 speech,bare form rarer than Arktis/arktiske; Arctic topic likely
+Finland,0.0988,0.08,0.12,0.1,said 2024-25 via NATO/state visit; no Finnish hook in 2026,said 2024/2025 for NATO and the state visit; no Finland event 2026,"2024 NATO, 2025 visit; no Finnish link in 2026"
+Ufred,0.0889,0.1,0.07,0.1,2025 grey-zone line; hybrid threats continue,2025 phrase 'fred og ufred'; rare word,2025 'fred og ufred' phrase; hybrid threats continue
+Våbenhvile,0.0849,0.1,0.05,0.12,holiday ceasefire runs 31 Dec-2 Jan; speech text final ~29 Dec,"holiday ceasefire spans 31 Dec, but the draft is from November",Ukraine ceasefire runs 31 Dec-2 Jan; he prefers 'fred'
+Camp Valdemar,0.0825,0.07,0.08,0.1,"said 2025; troop visit to Latvia again Nov 2026, but repeat of camp name less likely","said 2025; troop visit to Latvia again, but repeating the name is unlikely","named in 2025; Latvia troop visit again, but he varies wording"
+Konfirmation / Konfirmeret,0.0787,0.12,0.05,0.08,twins confirmed April; one of several family milestones,twins confirmed April; Christian's 2021 confirmation not mentioned,twins confirmed; Margrethe never named grandchildren's confirmations
+Østersøregionen,0.0765,0.08,0.08,0.07,said 2025; Baltic still salient but exact compound may not recur,"said 2025; Baltic visits 2026, exact form rare","2025 only; Baltic tension continues, 'Østersøen' likelier"
+Digital / Digitale,0.0757,0.09,0.06,0.08,never said; possible in AI/children or hybrid passage; King's AI speech used 'digital',digital theme in Red Barnet speech; never in New Year speech,never said; King's AI/screens speech uses digital; possible youth section
+Menneskeskabt/-e,0.0672,0.06,0.1,0.05,word of the year 14 Dec; possible in AI or climate line,word of the year; King used 'menneskeskabt' in 2024 DMJX speech,word of the year; King rarely echoes such lists
+Kangerlussuaq,0.0665,0.07,0.06,0.07,"said 2025; visited Kangerlussuaq Feb 2026, place names possible","said 2025; visited Feb 2026, but place names rotate",visited in Feb but he did not name places of Greenland trip in 2025
+Højtiden,0.0553,0.07,0.06,0.04,,,
+Hensyn,0.0544,0.08,0.05,0.04,,,
+Rusland,0.0544,0.08,0.04,0.05,never in 53 speeches; King said 'truslen fra øst' in 2025,no New Year speech has named Russia; 2025 said 'truslen fra øst',never said; King writes 'truslen fra øst' instead
+Dronningen,0.0503,0.03,0.07,0.06,"he always says 'Dronning Mary', never 'Dronningen'",he says 'Dronning Mary' in New Year speeches; 'Dronningen og jeg' only in toasts,uses 'Dronning Mary' in NY speeches; 'Dronningen og jeg' only in toasts
+Løjtnant/Sekondløjtnant,0.0458,0.06,0.04,0.04,Crown Prince commissioned sekondløjtnant; rank detail unlikely,Crown Prince commissioned second lieutenant,Crown Prince commissioned; rank names unlikely
+Nysgerrig/-e,0.0431,0.04,0.04,0.05,never said; King used nysgerrighed/nysgerrige in December speeches,used 'nysgerrige' in Tunisia speech,King used nysgerrig(hed) in Dec speeches
+Mangfoldig/-hed,0.0400,0.04,0.04,0.04,"2025 had 'mangfoldigt', not an accepted form","2025 used 'mangfoldigt', not an accepted form","2025 used 'mangfoldigt', not accepted form"
+Militær/-et,0.0392,0.05,0.04,0.03,"King says 'forsvaret', avoids 'militær'",,King avoids; prefers 'forsvaret'
+Århus/Aarhus,0.0392,0.05,0.03,0.04,"Christmas at Marselisborg, Aarhus Cathedral",Christmas at Marselisborg; city rarely named,
+Prinsesse Benedikte,0.0330,0.03,0.04,0.03,,aunt never mentioned by the King,King has never named her in NY speech
+Slædehunde,0.0330,0.03,0.04,0.03,Sirius sled trip; exact plural indefinite form unlikely,Sirius sled trip possible vignette,Sirius sled trip; exact compound unlikely
+Oprustning,0.0282,0.03,0.025,0.03,government word; King avoids political vocabulary,government word; King avoids it,government word; King avoids armament language
+Vietnam,0.0262,0.02,0.03,0.03,"incoming state visit, father's link; still unlikely in NY speech",hosted state visit; occasion-bound,incoming state visit; father's Vietnam link
+Tunesien,0.0252,0.02,0.04,0.02,embassy visit minor,embassy opening Dec 2026; occasion-bound,
+Begravelse/Statsbegravelse,0.0238,0.015,0.03,0.03,Harald V state funeral; funeral word unlikely in NY speech,Harald's funeral; foreign royal deaths rarely named,"funerals (Harald, Donaldson) would be 'bisættelse' or not mentioned"
+Ambassade,0.0229,0.02,0.03,0.02,Tunis embassy opening minor; not a NY-speech item,Tunisia embassy opening was occasion-bound,Tunisia embassy opening is not New Year material
+Biodiversitet,0.0196,0.02,0.015,0.025,,,
+Belgien,0.0144,0.01,0.015,0.02,"Belgium visit postponed, not made","state visit postponed, no new date",postponed state visit; unlikely to feature
+Datalæk,0.0117,0.02,0.008,0.01,"CPR leaks big, but 2025 hybrid passage avoided technical terms",CPR leaks; King describes hybrid threats generically,
+Chatbot/-s,0.0114,0.01,0.01,0.015,,,
+Jens-Frederik Nielsen,0.0111,0.015,0.006,0.015,King names no politicians; knighted 9 Dec but unlikely named,King names no politicians,King names no politicians
+37 grader,0.0097,0.015,0.004,0.015,"heat record; numbers rare, climate line possible but exact '37 grader' unlikely",joke/heat-record figure; no history,"heat record 37.0 C; numbers rare, weather rarely named"
+Kyiv/Kiev,0.0093,0.01,0.01,0.008,,,
+England,0.0086,0.008,0.01,0.008,,,
+Polen,0.0084,0.006,0.01,0.01,,,
+Amerikanske præsident,0.0078,0.008,0.006,0.01,neutrality: US not named in Greenland passages,King avoids naming the US/Trump,King avoids naming the US or Trump
+Christiansborg Slot,0.0078,0.006,0.01,0.008,,only 'Christiansborg Slotsplads' used in 2024,"he said 'Christiansborg Slotsplads' in 2024, not this form"
+Colombia,0.0078,0.006,0.01,0.008,Queen's visit; not in King's narrative,"Queen Mary's visit, not the King's",Queen's visit; not King's speech material
+Storstrømsbroen,0.0078,0.006,0.01,0.008,,bridge renamed after Queen Margrethe,bridge now called Dronning Margrethe II's Bro
+Niels Bohr,0.0074,0.005,0.01,0.008,,,Vietnam banquet only
+Premierløjtnant / Premierløjtnanter,0.0074,0.004,0.01,0.01,,,
+Tyrkiet,0.0074,0.004,0.01,0.01,,,
+Ildebrande,0.0064,0.004,0.008,0.008,,,
+Middelfart,0.0062,0.005,0.008,0.006,,Royal Run host city; 2024 left the towns unnamed,
+Iltsvind,0.0058,0.004,0.006,0.008,,,
+Viktor Hald Thorup,0.0058,0.003,0.008,0.008,,athletes not named,
+Solformørkelse,0.0057,0.003,0.01,0.006,,,
+Alle elsker,0.0054,0.005,0.004,0.008,,TV scandal title; phrase rare in normal prose,TV scandal; generic phrase 'alle elsker' rare
+Bruxelles,0.0050,0.005,0.005,0.005,,,
+Kondisko / Kondiskoene,0.0049,0.004,0.003,0.01,,,
+Vejle,0.0049,0.004,0.006,0.005,,,
+Ulv,0.0046,0.004,0.005,0.005,,,
+Danske Mestre,0.0045,0.006,0.003,0.005,,,
+Attentatforsøg,0.0043,0.004,0.004,0.005,,,only in PM's speech; King does not name such threats
+Elefantordenen,0.0043,0.004,0.005,0.004,,,
+Fra studenterhue til stålhjelm,0.0043,0.005,0.004,0.004,,"fits Isabella, but the exact phrase is unlikely",
+Ærø,0.0043,0.004,0.005,0.004,,,
+Andreas Mogensen,0.0040,0.004,0.004,0.004,,,
+Dirch Passer,0.0040,0.004,0.004,0.004,,"centenary, but entertainers never named",
+Landsstævne,0.0039,0.003,0.004,0.005,,,
+Mathias Gidsel,0.0039,0.003,0.005,0.004,,,
+Østrig,0.0039,0.003,0.005,0.004,,,
+Dubai,0.0036,0.003,0.005,0.003,,,
+Kim Kielsen,0.0036,0.004,0.003,0.004,,,
+Kolonihaven,0.0036,0.003,0.003,0.005,,,
+Kong Philippe,0.0036,0.003,0.004,0.004,,,
+Podcast,0.0036,0.003,0.003,0.005,,,
+Tycho Brahe,0.0036,0.003,0.004,0.004,,,
+Tømmermænd,0.0036,0.004,0.003,0.004,,,
+Assens,0.0033,0.003,0.003,0.004,,,
+Bandekonflikt / Bandekonflikter,0.0033,0.003,0.003,0.004,,,
+Holstebro,0.0033,0.003,0.003,0.004,,,
+Mols Bjerge,0.0033,0.003,0.003,0.004,,,
+Næstved,0.0033,0.003,0.003,0.004,,,
+Nørrebro,0.0033,0.003,0.003,0.004,,,
+Andrea Vagn Jensen,0.0030,0.003,0.003,0.003,,,
+Forræder,0.0030,0.003,0.003,0.003,,,
+Nikolaj Jacobsen,0.0030,0.003,0.003,0.003,,,
+Normandiet,0.0030,0.003,0.003,0.003,,,
+Robinson,0.0030,0.003,0.003,0.003,,,
+Benzinpriser,0.0029,0.003,0.002,0.004,,,
+Den sorte svane,0.0029,0.003,0.002,0.004,,,
+Egeprocessionsspinder,0.0029,0.003,0.002,0.004,,,
+Mads Pedersen,0.0029,0.002,0.004,0.003,,,
+Fødevarecheck,0.0026,0.003,0.002,0.003,,,
+Gulddreng,0.0026,0.003,0.002,0.003,,,
+Kong Charles III,0.0026,0.002,0.003,0.003,,,
+Mads Mikkelsen,0.0026,0.002,0.003,0.003,,,
+Slankekur / Slankekuren,0.0026,0.002,0.003,0.003,,,
+Caroline Wozniacki,0.0023,0.002,0.002,0.003,,,
+Hooligans,0.0023,0.002,0.002,0.003,,,
+Jakob Nielsen,0.0023,0.002,0.003,0.002,,,
+Kandidattest,0.0023,0.002,0.002,0.003,,,
+Lønstigning,0.0023,0.002,0.002,0.003,,,
+Oasis,0.0023,0.002,0.002,0.003,,,
+Padel,0.0023,0.002,0.002,0.003,,,
+Problemulv(e),0.0023,0.002,0.002,0.003,,,
+Skattelettelser,0.0023,0.002,0.002,0.003,,,
+Tô Lâm,0.0023,0.002,0.003,0.002,,,
+UFO,0.0023,0.002,0.002,0.003,,,
+Wegovy,0.0023,0.003,0.002,0.002,,,
+Aksel V. Johannesen,0.0020,0.002,0.002,0.002,,,
+Anders Hemmingsen,0.0020,0.002,0.002,0.002,,,
+Anders Matthesen,0.0020,0.002,0.002,0.002,,,
+Aurafarming,0.0020,0.002,0.002,0.002,,,
+Bet25,0.0020,0.002,0.002,0.002,,,
+Bette Lars,0.0020,0.002,0.002,0.002,,,
+Celine Dion,0.0020,0.002,0.002,0.002,,,
+Counter-Strike / Counter Strike,0.0020,0.002,0.002,0.002,,,
+Daglidag(en),0.0020,0.002,0.002,0.002,,,
+Derby John,0.0020,0.002,0.002,0.002,,,
+Dronning Camilla,0.0020,0.002,0.002,0.002,,,
+Dåsemakrel,0.0020,0.002,0.002,0.002,,,
+Emmanuel Macron,0.0020,0.002,0.002,0.002,,,
+Fibernet,0.0020,0.002,0.002,0.002,,,
+GTA / GTA6,0.0020,0.002,0.002,0.002,,,
+Greta Thunberg,0.0020,0.002,0.002,0.002,,,
+Irina Draga,0.0020,0.002,0.002,0.002,,,
+Jacob Poulsen,0.0020,0.002,0.002,0.002,,,
+Jeg knepper din tvivl,0.0020,0.002,0.002,0.002,,,
+KSDH,0.0020,0.002,0.002,0.002,,,
+Martin Johannes Larsen,0.0020,0.002,0.002,0.002,,,
+Michael Laudrup,0.0020,0.002,0.002,0.002,,,
+Ministerrokade,0.0020,0.002,0.002,0.002,,,
+Morten Messerschmidt,0.0020,0.002,0.002,0.002,,,
+Morten Münster,0.0020,0.002,0.002,0.002,,,
+Peter Falktoft,0.0020,0.002,0.002,0.002,,,
+Pokémon-kort,0.0020,0.002,0.002,0.002,,,
+Pusherstreet,0.0020,0.002,0.002,0.002,,,
+Rasmus Brohave,0.0020,0.002,0.002,0.002,,,
+Røde Rita,0.0020,0.002,0.002,0.002,,,
+Skattemonster,0.0020,0.002,0.002,0.002,,,
+Snoop Dogg,0.0020,0.002,0.002,0.002,,,
+Sofie Linde,0.0020,0.002,0.002,0.002,,,
+Svinemælk,0.0020,0.002,0.002,0.002,,,
+Tarok,0.0020,0.002,0.002,0.002,,,
+Taylor Swift,0.0020,0.002,0.002,0.002,,,
+Troels Mylenberg,0.0020,0.002,0.002,0.002,,,
+Ursula von der Leyen,0.0020,0.002,0.002,0.002,,,
+X-Factor,0.0020,0.002,0.002,0.002,,,

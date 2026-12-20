@@ -1,0 +1,83 @@
+[
+ {
+  "id": 0,
+  "selection": "Datalæk",
+  "accepted_forms": [
+   "datalæk"
+  ]
+ },
+ {
+  "id": 1,
+  "selection": "Dronningen",
+  "accepted_forms": [
+   "dronningen"
+  ]
+ },
+ {
+  "id": 2,
+  "selection": "Egeprocessionsspinder",
+  "accepted_forms": [
+   "egeprocessionsspinder"
+  ]
+ },
+ {
+  "id": 3,
+  "selection": "Fibernet",
+  "accepted_forms": [
+   "fibernet"
+  ]
+ },
+ {
+  "id": 4,
+  "selection": "Håndværk",
+  "accepted_forms": [
+   "håndværk"
+  ]
+ },
+ {
+  "id": 5,
+  "selection": "Medmenneske / Medmennesket / Medmennesker",
+  "accepted_forms": [
+   "medmenneske",
+   "medmennesket",
+   "medmennesker"
+  ]
+ },
+ {
+  "id": 6,
+  "selection": "Militær/-et",
+  "accepted_forms": [
+   "militær",
+   "militæret"
+  ]
+ },
+ {
+  "id": 7,
+  "selection": "Nysgerrig/-e",
+  "accepted_forms": [
+   "nysgerrig",
+   "nysgerrige"
+  ]
+ },
+ {
+  "id": 8,
+  "selection": "Tømmermænd",
+  "accepted_forms": [
+   "tømmermænd"
+  ]
+ },
+ {
+  "id": 9,
+  "selection": "Våbenhvile",
+  "accepted_forms": [
+   "våbenhvile"
+  ]
+ },
+ {
+  "id": 10,
+  "selection": "Østersøregionen",
+  "accepted_forms": [
+   "østersøregionen"
+  ]
+ }
+]

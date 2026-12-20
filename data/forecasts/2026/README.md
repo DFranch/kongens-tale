@@ -37,6 +37,20 @@ Lists come from `scripts/panel_selections.py --added` and are combined by `scrip
   - Beredskab / Beredskabet, 0.92 against 0.66. The King thanked "politiet, beredskabet og forsvaret" in both his speeches.
 - **Never-said words the panel put highest:** Konfirmation / Konfirmeret 0.11 (the twins were confirmed in April), Digital / Digitale 0.07, Løjtnant/Sekondløjtnant 0.06, Rusland 0.04 and Tunesien 0.03. Names, slang and joke entries sit at the floor of 0.002–0.01.
 
+## Refresh of 20 December 2026 (cutoff of the year record)
+
+Same models and betting rule; inputs to 20 December and a third panel round.
+
+- **Year record** (`data/raw/dossiers/2026/`): 46 new events (258 in all), 14 lookahead items added and 1 removed (61 in all), 8 of them for 21–31 December. A separate verifier checked every new event and lookahead source (`verification/report_2026-12-20.md`): 60 of 64 items ok, 4 dates corrected, and 1 month made exact. The list of changes is in `changes_2026-12-20.md`. The new events are tagged in `data/processed/event_tags/2026.json`. No new speech by the King or Queen was given between 15 and 20 December. The royal news index has 427 items, and the English Wikipedia page is at its revision of 18 December.
+- **The models barely moved.** The expected number of selections said is 65.38 (65.37 on 14 December). The largest change in any probability is under 0.01.
+- **Panel round 3** (`panel/brief_round_3_2026-12-20.md`): the round-2 brief with the date and the year record's counts moved. Results are in `panel/panel_2026-12-20.csv` and `outline_*_2026-12-20.md`.
+  - The panel expects 71.8 of 594 selections said (68.3 in round 2); the members are at 78.4, 68.4 and 70.1.
+  - **Largest moves up:** Ukraine 0.45 → 0.64, Mor 0.49 → 0.61, Tillid 0.42 → 0.53, Minder 0.10 → 0.21, Hjerte/-t 0.14 → 0.25, NATO 0.68 → 0.78.
+  - **Largest moves down:** Harald 0.28 → 0.17, Kong Harald 0.25 → 0.15, Forskellige 0.78 → 0.66, Norge 0.20 → 0.11, Jord/-en 0.69 → 0.63.
+- **Panel round on the selections priced after the lists** (`panel/brief_added_2026-12-20.md`, `panel/panel_added_2026-12-20.csv`): all 161 selections, the 149 of 14 December plus 12 new ones. Each member started from their own round-3 outline. This round replaces the round of 14 December for these selections. The panel expects 11.0 of the 161 (members at 11.3, 10.8 and 11.1), against 10.0 of 149 before.
+- **New selections:** 11 had no tags from an earlier year (for example Medmenneske / Medmennesket / Medmennesker, Militær/-et, Våbenhvile and Dronningen). Two taggers and two raters scored them (`data/processed/word_tags_2026-12-20.csv`, `word_properties_2026-12-20.csv`); the taggers agreed on the word type for 9 of 11. None of the 11 passes the betting rule.
+- The members of these rounds ran at the default reasoning effort; the round of 14 December on the added selections ran at high effort.
+
 | File | Content |
 |---|---|
 | `word_probabilities.csv` | One row per distinct selection on the 2026 lists: probability of being said from the baseline blend (`p_B3`), the model without the King's own speeches (`p_E1T`) and the final model (`p_E4`), with the signals behind it |

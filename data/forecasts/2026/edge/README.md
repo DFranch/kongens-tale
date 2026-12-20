@@ -18,3 +18,13 @@ How to read it, from the locked run and the look at v2: the rule found few bets 
 - **With the panel's round on the added selections**, only Vietnam still passes on v1 (value 1.16). Arktis/-ke (1.15) and Styrke / Styrken (1.13) fall just short, and so do Kangerlussuaq and Vietnam on v2. The panel puts Vietnam at 0.02 against v1's 0.67, so it passes only because the model carries two thirds of the weight; read it as a disagreement, not a bet. For Værnepligtige / Værnepligt (1.5) and Beredskab / Beredskabet (1.25) the panel is far above the models (0.69 and 0.92) and close to the market; neither passes on any view.
 - Many selections changed only their printed name (Arbejde/-t became Arbejde / Arbejdet, and so on).
 - **Where the views agree:** v1, v2 and the change-of-monarch reference all pass on Økonomiske (10.0), Nytårsønsker (3.5) and Jord / Jorden (2.5), with and without the panel. The X13 view passes for 18 selections, 3 of them added after the lists. It lowers several of the predecessor's words that the King has not used.
+
+## 20 December 2026
+
+`edge_2026-12-20.csv` uses the prices in `data/markets/snapshots/prices_2026-12-20.json`, the panel's third round and its round of 20 December on the 161 selections priced after the lists.
+
+- **Prices:** 1,830 rows from 8 bookmakers. LeoVegas and Expekt are new; they share one sportsbook with 244 words at identical prices. bet365 is unchanged: 53 words from affiliate pages, the newest dated 18 December. Danske Spil has 404 words, 24 count lines and 13 combinations, and its word prices were checked against its live feed. The report is `prices_2026-12-20_report.md`.
+- **Where the rule passes:** 28 selections on v1 and 30 on v2. 11 (v1) and 14 (v2) still pass at the low end of the range, and 18 pass on the X13 view.
+- **Where every version and the change-of-monarch reference agree:** Økonomiske (10.0), Nytårsønsker (3.5), Jord / Jorden (2.5) and Sommer / Sommeren (2.0). With the panel mixed in, Sommer / Sommeren no longer passes.
+- **Added selections:** Vietnam (4.5) still passes on v1 and v2 although the panel gives it 0.03, so read it as a disagreement. Arktis/-ke (1.85) passes on v1, v2 and v1 with the panel. Both owe their level to one occasion each.
+

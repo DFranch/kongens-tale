@@ -1,12 +1,13 @@
 {
  "year": 2026,
- "cutoff": "2026-12-14",
- "collected_at": "2026-12-14",
+ "cutoff": "2026-12-20",
+ "collected_at": "2026-12-20",
  "wikipedia_asof": {
   "da_revision_id": 12428460,
   "da_revision_timestamp": "2026-12-07T12:56",
   "en_page": "2026_in_Denmark",
-  "en_revision_id": 1385023823
+  "en_revision_id": 1392212307,
+  "en_revision_timestamp": "2026-12-18T09:22:03Z"
  },
  "events": [
   {
@@ -5217,6 +5218,10 @@
     {
      "url": "https://vafo.dk/alarm112/politibetjent-erkender-brud-paa-tavshedspligt-efter-anekdote-om-kongen",
      "published": "2026-12-14"
+    },
+    {
+     "url": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/rigspolitiet-behandler-brud-paa-tavshedspligt-som-personalesag/11384242",
+     "published": "2026-12-14"
     }
    ]
   },
@@ -5330,6 +5335,14 @@
     {
      "url": "https://www.altinget.dk/artikel/her-er-aarets-ord-2026",
      "published": "2026-12-14"
+    },
+    {
+     "url": "https://sproget.dk/aarets-ord-2026-er-fundet-menneskeskabt/",
+     "published": "2026-12-14"
+    },
+    {
+     "url": "https://dsn.dk/nyheder-og-arrangementer/menneskeskabt-er-aarets-ord-2026/",
+     "published": "2026-12-15"
     }
    ]
   },
@@ -5407,92 +5420,1298 @@
      "published": "2026-12-14"
     }
    ]
+  },
+  {
+   "id": "2026-213",
+   "date": "2026-04-28",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Former transport minister Helge Mortensen dies",
+   "description": "Social Democrat Helge Mortensen, transport minister 1993-94, MP 1984-2005 and long-time state auditor, died aged 84 in Esbjerg.",
+   "people": [
+    "Helge Mortensen"
+   ],
+   "places": [
+    "Esbjerg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/transport/artikel/tidligere-trafikminister-helge-mortensen-er-doed",
+     "published": "2026-04-28"
+    }
+   ]
+  },
+  {
+   "id": "2026-214",
+   "date": "2026-06-14",
+   "end_date": null,
+   "type": "sport",
+   "title": "Ehlers and Andersen win the Stanley Cup",
+   "description": "Nikolaj Ehlers and Frederik Andersen won the Stanley Cup with Carolina Hurricanes, 4-2 against Vegas, becoming the second and third Danes to lift the trophy.",
+   "people": [
+    "Nikolaj Ehlers",
+    "Frederik Andersen"
+   ],
+   "places": [
+    "Las Vegas"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15352040/nhl-stjerner-fuldender-feltet-til-arets-sportsnavn-2026?publisherId=1874227",
+     "published": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2026-215",
+   "date": "2026-06-11",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Niels Ersbøll, former EU Council secretary-general, dies",
+   "description": "Niels Ersbøll, ambassador and secretary-general of the EU Council of Ministers 1980-94, died aged 100.",
+   "people": [
+    "Niels Ersbøll"
+   ],
+   "places": [
+    "Hørsholm"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/eu/artikel/tidligere-generalsekretaer-i-eus-ministerraad-niels-ersboell-er-doed",
+     "published": "2026-06-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-216",
+   "date": "2026-06-21",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "Illustrator Kurt Ard dies aged 100",
+   "description": "Kurt Ard, the illustrator known for decades of Familie Journal covers, died at his home in Mijas, Spain.",
+   "people": [
+    "Kurt Ard"
+   ],
+   "places": [
+    "Mijas"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.familiejournal.dk/livshistorier/artikler/kurt-ard-er-doed-forsidernes-konge-blev-100-aar",
+     "published": "2026-06-26"
+    }
+   ]
+  },
+  {
+   "id": "2026-217",
+   "date": "2026-10",
+   "end_date": null,
+   "type": "sport",
+   "title": "Danish world titles in track cycling",
+   "description": "At the track world championships in Shanghai, Lasse Norman Leth and Carl-Frederik Bévort won the madison, and Denmark won team pursuit gold for the fourth year running.",
+   "people": [
+    "Lasse Norman Leth",
+    "Carl-Frederik Bévort"
+   ],
+   "places": [
+    "Shanghai"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.19hul.dk/dansk-cykelduo-er-anden-finalist-til-aarets-sportsnavn-2026/",
+     "published": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-218",
+   "date": "2026-10-31",
+   "end_date": null,
+   "type": "culture",
+   "title": "TV 2 pulls prank series 'Alle elsker Rasmus' and apologises",
+   "description": "After days of criticism of the hidden-camera series in which 149 people deceived comedian Rasmus Wallbridge for four months, TV 2 pulled it and programme director Dorthe Thirstrup apologised.",
+   "people": [
+    "Rasmus Wallbridge",
+    "Dorthe Thirstrup"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15260934/tv-2-undskylder-for-alle-elsker-rasmus?lang=da",
+     "published": "2026-10-31"
+    }
+   ]
+  },
+  {
+   "id": "2026-219",
+   "date": "2026-11-30",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Dane elected judge at the International Criminal Court",
+   "description": "Mette Lyster Knudsen was elected an ICC judge in the first round with 93 votes in the Assembly of States Parties.",
+   "people": [
+    "Mette Lyster Knudsen"
+   ],
+   "places": [
+    "The Hague"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://asp.icc-cpi.int/elections/judges/2026/Results",
+     "published": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "2026-220",
+   "date": "2026-12-10",
+   "end_date": "2026-12-18",
+   "type": "culture",
+   "title": "TV 2 inquiry finds serious failures over 'Alle elsker Rasmus'",
+   "description": "TV 2's internal inquiry found serious errors and failures; acting CEO Jakob Fink promised sharper ethics rules. Producer Drive Studios' director left the producers' association chair, and Nordisk Film removed its management on 18 December.",
+   "people": [
+    "Jakob Fink",
+    "Kasper Fredshavn"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15341441/intern-undersogelse-af-alle-elsker-rasmus-viser-alvorlige-fejl-fra-tv-2?lang=da",
+     "published": "2026-12-10"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/indland-kriminal/producentforeningens-bestyrelsesleder-traeder-tilbage-efter-fupprogram/411232",
+     "published": "2026-12-15"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/indland-kriminal/nordisk-film-beder-ledelsen-i-drive-studios-fratraede-efter-fupprogram/411410",
+     "published": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-221",
+   "date": "2026-12-14",
+   "end_date": null,
+   "type": "sport",
+   "title": "Hungary end Denmark's semi-final hopes at women's EURO",
+   "description": "Denmark lost 27-31 to Hungary in the main round in Cluj-Napoca and missed the semi-finals, the first time since 2018.",
+   "people": [
+    "Trine Østergaard"
+   ],
+   "places": [
+    "Cluj-Napoca"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://ehfeuro.eurohandball.com/news/en/hungary-stun-denmark-to-take-crucial-points-for-the-semi-final-race/",
+     "published": "2026-12-14"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/sport/danmarks-semifinalehaab-smuldrer-i-fejlorgie-mod-ungarn/411162",
+     "published": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-222",
+   "date": "2026-12-15",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Last council of state of the year",
+   "description": "At the year's last council of state, 96 matters were dealt with; the Crown Prince took part. Afterwards the King invited the government to a small Christmas gathering, with the Queen present, and thanked them for the year.",
+   "people": [
+    "King Frederik X",
+    "Queen Mary",
+    "Crown Prince Christian"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/årets-sidste-statsraad-2026",
+     "published": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2026-223",
+   "date": "2026-12-15",
+   "end_date": null,
+   "type": "royal_family",
+   "title": "Princess Benedikte receives the Æresrummelpot",
+   "description": "The South Jutland satire magazine æ Rummelpot gave Princess Benedikte its annual honorary award in Aabenraa; Queen Ingrid received it in 1995.",
+   "people": [
+    "Princess Benedikte"
+   ],
+   "places": [
+    "Aabenraa"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-k-h-prinsesse-benedikte-modtog-årets-æresrummelpot-2026",
+     "published": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2026-224",
+   "date": "2026-12-15",
+   "end_date": null,
+   "type": "economy",
+   "title": "Economic survey: growth 4.2% and record rise in public spending",
+   "description": "The government's economic survey raised 2026 growth to 4.2% and forecast 5.8% growth in public consumption in 2027, the largest in almost 50 years, driven largely by defence spending.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/medier-danmarks-oekonomi-vokser-med-42-procent-af-bnp/411160",
+     "published": "2026-12-14"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/regeringen-venter-markant-vaekst-i-det-offentlige-forbrug-naeste-aar/411195",
+     "published": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2026-225",
+   "date": "2026-12-15",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Trump at G20: 'We have Greenland forever'",
+   "description": "At the G20 summit's closing press conference in Miami, Trump said the US 'has Greenland now, forever' and thanked Denmark and NATO's Mark Rutte. Premier Jens-Frederik Nielsen replied that the agreement contains nothing on ownership or control.",
+   "people": [
+    "Donald Trump",
+    "Jens-Frederik Nielsen",
+    "Mark Rutte"
+   ],
+   "places": [
+    "Miami",
+    "Greenland"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://www.sermitsiaq.ag/samfund/trump-pa-g20-topmode-vi-har-gronland-for-evigt/2459222",
+     "published": "2026-12-16"
+    },
+    {
+     "url": "https://www.sermitsiaq.ag/samfund/jens-frederik-efter-nye-trump-udtalelser-aftalen-indeholder-intet-om-ejerskab-eller-kontrol/2459347",
+     "published": "2026-12-16"
+    },
+    {
+     "url": "https://www.sermitsiaq.ag/samfund/professor-lad-trump-leve-i-fantasien-om-at-han-har-faet-gronland/2459639",
+     "published": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2026-226",
+   "date": "2026-12-15",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Ukrainian drone maker Skyfall to produce in Denmark",
+   "description": "The Defence Ministry said Ukrainian drone producer Skyfall will set up production in Denmark, the second Ukrainian arms firm after Fire Point. Russia's ambassador called it a deliberate provocation that could spread the war.",
+   "people": [
+    "Vladimir Barbin"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/endnu-en-ukrainsk-vaabenproducent-kommer-til-danmark/411218",
+     "published": "2026-12-15"
+    },
+    {
+     "url": "https://www.sermitsiaq.ag/samfund/rusland-ukrainsk-dronefabrik-i-danmark-kan-fa-krig-til-at-brede-sig/2459538",
+     "published": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2026-227",
+   "date": "2026-12-15",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Danish emergency-service team sent to Ukraine for the winter",
+   "description": "About 40 staff and volunteers from the Danish Emergency Management Agency will support Ukraine's rescue services for two months over the winter.",
+   "people": [],
+   "places": [
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/dansk-redningsberedskab-sendes-til-ukraine-over-vinteren/411222",
+     "published": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2026-228",
+   "date": "2026-12-15",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "EU Court: Danish Femern co-financing is not state aid",
+   "description": "On appeal, the EU Court of Justice annulled the Commission's 2020 finding that Denmark's financing of the Fehmarn Belt tunnel was state aid.",
+   "people": [],
+   "places": [
+    "Fehmarn Belt"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/udland/danmark-faar-medhold-i-eu-dom-om-statsstoette/411205",
+     "published": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2026-229",
+   "date": "2026-12-15",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Russia lists Danish institute Dignity as 'undesirable'",
+   "description": "Russia's justice ministry added the Danish Institute Against Torture (Dignity) to its list of undesirable organisations, without a stated reason.",
+   "people": [],
+   "places": [
+    "Russia"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/indland-kriminal/rusland-foejer-danske-dignity-til-liste-over-uoenskede-organisationer/411212",
+     "published": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2026-230",
+   "date": "2026-12-16",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "King receives NATO's Supreme Allied Commander Transformation",
+   "description": "The King received NATO's Supreme Allied Commander Transformation, Admiral Pierre Vandier, accompanied by Chief of Defence Michael Hyldgaard, at Frederik VIII's Palace, Amalienborg.",
+   "people": [
+    "King Frederik X",
+    "Pierre Vandier",
+    "Michael Hyldgaard"
+   ],
+   "places": [
+    "Amalienborg"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-kongen-modtog-natos-supreme-allied-commander-transformation",
+     "published": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2026-231",
+   "date": "2026-12-16",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen presents the Into Change and Into Innovation Awards",
+   "description": "At the Opera the Queen presented the Into Innovation Award (DKK 2.2m, new cancer treatment) to Lars H. Engelholm and Niels Behrendt and the Into Change Award (DKK 8m) to Beyond EPICA's Antarctic ice-core climate research.",
+   "people": [
+    "Queen Mary",
+    "Christina Egelund",
+    "Lars H. Engelholm",
+    "Niels Behrendt"
+   ],
+   "places": [
+    "Copenhagen Opera House"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-deltog-i-into-change-awards-2026",
+     "published": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2026-232",
+   "date": "2026-12-16",
+   "end_date": null,
+   "type": "royal_duty",
+   "title": "Queen meets the Danish Refugee Council in its 70th year",
+   "description": "As patron since 2006, the Queen was briefed at DRC Danish Refugee Council's headquarters on global forced displacement, humanitarian crises and early warning; the organisation marks its 70th anniversary this year.",
+   "people": [
+    "Queen Mary",
+    "Charlotte Slente"
+   ],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": true,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-deltog-i-moede-med-drc-dansk-flygtningehjaelp",
+     "published": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2026-233",
+   "date": "2026-12-16",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Intelligence service: Russia steps up hybrid war; US interest in Greenland permanent",
+   "description": "FE's annual threat assessment said Russia remains the biggest threat to NATO and will intensify hybrid attacks, and that US strategic interest in Greenland will outlast the Trump administration.",
+   "people": [],
+   "places": [
+    "Denmark",
+    "Greenland",
+    "Arctic"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/indland-kriminal/fe-vurderer-fortsat-rusland-som-den-stoerste-trussel-mod-nato/411267",
+     "published": "2026-12-16"
+    },
+    {
+     "url": "https://www.sermitsiaq.ag/samfund/ny-trusselsvurdering-usas-interesse-i-gronland-er-permanent/2459407",
+     "published": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2026-234",
+   "date": "2026-12-15",
+   "end_date": "2026-12-16",
+   "type": "politics_international",
+   "title": "Largest prisoner exchange of the Ukraine war",
+   "description": "Russia and Ukraine exchanged about 1,000 prisoners each, mediated by the US and the UAE; US envoy Jared Kushner called it a breakthrough and named 3,404 as the total.",
+   "people": [
+    "Jared Kushner",
+    "Steve Witkoff"
+   ],
+   "places": [
+    "Ukraine",
+    "Russia",
+    "Belarus"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/udland/rusland-og-ukraine-sender-500-krigsfanger-hver-vej-i-stor-udveksling/411206",
+     "published": "2026-12-15"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/udland/usa-udsending-udveksling-af-3404-fanger-er-stort-gennembrud/411266",
+     "published": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2026-235",
+   "date": "2026-12-16",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Headscarf-ban debate splits the government",
+   "description": "After Frederiksen repeated that the Muslim headscarf oppresses women, Foreign Minister Løkke said he had no problem with it; Copenhagen's mayor rejected a ban. A Voxmeter poll showed 44% back a school headscarf ban (28% in 2022).",
+   "people": [
+    "Mette Frederiksen",
+    "Lars Løkke Rasmussen",
+    "Sisse Marie Welling"
+   ],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/loekke-er-uenig-med-mette-frederiksen-i-toerklaededebat/411252",
+     "published": "2026-12-16"
+    },
+    {
+     "url": "https://www.altinget.dk/artikel/koebenhavns-overborgmester-gaar-imod-partifaelle-afviser-forbud-mod-toerklaeder",
+     "published": "2026-12-18"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/opbakning-til-toerklaedeforbud-i-skoler-er-vokset-markant-paa-fire-aar/411476",
+     "published": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2026-236",
+   "date": "2026-12-16",
+   "end_date": "2026-12-18",
+   "type": "politics_international",
+   "title": "EU summit: Ukraine's last negotiating areas opened; budget waits",
+   "description": "EU leaders agreed to open the final negotiating areas for Ukraine's membership, formally done on 18 December; the 2028-2034 budget was left for January. The EU-India free-trade agreement was signed in Brussels.",
+   "people": [
+    "Mette Frederiksen",
+    "António Costa",
+    "Narendra Modi"
+   ],
+   "places": [
+    "Brussels"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/udland/eu-og-indien-har-underskrevet-moderen-af-alle-frihandelsaftaler/411282",
+     "published": "2026-12-16"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/udland/mette-frederiksen-forventer-svaer-eu-budgetforhandling-i-det-nye-aar/411296",
+     "published": "2026-12-16"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/udland/eu-ledere-siger-ja-til-at-aabne-sidste-omraader-i-ukraines-eu-forhandlinger/411307",
+     "published": "2026-12-17"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/udland/ukraine-har-faaet-aabnet-alle-omraader-i-forhandlinger-om-eu-medlemskab/411404",
+     "published": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-237",
+   "date": "2026-12-16",
+   "end_date": null,
+   "type": "health",
+   "title": "Influenza and COVID-19 at high levels before Christmas",
+   "description": "Statens Serum Institut reported influenza cases and admissions at a high level and rising COVID-19; wastewater showed high coronavirus levels in four of five regions, with more infections expected over Christmas.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/indland-kriminal/ssi-antallet-af-influenzatilfaelde-er-paa-et-hoejt-niveau/411275",
+     "published": "2026-12-16"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/indland-kriminal/influenza-ventes-at-ramme-flere-hen-over-julen/411358",
+     "published": "2026-12-17"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/indland-kriminal/coronasmitten-er-paa-et-hoejt-niveau-blandt-danskerne/411426",
+     "published": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-238",
+   "date": "2026-12-15",
+   "end_date": null,
+   "type": "culture",
+   "title": "'Kvinde ukendt' shortlisted for the Oscars",
+   "description": "May el-Toukhy's drama 'Kvinde ukendt' is among 15 films shortlisted for Best International Feature.",
+   "people": [
+    "May el-Toukhy"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/indland-kriminal/danmarks-oscarhaab-er-taettere-paa-en-nominering/411225",
+     "published": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2026-239",
+   "date": "2026-12-15",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Danish 15-year-old sues Meta over Instagram terms",
+   "description": "Backed by Save the Children and Dreyers Fond, a 15-year-old girl sued Meta at Copenhagen City Court, arguing that the terms she accepted at 13 cannot form a valid contract.",
+   "people": [],
+   "places": [
+    "Copenhagen"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/indland-kriminal/15-aarig-dansk-pige-traekker-meta-i-retten/411300",
+     "published": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2026-240",
+   "date": "2026-12-17",
+   "end_date": null,
+   "type": "economy",
+   "title": "Finance Act 2027 passed",
+   "description": "The Folketing passed the 2027 budget 89-22: free public transport for young people, DKK 1,000 a month extra for the poorest pensioners and better early retirement. Finance minister Hummelgaard called it a budget for a stronger defence.",
+   "people": [
+    "Peter Hummelgaard"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://fm.dk/nyheder/nyhedsarkiv/2026/december/regeringens-foerste-finanslov-er-nu-stemt-igennem-i-folketinget",
+     "published": "2026-12-17"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/finanslov-med-goder-til-unge-aeldre-og-udsatte-er-vedtaget/411327",
+     "published": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2026-241",
+   "date": "2026-12-17",
+   "end_date": "2026-12-19",
+   "type": "politics_domestic",
+   "title": "Last Folketing votes before Christmas: media ombudsman and more",
+   "description": "Before the break the Folketing created a contested media ombudsman for influencers (67-49), criminalised parallel 'mediation councils', passed the M5 metro construction act and created a new state attorney; on 19 December it adopted openness in war inquiries.",
+   "people": [
+    "Zenia Stampe"
+   ],
+   "places": [
+    "Christiansborg"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/trods-kras-kritik-og-modstand-ser-en-medieombudsmand-dagens-lys/411340",
+     "published": "2026-12-17"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/fremover-kan-deltagelse-i-maeglingsraad-koste-op-til-fire-aars-faengsel/411333",
+     "published": "2026-12-17"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/indland-kriminal/arbejdet-med-ny-metrolinje-i-koebenhavn-begynder-fra-februar/411339",
+     "published": "2026-12-17"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/staten-faar-egen-advokat-til-at-foere-sager-og-raadgive/411344",
+     "published": "2026-12-17"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/folketinget-vedtager-aabenhed-som-fast-praksis-i-krigsudredninger/411451",
+     "published": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "2026-242",
+   "date": "2026-12-17",
+   "end_date": null,
+   "type": "economy",
+   "title": "ECB and Nationalbanken raise interest rates",
+   "description": "The European Central Bank raised its key rate by 0.25 percentage points, and Danmarks Nationalbank followed the same day.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/ecb-haever-som-ventet-sin-ledende-rente/411347",
+     "published": "2026-12-17"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/nationalbanken-foelger-ecb-og-haever-rente/411356",
+     "published": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2026-243",
+   "date": "2026-12-17",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Work and Family Life Commission appointed",
+   "description": "The government set up a nine-member commission chaired by former chief economic adviser Carl-Johan Dalgaard to model the future welfare society ahead of tripartite talks.",
+   "people": [
+    "Carl-Johan Dalgaard"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/ni-eksperter-skal-udarbejde-modeller-for-fremtidens-velfaerdssamfund/411331",
+     "published": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2026-244",
+   "date": "2026-12-17",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Realm authorities to fly the Greenlandic and Faroese flags more",
+   "description": "New Justice Ministry rules mean police and other civil realm authorities in Greenland and the Faroes will fly Erfalasorput and Merkið on selected Greenlandic and Faroese flag days.",
+   "people": [
+    "Nicolai Wammen"
+   ],
+   "places": [
+    "Greenland",
+    "Faroe Islands"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.sermitsiaq.ag/samfund/rigsmyndigheder-vil-fremover-flage-mere-med-erfalasorput/2459830",
+     "published": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2026-245",
+   "date": "2026-12-17",
+   "end_date": null,
+   "type": "terror_crime",
+   "title": "Tax agency requires MitID after CPR leaks",
+   "description": "The tax agency began requiring MitID identity checks for personal tax enquiries after the CPR leaks; 900,500 people were notified of a November breach at an SMS supplier to the public sector.",
+   "people": [],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/indland-kriminal/styrelse-har-orienteret-over-900000-borgere-om-tidligere-databrud/411227",
+     "published": "2026-12-15"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/indland-kriminal/skat-indfoerer-skaerpet-identitetstjek-efter-cpr-laek/411313",
+     "published": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "2026-246",
+   "date": "2026-12-17",
+   "end_date": null,
+   "type": "economy",
+   "title": "Novo Nordisk's CagriSema approved in the US",
+   "description": "The US FDA approved Novo Nordisk's weight-loss drug CagriSema, to be sold as Glemway from early January; Novo's share rose.",
+   "people": [],
+   "places": [
+    "United States"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/novos-naeste-vaegttabshaab-faar-groent-lys-i-usa/411371",
+     "published": "2026-12-18"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/novo-aktien-stiger-fra-morgenstunden-efter-godkendelse/411391",
+     "published": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-247",
+   "date": "2026-12-18",
+   "end_date": null,
+   "type": "war_security",
+   "title": "Denmark buys French SAMP/T air defence for DKK 8bn",
+   "description": "Defence minister Jeppe Bruus and France's Catherine Vautrin announced a DKK 8bn purchase of long-range SAMP/T ground-based air defence, with a pre-study for missile production in Denmark.",
+   "people": [
+    "Jeppe Bruus",
+    "Catherine Vautrin"
+   ],
+   "places": [
+    "Denmark",
+    "France"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/danmark-faar-jordbaseret-luftforsvar-for-otte-milliarder/411405",
+     "published": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-248",
+   "date": "2026-12-18",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Media agreement 2027-2030: DR spared, AI limited",
+   "description": "All parties except DD and LA agreed a media deal keeping DR's DKK 4bn, adding TV 2 obligations, putting Radio IIII out to tender and requiring subsidised media to disclose and limit AI-generated content.",
+   "people": [
+    "Zenia Stampe"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/artikel/ny-medieaftale-freder-dr-og-giver-tv-2-en-begmand",
+     "published": "2026-12-18"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/medieforlig-begraenser-brug-af-kunstig-intelligens-hos-stoettede-medier/411406",
+     "published": "2026-12-18"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/radio-iiii-skal-kaempe-om-sendetilladelse-i-nyt-udbud/411408",
+     "published": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-249",
+   "date": "2026-12-18",
+   "end_date": null,
+   "type": "politics_domestic",
+   "title": "Finance minister goes on parental leave",
+   "description": "Peter Hummelgaard is on parental leave from 19 December to 15 January 2027; immigration minister Morten Bødskov is acting finance minister.",
+   "people": [
+    "Peter Hummelgaard",
+    "Morten Bødskov"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.altinget.dk/artikel/hummelgaard-gaar-paa-foraeldreorlov-boedskov-overtager",
+     "published": "2026-12-18"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/finansminister-peter-hummelgaard-gaar-paa-foraeldreorlov/411412",
+     "published": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-250",
+   "date": "2026-12-18",
+   "end_date": null,
+   "type": "health",
+   "title": "Rat-infested grain case called a major food scandal",
+   "description": "After TV 2's 'Operation X' exposed rodent-contaminated grain at Danish Agro sold on as flour, a Food Administration report showed management limited inspections; minister Martin Lidegaard called it one of Denmark's worst food scandals.",
+   "people": [
+    "Martin Lidegaard",
+    "Nikolaj Veje"
+   ],
+   "places": [
+    "Dalmose"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "high",
+   "salience": 3,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://landbrugsavisen.dk/medie-foedevarestyrelsen-politianmelder-danish-agro-og-kraever-millionboede-346253",
+     "published": "2026-11-18"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/indland-kriminal/medie-foedevarestyrelse-direktoer-fjernede-specialister-fra-kontrol-af-korn/411399",
+     "published": "2026-12-18"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/minister-kalder-sag-om-rottebefaengt-korn-en-foedevareskandale/411419",
+     "published": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-251",
+   "date": "2026-12-18",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Court again refuses to extradite Niels Holck to India",
+   "description": "A Danish court again ruled that Niels Holck risks torture in India and should not be extradited; a former ambassador expected no damage to relations.",
+   "people": [
+    "Niels Holck"
+   ],
+   "places": [
+    "India"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/udland/eks-ambassadoer-forventer-ikke-svaekket-forhold-til-indien-efter-holck-afgoerelse/411414",
+     "published": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-252",
+   "date": "2026-12-18",
+   "end_date": null,
+   "type": "politics_international",
+   "title": "Zelensky hopes holiday ceasefires become permanent",
+   "description": "Zelensky said three 48-hour ceasefires, 24-26 December, 31 December-2 January and 6-8 January, give a good chance of a permanent ceasefire, and that he had discussed extending them with Trump.",
+   "people": [
+    "Volodymyr Zelensky",
+    "Donald Trump"
+   ],
+   "places": [
+    "Ukraine"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.sermitsiaq.ag/samfund/zelenskyj-ser-god-chance-for-permanent-vabenhvile-med-rusland/2460464",
+     "published": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-253",
+   "date": "2026-12-18",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "DMI: no white Christmas in sight",
+   "description": "DMI said the chance of a nationwide white Christmas was even below the usual 7%, with mild, grey and rainy weather and up to 10 degrees on Christmas Eve.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://www.dmi.dk/nyheder/2026/faar-danmark-hvid-jul-i-2026-chancen-er-minimal",
+     "published": "2026-12-18"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/indland-kriminal/dmi-ser-ingen-chance-for-en-hvid-jul-i-danmark/411383",
+     "published": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-254",
+   "date": "2026-12-18",
+   "end_date": null,
+   "type": "climate_weather",
+   "title": "Electric cars pass 775,000, three years early",
+   "description": "Denmark now has 775,000 electric cars, reaching the 2030 expectation of a political agreement three years ahead of schedule.",
+   "people": [],
+   "places": [
+    "Denmark"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/indland-kriminal/antallet-af-elbiler-overhaler-forventninger-med-tre-aar/411381",
+     "published": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-255",
+   "date": "2026-12-18",
+   "end_date": null,
+   "type": "sport",
+   "title": "Denmark finish fifth at the women's EURO",
+   "description": "Denmark beat the Netherlands 29-28 in the 5/6 placement match, with nine goals from Trine Østergaard; fifth is the team's worst EURO result since 2018.",
+   "people": [
+    "Trine Østergaard",
+    "Helle Thomsen"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 2,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://ehfeuro.eurohandball.com/news/en/denmark-edge-the-netherlands-to-place-fifth-at-ehf-euro/",
+     "published": "2026-12-18"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/sport/erfaren-floej-skyder-danmark-til-em-femteplads-mod-holland/411424",
+     "published": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-256",
+   "date": "2026-12-18",
+   "end_date": null,
+   "type": "realm_greenland",
+   "title": "Greenland's women's handball team reach Nations Trophy final",
+   "description": "Greenland beat Canada 27-26 in Montréal to reach the IHF Nations Trophy final against the USA, where a win would mean a place at the 2027 World Championship.",
+   "people": [
+    "Ivalu Cecilie Bjerge"
+   ],
+   "places": [
+    "Montréal"
+   ],
+   "royal_involved": false,
+   "danish_relevance": "medium",
+   "salience": 1,
+   "valence": "positive",
+   "sources": [
+    {
+     "url": "https://www.sermitsiaq.ag/samfund/handboldlandsholdet-er-klar-til-finalen/2460616",
+     "published": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2026-257",
+   "date": "2026-12-18",
+   "end_date": null,
+   "type": "death_notable",
+   "title": "DR political journalist Bent Stuckert dies",
+   "description": "Bent Stuckert, who covered politics for DR for 48 years, died aged 83.",
+   "people": [
+    "Bent Stuckert"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "negative",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/tidligere-dr-journalist-bent-stuckert-er-doed-83-aar/411481",
+     "published": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "2026-258",
+   "date": "2026-12-20",
+   "end_date": null,
+   "type": "sport",
+   "title": "France win the women's EURO",
+   "description": "France beat Germany 28-18 in the final; Hungary beat Norway after extra time for bronze, ending Norway's run of three titles.",
+   "people": [
+    "Laura Glauser"
+   ],
+   "places": [],
+   "royal_involved": false,
+   "danish_relevance": "low",
+   "salience": 1,
+   "valence": "mixed",
+   "sources": [
+    {
+     "url": "https://tidende.dk/ind-og-udland/sport/norge-protesterer-efter-misset-em-medalje-i-drama-mod-ungarn/411494",
+     "published": "2026-12-20"
+    },
+    {
+     "url": "https://tidende.dk/ind-og-udland/sport/sublim-keeper-sikrer-frankrig-suveraen-em-titel/411497",
+     "published": "2026-12-20"
+    }
+   ]
   }
  ],
  "lookahead": [
   {
-   "date": "2026-12-20",
-   "title": "Women's handball EURO final",
-   "why_relevant": "Denmark in the main round (beat Romania 35-29, lost 28-34 to Norway); Hungary game 14 Dec, main round ends 16 Dec, final 20 Dec.",
-   "source_url": "https://www.eurohandball.com/women/2026/news/en/womens-ehf-euro-2026-morning-briefing-monday-14-december/"
+   "date": "2026-12-21",
+   "title": "Queen Margrethe arrives at Marselisborg for Christmas",
+   "why_relevant": "window: late_december. Queen Margrethe stays at Marselisborg Palace, Aarhus, 21-30 December; the royal family celebrates Christmas there together.",
+   "source_url": "https://www.kongehuset.dk/nyheder/den-kongelige-families-jul-2026",
+   "source_published": "2026-11-19",
+   "window": "late_december"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Royal residence moves to Marselisborg Palace",
+   "why_relevant": "window: late_december. The King and Queen take up residence at Marselisborg from 22 December with daily changing of the guard at 12.00; Prince Joachim and Princess Marie spend Christmas with the Princess's family.",
+   "source_url": "https://www.kongehuset.dk/nyheder/den-kongelige-families-jul-2026",
+   "source_published": "2026-11-19",
+   "window": "late_december"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Royal family at Christmas Eve service in Aarhus Cathedral",
+   "why_relevant": "window: late_december. The King, Queen, their four children and Queen Margrethe attend the Christmas Eve service in Aarhus Cathedral.",
+   "source_url": "https://www.kongehuset.dk/nyheder/den-kongelige-families-jul-2026",
+   "source_published": "2026-11-19",
+   "window": "late_december"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Christmas ceasefire in Ukraine (24-26 December)",
+   "why_relevant": "window: late_december. First of three 48-hour holiday ceasefires reported on 18 December; whether it holds is open.",
+   "source_url": "https://www.sermitsiaq.ag/samfund/zelenskyj-ser-god-chance-for-permanent-vabenhvile-med-rusland/2460464",
+   "source_published": "2026-12-18",
+   "window": "late_december"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Royal family at Christmas Day high mass in Aarhus Cathedral",
+   "why_relevant": "window: late_december. Listed in the court's Christmas programme and calendar.",
+   "source_url": "https://www.kongehuset.dk/nyheder/den-kongelige-families-jul-2026",
+   "source_published": "2026-11-19",
+   "window": "late_december"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Royal residence moves back to Frederik VIII's Palace",
+   "why_relevant": "window: late_december. Court calendar lists the move from Marselisborg back to Amalienborg on 28 December.",
+   "source_url": "https://www.kongehuset.dk/officielle-programpunkter",
+   "source_published": "2026-12-20",
+   "window": "late_december"
   },
   {
    "date": "2026-12-31",
    "title": "Trump–Putin ceasefire windows in Ukraine",
-   "why_relevant": "Agreed ceasefires 31 Dec-2 Jan and 6-8 Jan 2027 plus a prisoner exchange; whether they hold is open.",
-   "source_url": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/trump-enig-med-putin-kortvarig-vaabenhvile-fra-31.-december/11382230"
+   "why_relevant": "window: late_december. Agreed ceasefires 31 Dec-2 Jan and 6-8 Jan 2027 plus a prisoner exchange; by 18 Dec a third window, 24-26 Dec, was reported and Zelensky hoped for a permanent ceasefire. Whether they hold is open.",
+   "source_url": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/trump-enig-med-putin-kortvarig-vaabenhvile-fra-31.-december/11382230",
+   "window": "late_december"
   },
   {
-   "date": "2027",
-   "title": "Trains begin running on Queen Margrethe II's Bridge",
-   "why_relevant": "Rail opening on the new Storstrøm bridge named after Queen Margrethe.",
-   "source_url": "https://www.visitdenmark.com/travel-trade/news-traveltrade/what-is-new-in-denmark-for-2027"
+   "date": "2026-12-31",
+   "title": "King's New Year speech, 18.00",
+   "why_relevant": "window: late_december. Broadcast from Frederik VIII's Palace, Amalienborg, at 18.00 on 31 December (schedule only).",
+   "source_url": "https://www.kongehuset.dk/nyheder/den-kongelige-families-jul-2026",
+   "source_published": "2026-11-19",
+   "window": "late_december"
   },
   {
-   "date": "2027",
-   "title": "Postponed state visit to Belgium",
-   "why_relevant": "State visit postponed after King Harald V's death; new date not announced.",
-   "source_url": "https://www.kongehuset.dk/nyheder/udskydelse-af-statsbesoeg-til-belgien"
-  },
-  {
-   "date": "2027",
-   "title": "Store Bededag reinstatement",
-   "why_relevant": "Government plans to reinstate the abolished public holiday, announced in the Folketing opening programme.",
-   "source_url": "https://www.altinget.dk/etik/artikel/regeringen-vil-genindfoere-store-bededag-men-faar-blandet-modtagelse-hos-biskopper"
-  },
-  {
-   "date": "2027",
-   "title": "European Road Cycling Championships in Silkeborg and Herning",
-   "why_relevant": "Held in late summer 2027 in Central Jutland, ahead of the 2029 world championships in Denmark.",
-   "source_url": "https://www.cyklingdanmark.dk/nyheder-1/vis/nyhed/silkeborg-og-herning-skal-vaere-vaerter-for-em-i-landevejscykling-i-2027"
-  },
-  {
-   "date": "2027",
-   "title": "Nordic Council 75 years",
-   "why_relevant": "Founded in 1952; no anniversary programme found (unconfirmed).",
-   "source_url": "https://en.wikipedia.org/wiki/Nordic_Council"
-  },
-  {
-   "date": "2027",
-   "title": "CPR register modernisation plan",
-   "why_relevant": "Plan expected during 2027 after three massive attacks on the CPR register in four months.",
-   "source_url": "https://ekstrabladet.dk/nyheder/samfund/nyt-massivt-angreb-paa-cpr-stoppet/11383078"
-  },
-  {
-   "date": "2027",
-   "title": "SU cut for students living at home",
-   "why_relevant": "Proposal: 14,000 home-living students lose all SU, 8,000 get less; DF committed to vote for it in the tax deal.",
-   "source_url": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/14.000-hjemmeboende-paa-videregaaende-uddannelser-kan-miste-al-su/11326915"
-  },
-  {
-   "date": "2027",
-   "title": "US defence areas at Narsarsuaq and Mestersvig",
-   "why_relevant": "Implementation of the ratified Greenland defence agreement; US intentions still unclear in December 2026.",
-   "source_url": "https://www.sermitsiaq.ag/samfund/jens-frederik-nielsen-vi-kender-ikke-omfanget-af-de-amerikanske-intentioner-for-/2457063"
-  },
-  {
-   "date": "2027",
-   "title": "Hillerød motorway extension opens",
-   "why_relevant": "Allerød-Hillerød stretch upgraded to motorway, due to open in 2027.",
-   "source_url": "https://da.wikipedia.org/wiki/2027"
-  },
-  {
-   "date": "2027-01",
-   "title": "Nakskov sugar factory production ends",
-   "why_relevant": "Closure of one of Lolland's largest workplaces takes effect in 2027.",
-   "source_url": "https://www.esmmagazine.com/supply-chain/nordzucker-plans-to-end-sugar-production-at-denmarks-nakskov-factory-320065"
-  },
-  {
-   "date": "2027-01",
-   "title": "New monthly pension supplement takes effect",
-   "why_relevant": "DKK 2.1bn supplement for 261,000 pensioners from 2027 replaces part of the elderly-cheque pledge.",
-   "source_url": "https://ekstrabladet.dk/nyheder/politik/ny-aftale-261.000-pensionister-faar-flere-penge-i-2027/11379664"
-  },
-  {
-   "date": "2027-01",
-   "title": "EU budget summit resumes",
-   "why_relevant": "Talks on the 2028-2034 EU budget, blocked by Denmark and other frugal states, postponed to January.",
-   "source_url": "https://ekstrabladet.dk/nyheder/politik/eu-udskyder-budgetforhandling-til-januar/11380923"
+   "date": "2026-12-31",
+   "title": "National strategy for data centres expected",
+   "why_relevant": "window: late_december. Lolland paused data-centre plans awaiting a national data-centre strategy that the government is expected to present before New Year.",
+   "source_url": "https://tidende.dk/ind-og-udland/indland-kriminal/lolland-pauser-planerne-om-datacentre-paa-oeen/411396",
+   "source_published": "2026-12-18",
+   "window": "late_december"
   },
   {
    "date": "2027-01-01",
@@ -5513,10 +6732,24 @@
    "source_url": "https://da.wikipedia.org/wiki/2027"
   },
   {
+   "date": "2027-01-01",
+   "title": "Ban on 'mediation councils' takes effect",
+   "why_relevant": "Law passed 17 December criminalises parallel mediation councils outside the justice system from 1 January, with up to four years in prison.",
+   "source_url": "https://tidende.dk/ind-og-udland/erhverv-politik/fremover-kan-deltagelse-i-maeglingsraad-koste-op-til-fire-aars-faengsel/411333",
+   "source_published": "2026-12-17"
+  },
+  {
    "date": "2027-01-09",
    "title": "Author Thorkild Hansen born 100 years ago",
    "why_relevant": "Centenary of the author of the slave-trade trilogy and 'Jens Munk' (unconfirmed list: gravsted.dk only).",
    "source_url": "https://www.gravsted.dk/index.php?side=markantedage&year=2027"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "Danish Sports Name of the Year 2026 named at SPORT 2026",
+   "why_relevant": "Finalists: Emil Nielsen; Lasse Norman Leth and Carl-Frederik Bévort; Nikolaj Ehlers and Frederik Andersen. Gala in Herning, shown on DR1.",
+   "source_url": "https://via.ritzau.dk/pressemeddelelse/15352040/nhl-stjerner-fuldender-feltet-til-arets-sportsnavn-2026?publisherId=1874227",
+   "source_published": "2026-12-16"
   },
   {
    "date": "2027-01-13",
@@ -5531,10 +6764,42 @@
    "source_url": "https://en.wikipedia.org/wiki/Frederik_X"
   },
   {
+   "date": "2027-01-15",
+   "title": "Cavling Prize 2026 awarded",
+   "why_relevant": "Four nominated projects on Flextrafik, pig farming, grooming and tax.",
+   "source_url": "https://tidende.dk/ind-og-udland/indland-kriminal/bog-fra-svinestald-og-systemsvigt-i-flextrafik-kaemper-om-cavlingprisen/411336",
+   "source_published": "2026-12-17"
+  },
+  {
    "date": "2027-01-20",
    "title": "Direct trains Copenhagen–Stockholm resume",
    "why_relevant": "Direct rail link between the two capitals returns from 20 January 2027.",
    "source_url": "https://ekstrabladet.dk/nyheder/samfund/nu-bliver-det-igen-muligt-direkte-tog-fra-koebenhavn-til-stockholm/11384016"
+  },
+  {
+   "date": "2027-01",
+   "title": "Nakskov sugar factory production ends",
+   "why_relevant": "Closure of one of Lolland's largest workplaces takes effect in 2027.",
+   "source_url": "https://www.esmmagazine.com/supply-chain/nordzucker-plans-to-end-sugar-production-at-denmarks-nakskov-factory-320065"
+  },
+  {
+   "date": "2027-01",
+   "title": "New monthly pension supplement takes effect",
+   "why_relevant": "DKK 2.1bn supplement for 261,000 pensioners from 2027 replaces part of the elderly-cheque pledge.",
+   "source_url": "https://ekstrabladet.dk/nyheder/politik/ny-aftale-261.000-pensionister-faar-flere-penge-i-2027/11379664"
+  },
+  {
+   "date": "2027-01",
+   "title": "EU budget summit resumes",
+   "why_relevant": "Talks on the 2028-2034 EU budget, blocked by Denmark and other frugal states, postponed to January.",
+   "source_url": "https://ekstrabladet.dk/nyheder/politik/eu-udskyder-budgetforhandling-til-januar/11380923"
+  },
+  {
+   "date": "2027-01",
+   "title": "Party meeting on the grain scandal",
+   "why_relevant": "Business minister Martin Lidegaard will call the parties together right after New Year to decide whether an independent inquiry into the Danish Agro grain case is needed.",
+   "source_url": "https://tidende.dk/ind-og-udland/erhverv-politik/minister-kalder-sag-om-rottebefaengt-korn-en-foedevareskandale/411419",
+   "source_published": "2026-12-18"
   },
   {
    "date": "2027-02-05",
@@ -5553,6 +6818,20 @@
    "title": "Royal dinner for government, Folketing and Danish MEPs",
    "why_relevant": "Rescheduled dinner (the February 2026 dinner was cancelled because of the election).",
    "source_url": "https://www.kongehuset.dk/nyheder/aftenselskab-for-regeringen-folketinget-og-europa-parlamentets-danske-medlemmer-2027"
+  },
+  {
+   "date": "2027-02",
+   "title": "Construction of the M5 metro line begins",
+   "why_relevant": "First groundwork on the M5 line (nine stations from Central Station to Lynetteholm) expected from February after the construction act passed on 17 December.",
+   "source_url": "https://tidende.dk/ind-og-udland/indland-kriminal/arbejdet-med-ny-metrolinje-i-koebenhavn-begynder-fra-februar/411339",
+   "source_published": "2026-12-17"
+  },
+  {
+   "date": "2027-02",
+   "title": "Possible strike at almost 70 theatres",
+   "why_relevant": "Teknisk Landsforbund rejected a settlement and gave notice of a conflict that could hit almost 70 theatres in February.",
+   "source_url": "https://tidende.dk/ind-og-udland/erhverv-politik/teatre-landet-over-kan-lammes-af-konflikt-i-februar/411416",
+   "source_published": "2026-12-18"
   },
   {
    "date": "2027-03-06",
@@ -5645,16 +6924,16 @@
    "source_url": "https://en.wikipedia.org/wiki/2027"
   },
   {
-   "date": "2027-07",
-   "title": "Princess Isabella completes 11-month conscription",
-   "why_relevant": "Service began 3 August 2026 at the Guard Hussar Regiment, Slagelse.",
-   "source_url": "https://www.canberratimes.com.au/story/9323191/queen-marys-daughter-begins-danish-military-service/"
-  },
-  {
    "date": "2027-07-02",
    "title": "Tour de France starts in Edinburgh",
    "why_relevant": "2-25 July 2027; Danish riders Vingegaard and Pedersen are major figures.",
    "source_url": "https://en.wikipedia.org/wiki/2027_Tour_de_France"
+  },
+  {
+   "date": "2027-07",
+   "title": "Princess Isabella completes 11-month conscription",
+   "why_relevant": "Service began 3 August 2026 at the Guard Hussar Regiment, Slagelse.",
+   "source_url": "https://www.canberratimes.com.au/story/9323191/queen-marys-daughter-begins-danish-military-service/"
   },
   {
    "date": "2027-08-14",
@@ -5697,6 +6976,60 @@
    "title": "Jørgen Brønlund born 150 years ago",
    "why_relevant": "150th anniversary of the Greenlandic polar explorer of the Danmark Expedition (unconfirmed list: gravsted.dk only).",
    "source_url": "https://www.gravsted.dk/index.php?side=markantedage&year=2027"
+  },
+  {
+   "date": "2027",
+   "title": "Trains begin running on Queen Margrethe II's Bridge",
+   "why_relevant": "Rail opening on the new Storstrøm bridge named after Queen Margrethe.",
+   "source_url": "https://www.visitdenmark.com/travel-trade/news-traveltrade/what-is-new-in-denmark-for-2027"
+  },
+  {
+   "date": "2027",
+   "title": "Postponed state visit to Belgium",
+   "why_relevant": "State visit postponed after King Harald V's death; new date not announced.",
+   "source_url": "https://www.kongehuset.dk/nyheder/udskydelse-af-statsbesoeg-til-belgien"
+  },
+  {
+   "date": "2027",
+   "title": "Store Bededag reinstatement",
+   "why_relevant": "Government plans to reinstate the abolished public holiday, announced in the Folketing opening programme.",
+   "source_url": "https://www.altinget.dk/etik/artikel/regeringen-vil-genindfoere-store-bededag-men-faar-blandet-modtagelse-hos-biskopper"
+  },
+  {
+   "date": "2027",
+   "title": "European Road Cycling Championships in Silkeborg and Herning",
+   "why_relevant": "Held in late summer 2027 in Central Jutland, ahead of the 2029 world championships in Denmark.",
+   "source_url": "https://www.cyklingdanmark.dk/nyheder-1/vis/nyhed/silkeborg-og-herning-skal-vaere-vaerter-for-em-i-landevejscykling-i-2027"
+  },
+  {
+   "date": "2027",
+   "title": "Nordic Council 75 years",
+   "why_relevant": "Founded in 1952; no anniversary programme found (unconfirmed).",
+   "source_url": "https://en.wikipedia.org/wiki/Nordic_Council"
+  },
+  {
+   "date": "2027",
+   "title": "CPR register modernisation plan",
+   "why_relevant": "Plan expected during 2027 after three massive attacks on the CPR register in four months.",
+   "source_url": "https://ekstrabladet.dk/nyheder/samfund/nyt-massivt-angreb-paa-cpr-stoppet/11383078"
+  },
+  {
+   "date": "2027",
+   "title": "SU cut for students living at home",
+   "why_relevant": "Proposal: 14,000 home-living students lose all SU, 8,000 get less; DF committed to vote for it in the tax deal. Agreed with DF on 19 Nov; expected to apply from January 2028; no passed law found by 20 Dec.",
+   "source_url": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/14.000-hjemmeboende-paa-videregaaende-uddannelser-kan-miste-al-su/11326915"
+  },
+  {
+   "date": "2027",
+   "title": "US defence areas at Narsarsuaq and Mestersvig",
+   "why_relevant": "Implementation of the ratified Greenland defence agreement; US intentions still unclear in December 2026.",
+   "source_url": "https://www.sermitsiaq.ag/samfund/jens-frederik-nielsen-vi-kender-ikke-omfanget-af-de-amerikanske-intentioner-for-/2457063"
+  },
+  {
+   "date": "2027",
+   "title": "Hillerød motorway extension opens",
+   "why_relevant": "Allerød-Hillerød stretch upgraded to motorway, due to open in 2027.",
+   "source_url": "https://da.wikipedia.org/wiki/2027"
   }
  ],
  "government": {
@@ -5714,14 +7047,16 @@
    "2026-03-25: SVM government (Frederiksen II) resigned after the 24 March election; record-long negotiations with several royal rounds (kongerunder).",
    "2026-06-03: Frederiksen III (S, SF, M, RV; support from Enhedslisten and Alternativet) presented to the King.",
    "2026-09-01: Thor Aron Hilton became chief of the royal adjutant staff.",
-   "2026-10-27: Signe Munk (SF) resigned with stress; Karina Lorentzen became transport minister."
+   "2026-10-27: Signe Munk (SF) resigned with stress; Karina Lorentzen became transport minister.",
+   "2026-12-18: Finance minister Peter Hummelgaard on parental leave 19 Dec 2026-15 Jan 2027; Morten Bødskov acting finance minister."
   ],
   "source_urls": [
    "https://www.kongehuset.dk/foto-video/h-m-kongen-modtog-den-tiltraedende-regering",
    "https://www.kongehuset.dk/nyheder/regeringsdannelse-i-danmark-2026",
    "https://da.wikipedia.org/wiki/Regeringen_Mette_Frederiksen_III",
    "https://www.kongehuset.dk/nyheder/kongehuset-faar-ny-adjudantstabschef-1",
-   "https://www.altinget.dk/artikel/sf-minister-stopper-paa-grund-af-stress"
+   "https://www.altinget.dk/artikel/sf-minister-stopper-paa-grund-af-stress",
+   "https://www.altinget.dk/artikel/hummelgaard-gaar-paa-foraeldreorlov-boedskov-overtager"
   ]
  },
  "tone": {
@@ -5731,20 +7066,20 @@
    "war",
    "uncertainty",
    "political_division",
-   "cyber_threat",
    "mourning",
    "national_celebration"
   ],
   "valence": -1,
-  "rationale": "US pressure on Greenland (threats, deal ratified 19 Nov, Trump claiming 'total control'), Iran war, Russian hybrid threats and three attacks on the CPR register, a long government formation and a polarised migration debate. Mourning for King Harald V; bright spots in sport and culture."
+  "rationale": "US pressure on Greenland (deal ratified, Trump 'forever' claim on 15 Dec), Iran war, Russian hybrid threats, CPR leaks and heavy rearmament; polarised migration and headscarf debate; a food scandal and a TV ethics scandal. Mourning for King Harald V; strong economy, holiday ceasefire hopes and sport bright spots."
  },
  "open_questions": [
-  "Women's handball EURO: Hungary game 14 Dec, main round ends 16 Dec, final 20 Dec.",
-  "New date for the postponed Belgium state visit, now complicated by the Belgian government's resignation on 12 Dec.",
-  "Final passage of the SU cut for home-living students.",
-  "Implementation of US defence areas at Narsarsuaq and Mestersvig under the Greenland agreement.",
-  "Whether the Trump–Putin New Year ceasefires (31 Dec-2 Jan, 6-8 Jan) hold.",
-  "EU budget summit in January after the November collapse.",
-  "Royal and national events from 15 to 31 December, after the cutoff."
+  "Whether the three Ukraine holiday ceasefires (24-26 Dec, 31 Dec-2 Jan, 6-8 Jan) hold or become permanent.",
+  "New date for the postponed Belgium state visit: none announced by 20 Dec; the Belgian government resigned on 12 Dec.",
+  "SU cut for home-living students: agreed with DF on 19 Nov, expected from January 2028; no passed law found by 20 Dec.",
+  "Implementation of US defence areas at Narsarsuaq and Mestersvig; FE judges US interest in Greenland permanent.",
+  "EU budget summit in January after the November collapse and the December postponement.",
+  "Grain scandal: whether an independent inquiry follows the party meeting after New Year.",
+  "Greenland women's handball: result of the Nations Trophy final against the USA (evening of 20 Dec, Montréal).",
+  "Royal and national events from 21 to 31 December, after the cutoff."
  ]
 }
