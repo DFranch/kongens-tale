@@ -241,6 +241,14 @@ Two independent ratings of each item as a word of the Danish language (brief: `d
 
 Agreement between the passes (correlation, share of identical ratings): register 0.94 (0.76), specificity 0.97 (0.86), polarity 0.92 (0.95), everyday 0.93 (0.83).
 
+### `word_properties/C_round_2.json`, `word_properties/D_round_2.json`, `word_ratings_round_2.csv`, `word_lists/ratings_round_2.json`
+
+A second round of the same ratings by two new raters (21 December 2026), on all 1,035 items: the 891 of `selections.json` and the 144 added later. `ratings_round_2.json` is the list they were given; the CSV holds both answers (`_c`, `_d`) and their mean. Used only by experiment X15, which did not meet its rule, so no forecast uses them.
+
+### `word_lists/not_blind_2026-12-21.json`
+
+The words whose names the agents of 21 December had seen as picks, and why. Panel round 4 and X15 keep the earlier answers for them.
+
 ### `related_words/A.json`, `related_words/B.json`, `related_words.csv`
 
 Two independent lists of ten Danish words from the same field of meaning as each item (brief: `docs/agent-briefs/list-related-words.md`), not inflections or compounds of the item itself. The CSV holds both lists per selection, `|`-separated, after dropping entries that are not a single word or that repeat a word of the selection. Built by `scripts/build_word_features.py`.
@@ -264,9 +272,10 @@ The tagger saw the dossier and the codebook only, no speech text.
 |---|---|
 | `dry-run/predictions.csv` | Rehearsal of the locked run on development years 2014–2019: one row per selection and year with each model's probability, the price it was offered at (stand-in or real), whether it was said, and whether the betting rule would have bet |
 | `locked/predictions.csv` | The same for the locked years 2020–2025, written once by `scripts/run_locked.py --locked` |
-| `<year>/` | The forecast for a speech not yet given from the frozen first version (v1), written by `scripts/forecast.py`: `word_probabilities.csv`, `count_markets.csv`, `combinations.csv` |
+| `<year>/` | The forecast for a speech not yet given from the frozen first version (v1), written by `scripts/forecast.py`: `word_probabilities.csv`, `count_markets.csv` (the lines of the latest price collection; `note` says why a line has no estimate), `combinations.csv` |
 | `<year>-<version>/` | The same from a later version (`models/<version>.json`), written by `scripts/forecast_version.py`: `word_probabilities.csv` (with `p_v1` next to the version's probability before and after calibration) and `combinations.csv` (with `p_estimate`, the joint probability between independent and fully tied) |
-| `<year>/edge/edge_<date>.csv` | Where the fixed betting rule would bet at the prices collected on that date, per version (`scripts/edge_table.py`). A reading aid, not a bet list: `value_<version>` is blended probability × odds (the rule bets above 1.15), `group` marks selections that are the same word in two spellings |
+| `<year>/edge/edge_<date>.csv` | Where the fixed betting rule would bet at the latest prices, per version; the date is that of the price collection or the panel round, whichever is later (`scripts/edge_table.py`). A reading aid, not a bet list: `value_<version>` is blended probability × odds (the rule bets above 1.15; it is not an expected return, see `docs/review-2026-12-21.md`), `group` marks selections that are the same word in two spellings |
+| `<year>/panel/panel_<date>.csv` | One panel round: each member's probability and reason, and `p_panel`, their average in log-odds. `carried_over_from` (round 4) names the earlier round whose `p_panel` is kept because the members were not blind to that word; their own answers stay in `p_P1`–`p_P3` |
 | `<year>/postmortem/` | After the speech: `scores.csv`, `selections.csv`, `report.txt` from `scripts/postmortem.py` (plan: `docs/postmortem-plan.md`). Does not exist before the published text is stored |
 | `simulations/<year>/` | The fixed betting rule replayed on a past speech at the prices really offered (`scripts/simulate_year.py`): `report.txt` (every bet and its outcome), `summary.csv` (bets, wins and profit in units per view and price source), `bets.csv` (every priced selection with each view's probability). For years from 2020 a look at a year already seen, not a test |
 | `locked/look_<version>.csv`, `.txt` | One labelled look at a later version on 2020–2025 next to v1 (`scripts/look_locked.py`). Not a test: the version was chosen before and is not changed by it |

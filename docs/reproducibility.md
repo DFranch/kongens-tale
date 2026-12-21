@@ -7,7 +7,7 @@ What "reproducible" means here, part by part, and how to check it.
 | Part | Can it be recomputed to the same result? | How it is checked |
 |---|---|---|
 | Tables, backtest, dry run, locked run, forecast | Yes, byte for byte, from the inputs | `scripts/reproduce.py` recomputes everything and compares with the committed files |
-| The 308 speech texts | Stored in the repository; can also be rebuilt from the source pages as long as the publishers leave them unchanged | SHA-256 of every text in its manifest; `scripts/verify_inputs.py`; the fetch scripts' compare mode |
+| The 310 speech texts | Stored in the repository; can also be rebuilt from the source pages as long as the publishers leave them unchanged | SHA-256 of every text in its manifest; `scripts/verify_inputs.py`; the fetch scripts' compare mode |
 | Inputs made by language-model agents (year records, speech labels, word tags, event tags, panel answers) | No. A second run gives different output | The output is stored and treated as fixed data; the briefs are in `docs/agent-briefs/` |
 | Inputs collected at a point in time (bookmaker prices, royal house news index, Wikipedia as it stood on a date) | No (prices) or yes by revision id (Wikipedia) | Stored with the date observed and the source link |
 
@@ -18,7 +18,7 @@ git clone https://github.com/DFranch/kongens-tale && cd kongens-tale
 python3.13 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.lock
 
-# recompute everything and compare with what is committed (about a quarter of an hour)
+# recompute everything and compare with what is committed (about 25 minutes)
 PYTHONPATH=src python scripts/reproduce.py
 
 # optional: download the speeches again from their sources and compare with the stored texts
@@ -42,6 +42,7 @@ Checked on 7 December 2026: a fresh clone from GitHub reproduced all result file
 - No step uses the clock, the network or unseeded randomness. The only random element is the bootstrap for the intervals, which uses a fixed seed.
 - The models are fitted by Newton's method in numpy, which involves no randomness; files are read in sorted order; probabilities are written with four decimals.
 - `requirements.lock` pins the versions used. Other numpy versions should agree to the printed decimals, but only the pinned ones are known to give identical files.
+- Leave the number of maths threads at its default. With `OMP_NUM_THREADS=1` one cell of `results/backtest_development.csv` prints as `-0.0000` instead of `0.0000`; every other result file comes out the same (tried on 21 December 2026).
 
 ## Run records
 
@@ -71,7 +72,7 @@ A re-run that produces identical files leaves the record untouched, so the recor
 
 ## The speech texts
 
-The New Year's speeches, government speeches and the King's other speeches (308 texts) are stored in `data/raw/<source>/text/`. Each has its source link and the SHA-256 it had when fetched in `data/raw/<source>/manifest.json`, and a fetch script that rebuilds it from the source page.
+The New Year's speeches, government speeches and the King's other speeches (310 texts) are stored in `data/raw/<source>/text/`. Each has its source link and the SHA-256 it had when fetched in `data/raw/<source>/manifest.json`, and a fetch script that rebuilds it from the source page.
 
 They were first kept out of the repository because the publishers' reuse terms are unclear (`data/raw/speeches/reuse_terms.md`). On 7 December 2026 the project owner decided to commit them: without them, a publisher editing or removing a page would make the results impossible to recompute. On the same day all 308 texts were downloaded again from their sources into a separate folder and came out identical to the stored texts.
 

@@ -50,6 +50,9 @@ Log-loss skill of the candidate over v1, in percent, with 95% interval. Test yea
 | X11 | **v2 = v1 + word properties + calibration step** | **+2.2 (1.5 to 2.8)** | **+3.0 (2.2 to 3.8)** | **+8.0 (5.9 to 10.2)** | v2 |
 | X13 | v2 blended with the change-of-monarch relation (against v2; test years 1974–1981, see below) | +1.2 (−0.3 to 2.5) | | | Yes, as an edge-table view |
 | X14 | A larger weight on the new monarch's own speeches in X13's blend (against X13; test years 1974–1981, see below) | 0.0: the weight chosen is always 0.5 | | | No; the owner's steer goes into the pick rule |
+| X15a | Word properties averaged over four raters instead of two (against v2) | −0.1 (−0.3 to 0.1) | −0.1 (−0.4 to 0.2) | +0.0 (−0.8 to 0.8) | No |
+| X15b | … from the two new raters alone (against v2) | −0.5 (−1.0 to −0.1) | −0.6 (−1.2 to −0.1) | −1.1 (−2.7 to 0.4) | (descriptive) |
+| X15c | … pooled, without the register rating (against v2's ratings without it) | −0.1 (−0.2 to 0.1) | −0.1 (−0.3 to 0.1) | −0.7 (−1.4 to −0.0) | (descriptive) |
 
 
 ### Reading the results
@@ -223,6 +226,7 @@ The development years hold no change of monarch, so this is scored on Margrethe 
 
 By year, where the blend applies: 1974 +4.6%, 1975 +4.1%, 1976 −4.1%, 1977 +4.3%, 1978 +2.7%, 1980 +2.9%, 1981 −1.8%.
 
+- **Added on 21 December 2026:** blending v2 with the plain baseline B3 instead does better on the same speeches (+3.9%, interval 0.2 to 6.6, 5 of 7 years). The gain comes from averaging, not from knowing about the change of monarch ([review-2026-12-21.md](review-2026-12-21.md)).
 - **The rule is met** (lower pooled log loss, better in 5 of 7 years), so the blend is added to the edge table as a view, `p_v2_change`, with the relation fitted on all of 1973–1981. v1 and v2 are unchanged.
 - **The evidence is weak.** The interval includes zero. It is one change of monarch, seven speeches, and a word model that in the 1970s lacks most of its present inputs (no government texts or news signals then). Read the view as a second opinion on the predecessor's words. It is not a better model.
 - It adds the most at the third and fourth speech, which is where Frederik X is in 2026.
@@ -244,8 +248,24 @@ The owner asked on 15 December 2026 for the King's speeches to weigh above Margr
 For information only, the King's own second speech (2025, a year already seen): v2 0.4273, weight 0.5 0.4227, weight 0.75 0.4469 (−5.7% against 0.5), weight 1.0 0.4870 (−15.2%). It did not enter the decision.
 
 - **The rule is not met**, so the view of the King's own speeches keeps weight 0.5.
-- **What it means:** the new monarch's own speeches already carry the right weight in X13. Leaning further on them loses the predecessor's words that do come back. At a change of monarch those return far more often than never (the every-word table above: about one in four even when the new monarch has not used them yet). It held in the 1970s, and more clearly in the King's own 2025 speech.
+- **What it means:** the new monarch's own speeches already carry the right weight in X13. Leaning further on them loses the predecessor's words that do come back. At a change of monarch those return far more often than never (the every-word table above: about one in four of the words the predecessor said in four or more of ten speeches, even when the new monarch has not used them yet; about one in ten of all the predecessor's words). It held in the 1970s, and more clearly in the King's own 2025 speech.
 - **The owner's steer is applied in the pick rule instead.** From the list of 27 December on, a pick must also pass the view of the King's own speeches (`scripts/picks.py --own-view`). At the prices of 14 December this removes Arbejde/-t at 1.5 (it needs 1.53). The other five picks of 15 December pass.
+
+## X15: the word ratings redone by two new raters
+
+`experiments/X15a-ratings-pooled.json`, `X15b-ratings-new-only.json`, `X15c-ratings-pooled-without-register.json` (rules committed before any new rating existed).
+
+On 21 December 2026 the owner asked for the parts of the analysis that language-model agents wrote to be redone with the newer model generation. The statistical models have no such part except the word properties of version 2, which rest on two raters. Two new raters get the same brief and one list of all 1,035 selections rated so far.
+
+- **X15a** pools the four raters and is the only candidate for a version 3. Its rule is X06's, with version 2 as the base.
+- **X15b** (the new raters alone) and **X15c** (pooled, without the register rating) are descriptive. X15c is there because register is where a rater who knows the old speeches can leak them, and a newer model may know them better.
+
+**Result: the rule is not met, so there is no version 3.**
+
+- Four raters are no better than two. Averaging would help if the ratings were noisy, and they are not: the new raters agree with each other (correlation 0.91 to 0.95) and with the old ones (0.85 to 0.95).
+- The new raters alone are slightly worse than the old ones, by about half a percent. A newer model generation is not a better judge of these words.
+- This supports version 2: its gain does not hang on which two raters were asked.
+- **Blindness.** The new raters had seen the names of the six picks of 15 December. Those words keep their first ratings here (`data/processed/word_lists/not_blind_2026-12-21.json`). One rater also reported raising the register rating of Nytårsønsker because the monarch uses the word, which the brief forbids. It is the leak described under X06, seen in the open, and a reason to keep reading that gain as an upper bound.
 
 ## Still open
 

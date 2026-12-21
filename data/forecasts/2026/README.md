@@ -51,10 +51,23 @@ Same models and betting rule; inputs to 20 December and a third panel round.
 - **New selections:** 11 had no tags from an earlier year (for example Medmenneske / Medmennesket / Medmennesker, Militær/-et, Våbenhvile and Dronningen). Two taggers and two raters scored them (`data/processed/word_tags_2026-12-20.csv`, `word_properties_2026-12-20.csv`); the taggers agreed on the word type for 9 of 11. None of the 11 passes the betting rule.
 - The members of these rounds ran at the default reasoning effort; the round of 14 December on the added selections ran at high effort.
 
+## Panel round 4, 21 December 2026
+
+The agent-written inputs were redone with a newer model generation at the owner's request. Year record, prices, brief and lists are those of round 3; only the panel members are new. The statistical models did not change, and neither did any of their probabilities.
+
+- **Listed selections** (`panel/panel_2026-12-21.csv`): the panel expects 75.1 of 594 said (71.8 in round 3); the members are at 78.4, 73.1 and 75.6. The two rounds correlate 0.98 in log-odds.
+  - **Largest moves up:** Miste/-t 0.19 → 0.38, Student/-er 0.04 → 0.22, Fællesskab/-et 0.43 → 0.59, Sammenhold 0.16 → 0.30, Kunstig intelligens 0.13 → 0.25, Krig/-en 0.80 → 0.92, Ukraine 0.64 → 0.75.
+  - **Largest moves down:** Christian 0.23 → 0.12, Dagligdag/-en 0.46 → 0.36, NATO 0.78 → 0.69.
+- **Selections priced after the lists** (`panel/panel_added_2026-12-21.csv`): 11.5 of 161 (11.0 before). Sorg/Sorgen 0.17 → 0.32.
+- **Not blind to seven entries.** The members had seen the names of the six picks of 15 December, though no price or probability. For those entries `p_panel` keeps round 3's answer, marked in `carried_over_from`; their own answers stay in the file. Do not read round 4 as a second opinion on the picks.
+- **Which round is better** is not known. The forecast uses the latest one, by a rule older than this round, and the post-mortem scores every round side by side.
+- New word ratings were tested as a possible version 3 and dropped (X15 in `docs/experiments.md`).
+- `count_markets.csv` now holds the 24 lines on offer on 20 December. MARY has no estimate.
+
 | File | Content |
 |---|---|
 | `word_probabilities.csv` | One row per distinct selection on the 2026 lists: probability of being said from the baseline blend (`p_B3`), the model without the King's own speeches (`p_E1T`) and the final model (`p_E4`), with the signals behind it |
-| `count_markets.csv` | Over/under lines: expected count, the King's and Queen's last five counts, model probability, and the same pulled halfway toward 50% (run 7 found the raw value overconfident) |
+| `count_markets.csv` | Over/under lines on offer at the latest price collection: expected count, the King's and Queen's last five counts, model probability, and the same pulled halfway toward 50% (run 7 found the raw value overconfident) |
 | `combinations.csv` | "All of these are said" markets: each word's probability, their product (as if independent) and the smallest of them (the upper bound). The truth lies between; words in one combination usually rise and fall together |
 
 | `panel/` | The panel: three independent Opus agents who read the 2026 year record, the King's speeches and the 2026 government texts, without prices or model output. `brief.md` is what they were asked; `panel_<date>.csv` holds each member's probability and reasons and their average (in log-odds); `outline_*.md` is the speech each expected; `panel_added_<date>.csv`, `brief_added_<date>.md` and `outline_added_*.md` are the same for the selections priced after the lists |

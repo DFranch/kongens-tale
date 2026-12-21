@@ -255,5 +255,5 @@ What this shows:
 
 ## The locked run (7 December 2026)
 
-Made once, after the reproducibility work was merged. Results and what they mean: [locked-run.md](locked-run.md). In short: the final model beats the baseline by 3.6% in log loss overall and 4.7% on rarely said words, in five of six years; the betting rule about breaks even at realistic prices while betting on everything loses 56–67%.
+Made once, after the reproducibility work was merged. Results and what they mean: [locked-run.md](locked-run.md). In short: the final model beats the baseline by 3.6% in log loss overall and 4.7% on rarely said words, in five of six years by Brier score and four of six by log loss; the betting rule about breaks even at realistic prices while betting on everything loses 56–67%.
 

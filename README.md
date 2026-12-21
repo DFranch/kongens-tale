@@ -8,6 +8,7 @@ Predicting which words the King of Denmark will say in the New Year's speech, an
 - [docs/locked-run.md](docs/locked-run.md): what that test showed.
 - [docs/experiments.md](docs/experiments.md): what has been tried since, on development years only, and the versions that came out of it.
 - [docs/postmortem-plan.md](docs/postmortem-plan.md): what will be scored after the speech, fixed before it.
+- [docs/review-2026-12-21.md](docs/review-2026-12-21.md): an independent review of the code and the method, and what was corrected.
 - [docs/reproducibility.md](docs/reproducibility.md): how to recompute every result from a fresh copy and what cannot be recomputed.
 
 Stakes, bankroll and account details are never stored in this repo.

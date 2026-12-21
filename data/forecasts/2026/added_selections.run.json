@@ -1,12 +1,12 @@
 {
   "command": "scripts/forecast_added.py 2026",
-  "run_at_utc": "2026-12-20T20:26:47Z",
+  "run_at_utc": "2026-12-21T21:13:25Z",
   "git": {
-    "commit": "7b373d0d7492f77314803a3fed0f5fbfd5b3ee57",
+    "commit": "d682799038aa2815f443825c77c79e44c4c6405b",
     "uncommitted_changes": true
   },
   "inputs": {
-    "fingerprint": "22c6209881156c9f1ddd123e4c1bae068355de87b7605a4322ea83e6d49875ec",
+    "fingerprint": "9a892bb797326c4e6215fec2ee35031b53b3e6bee9b6ea5a577a0978c96d6225",
     "texts_checked": 310,
     "texts_missing": [],
     "texts_changed": []
@@ -17,6 +17,6 @@
     "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39"
   },
   "outputs": {
-    "data/forecasts/2026/added_selections.csv": "964bbdadacaa0c73b11d5f717ac664e4eead1f250e0fe7290fc7679fd6ab6c38"
+    "data/forecasts/2026/added_selections.csv": "d3bb0abb20c83489447dfac5cf4da85bc298794d710c718350c0c9c88f2c7db3"
   }
 }

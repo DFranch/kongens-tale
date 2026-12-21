@@ -1,6 +1,6 @@
 """The pre-registered pick list: which selections to bet, at which price, before the speech. No stakes.
 
-Usage: PYTHONPATH=src python scripts/picks.py DATE --books BOOK [BOOK ...] [--edge EDGE_CSV] [--own-view] [--force]
+Usage: PYTHONPATH=src python scripts/picks.py DATE --books BOOK [BOOK ...] [--edge EDGE_CSV] [--own-view] [--panel-required] [--force]
 
 Reads the probabilities of an edge table (default: the latest data/forecasts/2026/edge/edge_*.csv) and the
 latest price of each selection at the named bookmakers (the first named wins a tie). A selection is picked when,
@@ -12,7 +12,10 @@ at that price,
   4. with --own-view: the rule also passes on the view of the King's own speeches (X13, `p_v2_change`). The owner
      asked on 15 December 2026 for the King's speeches to weigh above Margrethe II's; X14 found no support for a
      larger weight in the blend itself (experiments/X14-own-speeches-weight.json), so the steer is applied here,
-     from the list of 27 December on.
+     from the list of 27 December on;
+  5. with --panel-required: the panel on its own is above the market's 1/odds, with no way round it (the owner's
+     steer of 10 December 2026). Rule 2's other route, all six views, is then closed: the six are
+     close to one opinion, because all of them rest on the same word history (docs/review-2026-12-21.md).
 Selections that share an accepted wording are picked once, at the higher value. Every selection that meets rule 1
 is written, with `picked` = 1 or 0 and the rule it fails, so the list can be checked against what was left out.
 `min_odds` is the lowest price at which rule 1 (and rule 4, with --own-view) still passes: below it, do not bet.
@@ -52,6 +55,7 @@ def main() -> int:
     ap.add_argument("--books", nargs="+", required=True)
     ap.add_argument("--edge")
     ap.add_argument("--own-view", action="store_true")
+    ap.add_argument("--panel-required", action="store_true")
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
     started_from = provenance.git_state()
@@ -88,7 +92,8 @@ def main() -> int:
         blended = min(betting.blended(views["v1_panel"], odds), betting.blended(views["v2_panel"], odds))
         value_low = betting.blended(float(r["p_low_v2"]), odds) * odds
         own_view = x13 is not None and betting.should_bet(x13, odds, feats)
-        fails = ([] if panel_above or all_six else ["panel below market and not all six views"]) + \
+        fails = (["panel below market"] if args.panel_required and not panel_above else
+                 [] if panel_above or all_six else ["panel below market and not all six views"]) + \
                 ([] if value_low > 1 else ["below break-even at the low end of v2's range"]) + \
                 ([] if own_view or not args.own_view else ["fails the view of the King's own speeches"])
         lines.append({
@@ -123,7 +128,8 @@ def main() -> int:
     provenance.write_run_record(out.with_suffix(".run.json"),
                                 shlex.join(["scripts/picks.py", args.date, "--books", *args.books,
                                             "--edge", str(edge.relative_to(ROOT))]
-                                           + (["--own-view"] if args.own_view else [])),
+                                           + (["--own-view"] if args.own_view else [])
+                                           + (["--panel-required"] if args.panel_required else [])),
                                 [out], git=started_from)
     picked = [l for l in lines if l["picked"]]
     print(f"{len(picked)} picks of {len(lines)} selections passing the rule on all four views: "

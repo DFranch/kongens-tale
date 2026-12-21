@@ -1,0 +1,7 @@
+experiment,test_years,segment,observations,said,log_loss_base,log_loss_candidate,log_loss_skill,log_loss_skill_low,log_loss_skill_high,brier_base,brier_candidate,brier_skill,brier_skill_low,brier_skill_high,slope_base,slope_candidate
+X15a-ratings-pooled,1990-2019,all,17820,1413,0.16134,0.16153,-0.0012,-0.0032,0.0010,0.04780,0.04787,-0.0013,-0.0029,0.0004,0.940,0.941
+X15a-ratings-pooled,1990-2019,base rate under 20%,16005,563,0.10981,0.10991,-0.0009,-0.0039,0.0019,0.02898,0.02901,-0.0012,-0.0027,0.0004,0.974,0.978
+X15a-ratings-pooled,1990-2019,never said before,12066,92,0.03841,0.03840,0.0003,-0.0077,0.0079,0.00743,0.00743,0.0008,-0.0011,0.0026,1.176,1.217
+X15a-ratings-pooled,2008-2019,all,7128,720,0.19218,0.19245,-0.0014,-0.0048,0.0017,0.05849,0.05865,-0.0027,-0.0053,-0.0001,0.914,0.914
+X15a-ratings-pooled,2008-2019,base rate under 20%,6324,308,0.13560,0.13564,-0.0004,-0.0046,0.0032,0.03743,0.03750,-0.0020,-0.0042,-0.0000,0.974,0.978
+X15a-ratings-pooled,2008-2019,never said before,4556,39,0.04361,0.04337,0.0056,-0.0078,0.0178,0.00837,0.00836,0.0009,-0.0017,0.0035,1.039,1.100

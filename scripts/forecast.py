@@ -29,6 +29,7 @@ MODELS = ("B3", "E1T", "E4")
 FINAL = "E4"
 PANEL_WEIGHT = 1 / 3   # weight of the language-model panel against the final model, in log-odds; capped until it has a track record
 COUNT_PATTERN = re.compile(r"^(?P<word>.+?) nævnes (?P<side>over|under) (?P<line>\d+,\d) gange$")
+COUNT_MODEL_UNFIT = {"MARY": "no estimate: the model averages over years before Mary was queen"}
 COMBINATION_PATTERN = re.compile(r"^(?P<words>.+?) nævnes alle i Nytårstalen$")
 
 
@@ -51,6 +52,21 @@ def other_markets(year: int) -> tuple[list[dict], list[dict]]:
                     combo_rows[key] = {"bookmaker": book["bookmaker"], "selection": o["selection"],
                                        "words": [w.strip() for w in m["words"].split("&")]}
     return list(count_rows.values()), list(combo_rows.values())
+
+
+def current_count_lines(year: int) -> list[dict]:
+    """The over/under lines on offer at the latest price collection, for count_markets.csv.
+
+    Kept apart from other_markets(), whose lines of 7 December also feed the vocabulary the frozen models train on:
+    reading the snapshots there would change the models."""
+    for path in sorted((ROOT / "data/markets/snapshots").glob("prices_*.json"), reverse=True):
+        rows = [{"bookmaker": book["bookmaker"], "selection": o["selection"], "word": m["word"], "side": m["side"],
+                 "line": float(m["line"].replace(",", "."))}
+                for book in json.loads(path.read_text(encoding="utf-8"))["bookmakers"] for o in book.get("odds", [])
+                if o.get("speech_year") == year and o.get("market") == "count" and (m := COUNT_PATTERN.match(o["selection"]))]
+        if rows:
+            return rows
+    return other_markets(year)[0]
 
 
 def load_panel(out: Path) -> dict[frozenset, float]:
@@ -107,18 +123,23 @@ def main() -> int:
                         "" if r.preds["panel"] is None else f"{r.preds['panel']:.4f}", f"{r.preds['forecast']:.4f}"])
 
     corpus = bt.load_corpus(year)
-    history = bt.History(corpus, sorted({c["word"] for c in count_markets}))
+    count_lines = current_count_lines(year)
+    history = bt.History(corpus, sorted({c["word"] for c in count_lines}))
     lengths = {y: len(corpus.tokens(y)) for y in corpus.years}
     with (out / "count_markets.csv").open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
-        w.writerow(["bookmaker", "selection", "expected_count", "counts_last5", "p_model", "p_model_shrunk"])
-        for c in count_markets:
+        w.writerow(["bookmaker", "selection", "expected_count", "counts_last5", "p_model", "p_model_shrunk", "note"])
+        for c in count_lines:
             counts = {y: history.count[c["word"], y] for y in corpus.years}
+            if c["word"] in COUNT_MODEL_UNFIT:
+                w.writerow([c["bookmaker"], c["selection"], "", " ".join(str(counts[y]) for y in corpus.years[-5:]),
+                            "", "", COUNT_MODEL_UNFIT[c["word"]]])
+                continue
             dist = ct.distribution(counts, lengths, year)
             over = ct.prob_over(dist, c["line"])
             p = over if c["side"] == "over" else 1 - over
             w.writerow([c["bookmaker"], c["selection"], f"{ct.expected_count(counts, lengths, year):.2f}",
-                        " ".join(str(counts[y]) for y in corpus.years[-5:]), f"{p:.3f}", f"{ct.shrink(p):.3f}"])
+                        " ".join(str(counts[y]) for y in corpus.years[-5:]), f"{p:.3f}", f"{ct.shrink(p):.3f}", ""])
 
     with (out / "combinations.csv").open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
@@ -134,7 +155,7 @@ def main() -> int:
         provenance.write_run_record(out / "run.json", f"scripts/forecast.py {year}",
                                     [out / name for name in ("word_probabilities.csv", "count_markets.csv",
                                                              "combinations.csv")], git=started_from)
-    print(f"Wrote {out}: {len(listed)} selections, {len(count_markets)} count lines, {len(combos)} combinations")
+    print(f"Wrote {out}: {len(listed)} selections, {len(count_lines)} count lines, {len(combos)} combinations")
     return 0
 
 
