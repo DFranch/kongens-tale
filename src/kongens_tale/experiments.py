@@ -72,16 +72,21 @@ def word_properties() -> dict[frozenset, dict[str, float]]:
 
 
 def word_properties_round_2() -> dict[frozenset, dict[str, float]]:
-    """The second round of ratings (two new taggers, the same brief), on the same scales as word_properties()."""
+    """The second round of ratings (two new taggers, the same brief), on the same scales as word_properties().
+
+    Selections the taggers were not blind to are left out, so their first ratings are used."""
     path = bt.PROCESSED / "word_ratings_round_2.csv"
     if not path.exists():
         return {}
+    skip = {frozenset(bt.accepted_forms(s)) for s in json.loads(
+        (bt.PROCESSED / "word_lists/not_blind_2026-12-21.json").read_text(encoding="utf-8"))["selections"]}
     with path.open(encoding="utf-8") as fh:
         return {frozenset(bt.accepted_forms(row["selection"])): {
             "prop_register": (float(row["register"]) - 1) / 4,
             "prop_specificity": (float(row["specificity"]) - 1) / 4,
             "prop_polarity": float(row["polarity"]),
-            "prop_everyday": (float(row["everyday"]) - 1) / 4} for row in csv.DictReader(fh)}
+            "prop_everyday": (float(row["everyday"]) - 1) / 4}
+            for row in csv.DictReader(fh) if frozenset(bt.accepted_forms(row["selection"])) not in skip}
 
 
 def related_words() -> dict[frozenset, list[str]]:

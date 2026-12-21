@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-21",
+ "what_happened": "The agents of 21 December 2026 (panel round 4, word raters C and D) were started from a session in which the coordinator had named the six picks of 15 December in a question to the owner. That exchange was copied into every agent's start-up context, against the brief's blindness rule. Both raters confirmed it. No prices or probabilities were in it.",
+ "selections": [
+  "Historie/-r",
+  "Økonomiske",
+  "Jord/-en",
+  "Far",
+  "Nytårsønsker",
+  "Arbejde/-t",
+  "Arbejde"
+ ],
+ "rule": "Panel round 4 keeps round 3's p_panel for these selections (the members' own answers stay in the file). X15 keeps the first round's word ratings for them."
+}
