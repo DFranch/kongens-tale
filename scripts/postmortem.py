@@ -55,6 +55,30 @@ def scores(rows: list[dict]) -> list[list]:
     return table
 
 
+def panel_rounds(folder: Path, tokens: list[str]) -> list[list]:
+    """Every panel round against the text, and the average (in log-odds) of the last two. Main rounds and rounds on
+    the selections priced after the lists are kept apart; rounds of one kind are scored on the selections they all rated."""
+    table = []
+    logit = lambda p: math.log(p / (1 - p))
+    for label, pattern in (("listed", "panel_2*.csv"), ("added", "panel_added_*.csv")):
+        rounds = {p.stem.rsplit("_", 1)[1]: {frozenset(accepted_forms(r["selection"])): (r["selection"], float(r["p_panel"]))
+                                             for r in read(p)} for p in sorted(folder.glob(pattern))}
+        if not rounds:
+            continue
+        common = set.intersection(*(set(r) for r in rounds.values()))
+        ps = {date: {f: r[f][1] for f in common} for date, r in rounds.items()}
+        if len(ps) > 1:
+            a, b = sorted(ps)[-2:]
+            ps[f"average of {a} and {b}"] = {f: 1 / (1 + math.exp(-(logit(ps[a][f]) + logit(ps[b][f])) / 2)) for f in common}
+        latest = rounds[max(rounds)]
+        said = {f: int(count_occurrences(latest[f][0], tokens) > 0) for f in common}
+        for name, p in ps.items():
+            table.append([label, name, len(common), sum(said.values()), f"{sum(p.values()):.1f}",
+                          f"{sum((p[f] - said[f]) ** 2 for f in common) / len(common):.4f}",
+                          f"{-sum(math.log(p[f]) if said[f] else math.log(1 - p[f]) for f in common) / len(common):.4f}"])
+    return table
+
+
 def main() -> int:
     year = int(sys.argv[1]) if len(sys.argv) > 1 else 2026
     rehearsal = "--rehearse" in sys.argv
@@ -110,6 +134,9 @@ def main() -> int:
         print(f"{'segment':46s} {'source':9s} {'n':>4s} {'said':>5s} {'expected':>9s} {'Brier':>7s} {'log loss':>9s}")
         for line in table:
             print(f"{line[0]:46s} {line[1]:9s} {line[2]:4d} {line[3]:5d} {line[4]:>9s} {line[5]:>7s} {line[6]:>9s}")
+        print("\nThe panel's rounds against each other (docs/postmortem-plan.md, question 7):")
+        for line in panel_rounds(ROOT / f"data/forecasts/{year}/panel", tokens):
+            print(f"  {line[0]:7s} {line[1]:39s} {line[2]:4d} {line[3]:5d} {line[4]:>9s} {line[5]:>7s} {line[6]:>9s}")
         print("\nNever-said words that were said:",
               ", ".join(r["selection"] for r in rows if r["never_said"] and r["said"]) or "none")
         print("\nBy how often the King had said the selection in his own New Year's speeches "
