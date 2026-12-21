@@ -50,6 +50,9 @@ Log-loss skill of the candidate over v1, in percent, with 95% interval. Test yea
 | X11 | **v2 = v1 + word properties + calibration step** | **+2.2 (1.5 to 2.8)** | **+3.0 (2.2 to 3.8)** | **+8.0 (5.9 to 10.2)** | v2 |
 | X13 | v2 blended with the change-of-monarch relation (against v2; test years 1974–1981, see below) | +1.2 (−0.3 to 2.5) | | | Yes, as an edge-table view |
 | X14 | A larger weight on the new monarch's own speeches in X13's blend (against X13; test years 1974–1981, see below) | 0.0: the weight chosen is always 0.5 | | | No; the owner's steer goes into the pick rule |
+| X15a | Word properties averaged over four raters instead of two (against v2) | −0.1 (−0.3 to 0.1) | −0.1 (−0.4 to 0.2) | +0.0 (−0.8 to 0.8) | No |
+| X15b | … from the two new raters alone (against v2) | −0.5 (−1.0 to −0.1) | −0.6 (−1.2 to −0.1) | −1.1 (−2.7 to 0.4) | (descriptive) |
+| X15c | … pooled, without the register rating (against v2's ratings without it) | −0.1 (−0.2 to 0.1) | −0.1 (−0.3 to 0.1) | −0.7 (−1.4 to −0.0) | (descriptive) |
 
 
 ### Reading the results
@@ -255,6 +258,13 @@ On 21 December 2026 the owner asked for the parts of the analysis that language-
 
 - **X15a** pools the four raters and is the only candidate for a version 3. Its rule is X06's, with version 2 as the base.
 - **X15b** (the new raters alone) and **X15c** (pooled, without the register rating) are descriptive. X15c is there because register is where a rater who knows the old speeches can leak them, and a newer model may know them better.
+
+**Result: the rule is not met, so there is no version 3.**
+
+- Four raters are no better than two. Averaging would help if the ratings were noisy, and they are not: the new raters agree with each other (correlation 0.91 to 0.95) and with the old ones (0.85 to 0.95).
+- The new raters alone are slightly worse than the old ones, by about half a percent. A newer model generation is not a better judge of these words.
+- This supports version 2: its gain does not hang on which two raters were asked.
+- **Blindness.** The new raters had seen the names of the six picks of 15 December. Those words keep their first ratings here (`data/processed/word_lists/not_blind_2026-12-21.json`). One rater also reported raising the register rating of Nytårsønsker because the monarch uses the word, which the brief forbids. It is the leak described under X06, seen in the open, and a reason to keep reading that gain as an upper bound.
 
 ## Still open
 
