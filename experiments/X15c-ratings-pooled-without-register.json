@@ -1,0 +1,31 @@
+{
+  "id": "X15c-ratings-pooled-without-register",
+  "date": "2026-12-21",
+  "hypothesis": "The pooled ratings without the register rating, against the old ratings without it. Register is where a rater's knowledge of the test-year speeches can leak in, and a newer rater may know them better. A gain that vanishes here should be read as possible leakage.",
+  "source_of_idea": "The owner asked on 21 December 2026 for the parts of the analysis written by language-model agents to be redone with the newer model generation. X06 showed the word properties to be the one clear gain, and they rest on two raters.",
+  "test_years": [
+    1990,
+    2019
+  ],
+  "periods": [
+    [
+      2008,
+      2019
+    ]
+  ],
+  "base": {
+    "model": "E4",
+    "add": [
+      "properties_without_register"
+    ],
+    "calibrate": true
+  },
+  "candidate": {
+    "model": "E4",
+    "add": [
+      "properties_pooled_without_register"
+    ],
+    "calibrate": true
+  },
+  "decision_rule": "Descriptive only: it cannot become a version, whatever it shows. Written before the new ratings existed."
+}

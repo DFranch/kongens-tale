@@ -35,12 +35,17 @@ PROPERTY_FEATURES = ("prop_register", "prop_specificity", "prop_polarity", "prop
 NEIGHBOUR_FEATURES = ("nb_rate_10", "nb_last", "nb_gov", "nb_news", "never_x_nb_rate_10", "never_x_nb_gov")
 NEIGHBOUR_STEM_FEATURES = tuple(f"{name}_stem" for name in NEIGHBOUR_FEATURES)
 CURVE_FEATURES = ("sq_rate_all", "sq_rate_10", "sq_rate_recency", "last1_x_rate_10", "sq_gap")
+# the same six features from the second round of ratings alone, and from the mean of both rounds (X15)
+PROPERTY_R2_FEATURES = tuple(f"{name}_r2" for name in PROPERTY_FEATURES)
+PROPERTY_POOLED_FEATURES = tuple(f"{name}_pooled" for name in PROPERTY_FEATURES)
 EXTRA_GROUPS = {
     "curves": CURVE_FEATURES,
     "proximity": ("never_x_proximity",),
     "neighbours": NEIGHBOUR_FEATURES, "neighbours_stem": NEIGHBOUR_STEM_FEATURES,
     "register": REGISTER_FEATURES, "register_never": REGISTER_NEVER_FEATURES, "regime": REGIME_FEATURES,
     "properties": PROPERTY_FEATURES,
+    "properties_r2": PROPERTY_R2_FEATURES, "properties_pooled": PROPERTY_POOLED_FEATURES,
+    "properties_pooled_without_register": tuple(n for n in PROPERTY_POOLED_FEATURES if "register" not in n),
     "properties_register_only": ("prop_register", "never_x_register"),
     "properties_without_register": ("prop_specificity", "prop_polarity", "prop_everyday", "never_x_everyday"),
 }
@@ -66,6 +71,19 @@ def word_properties() -> dict[frozenset, dict[str, float]]:
     return out
 
 
+def word_properties_round_2() -> dict[frozenset, dict[str, float]]:
+    """The second round of ratings (two new taggers, the same brief), on the same scales as word_properties()."""
+    path = bt.PROCESSED / "word_ratings_round_2.csv"
+    if not path.exists():
+        return {}
+    with path.open(encoding="utf-8") as fh:
+        return {frozenset(bt.accepted_forms(row["selection"])): {
+            "prop_register": (float(row["register"]) - 1) / 4,
+            "prop_specificity": (float(row["specificity"]) - 1) / 4,
+            "prop_polarity": float(row["polarity"]),
+            "prop_everyday": (float(row["everyday"]) - 1) / 4} for row in csv.DictReader(fh)}
+
+
 def related_words() -> dict[frozenset, list[str]]:
     """Accepted forms -> words from the same field of meaning, listed by two taggers (both lists joined)."""
     path = bt.PROCESSED / "related_words.csv"
@@ -85,6 +103,7 @@ class Extra:
         self.h = history
         self.vocabulary_year = vocabulary_year
         self.properties = word_properties()
+        self.properties_r2 = word_properties_round_2()
         self.first = history.corpus.years[0]
         # related words: which texts hold each of them, as the exact word and as the beginning of a word
         self.related = related_words()
@@ -137,12 +156,15 @@ class Extra:
         out.update(early=early, regime_shift=early * (bt.logit(own_rate) - feats["logit_rate_10"]),
                    regime_dropped=early * float(dropped), early_x_rate=early * feats["logit_rate_10"])
         # word properties rated by taggers
-        props = self.properties.get(frozenset(bt.accepted_forms(sel)),
-                                    {"prop_register": 0.5, "prop_specificity": 0.5, "prop_polarity": 0.0,
-                                     "prop_everyday": 0.5})
-        out.update(props)
-        out["never_x_register"] = feats["never_said"] * props["prop_register"]
-        out["never_x_everyday"] = feats["never_said"] * props["prop_everyday"]
+        unrated = {"prop_register": 0.5, "prop_specificity": 0.5, "prop_polarity": 0.0, "prop_everyday": 0.5}
+        forms = frozenset(bt.accepted_forms(sel))
+        props = self.properties.get(forms, unrated)
+        second = self.properties_r2.get(forms, props)
+        for suffix, values in (("", props), ("_r2", second),
+                               ("_pooled", {k: (props[k] + second[k]) / 2 for k in unrated})):
+            out.update({f"{k}{suffix}": v for k, v in values.items()})
+            out[f"never_x_register{suffix}"] = feats["never_said"] * values["prop_register"]
+            out[f"never_x_everyday{suffix}"] = feats["never_said"] * values["prop_everyday"]
         # related words: how much of the word's field of meaning is in earlier speeches and in this year's other texts
         words = self.related.get(frozenset(bt.accepted_forms(sel)), [])
         last10 = past[-10:]

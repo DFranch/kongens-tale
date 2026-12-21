@@ -247,6 +247,15 @@ For information only, the King's own second speech (2025, a year already seen): 
 - **What it means:** the new monarch's own speeches already carry the right weight in X13. Leaning further on them loses the predecessor's words that do come back. At a change of monarch those return far more often than never (the every-word table above: about one in four even when the new monarch has not used them yet). It held in the 1970s, and more clearly in the King's own 2025 speech.
 - **The owner's steer is applied in the pick rule instead.** From the list of 27 December on, a pick must also pass the view of the King's own speeches (`scripts/picks.py --own-view`). At the prices of 14 December this removes Arbejde/-t at 1.5 (it needs 1.53). The other five picks of 15 December pass.
 
+## X15: the word ratings redone by two new raters
+
+`experiments/X15a-ratings-pooled.json`, `X15b-ratings-new-only.json`, `X15c-ratings-pooled-without-register.json` (rules committed before any new rating existed).
+
+On 21 December 2026 the owner asked for the parts of the analysis that language-model agents wrote to be redone with the newer model generation. The statistical models have no such part except the word properties of version 2, which rest on two raters. Two new raters get the same brief and one list of all 1,035 selections rated so far.
+
+- **X15a** pools the four raters and is the only candidate for a version 3. Its rule is X06's, with version 2 as the base.
+- **X15b** (the new raters alone) and **X15c** (pooled, without the register rating) are descriptive. X15c is there because register is where a rater who knows the old speeches can leak them, and a newer model may know them better.
+
 ## Still open
 
 - The level of never-said words on a fresh list (above). The 2026 speech will show how large the gap is on a list in its own year.

@@ -26,6 +26,7 @@ If the forecasts are refreshed before the speech (new prices, a second panel rou
 4. **What did the fixed betting rule do?** Bets, wins and return per unit for each version, with and without the panel, against betting on everything priced. A handful of bets is luck in either direction; the number is recorded, not celebrated or mourned.
 5. **Do the King's own habits take over as fast as in 1972?** For selections the predecessor said, grouped by how many of his own two speeches the King said them in: said against expected by each version, the panel and the change-of-monarch reference (`results/monarch_change_words.csv`). On 7 December, of the 127 such selections the King had said in neither speech, v1 expected 19, v2 21 and the reference 17, and the panel 10; this shows who was right.
 6. **Count markets and combinations:** which lines won, against the model's probability and the joint estimate.
+7. **Did the newer panel do better?** (Added on 21 December 2026, before round 4 was run.) Rounds 3 and 4 had the same brief, year record and lists and differ only in the members' model generation. Log loss, Brier score and expected number said for both, and for their average, on the 594 listed and the 161 added selections. One speech cannot settle it; the number is recorded.
 
 ## What it must not be used for
 

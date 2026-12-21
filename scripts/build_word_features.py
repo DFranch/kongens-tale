@@ -10,6 +10,8 @@ Output: data/processed/word_properties.csv          mean of the two ratings, and
 Later lists: data/processed/word_lists/selections_<DATE>.json with word_properties/{A,B}_<DATE>.json give
         data/processed/word_properties_<DATE>.csv, in the same format (selections priced after the first lists),
         and word_tags/{A,B}_<DATE>.json give data/processed/word_tags_<DATE>.csv in the format of word_tags.csv.
+Second round: data/processed/word_lists/ratings_round_2.json (every selection rated so far, one list) with
+        word_properties/{C,D}_round_2.json give data/processed/word_ratings_round_2.csv, used only by X15.
 The briefs are in docs/agent-briefs/ (rate-word-properties.md, list-related-words.md).
 """
 from __future__ import annotations
@@ -61,6 +63,18 @@ def main() -> int:
                 w.writerow([item["selection"], *[(x[p] + y[p]) / 2 for p in PROPERTIES],
                             *[x[p] for p in PROPERTIES], *[y[p] for p in PROPERTIES]])
         print(f"word_properties_{date}.csv: {len(listed)} selections")
+    second = [PROCESSED / "word_properties" / f"{name}_round_2.json" for name in "CD"]
+    if all(p.exists() for p in second):
+        listed = json.loads((PROCESSED / "word_lists/ratings_round_2.json").read_text(encoding="utf-8"))
+        c, d = (json.loads(p.read_text(encoding="utf-8")) for p in second)
+        assert [x["id"] for x in c] == [x["id"] for x in d] == [x["id"] for x in listed], "round 2: ids do not match"
+        with (PROCESSED / "word_ratings_round_2.csv").open("w", newline="", encoding="utf-8") as fh:
+            w = csv.writer(fh)
+            w.writerow(["selection", *PROPERTIES, *[f"{p}_c" for p in PROPERTIES], *[f"{p}_d" for p in PROPERTIES]])
+            for item, x, y in zip(listed, c, d):
+                w.writerow([item["selection"], *[(x[p] + y[p]) / 2 for p in PROPERTIES],
+                            *[x[p] for p in PROPERTIES], *[y[p] for p in PROPERTIES]])
+        print(f"word_ratings_round_2.csv: {len(listed)} selections")
     for later in sorted((PROCESSED / "word_lists").glob("selections_*.json")):
         date = later.stem.removeprefix("selections_")
         tags = [PROCESSED / "word_tags" / f"{name}_{date}.json" for name in "AB"]
