@@ -2,6 +2,8 @@
 
 Run once, on 7 December 2026, from commit `ee9fa10`, exactly as fixed in [locked-run-protocol.md](locked-run-protocol.md). Full output: `data/forecasts/locked/` (`report.txt`, `predictions.csv`, `run.json`). Nothing in the model or the betting rule has been changed since.
 
+> **Corrected on 21 December 2026** after an independent review ([review-2026-12-21.md](review-2026-12-21.md)); the results themselves are unchanged. (1) "Five of the six years" holds for the Brier score; in log loss it is four. (2) Letland is hindsight, not an edge: no collected 2025 list offered it, and it was in the test only because the 2026 lists do. Without it gate 2b passes at +1% on 19 bets. (3) The model is too sure between 0.80 and 0.88, not above.
+
 ## Verdict
 
 **The gates pass, but the evidence for a betting profit is thin.** The final model predicts better than the baseline in five of the six years and avoids the bookmakers' worst prices. At realistic prices the betting rule roughly breaks even, where betting on everything loses more than half the money. It does not show a profit one could rely on.

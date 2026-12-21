@@ -305,6 +305,7 @@ def _forecast_rows(spec: dict, year: int, selections: list[str],
     if year in corpus.years:
         raise ValueError(f"The {year} speech already exists.")
     history = bt.History(corpus, selections, year)
+    history.events = bt.EventContext(year)   # the record of the year being forecast, as in the backtests
     train = bt.build_rows(history, corpus.years)
     prior = float(np.mean([history.said(s, y) for s in selections for y in corpus.years]))
     rows = [bt.Row(year, sel, -1, history.features(sel, year, prior)) for sel in selections]
@@ -313,6 +314,7 @@ def _forecast_rows(spec: dict, year: int, selections: list[str],
         r.feats.update(extra.features(r.selection, r.year, r.feats))
     if added:
         other = bt.History(corpus, added, year)
+        other.events = history.events
         more = [bt.Row(year, sel, -1, other.features(sel, year, prior)) for sel in added]
         other_extra = Extra(other, year)
         for r in more:

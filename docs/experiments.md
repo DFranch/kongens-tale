@@ -226,6 +226,7 @@ The development years hold no change of monarch, so this is scored on Margrethe 
 
 By year, where the blend applies: 1974 +4.6%, 1975 +4.1%, 1976 −4.1%, 1977 +4.3%, 1978 +2.7%, 1980 +2.9%, 1981 −1.8%.
 
+- **Added on 21 December 2026:** blending v2 with the plain baseline B3 instead does better on the same speeches (+3.9%, interval 0.2 to 6.6, 5 of 7 years). The gain comes from averaging, not from knowing about the change of monarch ([review-2026-12-21.md](review-2026-12-21.md)).
 - **The rule is met** (lower pooled log loss, better in 5 of 7 years), so the blend is added to the edge table as a view, `p_v2_change`, with the relation fitted on all of 1973–1981. v1 and v2 are unchanged.
 - **The evidence is weak.** The interval includes zero. It is one change of monarch, seven speeches, and a word model that in the 1970s lacks most of its present inputs (no government texts or news signals then). Read the view as a second opinion on the predecessor's words. It is not a better model.
 - It adds the most at the third and fourth speech, which is where Frederik X is in 2026.
@@ -247,7 +248,7 @@ The owner asked on 15 December 2026 for the King's speeches to weigh above Margr
 For information only, the King's own second speech (2025, a year already seen): v2 0.4273, weight 0.5 0.4227, weight 0.75 0.4469 (−5.7% against 0.5), weight 1.0 0.4870 (−15.2%). It did not enter the decision.
 
 - **The rule is not met**, so the view of the King's own speeches keeps weight 0.5.
-- **What it means:** the new monarch's own speeches already carry the right weight in X13. Leaning further on them loses the predecessor's words that do come back. At a change of monarch those return far more often than never (the every-word table above: about one in four even when the new monarch has not used them yet). It held in the 1970s, and more clearly in the King's own 2025 speech.
+- **What it means:** the new monarch's own speeches already carry the right weight in X13. Leaning further on them loses the predecessor's words that do come back. At a change of monarch those return far more often than never (the every-word table above: about one in four of the words she said in four or more of ten speeches, even when the new monarch has not used them yet; about one in ten of all her words). It held in the 1970s, and more clearly in the King's own 2025 speech.
 - **The owner's steer is applied in the pick rule instead.** From the list of 27 December on, a pick must also pass the view of the King's own speeches (`scripts/picks.py --own-view`). At the prices of 14 December this removes Arbejde/-t at 1.5 (it needs 1.53). The other five picks of 15 December pass.
 
 ## X15: the word ratings redone by two new raters

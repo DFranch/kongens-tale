@@ -472,12 +472,14 @@ def forecast(year: int, selections: list[str], models: tuple[str, ...], l2: floa
     if year in corpus.years:
         raise ValueError(f"The {year} speech already exists; use walk_forward to test on it.")
     history = History(corpus, selections, year)
+    history.events = EventContext(year)   # the record of the year being forecast, as in the backtests
     train = build_rows(history, corpus.years)
     past = corpus.years
     prior = float(np.mean([history.said(s, y) for s in selections for y in past]))
     rows = [Row(year, sel, -1, history.features(sel, year, prior)) for sel in selections]
     if extra:
         added = History(corpus, extra, year)
+        added.events = history.events
         rows += [Row(year, sel, -1, added.features(sel, year, prior)) for sel in extra]
     y = np.array([r.label for r in train], dtype=float)
     for name in models:

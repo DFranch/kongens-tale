@@ -28,6 +28,10 @@ If the forecasts are refreshed before the speech (new prices, a second panel rou
 6. **Count markets and combinations:** which lines won, against the model's probability and the joint estimate.
 7. **Did the newer panel do better?** (Added on 21 December 2026, before round 4 was run.) Rounds 3 and 4 had the same brief, year record and lists and differ only in the members' model generation. Log loss, Brier score and expected number said for both, and for their average, on the 594 listed and the 161 added selections. One speech cannot settle it; the number is recorded.
 
+8. **Do words from the King's other speeches of 2026 come back?** (Added on 21 December 2026, from the method review; no bet rests on it.) For the listed selections said in 1 to 3 of the last ten New Year's speeches: how many are said among those that also occur in his other Danish speeches of 2026 (`in_kings_other_speeches`) and among those that do not, against what the baseline, v1, v2 and the panel expected. In 2024 and 2025 the New Year's speeches repeated phrases from his other speeches of the same year more than from other years. The idea came from years already seen, so 2026 is its first test.
+
+The selections priced after the lists are scored in a segment of their own. Betting results cover listed and added selections, and every pick list in `predictions/2026/` is scored at the prices written in it. (Until 21 December the script left the added selections, the X13 view and the pick lists out.)
+
 ## What it must not be used for
 
 Nothing in the model is retuned on this one speech. Changes for 2027 start again from experiments on development years, with 2020–2026 as years that have been seen.

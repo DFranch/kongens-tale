@@ -7,7 +7,9 @@ Needs the published text in data/raw/speeches/text/<YEAR>.txt (with its manifest
 without it. Reads only files committed before the speech:
   data/forecasts/<YEAR>/word_probabilities.csv        version 1, the panel, both combined, the baseline
   data/forecasts/<YEAR>-v2/word_probabilities.csv     version 2, alone and combined with the panel
+  data/forecasts/<YEAR>/added_selections.csv          the same for the selections priced after the lists
   data/forecasts/<YEAR>/edge/edge_<date>.csv          the latest one: prices and where the rule would bet
+  predictions/<YEAR>/picks_<date>.csv                 every registered pick list, at the prices written in it
   data/forecasts/<YEAR>/count_markets.csv, data/forecasts/<YEAR>-v2/combinations.csv
 Writes data/forecasts/<YEAR>/postmortem/: scores.csv, selections.csv, report.txt and a run record.
 What is compared, and how it is read, is fixed in docs/postmortem-plan.md.
@@ -95,9 +97,9 @@ def main() -> int:
     edge = {frozenset(accepted_forms(r["selection"])): r for r in read(edge_file)}
 
     rows = []
+    number = lambda v: float(v) if v not in ("", None) else None
     for sel, a in first.items():
         b, e = second[sel], edge.get(frozenset(accepted_forms(sel)))
-        number = lambda v: float(v) if v not in ("", None) else None
         rows.append({"selection": sel, "count": count_occurrences(sel, tokens),
                      "said": int(count_occurrences(sel, tokens) > 0),
                      "never_said": int(a["never_said"]), "said_in_last_10": int(a["said_in_last_10"]),
@@ -110,8 +112,23 @@ def main() -> int:
                            "change": number(e.get("p_change_of_monarch")) if e else None},
                      "own": e.get("said_in_kings_new_year_speeches", "") if e else ""})
 
+    # the selections priced after the lists: scored in a segment of their own (the plan's scores are on the listed
+    # ones), and part of every betting result
+    added = []
+    for a in read(ROOT / f"data/forecasts/{year}/added_selections.csv"):
+        e = edge.get(frozenset(accepted_forms(a["selection"])))
+        n = count_occurrences(a["selection"], tokens)
+        added.append({"selection": a["selection"], "count": n, "said": int(n > 0), "never_said": int(a["never_said"]),
+                      "said_in_last_10": int(a["said_in_last_10"]), "edge": e,
+                      "p": {"baseline": None, "v1": float(a["p_E4"]), "v2": float(a["p_v2"]),
+                            "panel": number(a["p_panel"]), "v1+panel": float(a["p_forecast_E4"]),
+                            "v2+panel": float(a["p_forecast_v2"]),
+                            "market": min(0.999, 1 / float(e["odds"])) if e else None,
+                            "change": number(e.get("p_change_of_monarch")) if e else None},
+                      "own": e.get("said_in_kings_new_year_speeches", "") if e else ""})
+
     out.mkdir(parents=True, exist_ok=True)
-    table = scores(rows)
+    table = scores(rows) + [["priced after the lists", *line[1:]] for line in scores(added) if line[0] == "all"]
     with (out / "scores.csv").open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["segment", "source", "selections", "said", "expected", "brier", "log_loss"])
@@ -120,7 +137,7 @@ def main() -> int:
         w = csv.writer(fh)
         w.writerow(["selection", "said", "count", "never_said", *[f"p_{s}" for s in SOURCES], "odds", "bookmaker",
                     "passes_v1", "passes_v2", "best_in_group"])
-        for r in sorted(rows, key=lambda r: (-r["said"], -r["p"]["v1"])):
+        for r in sorted(rows + added, key=lambda r: (-r["said"], -r["p"]["v1"])):
             e = r["edge"] or {}
             w.writerow([r["selection"], r["said"], r["count"], r["never_said"],
                         *["" if r["p"][s] is None else f"{r['p'][s]:.4f}" for s in SOURCES],
@@ -138,7 +155,7 @@ def main() -> int:
         for line in panel_rounds(ROOT / f"data/forecasts/{year}/panel", tokens):
             print(f"  {line[0]:7s} {line[1]:39s} {line[2]:4d} {line[3]:5d} {line[4]:>9s} {line[5]:>7s} {line[6]:>9s}")
         print("\nNever-said words that were said:",
-              ", ".join(r["selection"] for r in rows if r["never_said"] and r["said"]) or "none")
+              ", ".join(r["selection"] for r in rows + added if r["never_said"] and r["said"]) or "none")
         print("\nBy how often the King had said the selection in his own New Year's speeches "
               "(selections the predecessor said in at least one of the last ten):")
         for own in sorted({r["own"] for r in rows if r["own"]}):
@@ -148,24 +165,40 @@ def main() -> int:
                       f"{sum(r['p']['v1'] for r in seg):.1f}, v2 {sum(r['p']['v2'] for r in seg):.1f}, panel "
                       f"{sum(r['p']['panel'] or 0 for r in seg):.1f}, change-of-monarch reference "
                       f"{sum(r['p']['change'] for r in seg):.1f}")
-        priced = [r for r in rows if r["edge"] and r["edge"]["best_in_group"] == "1"]
+        print("\nBy whether the word is in the King's other speeches of the year (plan, question 8; selections said in "
+              "1-3 of the last ten New Year's speeches):")
+        for flag, label in (("1", "in them"), ("0", "not in them")):
+            seg = [r for r in rows if first[r["selection"]]["in_kings_other_speeches"] == flag and 1 <= r["said_in_last_10"] <= 3]
+            if seg:
+                print(f"  {label:12s}: {len(seg):3d} selections, {sum(r['said'] for r in seg):3d} said; expected by "
+                      + ", ".join(f"{s} {sum(r['p'][s] or 0 for r in seg):.1f}" for s in ("baseline", "v1", "v2", "panel")))
+        priced = [r for r in rows + added if r["edge"] and r["edge"]["best_in_group"] == "1"]
         print(f"\nThe fixed betting rule at the prices of {edge_file.name} (one unit per bet, the same word once):")
         flat = sum(float(r["edge"]["odds"]) * r["said"] - 1 for r in priced) / len(priced)
         print(f"  everything priced: {len(priced)} bets, return per unit {flat:+.3f}")
-        for name in ("passes_v1", "passes_v2", "passes_v1_panel", "passes_v2_panel", "passes_change_of_monarch"):
+        for name in ("passes_v1", "passes_v2", "passes_v1_panel", "passes_v2_panel", "passes_change_of_monarch",
+                     "passes_v2_change"):
             placed = [r for r in priced if r["edge"][name] == "1"]
             profit = sum(float(r["edge"]["odds"]) * r["said"] - 1 for r in placed)
             print(f"  {name[7:]:17s}: {len(placed)} bets, {sum(r['said'] for r in placed)} won, "
                   f"return per unit {profit / len(placed) if placed else 0:+.3f}")
             for r in sorted(placed, key=lambda r: -float(r["edge"][f"value_{name[7:]}"] or 0)):
                 print(f"      {r['selection']:28s} odds {float(r['edge']['odds']):6.2f}  {'said' if r['said'] else 'not said'}")
+        for path in sorted((ROOT / f"predictions/{year}").glob("picks_*.csv")):
+            picks = [p for p in read(path) if p["picked"] == "1"]
+            won = {p["selection"]: count_occurrences(p["selection"], tokens) > 0 for p in picks}
+            profit = sum(float(p["odds"]) * won[p["selection"]] - 1 for p in picks)
+            print(f"\nRegistered picks, {path.name}: {len(picks)} picks, {sum(won.values())} won, "
+                  f"return per unit {profit / len(picks) if picks else 0:+.3f} at the prices written there")
+            for p in picks:
+                print(f"      {p['selection']:28s} odds {float(p['odds']):6.2f}  {'won' if won[p['selection']] else 'lost'}")
         print("\nCount markets (model probability pulled halfway to 50%):")
         for c in read(ROOT / f"data/forecasts/{year}/count_markets.csv"):
             m = COUNT.match(c["selection"])
             n = count_occurrences(m["word"], tokens)
             line = float(m["line"].replace(",", "."))
             won = n > line if m["side"] == "over" else n < line
-            print(f"  {c['selection']:44s} said {n:2d} times  {'won ' if won else 'lost'}  model {c['p_model_shrunk']}")
+            print(f"  {c['selection']:44s} said {n:2d} times  {'won ' if won else 'lost'}  model {c['p_model_shrunk'] or c['note']}")
         print("\nCombinations (estimate between independent and fully tied, with version 2 and the panel):")
         for c in read(ROOT / f"data/forecasts/{year}-v2/combinations.csv"):
             words = [w.strip() for w in COMBINATION.match(c["selection"])["words"].split("&")]
