@@ -1,12 +1,12 @@
 {
   "command": "scripts/forecast_version.py v2 2026",
-  "run_at_utc": "2026-12-20T20:22:46Z",
+  "run_at_utc": "2026-12-21T21:11:50Z",
   "git": {
-    "commit": "7b373d0d7492f77314803a3fed0f5fbfd5b3ee57",
+    "commit": "d682799038aa2815f443825c77c79e44c4c6405b",
     "uncommitted_changes": true
   },
   "inputs": {
-    "fingerprint": "22c6209881156c9f1ddd123e4c1bae068355de87b7605a4322ea83e6d49875ec",
+    "fingerprint": "9a892bb797326c4e6215fec2ee35031b53b3e6bee9b6ea5a577a0978c96d6225",
     "texts_checked": 310,
     "texts_missing": [],
     "texts_changed": []
@@ -17,7 +17,7 @@
     "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39"
   },
   "outputs": {
-    "data/forecasts/2026-v2/word_probabilities.csv": "c5bfa899931954bd156721d54a9655f955ae06eb0f36db8df1493b4973a2d696",
-    "data/forecasts/2026-v2/combinations.csv": "31f9859b99dabd17e31e49bc0ddd2e9d2eb2180c1f553235a9db07d66e6fd785"
+    "data/forecasts/2026-v2/word_probabilities.csv": "a34a6607b85cdc9588d6e930d39faa1f5e939862178ab25497d2846f528cb453",
+    "data/forecasts/2026-v2/combinations.csv": "4a1ef9acfac44d7bfec097a44a4357b391903d234c0fef01b92c747a45c319ea"
   }
 }

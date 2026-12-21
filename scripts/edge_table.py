@@ -7,7 +7,7 @@ each frozen model version (models/*.json) and applies the rule of docs/locked-ru
 blend model and market half and half in log-odds, bet when blended probability x odds is above 1.15,
 never above odds 50, and a never-said word only with a direct signal.
 
-Writes data/forecasts/<YEAR>/edge/edge_<date of the latest price collection>.csv, one row per selection:
+Writes data/forecasts/<YEAR>/edge/edge_<date of the latest price collection or panel round>.csv, one row per selection:
   value_<version>          blended probability x odds, with the model alone (the rule as it was tested)
   passes_<version>         1 if the rule would bet
   value_<version>_panel, passes_<version>_panel    the same with the language-model panel mixed in (untested)
@@ -56,6 +56,11 @@ def collection_date(year: int) -> str:
             if any(o.get("speech_year") == year for o in book.get("odds", [])):
                 dates.append(book.get("collected_at") or data.get("collected_at") or "")
     return max(dates)[:10]
+
+
+def panel_date(year: int) -> str:
+    """Date of the latest panel round, so that a new round on unchanged prices does not overwrite the earlier table."""
+    return max((p.stem.rsplit("_", 1)[1] for p in (ROOT / f"data/forecasts/{year}/panel").glob("panel_*.csv")), default="")
 
 
 def main() -> int:
@@ -151,7 +156,7 @@ def main() -> int:
         line["best_in_group"] = int(best[line["group"]] is line)
     table.sort(key=lambda l: (-max(l[f"value_{name}"] for name in versions), l["selection"]))
 
-    out = ROOT / f"data/forecasts/{year}/edge/edge_{collection_date(year)}.csv"
+    out = ROOT / f"data/forecasts/{year}/edge/edge_{max(collection_date(year), panel_date(year))}.csv"
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(table[0]))
