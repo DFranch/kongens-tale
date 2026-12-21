@@ -37,6 +37,8 @@ A selection is picked when all of these hold at its price:
 
 **Owner's steer of 15 December.** The King's speeches are to weigh above Margrethe II's. X14 found no support for a larger weight inside the model (`docs/experiments.md`). So from the list of 27 December on, a pick must also pass the view of the King's own speeches (X13): `scripts/picks.py ... --own-view`. At the prices of 14 December that removes Arbejde/-t at 1.5 (it needs 1.53) and raises the lowest acceptable price for Historie/-r to 2.49 and for Far to 2.91. This file is not changed.
 
+**Owner's choice of 21 December.** From the list of 27 December on, the panel must be above the market for every pick (`--panel-required`). Rule 2's other route, all six views, is closed: the review found those views close to one opinion (`docs/review-2026-12-21.md`).
+
 **Next.** The list is checked again on 27 December (PLAN.md, section 10) with fresh prices and the updated year record. A later list gets a new dated file; this one is not edited. After the speech each pick is scored as won or lost at the price recorded here, and the post-mortem reports the return per unit staked.
 
 Columns: `selection` (as the bookmaker prints it), `bookmaker`, `odds`, `price_date`, `min_odds` (lowest price at which rule 1 still passes), `accepted_forms`, `said_in_kings_new_year_speeches`, `said_in_predecessors_last_ten`, `p_market`, `p_panel`, `p_v1`, `p_v2`, `p_v1_panel`, `p_v2_panel`, `p_v2_change` (X13), `p_change_of_monarch`, `p_blended` (the lower of the two panel views blended half and half with the market, as the rule does), `value` (`p_blended` × odds), `value_low_v2`, `panel_above_market`, `all_six_views`, `picked`, `not_picked_because`.
