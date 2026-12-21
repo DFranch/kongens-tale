@@ -9,7 +9,7 @@ Afterwards every result file is compared byte for byte with the committed versio
 Exit code 0 only if every step passed and every result file is identical.
 
 Needs the package versions in requirements.lock (see docs/reproducibility.md).
-Takes about a quarter of an hour.
+Takes about half an hour.
 """
 from __future__ import annotations
 
