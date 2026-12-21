@@ -18,7 +18,7 @@ git clone https://github.com/DFranch/kongens-tale && cd kongens-tale
 python3.13 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.lock
 
-# recompute everything and compare with what is committed (about half an hour)
+# recompute everything and compare with what is committed (about 25 minutes)
 PYTHONPATH=src python scripts/reproduce.py
 
 # optional: download the speeches again from their sources and compare with the stored texts
@@ -42,6 +42,7 @@ Checked on 7 December 2026: a fresh clone from GitHub reproduced all result file
 - No step uses the clock, the network or unseeded randomness. The only random element is the bootstrap for the intervals, which uses a fixed seed.
 - The models are fitted by Newton's method in numpy, which involves no randomness; files are read in sorted order; probabilities are written with four decimals.
 - `requirements.lock` pins the versions used. Other numpy versions should agree to the printed decimals, but only the pinned ones are known to give identical files.
+- Leave the number of maths threads at its default. With `OMP_NUM_THREADS=1` one cell of `results/backtest_development.csv` prints as `-0.0000` instead of `0.0000`; every other result file comes out the same (tried on 21 December 2026).
 
 ## Run records
 

@@ -248,7 +248,7 @@ The owner asked on 15 December 2026 for the King's speeches to weigh above Margr
 For information only, the King's own second speech (2025, a year already seen): v2 0.4273, weight 0.5 0.4227, weight 0.75 0.4469 (−5.7% against 0.5), weight 1.0 0.4870 (−15.2%). It did not enter the decision.
 
 - **The rule is not met**, so the view of the King's own speeches keeps weight 0.5.
-- **What it means:** the new monarch's own speeches already carry the right weight in X13. Leaning further on them loses the predecessor's words that do come back. At a change of monarch those return far more often than never (the every-word table above: about one in four of the words she said in four or more of ten speeches, even when the new monarch has not used them yet; about one in ten of all her words). It held in the 1970s, and more clearly in the King's own 2025 speech.
+- **What it means:** the new monarch's own speeches already carry the right weight in X13. Leaning further on them loses the predecessor's words that do come back. At a change of monarch those return far more often than never (the every-word table above: about one in four of the words the predecessor said in four or more of ten speeches, even when the new monarch has not used them yet; about one in ten of all the predecessor's words). It held in the 1970s, and more clearly in the King's own 2025 speech.
 - **The owner's steer is applied in the pick rule instead.** From the list of 27 December on, a pick must also pass the view of the King's own speeches (`scripts/picks.py --own-view`). At the prices of 14 December this removes Arbejde/-t at 1.5 (it needs 1.53). The other five picks of 15 December pass.
 
 ## X15: the word ratings redone by two new raters
