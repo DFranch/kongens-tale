@@ -1141,10 +1141,9 @@
    "date": "2023-04-15",
    "end_date": null,
    "type": "terror_crime",
-   "title": "Kidnapped 13-year-old Filippa found alive",
+   "title": "Kidnapped 13-year-old girl found alive",
    "description": "A 13-year-old girl abducted near Kirkerup is found alive after a huge search; the 32-year-old suspect is later also charged with the 2016 murder of Emilie Meng.",
    "people": [
-    "Filippa",
     "Emilie Meng"
    ],
    "places": [
@@ -1157,10 +1156,6 @@
    "salience": 5,
    "valence": "mixed",
    "sources": [
-    {
-     "url": "https://nyheder.tv2.dk/krimi/2023-04-16-pressemoede-tog-uventet-drejning-filippa-fundet-i-live",
-     "published": "2023-04-16"
-    },
     {
      "url": "https://da.wikipedia.org/w/index.php?oldid=11546881",
      "published": "2023-09-01"

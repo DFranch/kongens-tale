@@ -5200,10 +5200,9 @@
    "end_date": null,
    "type": "royal_family",
    "title": "Officer's anecdote about the King's speeding",
-   "description": "Traffic officer Christian Berthelsen admitted breaching confidentiality by recounting how he once stopped then-Crown Prince Frederik for speeding.",
+   "description": "A traffic officer admitted breaching confidentiality by recounting how he once stopped then-Crown Prince Frederik for speeding.",
    "people": [
-    "King Frederik X",
-    "Christian Berthelsen"
+    "King Frederik X"
    ],
    "places": [],
    "royal_involved": true,

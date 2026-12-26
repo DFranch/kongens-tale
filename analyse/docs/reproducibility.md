@@ -14,7 +14,7 @@ What "reproducible" means here, part by part, and how to check it.
 ## From a fresh copy
 
 ```
-git clone https://github.com/DFranch/kongens-tale && cd kongens-tale
+git clone https://github.com/DFranch/kongens-tale && cd kongens-tale/analyse
 python3.13 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.lock
 

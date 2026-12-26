@@ -6,7 +6,7 @@ Run once, on 7 December 2026, from commit `ee9fa10`, exactly as fixed in [locked
 
 ## Verdict
 
-**The gates pass, but the evidence for a betting profit is thin.** The final model predicts better than the baseline in five of the six years and avoids the bookmakers' worst prices. At realistic prices the betting rule roughly breaks even, where betting on everything loses more than half the money. It does not show a profit one could rely on.
+**The gates pass, but the evidence for a betting profit is thin.** The final model predicts better than the baseline in five of the six years by Brier score (four by log loss) and avoids the bookmakers' worst prices. At realistic prices the betting rule roughly breaks even, where betting on everything loses more than half the money. It does not show a profit one could rely on.
 
 | Gate | Result | Passed? |
 |---|---|---|
@@ -92,9 +92,9 @@ On the real lists the model's Brier score is 0.083 against 0.119 for the prices 
 2. **The model's use is selection, not prediction of surprises.** It finds the few selections that are priced about fairly. Expect a handful of bets, mostly on words the King has used before, and a result near break-even with wide swings.
 3. **Trust the model less at the top.** Favourites it puts near 90% come in near 80%. Short-priced bets need a larger cushion than the rule gives them.
 4. **The 2025 result is a warning.** In the most recent year, and the only one with full real lists, the model was slightly worse than the baseline and the rule lost 8% after correction.
-5. **One real advantage is information the bookmaker does not price**: "Letland" in 2025 had never been said, appeared in that year's dated sources, and was said. The model gave it 8%, ten times the usual rate for such a word. One case is an anecdote, not a result.
+5. *(Withdrawn on 21 December 2026: "Letland" in 2025 was hindsight, not information the bookmaker had missed. See the correction at the top.)*
 
-Under the plan's rule (section 9.6) the gates pass, so a bet list will be prepared; the size of the stakes should reflect that the measured edge is close to zero. The recommendation that follows from these numbers is small stakes on few selections.
+Under the plan's rule (section 9.6) the gates pass, so a bet list will be prepared; the size of the stakes should reflect that the measured edge is close to zero. These numbers do not support more than token bets, and they are not betting advice.
 
 ## What may and may not change now
 

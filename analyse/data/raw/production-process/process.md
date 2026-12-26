@@ -19,7 +19,7 @@ Sourced claims are in `process.json`.
 ## Late changes
 - **2004 tsunami (26 Dec).** It opened the 31 Dec speech. Latest documented outside event: 5 days before broadcast.
 - **2023 abdication.** The ending was missing from the 29 Dec text and arrived at 16:30 on 31 Dec. It sits after the standard greetings.
-- **Who knew in 2023.** Frederik and Joachim were told on 28 Dec. The PM knew (date unknown). Commentator Thomas Larsen knew.
+- **Who knew in 2023.** Frederik and Joachim were told on 28 Dec. The PM knew (date unknown). According to TV 2 (7 January 2024), commentator Thomas Larsen knew beforehand.
 - **Frederik X.** No late additions found in 2024 or 2025.
 
 ## Fixed elements

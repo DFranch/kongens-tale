@@ -68,7 +68,7 @@
     "notes": "Affiliates state as a cross-bookmaker norm that inflections do not count and that the kongehuset.dk manuscript decides; not confirmed from a bet365 document. bet365 selections seen are single forms (e.g. 'Kronprinsen', 'Sociale medier'), no slash/bracket alternatives like Betano/Merkur."
    },
    "limits": {
-    "notes": "No limits found. Specials at bet365 are commonly restricted per account, but no source for this market; treat as unknown.",
+    "notes": "No limits found; treat as unknown.",
     "source_url": null
    },
    "odds": [
@@ -16307,7 +16307,7 @@
   },
   {
    "bookmaker": "bet365",
-   "why": "Offered the market every year 2023-2025 (~190 words in 2025), at or tied for best price on 121 of 496 words in odds.dk's 2025 comparison, open until the speech. But the 2026 market was not yet listed on 2026-12-04 and bet365's own settlement wording could not be read (403), so rules rest on affiliate claims. Check for the 2026 list and read the rules shown in the market before betting."
+   "why": "Offered the market every year 2023-2025 (~190 words in 2025), at or tied for best price on 121 of 496 words in odds.dk's 2025 comparison, open until the speech. But the 2026 market was not yet listed on 2026-12-04 and bet365's own settlement wording could not be read (403), so rules rest on affiliate claims."
   },
   {
    "bookmaker": "Expekt / LeoVegas",

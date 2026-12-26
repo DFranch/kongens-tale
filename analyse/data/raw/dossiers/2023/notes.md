@@ -2,7 +2,7 @@
 
 **Sources**
 - Wikipedia as of the cutoff: da "2023" revision 11625093 and en "2023 in Denmark" revision 1190901812.
-- da as-of revisions of the articles on the storm surge, the government, the Filippa case, Sanjay Shah and Storm Otto.
+- da as-of revisions of the articles on the storm surge, the government, the Kirkerup kidnapping, Sanjay Shah and Storm Otto.
 - All 566 royal news items.
 - 54 stm.dk press releases for 2023, found via the sitemap.
 - Wikipedia "Portal:Current events" pages, cited by day.

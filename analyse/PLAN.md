@@ -1,6 +1,6 @@
 # Plan: predicting the words of the King's New Year's speech
 
-Status: **Phase 0 done; Phase 1 first wave done (remaining year dossiers and past word lists still to collect).** Section 14 lists what the findings changed. Target: the speech on 31 December 2026 at 18:00 (Frederik X's third).
+Status: **the original plan of 7 December 2026, kept as it was written.** Section 14 lists what the first findings changed. What happened afterwards is in `docs/locked-run.md`, `docs/experiments.md` and `docs/decisions.md`. Target: the speech on 31 December 2026 at 18:00 (Frederik X's third).
 
 ## 1. The question, stated so it can be tested
 
@@ -272,7 +272,7 @@ Before betting, the full probability table for 2026 is committed to this repo. T
 
 Other market types found by A0 (for example counts of a word, or either/or markets) are assessed the same way where the models can price them.
 
-Stakes, bankroll and account details are worked out in chat and never written to the repo.
+Stakes, bankroll and account details are not part of this repo.
 
 ## 11. Repo and working conventions
 

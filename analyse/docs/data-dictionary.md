@@ -66,7 +66,7 @@ The monarch's New Year's speeches: 1972–2025 (1979 missing), plus Frederik IX 
 |---|---|
 | `manifest.json` | One entry per speech: `year`, `date`, `speaker`, `text_file`, `sha256`, `n_words`, `sources[]` (link, publisher, date retrieved, `kind`), `second_source_check`, `notes` |
 | `fetch_speeches.py` | Rebuilds `text/<year>.txt` from the links in the manifest; `--check` confirms the checksums |
-| `text/` | The speech texts. **Not committed**; rebuilt with the script |
+| `text/` | The speech texts, stored here since 7 December 2026. The rights belong to the speakers and publishers (`reuse_terms.md`) |
 | `reuse_terms.md` | What each source says about reuse of the texts |
 | `quality_report.md` | Per year: present or missing, word count, agreement between sources |
 
@@ -80,7 +80,7 @@ Other public speeches by Frederik X (as King since January 2024, and as Crown Pr
 |---|---|
 | `manifest.json` | One entry per speech: `id`, `date`, `speaker`, `occasion`, `type`, `place`, `language`, link, `text_file`, `sha256`, `n_words`, `notes` |
 | `fetch_kings_voice.py` | Rebuilds `text/` from the manifest |
-| `text/` | **Not committed**; rebuilt with the script |
+| `text/` | The speech texts, stored here since 7 December 2026. The rights belong to the speakers and publishers |
 | `coverage_report.md` | Counts, completeness check, gaps, and recurring 2026 subjects |
 
 ## `data/raw/government-voice/` (Phase 1)
@@ -92,7 +92,7 @@ Speeches from the Prime Minister's Office, which writes the first draft of the m
 | `manifest.json` | One entry per speech: `id`, `kind` (`opening_speech`, `pm_new_year`, `other_2026`), `delivered_date`, `follows_royal_speech_year`, `speaker`, link, `text_file`, `sha256`, `n_words`, `notes` |
 | `government_timeline.json` | Per year 1972–2026: Prime Minister on 1 October and 31 December, governing parties, election date, change of Prime Minister |
 | `fetch_government_voice.py` | Rebuilds `text/` from the manifest |
-| `text/` | **Not committed**; rebuilt with the script |
+| `text/` | The speech texts, stored here since 7 December 2026. The rights belong to the speakers and publishers |
 | `coverage_report.md` | Coverage and gaps |
 
 The Prime Minister's New Year's speech is given the day **after** the monarch's, so it is never an input for the same year (`follows_royal_speech_year` says which royal speech it follows). The 2026 opening speech appears twice (two wordings); count it once.
