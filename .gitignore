@@ -8,4 +8,4 @@ private/
 *.private.*
 
 # downloaded pages kept while fetching; the extracted speech texts in data/raw/*/text/ are committed
-data/raw/*/cache/
+analyse/data/raw/*/cache/

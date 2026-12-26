@@ -1,63 +1,62 @@
-# kongens-tale
+# Hvad siger kongen nytårsaften?
 
-Predicting which words the King of Denmark will say in the New Year's speech, and checking honestly whether those predictions are any good.
+Hver nytårsaften klokken 18 holder kongen sin tale. Nogle ord er faste gæster: "Grønland" har været med næsten hvert år siden 1972. Andre kommer og går. "Arbejdsløshed" blev sidst sagt i 1992, og "NATO" kom først rigtigt tilbage med kong Frederik.
 
-- [PLAN.md](PLAN.md): the full plan (data collection, speech breakdown, verification, betting rules).
-- [docs/backtest.md](docs/backtest.md): backtest results so far.
-- [docs/locked-run-protocol.md](docs/locked-run-protocol.md): how the one-off test on 2020–2025 is run, fixed before it is run.
-- [docs/locked-run.md](docs/locked-run.md): what that test showed.
-- [docs/experiments.md](docs/experiments.md): what has been tried since, on development years only, and the versions that came out of it.
-- [docs/postmortem-plan.md](docs/postmortem-plan.md): what will be scored after the speech, fixed before it.
-- [docs/review-2026-12-21.md](docs/review-2026-12-21.md): an independent review of the code and the method, and what was corrected.
-- [docs/reproducibility.md](docs/reproducibility.md): how to recompute every result from a fresh copy and what cannot be recomputed.
+Kan man regne ud, hvilke ord han vælger? Det har jeg prøvet med statistik, 53 gamle nytårstaler og en flok AI-agenter. Buddet på talen 31. december 2026 er lagt frem på forhånd, så alle bagefter kan se, hvor godt det ramte.
 
-Stakes, bankroll and account details are never stored in this repo.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="historien/figurer/ord-gennem-tiden-moerk.svg">
+  <img src="historien/figurer/ord-gennem-tiden-lys.svg" alt="En prik for hver nytårstale siden 1972, hvor et ord blev sagt. Grønland er med næsten hvert år. Corona er kun med fra 2020 til 2022. NATO er med i 1974, 1975, 2024 og 2025." width="440">
+</picture>
 
-## Layout
+## Kort fortalt
 
-- `data/markets/`: bookmaker rules and odds. `data/raw/`: collected sources. `data/processed/`: tables built from them.
-- `results/`: scores of the development backtest and of the experiments. `data/forecasts/`: predictions (dry run, locked run, 2026).
-- `experiments/`: one file per experiment made after the locked run (hypothesis, source of the idea, decision rule). `models/`: the frozen model versions.
-- `docs/data-dictionary.md` describes every file; `docs/decisions.md` records decisions; `docs/agent-briefs/` holds the brief given to every agent.
-- The speech texts (New Year's speeches, government speeches, the King's other speeches) are in `data/raw/*/text/`, each with its source link and checksum in the folder's `manifest.json`. The texts belong to their speakers and publishers; they are kept here so that the results can be recomputed. Press articles are never stored, only links.
+- **Hvert ord får en procent.** Det er chancen for, at kongen siger det. 594 ord og vendinger fra bookmakernes lister er med, og buddet regner med, at cirka 67 af dem bliver sagt.
+- **Procenterne passer nogenlunde.** Den statistiske model bag buddet blev prøvet på talerne fra 2020 til 2025, som var gemt væk, til den var færdig. Når den sagde omkring 70 procent, blev ordet sagt 67 procent af gangene. Buddet bygger også på tre AI-agenters gæt, og de får deres første prøve med talen for 2026.
+- **Bookmakerne er svære at slå.** Man kan spille på ordene, så der er odds at måle sig med. Modellen rammer lidt bedre, end hvis man bare ser på, hvor tit et ord plejer at blive sagt. Men jeg har ikke fundet en gevinst, man kan regne med.
 
-## Checks
+## Buddet på 2026
 
-One command recomputes everything and compares it with the committed results:
+Den blå prik er buddet. Den orange er bookmakernes odds lavet om til procent: Får man det dobbelte igen, svarer det til 50 procent.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="historien/figurer/bud-2026-moerk.svg">
+  <img src="historien/figurer/bud-2026-lys.svg" alt="Udpluk af buddet: Verden 99 procent, Grønland 98, Børn 94, Dronning Mary 80, Sikkerhed 71, NATO 56, Fællesskab 48, Tillid 45, Ukraine 41, Klima 8, Kunstig intelligens 6, Trump og Skibidi under 1 procent." width="440">
+</picture>
+
+Se [hele buddet, og hvor det er uenigt med bookmakerne](historien/3-buddet-paa-2026.md). Facit står på samme side, når talen er holdt og talt op.
+
+## Læs videre
+
+1. [Sådan virker det](historien/1-saadan-virker-det.md): hvad der er puttet i, og hvordan det bliver til en procent
+2. [Hvor godt rammer det?](historien/2-hvor-godt-rammer-det.md): testen, fejlene og det, der ikke virkede
+3. [Buddet på 2026](historien/3-buddet-paa-2026.md): ordene, uenighederne og facit, når det er der
+4. [Sjovt om talerne](historien/4-sjovt-om-talerne.md): "søens folk", tronskiftet i ét ord og 33 ord, der altid er med
+5. [Spørg din egen agent](historien/5-spoerg-din-egen-agent.md): sådan bruger du Claude Code på projektet
+
+## Sådan er det delt op
+
+| Mappe | Til hvem | Hvad ligger der |
+|---|---|---|
+| [`historien/`](historien/README.md) | Mennesker | Fortællingen på dansk. Den kan læses på et kvarter |
+| [`analyse/`](analyse/README.md) | AI-agenter og meget nysgerrige | Data, kode, plan, forsøg og logbog på engelsk |
+
+Du behøver ikke læse analysen selv. Hent projektet, åbn mappen i Claude Code (et program, hvor en AI arbejder med filerne på din computer), og spørg:
 
 ```
-PYTHONPATH=src python scripts/reproduce.py
+git clone https://github.com/DFranch/kongens-tale
+cd kongens-tale
+claude "Hvor sandsynligt er det, at kongen siger 'fællesskab', og hvorfor?"
 ```
 
-The single steps:
+## Godt at vide
 
-```
-PYTHONPATH=src python scripts/verify_inputs.py
-python scripts/validate_markets.py
-python scripts/validate_dossiers.py
-PYTHONPATH=src python -m unittest discover -s tests
-python scripts/build_tables.py
-python scripts/annotation_agreement.py
-python scripts/merge_annotations.py
-PYTHONPATH=src python scripts/run_backtest.py
-PYTHONPATH=src python scripts/run_locked.py --dry-run
-PYTHONPATH=src python scripts/forecast.py 2026
-PYTHONPATH=src python scripts/build_word_features.py
-PYTHONPATH=src python scripts/run_experiment.py
-PYTHONPATH=src python scripts/combination_backtest.py
-PYTHONPATH=src python scripts/monarch_change.py
-PYTHONPATH=src python scripts/forecast_version.py v2 2026
-PYTHONPATH=src python scripts/look_locked.py v2
-PYTHONPATH=src python scripts/edge_table.py 2026
-PYTHONPATH=src python scripts/simulate_year.py 2025
-```
+- Alt bygger på offentlige kilder. Hverken jeg eller agenterne har set talen på forhånd, og kongehuset, Statsministeriet og bookmakerne har ikke noget med projektet at gøre.
+- Det er et forsøg med sprog og sandsynlighed, ikke spilleråd. Fylder spil for meget, er der gratis hjælp hos [StopSpillet](https://www.stopspillet.dk).
+- Du må gerne bruge kode, tekst og data, når du nævner, hvor det kommer fra. Talerne og enkelte andre kilder er undtaget. Se [rettigheder](RETTIGHEDER.md).
 
-## Code
+Lavet af Daniel Franch med Claude Code.
 
-- `src/kongens_tale/settlement.py`: which wordings count for a selection, as the bookmakers settle it.
-- `src/kongens_tale/backtest.py`: features, models, walk-forward test, forecast, scores.
-- `src/kongens_tale/themes.py`, `events.py`: theme and event context (tested and dropped as model features; see the backtest log).
-- `src/kongens_tale/counts.py`: how many times a word is said, for over/under markets.
-- `src/kongens_tale/betting.py`: the betting rule and price loading used by the locked run.
-- `src/kongens_tale/experiments.py`: experiments after the locked run: extra features, candidate models scored against the frozen one, forecasts of later versions.
-- `src/kongens_tale/provenance.py`: input checksums and the run record written next to every result.
+---
+
+**In English:** This project forecasts which words King Frederik X of Denmark says in his New Year's speech of 31 December 2026, and tests honestly whether such forecasts are any good. The pages for people are in Danish. The analysis in [`analyse/`](analyse/README.md) is in English: clone the repo and let your coding agent read it for you.
