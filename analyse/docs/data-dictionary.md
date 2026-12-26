@@ -294,11 +294,11 @@ Columns of `<year>/word_probabilities.csv` (one row per distinct selection of th
 | `in_news_signals` | 1 if a form is on the Danish Wikipedia page of the year or in the royal house's news titles, both up to 20 December |
 | `in_kings_other_speeches` | 1 if a form is in the King's other Danish speeches of the year, up to 20 December |
 | `in_event_terms` | 1 if a form is among the terms of the year record. Not used by the model, only by the betting rule's direct signal |
-| `p_B3`, `p_E1T`, `p_E4` | Probability from the baseline, the model without the King's own speeches, and the final model (v1) |
+| `p_B3`, `p_E1T`, `p_E4` | Probability from the baseline; from the model without the King's own speeches and without word families; and from the final model (v1), which has both |
 | `p_panel` | The panel's latest answer |
 | `p_forecast` | **The forecast**: `p_E4` (weight 2/3) and `p_panel` (1/3), mixed in log-odds |
 
-`<year>/added_selections.csv` holds the selections priced after 7 December, with `word_type` and `rated` (1 if tagged and rated like the others), `p_E4`, `p_v2`, `p_panel`, and each version mixed with the panel in the same way: `p_forecast_E4` (the forecast) and `p_forecast_v2`.
+`<year>/added_selections.csv` holds the selections priced after 7 December, with `word_type` and `rated` (1 if the word has the ratings v2 uses), `p_E4`, `p_v2`, `p_panel`, and each version mixed with the panel in the same way: `p_forecast_E4` (the forecast) and `p_forecast_v2`.
 
 Columns of `predictions.csv`: `vocabulary` (`stand-in` = the 2026 selections at realistic synthetic prices; `real` = selections with a published pre-speech price that year), `year`, `selection`, `said`, `never_said`, `odds`, `bet`, and `p_<model>`.
 

@@ -1,6 +1,6 @@
 # Pre-registered picks for the speech of 31 December 2026
 
-**This is a test of the method, not betting advice.** On past speeches the rule earned close to nothing (`docs/review-2026-12-21.md`).
+**This is a test of the method, not betting advice.** On past speeches the rule showed no profit to rely on, and at odds of 2.5 to 12, where most of these picks lie, far fewer bets won than the model expected (`docs/review-2026-12-21.md`).
 
 **No stakes, bankroll or account details are stored here or anywhere in this repository** (PLAN.md, section 11). This folder records *which* selections are bet and at *which* price, before the speech, so the result can be scored honestly afterwards.
 

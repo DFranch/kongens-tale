@@ -87,6 +87,9 @@ def main() -> int:
     started_from = provenance.git_state()
     text = Path(sys.argv[3]) if rehearsal else ROOT / f"data/raw/speeches/text/{year}.txt"
     out = Path(sys.argv[4]) if rehearsal else ROOT / f"data/forecasts/{year}/postmortem"
+    if rehearsal and not text.is_file():
+        print(f"No file at {text}.")
+        return 1
     if not text.exists():
         print(f"No text of the {year} speech yet ({text.relative_to(ROOT)}). Nothing is scored before it is published.")
         return 1

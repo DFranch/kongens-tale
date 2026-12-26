@@ -5,7 +5,7 @@
 | Hvad | Vilkår |
 |---|---|
 | Koden: `analyse/src/`, `analyse/scripts/`, `analyse/tests/` og scripts i `analyse/data/raw/` | [MIT](LICENSE) |
-| Projektets egne tekster, figurer, tabeller, mærkninger og bud | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.da). Skriv "Daniel Franch, kongens-tale", og link til repoet |
+| Projektets egne tekster, figurer, tabeller, bud og mærkninger af talerne (for eksempel tema og tone) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.da). Skriv "Daniel Franch, kongens-tale", og link til projektet |
 
 ## Det ejer projektet ikke
 
@@ -17,7 +17,7 @@ Det her er med, for at resultaterne kan regnes efter. Licenserne ovenfor gælder
 - **Bookmakernes ordlister, regler og odds**, uanset hvilken mappe de ligger i. Det meste er i `analyse/data/markets/`, men ord og odds går igen i tabeller i `analyse/data/processed/`, `analyse/data/forecasts/` og `analyse/predictions/`. De kommer fra bookmakerne selv og fra sammenligningssider, især odds.dk. Kilden står ved hver linje i `analyse/data/markets/`.
 - **Tal og lister fra andre** i `analyse/data/raw/mood/`, blandt andet fra Danmarks Statistik, TrygFonden, Ipsos, Eurobarometer og Google. De følger udgivernes egne vilkår.
 
-Ejer du noget af det, og vil du have det fjernet, så [skriv det](https://github.com/DFranch/kongens-tale/issues).
+Ejer du noget af det, og vil du have det fjernet, så [sig til](https://github.com/DFranch/kongens-tale/issues).
 
 ---
 

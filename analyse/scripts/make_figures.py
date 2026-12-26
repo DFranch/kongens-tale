@@ -165,7 +165,7 @@ def forecast_figure(theme: str) -> None:
         s.dot(x(p), y, 6, "one")
         s.text(WIDTH - 12, y + 5, percent(p), 13.5, anchor="end")
     s.text(12, height - 40, "Tallet til højre er buddet. Bookmakerens fortjeneste", 12.5, "ink2")
-    s.text(12, height - 24, "ligger i oddsene, så de orange prikker står for højt.", 12.5, "ink2")
+    s.text(12, height - 24, "ligger i oddsene, så de orange er for langt til højre.", 12.5, "ink2")
     s.text(12, height - 8, "Ordene er valgt med hånden. Det er ikke spilleråd.", 12.5, "ink2")
     s.save(f"bud-2026-{theme}")
 

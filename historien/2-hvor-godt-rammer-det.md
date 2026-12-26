@@ -31,13 +31,13 @@ Hvis noget får 70 procent, skal det ske cirka 7 ud af 10 gange. Ellers er talle
 
 To steder halter det. Modellen er for sikker på sine favoritter, og den giver for lidt til ord, der aldrig er blevet sagt før.
 
-Der er også et forbehold. De fleste gamle ordlister er væk, så tallene bygger på listen for 2026, brugt på de gamle taler. Det gør prøven lidt for nem. På de rigtige lister, der er fundet, kom favoritterne over 80 procent kun med 73 procent af gangene.
+Der er også et forbehold. De fleste gamle ordlister er væk, så tallene bygger på listen for 2026, brugt på de gamle taler. Det gør prøven lidt for nem. På de gamle lister, der er fundet, blev favoritterne (dem over 80 procent) kun sagt 22 ud af 30 gange, altså 73 procent.
 
 ## Lidt bedre end det enkle gæt
 
 Det enkle gæt er: Hvor tit er ordet sagt før, og blev det sagt for nylig? Det er svært at slå, for nytårstalen ligner sig selv.
 
-Modellens fejl er knap 4 procent mindre end det enkle gæts, når man måler på alle ordene. Den var bedst i fire af de seks år og en smule dårligere i 2020 og 2025. Så forbedringen er lille, og i det nyeste år var der slet ingen.
+Modellen rammer knap 4 procent mindre ved siden af end det enkle gæt, når man måler på alle ordene. Den var bedst i fire af de seks år og en smule dårligere i 2020 og 2025. Så forbedringen er lille, og i det nyeste år var der slet ingen.
 
 ## Mod oddsene
 
@@ -55,7 +55,7 @@ Modellen blev også prøvet mod en opdigtet bookmaker, fordi der mangler så man
 
 Så fik to nye agenter lov til at gå det hele efter. De så, at "Letland" kun var med i testen, fordi det stod på listerne for 2026. Og der stod det nok, fordi kongen havde sagt det året før. Det var altså bagklogskab.
 
-Prisen var også forkert. Den opdigtede bookmaker gav 18 gange pengene. Senere viste det sig, at Danske Spil havde haft ordet i 2025, men kun til 6 gange pengene. Til de odds havde modellen ladet det ligge. Uden Letland faldt gevinsten fra 88 procent til 1 procent.
+Oddsene var også forkerte. Den opdigtede bookmaker gav 18 gange pengene. Senere viste det sig, at Danske Spil havde haft ordet i 2025, men kun til 6 gange pengene. Til de odds ville modellen have ladet det ligge. Uden Letland faldt gevinsten fra 88 procent til 1 procent.
 
 Den slags er grunden til, at der også ligger en [gennemgang af fejlene](../analyse/docs/review-2026-12-21.md) her i projektet (på engelsk).
 
@@ -69,7 +69,7 @@ Den slags er grunden til, at der også ligger en [gennemgang af fejlene](../anal
 
 Da buddet blev lavet, havde kong Frederik kun holdt to nytårstaler. Resten er lært af hans mor. Og der kommer kun én ny tale om året, så ét godt eller dårligt resultat beviser ikke ret meget.
 
-Tag "Vietnam". Modellen giver det 67 procent, fordi kongen holdt tale ved statsbesøget derfra i oktober. Panelet giver det 3 procent. Talen nytårsaften viser, hvem der fik ret.
+Tag "Vietnam". Modellen giver det 67 procent, fordi kongen holdt tale, da Vietnam var på statsbesøg i oktober. Panelet giver det 3 procent. Talen nytårsaften viser, hvem der får ret.
 
 ---
 

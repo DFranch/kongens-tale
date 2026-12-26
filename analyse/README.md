@@ -19,7 +19,7 @@ You are in the technical part of `kongens-tale`: plan, data, code, results and l
 python scripts/word.py "dronning mary" ukraine
 ```
 
-prints the word's history, the forecast and its parts, what the model saw, each panel member's reason, and the best odds. Read only, no packages needed. The history counts the exact wording; other forms and compounds are on a line of their own. For "what was it about?" read the texts in `data/raw/speeches/text/<year>.txt`.
+prints the word's history, the forecast and its parts, what the model saw, each panel member's reason, and the best odds. Read only, no packages needed. Most words have no written reason (225 of 594 have one from at least one member): say so, do not supply one. The history counts the exact wording; other forms and compounds are on a line of their own. For "what was it about?" read the texts in `data/raw/speeches/text/<year>.txt`.
 
 **"The forecast" means `p_forecast` in `data/forecasts/2026/word_probabilities.csv`**: the tested model v1 (`p_E4`, weight 2/3) and the language-model panel (`p_panel`, 1/3), mixed in log-odds. The Danish pages use this number. `data/forecasts/2026-v2/` has a column with the same name but another model (v2); it is a second opinion. A word that is not in either file may be among the 161 later additions in `data/forecasts/2026/added_selections.csv`, where the column is `p_forecast_E4`.
 
@@ -30,13 +30,13 @@ Only exact wordings count. "Krig" and "Krig/-en" are two selections with differe
 | Question | Read |
 |---|---|
 | How likely is word X, and why? | `scripts/word.py`, or the files named above; reasons in `data/forecasts/2026/panel/panel_2026-12-21.csv` |
-| How often has the monarch said X? | `scripts/word.py`; `data/processed/word_counts_by_year.csv` (exact lower-case forms, `speaker` separates the monarchs). Check inflections before you say that a word was never used |
+| How often has the monarch said X? | `scripts/word.py`; `data/processed/word_counts_by_year.csv` (exact lower-case forms, `speaker` separates the monarchs). Both start in 1972; for "when was it first said?" also search `data/raw/speeches/text/`, which goes back to 1947. Check inflections before you say that a word was never used |
 | Is the model any good? | `docs/locked-run.md`, then `docs/review-2026-12-21.md`, which corrects it |
 | What are the weaknesses of the test? | `docs/locked-run-protocol.md`, "What the locked run cannot show"; `docs/review-2026-12-21.md` |
-| Do the published test numbers add up? | Recompute from `data/forecasts/locked/predictions.csv` with the standard library: `vocabulary` = `stand-in`, probability `p_E4`, baseline `p_B3`, outcome `said`. `run_locked.py --locked` also refits the model |
+| Do the published test numbers add up? | Recompute from `data/forecasts/locked/predictions.csv` with the standard library: `vocabulary` = `stand-in`, probability `p_E4`, baseline `p_B3`, outcome `said`. For the real lists take `vocabulary` = `real` and leave out the six rows with "Over" in the name: count bets filed as word bets, kept uncorrected on purpose (`docs/locked-run.md`). `run_locked.py --locked` also refits the model |
 | Could one have beaten the bookmakers? | The same two, and `data/forecasts/simulations/2025/report.txt` |
 | Was the model right about word X in year Y? | `data/forecasts/locked/predictions.csv` (2020–2025). Keep `vocabulary` = `real` and `stand-in` apart |
-| Where do forecast and odds disagree? | `data/forecasts/2026/edge/` (latest file, rows with `best_in_group` = 1) |
+| Where do forecast and odds disagree? | `p_market` in `data/forecasts/2026/edge/` (latest file, rows with `best_in_group` = 1) against `p_forecast` in the forecast file. The edge table holds the parts (`p_v1`, `p_panel`), not the forecast itself |
 | Has idea X been tried? | `docs/experiments.md` (X01–X15), `docs/backtest.md` (the ladder E0–E4) |
 | Why was it done this way? | `docs/decisions.md` (the newest row on a subject wins), `PLAN.md` (the original plan) |
 | What exactly is the test, and the betting rule? | `docs/locked-run-protocol.md` |
@@ -57,6 +57,7 @@ Only exact wordings count. "Krig" and "Krig/-en" are two selections with differe
 | Calibration | Good from 20% to 80%. Too sure between 80% and 88% (19 of 30 said). Too low on never-said words (1.7% said, about half of that expected) | review, `data/forecasts/locked/` |
 | Betting on everything at real prices | −67% on 817 priced selections | `docs/locked-run.md` |
 | The betting rule at real prices | 17 bets, 6 won, +18%; in 2025 alone 15 bets, 4 won, −8% | `docs/locked-run.md`, corrected row |
+| The same rule at odds of 2.5 to 12, real and stand-in prices, 1990–2025, without "Letland" | 22 bets, 5 won where v1 expected 10, −13% (−76 to +66) | review, corrected 26 December |
 | The betting rule at stand-in prices | 20 bets, +88%, all of it from one long shot ("Letland") that was on the list by hindsight and at an invented price of 18.3; Danske Spil really offered 6, where the rule would not have bet. +1% without it | review |
 | Themes, topics, mood | No gain, dropped | `docs/backtest.md` |
 | v2 against v1 | Better on past years, but its word ratings were made by a model that knew the old speeches: an upper bound | `docs/experiments.md`, X06, X11 |
@@ -91,10 +92,10 @@ Install with `python3.13 -m venv .venv && . .venv/bin/activate && pip install -r
 ## Test a new idea
 
 1. Check `docs/experiments.md` first: 14 ideas in 24 configurations have been tried. Kept: word ratings (X06), a calibration step (X03, X10a), which together make v2, and the change-of-monarch view in the edge table (X13).
-2. Write the config before anything is run. Copy `experiments/X09-recent-years-weigh-more.json` to `experiments/X16-<name>.json` and set `id` (the file name without `.json`), `date`, `hypothesis`, `source_of_idea`, `test_years` [1990, 2019], `base` {"model": "E4"}, `candidate` (the base plus `"add": ["your_group"]`) and `decision_rule`. The usual rule: keep if the log-loss skill on all selections is positive with an interval above zero. If your user agrees, commit the config on a branch before the run, so the order can be seen.
-3. Compute the feature in `Extra.features` in `src/kongens_tale/experiments.py`, name it in a tuple and add the tuple to `EXTRA_GROUPS`. Use only years before `year`. Never touch `backtest.py`.
+2. Write the config before anything is run. Copy `experiments/X08-list-proximity.json` to `experiments/X16-<name>.json` and set `id` (the file name without `.json`), `date`, `hypothesis`, `source_of_idea`, `test_years` [1990, 2019], `base` {"model": "E4"}, `candidate` {"model": "E4", "add": ["your_group"]} and `decision_rule`. Delete `periods` unless your rule needs some years scored on their own. The usual rule: keep if the log-loss skill on all selections is positive with an interval above zero. If your user agrees, commit the config on a branch before the run, so the order can be seen.
+3. Compute the feature in `Extra.features` in `src/kongens_tale/experiments.py`, name it in a tuple and add the tuple to `EXTRA_GROUPS`. `sel` is the name as printed ("Terror/-en"); `bt.accepted_forms(sel)` gives the words themselves. The model finds the weight on its own, so "should count a little more" becomes a number that is high for those words, not a fixed push. Use only years before `year`. Never touch `backtest.py`.
 4. Check with `PYTHONPATH=src python -m unittest tests.test_experiments`, then run `PYTHONPATH=src python scripts/run_experiment.py X16`. It takes about a minute, refuses 2020 and later, and writes `results/experiments/X16-<name>.csv` and three rows in `summary.csv`.
-5. Report the result against the rule, whichever way it goes. `docs/experiments.md` is the project's own log; a visitor's result worth sharing can go in a GitHub issue.
+5. Report the result against the rule, whichever way it goes. The score says whether the feature helps, not in which direction: if the idea has a direction, fit the candidate once with `bt.fit_logistic` and check the sign of the weight. `docs/experiments.md` is the project's own log; a visitor's result worth sharing can go in a GitHub issue.
 
 Ideas about the King himself (his other speeches, his own New Year's speeches, the change of monarch) cannot be tested on 1990–2019: those features are empty before 2024. Say so instead of reporting a zero. X13 and X14 show the only way round it, the change of 1972.
 
@@ -102,7 +103,7 @@ With 30 test years and this many attempts, a gain of one or two percent is often
 
 ## After the speech
 
-**For a visitor:** save the published text in a file and run `PYTHONPATH=src python scripts/postmortem.py 2026 --rehearse /path/to/speech.txt /path/to/outdir`. Nothing in the repo changes. The report is headed as a rehearsal, but the scores are real if the text is.
+**For a visitor:** save the speech in a file outside the repo, from the first sentence to "Gud bevare Danmark". Leave out heading, date, place, captions and links: every word in the file counts as said. Then run `PYTHONPATH=src python scripts/postmortem.py 2026 --rehearse /path/to/speech.txt /path/to/outdir`. Nothing in the repo changes. The report is headed as a rehearsal, but the scores are real if the text is. `v1+panel` is the forecast on the Danish pages, `baseline` is B3, `market` is 1/best odds; lower log loss is better. `selections.csv` answers word by word. One speech proves little: say so.
 
 **For the maintainer**, order matters. As soon as `data/raw/speeches/text/2026.txt` exists, the forecast scripts refuse to run and `tests/test_forecast.py` fails: the speech is no longer in the future. So commit every last run first, then add the text and its entry in `data/raw/speeches/manifest.json`, then run `PYTHONPATH=src python scripts/postmortem.py 2026`. It writes `data/forecasts/2026/postmortem/`. Do not change a forecast or pick file to match. To rebuild the forecast later, check out the last commit before the text was added.
 

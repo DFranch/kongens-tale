@@ -79,6 +79,6 @@
 <circle cx="148.124" cy="476" r="6" fill="#338ced" stroke="#191919" stroke-width="2"/>
 <text x="428" y="481" font-size="13.5" fill="#efefef" text-anchor="end" font-weight="400">under 1 %</text>
 <text x="12" y="525" font-size="12.5" fill="#9c9c9c" text-anchor="start" font-weight="400">Tallet til højre er buddet. Bookmakerens fortjeneste</text>
-<text x="12" y="541" font-size="12.5" fill="#9c9c9c" text-anchor="start" font-weight="400">ligger i oddsene, så de orange prikker står for højt.</text>
+<text x="12" y="541" font-size="12.5" fill="#9c9c9c" text-anchor="start" font-weight="400">ligger i oddsene, så de orange er for langt til højre.</text>
 <text x="12" y="557" font-size="12.5" fill="#9c9c9c" text-anchor="start" font-weight="400">Ordene er valgt med hånden. Det er ikke spilleråd.</text>
 </svg>

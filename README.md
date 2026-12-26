@@ -12,7 +12,7 @@ Kan man regne ud, hvilke ord han vælger? Det har jeg prøvet med statistik, 53 
 ## Kort fortalt
 
 - **Hvert ord får en procent.** Det er chancen for, at kongen siger det. 594 ord og vendinger fra bookmakernes lister er med, og buddet regner med, at cirka 67 af dem bliver sagt.
-- **Procenterne passer nogenlunde.** Den statistiske model bag buddet blev prøvet på talerne fra 2020 til 2025, som var gemt væk, til den var færdig. Når den sagde omkring 70 procent, blev ordet sagt 67 procent af gangene. AI-panelet, der også er med i buddet, får sin første prøve med talen for 2026.
+- **Procenterne passer nogenlunde.** Den statistiske model bag buddet blev prøvet på talerne fra 2020 til 2025, som var gemt væk, til den var færdig. Når den sagde omkring 70 procent, blev ordet sagt 67 procent af gangene. Buddet bygger også på tre AI-agenters gæt, og de får deres første prøve med talen for 2026.
 - **Bookmakerne er svære at slå.** Man kan spille på ordene, så der er odds at måle sig med. Modellen rammer lidt bedre, end hvis man bare ser på, hvor tit et ord plejer at blive sagt. Men jeg har ikke fundet en gevinst, man kan regne med.
 
 ## Buddet på 2026

@@ -4,7 +4,7 @@ Mappen [`analyse/`](../analyse/README.md) er ikke skrevet til at blive læst fra
 
 ## Kom i gang
 
-Du skal have [Claude Code](https://claude.com/claude-code). Det er et program, hvor en AI kan læse og arbejde med filerne på din computer. Åbn en terminal, og skriv:
+Du skal have [Claude Code](https://claude.com/claude-code). Det er et program, hvor en AI kan læse og arbejde med filerne på din computer. Åbn en terminal (et vindue, hvor man skriver kommandoer til computeren), og skriv:
 
 ```
 git clone https://github.com/DFranch/kongens-tale
@@ -26,7 +26,7 @@ Agenten læser selv [CLAUDE.md](../CLAUDE.md) og ved derefter, hvor tingene ligg
 
 > Hvad er de tre største svagheder i testen? Vis mig, hvor det står.
 
-> Regn selv efter, hvor tit modellen ramte i 2020 til 2025. Passer tallene på siden?
+> Regn selv efter, hvor tit modellen ramte i 2020 til 2025. Passer tallene på siden "Hvor godt rammer det?" i mappen historien?
 
 > Kunne man have slået bookmakerne? Svar ærligt, og sig, hvor tyndt grundlaget er.
 
