@@ -27,6 +27,8 @@ A selection is picked when all of these hold at its price:
 | Nytårsønsker | 3.0 | 2.83 | 0.22 | 0.46 / 0.46 | All six views agree. Margrethe II said it every year 2014–2022, the King never. The panel disagrees |
 | Arbejde/-t | 1.5 | 1.44 | 0.86 | 0.90 / 0.88 | The panel is above the market. The King said it in both of his speeches |
 
+**Correction of 26 December: the "Do not bet below" prices were too low.** They tested rule 1 only, not the panel (rule 2) or the low end (rule 3). The lowest prices at which each pick meets all three rules are: Historie/-r 2.92, Økonomiske 7.08, Jord/-en 2.42, Far 2.73, Nytårsønsker 2.84, Arbejde/-t 1.44. The picks themselves are the same. The table above and the file stay as they were registered.
+
 **Left out.** København, Jul/-en, Hjerte/-t and Minder pass the rule on all four views, but the panel is below the market and the other two views do not agree. Herning (20.0) falls below break-even at the low end of v2's range. All five are in the file with `picked` = 0 and the reason.
 
 **Read with care:**
@@ -41,4 +43,4 @@ A selection is picked when all of these hold at its price:
 
 **Next.** The list is checked again on 27 December (PLAN.md, section 10) with fresh prices and the updated year record. A later list gets a new dated file; this one is not edited. After the speech each pick is scored as won or lost at the price recorded here, and the post-mortem reports the return per unit staked.
 
-Columns: `selection` (as the bookmaker prints it), `bookmaker`, `odds`, `price_date`, `min_odds` (lowest price at which rule 1 still passes), `accepted_forms`, `said_in_kings_new_year_speeches`, `said_in_predecessors_last_ten`, `p_market`, `p_panel`, `p_v1`, `p_v2`, `p_v1_panel`, `p_v2_panel`, `p_v2_change` (X13), `p_change_of_monarch`, `p_blended` (the lower of the two panel views blended half and half with the market, as the rule does), `value` (`p_blended` × odds), `value_low_v2`, `panel_above_market`, `all_six_views`, `picked`, `not_picked_because`.
+Columns: `selection` (as the bookmaker prints it), `bookmaker`, `odds`, `price_date`, `min_odds` (lowest price at which rule 1 still passes; in lists made after 26 December, every rule in force), `odds_before`, `odds_move` and `passes_at_odds_before` (only in lists made after 26 December: the same bookmaker's earlier price, the ratio between the two, and whether the selection was already a pick at the earlier price), `accepted_forms`, `said_in_kings_new_year_speeches`, `said_in_predecessors_last_ten`, `p_market`, `p_panel`, `p_v1`, `p_v2`, `p_v1_panel`, `p_v2_panel`, `p_v2_change` (X13), `p_change_of_monarch`, `p_blended` (the lower of the two panel views blended half and half with the market, as the rule does), `value` (`p_blended` × odds), `value_low_v2`, `panel_above_market`, `all_six_views`, `picked`, `not_picked_because`.

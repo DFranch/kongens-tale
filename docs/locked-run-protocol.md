@@ -61,6 +61,8 @@ The script was run once in dry-run mode on development years 2014–2019 (`scrip
 
 Dry-run result for reference: at realistic stand-in prices 22 bets, 15 won, return +33% per unit staked, against −60% for betting on everything. At the real 2016–2019 fragment prices: 6 bets, 2 won, +33%, against −53% for betting on everything. Both rest on very few bets.
 
+*Note of 26 December 2026:* the 2019 prices in that second figure are opening odds, not the latest price before the speech. At the right prices it is 4 bets, 1 won, −38% (`docs/review-2026-12-21.md`). The locked run used no 2019 prices. The stored dry run is left as it was so that it can be recomputed.
+
 ## What the locked run cannot show
 
 - Six years, two of them with the present King, are few. A pass is weak evidence and a fail is weak evidence.
