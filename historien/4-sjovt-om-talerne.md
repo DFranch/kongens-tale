@@ -10,19 +10,19 @@ Havde dronningen sagt det i 2021, skulle Danske Spil have betalt [6 millioner kr
 
 ## Fra "vor" til "vores"
 
-Man kan høre tronskiftet på ét lille ord. Dronning Margrethe sagde "vor", "vort" eller "vore" i 50 af sine 51 taler. Kong Frederik har ikke gjort det endnu. Han siger "vores", 17 gange i den første tale og 20 i den næste.
+Man kan høre tronskiftet på ét lille ord. Dronning Margrethe sagde "vor", "vort" eller "vore" i 50 af sine 51 taler. Kong Frederik har ikke gjort det i nogen af sine to. Han siger "vores", 17 gange i den første og 20 i den anden.
 
-## Statsministeren bliver aldrig nævnt
+## Aldrig et ord om statsministeren
 
-Ordet "statsminister" er ikke sagt en eneste gang i de 78 taler. Heller ikke i en sammensætning.
+I hvert fald ikke ordet. "Statsminister" er ikke sagt en eneste gang i de 78 taler.
 
 ## NATO er tilbage
 
 "NATO" var med i 1974 og 1975, dukkede op igen omkring årtusindskiftet og var så væk i over 20 år. Kong Frederik har haft ordet med begge gange.
 
-## Talerne er næsten dobbelt så lange nu
+## Talerne er vokset
 
-I 1970'erne var en tale på knap 900 ord. I 2020'erne er den på omkring 1.560. Den korteste siden 1972 er fra 1973 med godt 720 ord, og den længste er fra 2016 med omkring 1.760.
+I 1970'erne var en tale i snit på knap 900 ord. I 2020'erne er den på omkring 1.560, altså tre fjerdedele længere. Den korteste siden 1972 er fra 1973 med godt 720 ord, og den længste er fra 2016 med omkring 1.760.
 
 ## Kun 33 ord er med hver gang
 

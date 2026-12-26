@@ -91,7 +91,7 @@ Install with `python3.13 -m venv .venv && . .venv/bin/activate && pip install -r
 1. Write `experiments/X16-<name>.json` first, with the fields of the existing files: `hypothesis`, `source_of_idea`, `decision_rule`. The rule is written before the run and says when the idea is kept.
 2. Put new features in `src/kongens_tale/experiments.py`, never in `backtest.py`.
 3. Run `PYTHONPATH=src python scripts/run_experiment.py X16`. It tests on 1990–2019 and refuses 2020 and later.
-4. Report the result against the rule, whichever way it goes. The 24 configurations so far, kept and dropped, are in `docs/experiments.md`.
+4. Report the result against the rule, whichever way it goes. The 14 ideas tried so far, in 24 configurations, are in `docs/experiments.md`; three were kept.
 
 With 30 test years and this many attempts, a gain of one or two percent is often luck.
 

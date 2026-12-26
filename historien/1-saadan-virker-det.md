@@ -31,7 +31,7 @@ Modellen tæller to tredjedele og panelet en tredjedel. Panelet tæller mindst, 
 Prøver man nok idéer af på gamle taler, vil nogen af dem se gode ud ved et tilfælde. Det er der gjort tre ting ved:
 
 1. **Seks år blev låst væk.** Alt blev udviklet på talerne fra 1990 til 2019. Først da modellen lå fast, blev den prøvet på 2020 til 2025. Det skete én gang.
-2. **Hvert forsøg fik en regel på forhånd.** Hvad tror vi, og hvor meget skal det hjælpe, før vi beholder det? De fleste idéer røg ud igen.
+2. **Hver ny idé fik en regel på forhånd.** Hvad skal den kunne, før den bliver beholdt? De fleste idéer røg ud igen.
 3. **Buddet er offentligt før talen.** Det kan ikke rettes til bagefter, uden at det kan ses her på GitHub.
 
 Panelet er et særligt problem. En AI har læst de gamle taler, så det beviser ingenting, hvis den "gætter" dem rigtigt. Talen i 2026 er dens første ærlige prøve.
