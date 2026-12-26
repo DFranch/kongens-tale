@@ -40,6 +40,7 @@ STEPS = [
     ("forecast 2026 for selections priced after the lists", ["scripts/forecast_added.py", "2026"]),
     ("edge table at the collected prices", ["scripts/edge_table.py", "2026"]),
     ("simulation of the betting rule on the 2025 speech", ["scripts/simulate_year.py", "2025"]),
+    ("figures of the Danish pages", ["scripts/make_figures.py"]),
 ]
 RESULTS = ["data/processed/word_counts_by_year.csv", "data/processed/selections_2026.csv",
            "data/processed/paragraph_labels.csv", "data/processed/speech_labels.csv",
@@ -76,6 +77,7 @@ def main() -> int:
     different = []
     experiments = sorted(str(p.relative_to(ROOT)) for folder in ("results/experiments", "data/forecasts/2026/edge")
                          for p in (ROOT / folder).glob("*.csv"))
+    experiments += sorted(f"../historien/figurer/{p.name}" for p in (ROOT.parent / "historien/figurer").glob("*.svg"))
     for name in RESULTS + experiments:
         tracked = subprocess.run(["git", "ls-files", "--error-unmatch", name], cwd=ROOT, capture_output=True)
         if tracked.returncode != 0:

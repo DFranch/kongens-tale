@@ -39,7 +39,8 @@ def main() -> int:
     show("'vores': Frederik X", {y: words[y].count("vores") for y in frederik})
     show("a word with 'samfund': Margrethe II / Frederik X",
          f"{sum('samfund' in texts[y] for y in margrethe)} of {len(margrethe)} / {sum('samfund' in texts[y] for y in frederik)} of {len(frederik)}")
-    show("exact 'nato' since 1972", years("nato", since))
+    show("'nato' as a word of its own", [y for y in texts if "nato" in words[y]])
+    show("'nato' only in compounds or as 'natos'", [y for y in texts if "nato" not in words[y] and re.search(r"\bnato", texts[y])])
     show("exact 'grønland' missing since 1972", [y for y in since if y not in years("grønland", since)])
     show("exact 'færøerne' missing since 1972", [y for y in since if y not in years("færøerne", since)])
     show("arbejdsløshed or arbejdsløse", years(r"arbejdsløs\w*", since))

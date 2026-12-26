@@ -2,15 +2,15 @@
 
 You are in the technical part of `kongens-tale`: plan, data, code, results and logs of a project that gives every word on the bookmakers' lists a probability of being said in King Frederik X's New Year's speech on 31 December 2026. This file is written for AI coding agents. People should start at the [front page](../README.md) (Danish).
 
-**Status, 26 December 2026.** Models frozen 7 December. Forecast last changed 21 December. One more price collection and pick list are due 27 December. The speech has not been given; nothing has been scored on 2026.
+**Status.** Models frozen 7 December 2026. Forecast last changed 21 December. Newest prices: the latest file in `data/markets/snapshots/`. Newest pick list: `predictions/2026/README.md`. If `data/forecasts/2026/postmortem/` exists, the speech has been scored; if not, nothing has been scored on 2026.
 
 ## Before you do anything
 
-1. **Work from this folder.** Every path in `docs/`, `PLAN.md` and the scripts is relative to `analyse/`. Most scripts need `PYTHONPATH=src`.
-2. **Look things up; do not recompute.** Every result is committed. Name the file you took a number from.
-3. **Scripts overwrite committed files in place.** Work on a branch or in a copy. Same inputs give identical files; `git restore .` undoes a run. See [Scripts](#scripts).
-4. **Do not edit frozen things:** `models/*.json`, `data/forecasts/`, `predictions/`, panel files, the experiment files of finished experiments, and the feature code in `src/kongens_tale/backtest.py`, `betting.py` and `settlement.py`. A change there breaks the comparison with what was published before the speech.
-5. **Do not tune anything on 2020–2025.** Those years were locked and have been used once.
+1. **Work from this folder.** Every path in `docs/`, `PLAN.md` and the scripts is relative to `analyse/`. Most scripts need `PYTHONPATH=src`. Where only `python3` exists, use that for `python`.
+2. **Look things up; recompute only when asked to check.** Every result is committed. Name the file you took a number from.
+3. **Scripts overwrite committed files in place.** Work on a branch or in a copy. Same inputs give identical files. To undo a run, look at `git status` and restore the result files by name; a plain `git restore .` also throws away code you have not committed. See [Scripts](#scripts).
+4. **Do not edit frozen things:** `models/*.json`, `data/forecasts/`, `predictions/`, panel files, the experiment files of finished experiments, the feature code in `src/kongens_tale/backtest.py`, `betting.py` and `settlement.py`, and the features already in `experiments.py` (v2 uses them). A change there breaks the comparison with what was published before the speech.
+5. **Do not tune anything on 2020–2025.** Those years were locked and the test was made once. v2 has since been looked at on them, labelled as a look, not a test.
 6. **This is not betting advice.** The project found no profit to rely on. Say so if you are asked about bets.
 
 ## Look up a word
@@ -19,19 +19,21 @@ You are in the technical part of `kongens-tale`: plan, data, code, results and l
 python scripts/word.py "dronning mary" ukraine
 ```
 
-prints the word's history, the forecast and its parts, each panel member's reason, and the best odds. Read only, no packages needed.
+prints the word's history, the forecast and its parts, what the model saw, each panel member's reason, and the best odds. Read only, no packages needed. The history counts the exact wording; other forms and compounds are on a line of their own. For "what was it about?" read the texts in `data/raw/speeches/text/<year>.txt`.
 
-**"The forecast" means `p_forecast` in `data/forecasts/2026/word_probabilities.csv`**: the tested model v1 (`p_E4`, weight 2/3) and the language-model panel (`p_panel`, 1/3), mixed in log-odds. The Danish pages use this number. `data/forecasts/2026-v2/` has a column with the same name but another model (v2); it is a second opinion. A word that is not in either file may be among the 161 later additions in `data/forecasts/2026/added_selections.csv`.
+**"The forecast" means `p_forecast` in `data/forecasts/2026/word_probabilities.csv`**: the tested model v1 (`p_E4`, weight 2/3) and the language-model panel (`p_panel`, 1/3), mixed in log-odds. The Danish pages use this number. `data/forecasts/2026-v2/` has a column with the same name but another model (v2); it is a second opinion. A word that is not in either file may be among the 161 later additions in `data/forecasts/2026/added_selections.csv`, where the column is `p_forecast_E4`.
 
-Only exact wordings count. "Krig" and "Krig/-en" are two selections with different accepted forms and different probabilities. Join files on `accepted_forms`, not on the printed name.
+Only exact wordings count. "Krig" and "Krig/-en" are two selections with different accepted forms and different probabilities. Bookmakers print the same word in different ways ("Terror/-en", "Terror / Terroren"), and the edge and panel files hold only the printed name: join with `accepted_forms()` from `src/kongens_tale/settlement.py`, as `word.py` does.
 
 ## Which file answers which question
 
 | Question | Read |
 |---|---|
 | How likely is word X, and why? | `scripts/word.py`, or the files named above; reasons in `data/forecasts/2026/panel/panel_2026-12-21.csv` |
-| How often has the monarch said X? | `data/processed/word_counts_by_year.csv` (exact lower-case forms; add up the forms you want), texts in `data/raw/speeches/text/` |
+| How often has the monarch said X? | `scripts/word.py`; `data/processed/word_counts_by_year.csv` (exact lower-case forms, `speaker` separates the monarchs). Check inflections before you say that a word was never used |
 | Is the model any good? | `docs/locked-run.md`, then `docs/review-2026-12-21.md`, which corrects it |
+| What are the weaknesses of the test? | `docs/locked-run-protocol.md`, "What the locked run cannot show"; `docs/review-2026-12-21.md` |
+| Do the published test numbers add up? | Recompute from `data/forecasts/locked/predictions.csv` with the standard library: `vocabulary` = `stand-in`, probability `p_E4`, baseline `p_B3`, outcome `said`. `run_locked.py --locked` also refits the model |
 | Could one have beaten the bookmakers? | The same two, and `data/forecasts/simulations/2025/report.txt` |
 | Was the model right about word X in year Y? | `data/forecasts/locked/predictions.csv` (2020–2025). Keep `vocabulary` = `real` and `stand-in` apart |
 | Where do forecast and odds disagree? | `data/forecasts/2026/edge/` (latest file, rows with `best_in_group` = 1) |
@@ -55,13 +57,13 @@ Only exact wordings count. "Krig" and "Krig/-en" are two selections with differe
 | Calibration | Good from 20% to 80%. Too sure between 80% and 88% (19 of 30 said). Too low on never-said words (1.7% said, about half of that expected) | review, `data/forecasts/locked/` |
 | Betting on everything at real prices | −67% on 817 priced selections | `docs/locked-run.md` |
 | The betting rule at real prices | 17 bets, 6 won, +18%; in 2025 alone 15 bets, 4 won, −8% | `docs/locked-run.md`, corrected row |
-| The betting rule at stand-in prices | 20 bets, +88%, all of it from one long shot that was hindsight ("Letland"); +1% without it | review |
+| The betting rule at stand-in prices | 20 bets, +88%, all of it from one long shot ("Letland") that was on the list by hindsight and at an invented price of 18.3; Danske Spil really offered 6, where the rule would not have bet. +1% without it | review |
 | Themes, topics, mood | No gain, dropped | `docs/backtest.md` |
 | v2 against v1 | Better on past years, but its word ratings were made by a model that knew the old speeches: an upper bound | `docs/experiments.md`, X06, X11 |
 
 ## Scripts
 
-Install with `python3.13 -m venv .venv && . .venv/bin/activate && pip install -r requirements.lock`. Run as `PYTHONPATH=src python scripts/<name>`. A clone is needed, not a ZIP: the run records use git.
+Install with `python3.13 -m venv .venv && . .venv/bin/activate && pip install -r requirements.lock`. Run as `PYTHONPATH=src python scripts/<name>`. A clone is needed, not a ZIP: the run records use git. Python 3.13 and the pinned versions give identical files; to look things up or try an idea, Python 3.10 or later with numpy 2 should do.
 
 **Read only, safe to run**
 
@@ -70,11 +72,11 @@ Install with `python3.13 -m venv .venv && . .venv/bin/activate && pip install -r
 | `word.py WORD ...` | Everything about a word | 1 s |
 | `speech_facts.py` | Counts about the speeches used on the Danish pages | 1 s |
 | `verify_inputs.py`, `validate_markets.py`, `validate_dossiers.py`, `annotation_agreement.py` | Checksums, schemas, cutoff dates, agreement between annotators | 1 s |
-| `python -m unittest discover -s tests` | Unit tests | 20 s |
+| `PYTHONPATH=src python -m unittest discover -s tests` | Unit tests | 20 s |
 | `fit_price_curve.py` | The curve behind the stand-in bookmaker | 25 s |
 | `run_locked.py --locked` | Recomputes the test on 2020–2025 in a temporary folder and compares | 5 min |
 | `look_locked.py v2` | The same for the look at v2 | 2 min |
-| `postmortem.py YEAR --rehearse TEXT OUTDIR` | Tries the scoring on any text, outside the repo | 1 s |
+| `postmortem.py 2026 --rehearse TEXTFILE OUTDIR` | Scores the 2026 forecast on any text file; writes only to OUTDIR | 1 s |
 | `panel_selections.py OUTDIR` | The word lists given to the panel | 5 s |
 
 **Recompute and overwrite, identical on unchanged inputs**
@@ -88,16 +90,21 @@ Install with `python3.13 -m venv .venv && . .venv/bin/activate && pip install -r
 
 ## Test a new idea
 
-1. Write `experiments/X16-<name>.json` first, with the fields of the existing files: `hypothesis`, `source_of_idea`, `decision_rule`. The rule is written before the run and says when the idea is kept.
-2. Put new features in `src/kongens_tale/experiments.py`, never in `backtest.py`.
-3. Run `PYTHONPATH=src python scripts/run_experiment.py X16`. It tests on 1990–2019 and refuses 2020 and later.
-4. Report the result against the rule, whichever way it goes. The 14 ideas tried so far, in 24 configurations, are in `docs/experiments.md`; three were kept.
+1. Check `docs/experiments.md` first: 14 ideas in 24 configurations have been tried. Kept: word ratings (X06), a calibration step (X03, X10a), which together make v2, and the change-of-monarch view in the edge table (X13).
+2. Write the config before anything is run. Copy `experiments/X09-recent-years-weigh-more.json` to `experiments/X16-<name>.json` and set `id` (the file name without `.json`), `date`, `hypothesis`, `source_of_idea`, `test_years` [1990, 2019], `base` {"model": "E4"}, `candidate` (the base plus `"add": ["your_group"]`) and `decision_rule`. The usual rule: keep if the log-loss skill on all selections is positive with an interval above zero. If your user agrees, commit the config on a branch before the run, so the order can be seen.
+3. Compute the feature in `Extra.features` in `src/kongens_tale/experiments.py`, name it in a tuple and add the tuple to `EXTRA_GROUPS`. Use only years before `year`. Never touch `backtest.py`.
+4. Check with `PYTHONPATH=src python -m unittest tests.test_experiments`, then run `PYTHONPATH=src python scripts/run_experiment.py X16`. It takes about a minute, refuses 2020 and later, and writes `results/experiments/X16-<name>.csv` and three rows in `summary.csv`.
+5. Report the result against the rule, whichever way it goes. `docs/experiments.md` is the project's own log; a visitor's result worth sharing can go in a GitHub issue.
+
+Ideas about the King himself (his other speeches, his own New Year's speeches, the change of monarch) cannot be tested on 1990–2019: those features are empty before 2024. Say so instead of reporting a zero. X13 and X14 show the only way round it, the change of 1972.
 
 With 30 test years and this many attempts, a gain of one or two percent is often luck.
 
 ## After the speech
 
-Order matters. As soon as `data/raw/speeches/text/2026.txt` exists, the forecast scripts refuse to run and `tests/test_forecast.py` fails: the speech is no longer in the future. So commit every last run first, then add the text and its entry in `data/raw/speeches/manifest.json`, then run `PYTHONPATH=src python scripts/postmortem.py 2026`. It writes `data/forecasts/2026/postmortem/`. Do not change a forecast or pick file to match. To rebuild the forecast later, check out the last commit before the text was added.
+**For a visitor:** save the published text in a file and run `PYTHONPATH=src python scripts/postmortem.py 2026 --rehearse /path/to/speech.txt /path/to/outdir`. Nothing in the repo changes. The report is headed as a rehearsal, but the scores are real if the text is.
+
+**For the maintainer**, order matters. As soon as `data/raw/speeches/text/2026.txt` exists, the forecast scripts refuse to run and `tests/test_forecast.py` fails: the speech is no longer in the future. So commit every last run first, then add the text and its entry in `data/raw/speeches/manifest.json`, then run `PYTHONPATH=src python scripts/postmortem.py 2026`. It writes `data/forecasts/2026/postmortem/`. Do not change a forecast or pick file to match. To rebuild the forecast later, check out the last commit before the text was added.
 
 ## Terms
 
@@ -126,7 +133,7 @@ Order matters. As soon as `data/raw/speeches/text/2026.txt` exists, the forecast
 - Both annotators and all panel members are the same family of language model. Agreement shows consistency, not truth.
 - Collected but not used by any model: `data/raw/mood/`, the government timeline, `production-process/`, `commentary_post_hoc/` (hindsight), related words. Do not say the model reads the national mood.
 - The word lists are the bookmakers', copied exactly, including slang, nicknames, jokes and misspellings.
-- Git history before 26 December 2026 has these files at the root of the repo: `git show ee9fa10:data/forecasts/2026/word_probabilities.csv` is the forecast of 7 December. Commit ids in run records are often branch commits that squash merging removed.
+- Git history from before the files were moved (late December 2026) has them at the root of the repo: `git show ee9fa10:data/forecasts/2026/word_probabilities.csv` is the forecast of 7 December. Commit ids in run records are often branch commits that squash merging removed.
 - `predictions/`, `docs/experiments.md`, `data/forecasts/` and `scripts/word.py` show picks or model numbers. Keep them away from any agent that is to give an independent forecast.
 
 ## Where the material comes from

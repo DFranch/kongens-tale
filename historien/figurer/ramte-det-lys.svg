@@ -1,37 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 508" width="610" height="508" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 436" width="440" height="436" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
 <title>Passer procenterne?</title>
 <desc>Modellen sagde 1 %, det skete 2 % (1851 bud). Modellen sagde 3 %, det skete 5 % (432 bud). Modellen sagde 7 %, det skete 8 % (344 bud). Modellen sagde 14 %, det skete 17 % (293 bud). Modellen sagde 29 %, det skete 28 % (278 bud). Modellen sagde 49 %, det skete 48 % (185 bud). Modellen sagde 70 %, det skete 67 % (119 bud). Modellen sagde 89 %, det skete 81 % (62 bud).</desc>
-<rect width="610" height="508" fill="#ffffff"/>
-<text x="16" y="30" font-size="18" fill="#191919" text-anchor="start" font-weight="600">Når modellen sagde 70 procent, skete det så?</text>
-<text x="16" y="52" font-size="13.5" fill="#666666" text-anchor="start" font-weight="400">3.564 bud på talerne 2020–2025, delt i otte grupper</text>
-<line x1="74" y1="444" x2="474" y2="444" stroke="#e7e7e7" stroke-width="1"/>
-<text x="64" y="448" font-size="12.5" fill="#666666" text-anchor="end" font-weight="400">0 %</text>
-<text x="74" y="464" font-size="12.5" fill="#666666" text-anchor="middle" font-weight="400">0 %</text>
-<line x1="74" y1="359" x2="474" y2="359" stroke="#e7e7e7" stroke-width="1"/>
-<text x="64" y="363" font-size="12.5" fill="#666666" text-anchor="end" font-weight="400">25 %</text>
-<text x="174" y="464" font-size="12.5" fill="#666666" text-anchor="middle" font-weight="400">25 %</text>
-<line x1="74" y1="274" x2="474" y2="274" stroke="#e7e7e7" stroke-width="1"/>
-<text x="64" y="278" font-size="12.5" fill="#666666" text-anchor="end" font-weight="400">50 %</text>
-<text x="274" y="464" font-size="12.5" fill="#666666" text-anchor="middle" font-weight="400">50 %</text>
-<line x1="74" y1="189" x2="474" y2="189" stroke="#e7e7e7" stroke-width="1"/>
-<text x="64" y="193" font-size="12.5" fill="#666666" text-anchor="end" font-weight="400">75 %</text>
-<text x="374" y="464" font-size="12.5" fill="#666666" text-anchor="middle" font-weight="400">75 %</text>
-<line x1="74" y1="104" x2="474" y2="104" stroke="#e7e7e7" stroke-width="1"/>
-<text x="64" y="108" font-size="12.5" fill="#666666" text-anchor="end" font-weight="400">100 %</text>
-<text x="474" y="464" font-size="12.5" fill="#666666" text-anchor="middle" font-weight="400">100 %</text>
-<line x1="74" y1="444" x2="474" y2="104" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
-<text x="484" y="108" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">helt rigtigt</text>
-<circle cx="76.4296" cy="438.673" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="86.8195" cy="428.259" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="103.086" cy="418.302" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="128.639" cy="385.98" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="190.833" cy="347.381" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="271.777" cy="282.27" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="352.749" cy="215.429" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="431.142" cy="169.806" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<text x="445.142" y="171.806" font-size="12.5" fill="#191919" text-anchor="start" font-weight="400">For sikker her:</text>
-<text x="445.142" y="187.806" font-size="12.5" fill="#191919" text-anchor="start" font-weight="400">sagde 89 %,</text>
-<text x="445.142" y="203.806" font-size="12.5" fill="#191919" text-anchor="start" font-weight="400">fik 81 %</text>
-<text x="274" y="488" font-size="13.5" fill="#666666" text-anchor="middle" font-weight="400">Det sagde modellen</text>
-<text x="16" y="84" font-size="13.5" fill="#666666" text-anchor="start" font-weight="400">Så ofte blev ordet sagt</text>
+<rect width="440" height="436" fill="#ffffff"/>
+<text x="12" y="28" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Når modellen sagde 70 procent, skete det så?</text>
+<text x="12" y="50" font-size="13.5" fill="#666666" text-anchor="start" font-weight="400">3.564 bud på talerne 2020–2025, delt i otte grupper</text>
+<line x1="60" y1="376" x2="330" y2="376" stroke="#e7e7e7" stroke-width="1"/>
+<text x="50" y="380" font-size="13" fill="#666666" text-anchor="end" font-weight="400">0 %</text>
+<text x="60" y="396" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">0 %</text>
+<line x1="60" y1="308.5" x2="330" y2="308.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="50" y="312.5" font-size="13" fill="#666666" text-anchor="end" font-weight="400">25 %</text>
+<text x="127.5" y="396" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">25 %</text>
+<line x1="60" y1="241" x2="330" y2="241" stroke="#e7e7e7" stroke-width="1"/>
+<text x="50" y="245" font-size="13" fill="#666666" text-anchor="end" font-weight="400">50 %</text>
+<text x="195" y="396" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">50 %</text>
+<line x1="60" y1="173.5" x2="330" y2="173.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="50" y="177.5" font-size="13" fill="#666666" text-anchor="end" font-weight="400">75 %</text>
+<text x="262.5" y="396" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">75 %</text>
+<line x1="60" y1="106" x2="330" y2="106" stroke="#e7e7e7" stroke-width="1"/>
+<text x="50" y="110" font-size="13" fill="#666666" text-anchor="end" font-weight="400">100 %</text>
+<text x="330" y="396" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">100 %</text>
+<line x1="60" y1="376" x2="330" y2="106" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="340" y="110" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">helt rigtigt</text>
+<circle cx="61.64" cy="371.77" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="68.6532" cy="363.5" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="79.6332" cy="355.593" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="96.8813" cy="329.925" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="138.862" cy="299.273" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="193.499" cy="247.568" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="248.156" cy="194.487" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="301.071" cy="158.258" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="313.071" y="162.258" font-size="13" fill="#191919" text-anchor="start" font-weight="400">For sikker her:</text>
+<text x="313.071" y="179.258" font-size="13" fill="#191919" text-anchor="start" font-weight="400">sagde 89 %,</text>
+<text x="313.071" y="196.258" font-size="13" fill="#191919" text-anchor="start" font-weight="400">fik 81 %</text>
+<text x="195" y="420" font-size="13.5" fill="#666666" text-anchor="middle" font-weight="400">Det sagde modellen</text>
+<text x="12" y="86" font-size="13.5" fill="#666666" text-anchor="start" font-weight="400">Så ofte blev ordet sagt</text>
 </svg>

@@ -4,7 +4,7 @@ Mappen [`analyse/`](../analyse/README.md) er ikke skrevet til at blive læst fra
 
 ## Kom i gang
 
-Du skal have [Claude Code](https://claude.com/claude-code). Så skriver du:
+Du skal have [Claude Code](https://claude.com/claude-code). Det er et program, hvor en AI kan læse og arbejde med filerne på din computer. Åbn en terminal, og skriv:
 
 ```
 git clone https://github.com/DFranch/kongens-tale
@@ -28,13 +28,13 @@ Agenten læser selv [CLAUDE.md](../CLAUDE.md) og ved derefter, hvor tingene ligg
 
 > Regn selv efter, hvor tit modellen ramte i 2020 til 2025. Passer tallene på siden?
 
-> Kunne man have slået bookmakerne? Giv mig det ærlige svar og det tynde grundlag.
+> Kunne man have slået bookmakerne? Svar ærligt, og sig, hvor tyndt grundlaget er.
 
 ## Prøv at gøre det bedre
 
 > Lav dit eget bud på ti ord, før du ser på modellens tal. Sammenlign bagefter.
 
-> Jeg har en idé: Ord fra kongens tale ved et statsbesøg skal tælle mindre. Skriv den op som et forsøg efter projektets regler, og prøv den på årene 1990 til 2019.
+> Jeg har en idé: Et ord, der er sagt tre år i træk, skal have et ekstra skub. Skriv den op som et forsøg efter projektets regler, og prøv den på årene 1990 til 2019.
 
 Efter nytårsaften:
 
@@ -42,9 +42,9 @@ Efter nytårsaften:
 
 ## Hvis agenten skal regne
 
-At slå op kræver ingenting. Skal agenten køre koden, skal den bruge Python 3.13 og et par pakker, som den selv kan installere. At regne alle resultater forfra tager omkring 25 minutter. Alt foregår i din egen kopi, så du kan ikke ødelægge noget.
+Det kræver ingenting at slå op. Skal agenten køre koden, skal den bruge Python 3.13 og et par pakker, som den selv kan installere. Det tager omkring 25 minutter at regne det hele forfra. Alt foregår i din egen kopi, så du kan ikke ødelægge noget.
 
-Finder du en fejl, må du meget gerne [skrive det her](https://github.com/DFranch/kongens-tale/issues).
+Finder du en fejl, må du meget gerne [sige til](https://github.com/DFranch/kongens-tale/issues).
 
 ---
 

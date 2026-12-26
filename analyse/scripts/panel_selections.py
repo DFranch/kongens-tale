@@ -2,7 +2,7 @@
 
 One file per member, the same selections in a different random order (seeded by the member's
 name), with each selection's history. By default the 594 selections of the lists of 7 December; with
---added, the 149 selections priced after them (data/processed/word_lists/added_2026.json). Nothing from prices or from the project's models goes in.
+--added, the selections priced after them (161 on 20 December) (data/processed/word_lists/added_2026.json). Nothing from prices or from the project's models goes in.
 The history is counted on the speech texts with the settlement matcher; year numbers on the lists count as
 "the current year" and "the coming year" of each speech, as everywhere else.
 

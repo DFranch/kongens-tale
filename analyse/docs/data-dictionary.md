@@ -114,6 +114,10 @@ What was publicly known about the year before the speech. For past years the cut
 
 `notes.md` lists thin areas and where hindsight may still have crept in.
 
+## `data/raw/royal_news/<year>.json` (Phase 1)
+
+The royal house's news archive, one file per year from 2011, written by `scripts/fetch_royal_news_index.py`: `date`, `title`, `url`, `type` and `royal_tags` of every item. Titles only, no article text. The models read the Danish titles up to 20 December of each year.
+
 ## `data/raw/wikipedia_asof/<year>/` (Phase 1)
 
 Wikipedia year pages as they stood on 20 December of each year, fetched with `scripts/fetch_wikipedia_asof.py`. They are the dated starting point for year dossiers, so that event selection does not depend on hindsight.
@@ -279,6 +283,22 @@ The tagger saw the dossier and the codebook only, no speech text.
 | `<year>/postmortem/` | After the speech: `scores.csv`, `selections.csv`, `report.txt` from `scripts/postmortem.py` (plan: `docs/postmortem-plan.md`). Does not exist before the published text is stored |
 | `simulations/<year>/` | The fixed betting rule replayed on a past speech at the prices really offered (`scripts/simulate_year.py`): `report.txt` (every bet and its outcome), `summary.csv` (bets, wins and profit in units per view and price source), `bets.csv` (every priced selection with each view's probability). For years from 2020 a look at a year already seen, not a test |
 | `locked/look_<version>.csv`, `.txt` | One labelled look at a later version on 2020–2025 next to v1 (`scripts/look_locked.py`). Not a test: the version was chosen before and is not changed by it |
+
+Columns of `<year>/word_probabilities.csv` (one row per distinct selection of the lists of 7 December):
+
+| Column | Meaning |
+|---|---|
+| `selection`, `accepted_forms` | As printed, and the exact wordings that count, separated by ` \| ` |
+| `never_said`, `said_last_year`, `said_in_last_10` | History in the New Year's speeches since 1972 |
+| `in_government_text` | 1 if a form is in this year's opening speech to the Folketing or the Prime Minister's New Year speech |
+| `in_news_signals` | 1 if a form is on the Danish Wikipedia page of the year or in the royal house's news titles, both up to 20 December |
+| `in_kings_other_speeches` | 1 if a form is in the King's other Danish speeches of the year, up to 20 December |
+| `in_event_terms` | 1 if a form is among the terms of the year record. Not used by the model, only by the betting rule's direct signal |
+| `p_B3`, `p_E1T`, `p_E4` | Probability from the baseline, the model without the King's own speeches, and the final model (v1) |
+| `p_panel` | The panel's latest answer |
+| `p_forecast` | **The forecast**: `p_E4` (weight 2/3) and `p_panel` (1/3), mixed in log-odds |
+
+`<year>/added_selections.csv` holds the selections priced after 7 December, with `word_type` and `rated` (1 if tagged and rated like the others), `p_E4`, `p_v2`, `p_panel`, and each version mixed with the panel in the same way: `p_forecast_E4` (the forecast) and `p_forecast_v2`.
 
 Columns of `predictions.csv`: `vocabulary` (`stand-in` = the 2026 selections at realistic synthetic prices; `real` = selections with a published pre-speech price that year), `year`, `selection`, `said`, `never_said`, `odds`, `bet`, and `p_<model>`.
 

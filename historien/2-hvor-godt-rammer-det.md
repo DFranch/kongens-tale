@@ -1,20 +1,22 @@
 # Hvor godt rammer det?
 
-Kort svar: Bedre end et fornuftigt gæt. Ikke godt nok til, at man kan regne med at slå bookmakerne.
+Kort svar: Lidt bedre end det helt enkle gæt. Ikke godt nok til, at man kan regne med at slå bookmakerne.
+
+Testen gælder kun den statistiske model. Panelet kan ikke prøves på gamle taler, for dem kender det i forvejen.
 
 ## Procenterne passer nogenlunde
 
-Hvis noget får 70 procent, skal det ske cirka 7 ud af 10 gange. Ellers er tallet bare pynt. Sådan gik det på de seks taler, der var låst væk:
+Hvis noget får 70 procent, skal det ske cirka 7 ud af 10 gange. Ellers er tallet bare pynt. Sådan gik det på de seks taler, der var gemt væk:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figurer/ramte-det-moerk.svg">
-  <img src="figurer/ramte-det-lys.svg" alt="Punkterne ligger tæt på linjen, hvor det sagte svarer til det skete. Kun ved de højeste procenter er modellen for sikker: den sagde 89 procent, og det skete 81 procent af gangene." width="610">
+  <img src="figurer/ramte-det-lys.svg" alt="Punkterne ligger tæt på linjen, hvor procenterne passer helt. Kun ved de højeste procenter er modellen for sikker: Den sagde 89 procent, og ordet blev sagt 81 procent af gangene." width="440">
 </picture>
 
 <details>
 <summary>Tallene bag figuren</summary>
 
-| Modellen sagde | Antal bud | I snit | Så ofte skete det |
+| Modellen sagde | Antal bud | Modellens snit | Så ofte blev ordet sagt |
 |---|---|---|---|
 | under 2 % | 1.851 | 0,6 % | 1,6 % |
 | 2–5 % | 432 | 3,2 % | 4,6 % |
@@ -29,40 +31,45 @@ Hvis noget får 70 procent, skal det ske cirka 7 ud af 10 gange. Ellers er talle
 
 To steder halter det. Modellen er for sikker på sine favoritter, og den giver for lidt til ord, der aldrig er blevet sagt før.
 
+Der er også et forbehold. De fleste gamle ordlister er væk, så tallene bygger på listen for 2026, brugt på de gamle taler. Det gør prøven lidt for nem. På de rigtige lister, der er fundet, kom favoritterne over 80 procent kun med 73 procent af gangene.
+
 ## Lidt bedre end det enkle gæt
 
-Det enkle gæt er: Hvor tit er ordet sagt før, og blev det sagt sidste år? Det er svært at slå, for nytårstalen ligner sig selv.
+Det enkle gæt er: Hvor tit er ordet sagt før, og blev det sagt for nylig? Det er svært at slå, for nytårstalen ligner sig selv.
 
-Modellen er knap 4 procent bedre, når man måler på alle ordene. Den var bedst i fire af de seks år og en smule dårligere i 2020 og 2025. Det er en lille forbedring, og den er værst i det nyeste år.
+Modellens fejl er knap 4 procent mindre end det enkle gæts, når man måler på alle ordene. Den var bedst i fire af de seks år og en smule dårligere i 2020 og 2025. Så forbedringen er lille, og i det nyeste år var der slet ingen.
 
 ## Mod oddsene
 
-Der er samlet 817 rigtige odds fra talerne 2020 til 2025. De fleste er fra 2025.
+Der er samlet 817 rigtige odds fra talerne 2020 til 2025. De fleste er fra 2025. Sådan var det gået, hvis man havde spillet:
 
-- **Spil på alt:** Du taber 67 kroner, hver gang du sætter 100.
-- **Spil på ord, der aldrig er sagt før:** Dem var der 460 af. 12 blev sagt. Her taber du 86 kroner ud af 100.
-- **Spil kun, når modellen synes, prisen er god:** Det gav 17 væddemål på seks år, og 6 blev vundet. To af dem var i 2021 og gik begge hjem. De 15 i 2025 gav et lille tab.
+- **På alt:** Så havde man tabt 67 kroner, hver gang man satte 100.
+- **På ord, der aldrig var sagt før:** Dem var der 460 af, og 12 blev sagt. Så havde man tabt 86 kroner ud af 100.
+- **Kun når modellen syntes, oddsene var gode:** Det gav 17 væddemål på seks år. De 2 i 2021 gik begge hjem. I 2025 gik 4 ud af 15 hjem, og det gav et lille tab. Samlet blev det et plus på 18 procent.
 
-17 væddemål er alt for lidt til at sige noget sikkert. Det bedste, man kan sige, er, at modellen holder sig fra de værste priser.
+17 væddemål er alt for få til at sige noget sikkert. Det bedste, man kan sige, er, at modellen holder sig fra de dårligste odds.
 
 ## Historien om Letland
 
-I testen så det først ud, som om metoden tjente rigtig godt. Næsten hele gevinsten kom fra ét ord: "Letland", som kongen sagde i 2025.
+Modellen blev også prøvet mod en opdigtet bookmaker, fordi der mangler så mange gamle odds. Der så det først ud, som om den tjente rigtig godt. Næsten hele gevinsten kom fra ét ord: "Letland", som kongen sagde i 2025.
 
-Så fik to nye agenter lov til at gå det hele efter. De så, at "Letland" kun var med i testen, fordi det stod på listerne for 2026. Og der stod det nok, fordi kongen havde sagt det året før. Det var altså bagklogskab. Uden Letland faldt gevinsten fra 88 procent til 1 procent.
+Så fik to nye agenter lov til at gå det hele efter. De så, at "Letland" kun var med i testen, fordi det stod på listerne for 2026. Og der stod det nok, fordi kongen havde sagt det året før. Det var altså bagklogskab.
 
-Den slags er grunden til, at der ligger en [gennemgang af fejlene](../analyse/docs/review-2026-12-21.md) i repoet.
+Prisen var også forkert. Den opdigtede bookmaker gav 18 gange pengene. Senere viste det sig, at Danske Spil havde haft ordet i 2025, men kun til 6 gange pengene. Til de odds havde modellen ladet det ligge. Uden Letland faldt gevinsten fra 88 procent til 1 procent.
+
+Den slags er grunden til, at der også ligger en [gennemgang af fejlene](../analyse/docs/review-2026-12-21.md) her i projektet (på engelsk).
 
 ## Det virkede ikke
 
 - **Temaer.** Idéen var, at årets stemning kunne afsløre ord som "tillid" og "sammenhold". Det hjalp ikke.
-- **Mere vægt på kongens egne taler.** Det lyder rigtigt, men det gjorde buddene dårligere, sidste gang Danmark skiftede regent.
+- **Mere vægt på kongens egne taler.** Det lyder rigtigt, men det gjorde buddene dårligere, da det blev prøvet på årene 1974 til 1981, hvor dronning Margrethe var ny på posten.
 - **Taler fra før 1972.** Flere år gav ikke bedre bud.
-- **Ord fra anledningen.** Modellen gav "Vietnam" 67 procent, fordi kongen havde talt ved et statsbesøg derfra. Panelet gav det 3 procent. Det får vi svar på nytårsaften.
 
 ## Det kan ingen vide endnu
 
-Kong Frederik har holdt to nytårstaler. Resten er lært af hans mor. Og der kommer kun én ny tale om året, så ét godt eller dårligt resultat beviser ikke ret meget.
+Da buddet blev lavet, havde kong Frederik kun holdt to nytårstaler. Resten er lært af hans mor. Og der kommer kun én ny tale om året, så ét godt eller dårligt resultat beviser ikke ret meget.
+
+Tag "Vietnam". Modellen giver det 67 procent, fordi kongen holdt tale ved statsbesøget derfra i oktober. Panelet giver det 3 procent. Talen nytårsaften viser, hvem der fik ret.
 
 ---
 

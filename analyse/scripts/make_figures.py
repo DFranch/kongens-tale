@@ -27,7 +27,7 @@ THEMES = {
     "moerk": {"surface": "#191919", "ink": "#efefef", "ink2": "#9c9c9c", "grid": "#303030", "axis": "#474747",
               "one": "#338ced", "two": "#e76624", "band": "#262626"},
 }
-MISSING_YEAR = 1979   # no source has the speech
+WIDTH = 440   # narrow on purpose: most readers see the figures on a phone
 
 # word on the figure -> the exact forms counted (compounds such as "klimaforandringer" are not)
 WORDS = [
@@ -94,29 +94,30 @@ def years_said() -> tuple[list[int], dict[str, set[int]]]:
 
 def timeline(theme: str) -> None:
     years, said = years_said()
-    left, right, top, row = 122, 588, 96, 25
+    left, right, top, row = 116, 426, 112, 25
     last = years[-1]
     step = (right - left) / (last - 1972)
     x = lambda y: left + (y - 1972) * step
-    height = top + row * len(WORDS) + 44
-    s = Svg(610, height, theme, "Ord gennem tiden",
-            f"Hvilke nytårstaler siden 1972 hvert ord er sagt i. " + " ".join(f"{w}: {len(said[w])} af {len(years)} taler." for w, _ in WORDS))
-    s.text(16, 30, "Nogle ord er der altid. Andre kommer og går.", 18, weight=600)
-    s.text(16, 52, f"En prik for hver nytårstale, hvor ordet blev sagt, 1972–{last}", 13.5, "ink2")
+    height = top + row * len(WORDS) + 58
+    s = Svg(WIDTH, height, theme, "Ord gennem tiden",
+            "Hvilke nytårstaler siden 1972 hvert ord er sagt i. " + " ".join(f"{w}: {len(said[w])} af {len(years)} taler." for w, _ in WORDS))
+    s.text(12, 28, "Nogle ord er der altid. Andre kommer og går.", 17, weight=600)
+    s.text(12, 50, f"En prik for hver nytårstale, hvor ordet blev sagt, 1972–{last}", 13.5, "ink2")
     bottom = top + row * len(WORDS) - 8
     s.rect(x(2024) - step / 2, top - 14, x(last) - x(2024) + step, bottom - top + 18, "band", 3)
-    s.text(x(last) + step / 2, top - 20, "Kong Frederik", 12.5, "ink2", "end")
-    s.text(left - 3, top - 20, "Dronning Margrethe", 12.5, "ink2")
+    s.text(x(last) + step / 2, top - 22, "Kong Frederik", 13, "ink2", "end")
+    s.text(left - 3, top - 22, "Dronning Margrethe", 13, "ink2")
     for i, (label, _) in enumerate(WORDS):
         y = top + i * row
-        s.text(left - 14, y + 5, label, 14.5, anchor="end")
+        s.text(left - 11, y + 5, label, 14.5, anchor="end")
         s.line(left - 3, y, right + 3, y)
         for year in years:
             if year in said[label]:
-                s.dot(x(year), y, 3.6, "one", ring=False)
+                s.dot(x(year), y, 2.6, "one", ring=False)
     for year in (1972, 1980, 1990, 2000, 2010, 2020):
-        s.text(x(year), bottom + 22, str(year), 12.5, "ink2", "middle")
-    s.text(16, height - 8, "Talen fra 1979 mangler. Sammensatte ord som “klimaforandringer” tæller ikke med.", 12, "ink2")
+        s.text(x(year), bottom + 22, str(year), 13, "ink2", "middle")
+    s.text(12, height - 24, "Talen fra 1979 mangler.", 12.5, "ink2")
+    s.text(12, height - 8, "Sammensatte ord som “klimaforandringer” tæller ikke med.", 12.5, "ink2")
     s.save(f"ord-gennem-tiden-{theme}")
 
 
@@ -142,27 +143,30 @@ def percent(p: float) -> str:
 
 def forecast_figure(theme: str) -> None:
     rows = bids()
-    left, right, top, row = 158, 520, 108, 29
+    left, right, top, row = 148, 354, 128, 29
     x = lambda p: left + p * (right - left)
-    height = top + row * len(rows) + 46
-    s = Svg(610, height, theme, "Et udpluk af buddet på 2026-talen",
+    height = top + row * len(rows) + 60
+    s = Svg(WIDTH, height, theme, "Et udpluk af buddet på 2026-talen",
             " ".join(f"{w}: buddet {percent(p)}, oddsene {percent(m)}." for w, p, m in rows))
-    s.text(16, 30, "Kommer ordet med? Et udpluk af buddet", 18, weight=600)
-    s.dot(22, 52, 5.5, "one"); s.text(33, 57, "Buddet", 13.5, "ink2")
-    s.dot(100, 52, 5.5, "two"); s.text(111, 57, f"Det, de bedste odds svarer til (til og med {price_date()})", 13.5, "ink2")
+    s.text(12, 28, "Kommer ordet med? Et udpluk af buddet", 17, weight=600)
+    s.dot(18, 49, 5.5, "one")
+    s.text(29, 54, "Buddet", 13.5, "ink2")
+    s.dot(18, 70, 5.5, "two")
+    s.text(29, 75, f"De bedste odds lavet om til procent (til {price_date()})", 13.5, "ink2")
     bottom = top + row * len(rows) - 10
-    for p in (0, .25, .5, .75, 1):
+    for p in (0, .5, 1):
         s.line(x(p), top - 16, x(p), bottom)
-        s.text(x(p), top - 22, f"{100 * p:.0f} %", 12.5, "ink2", "middle")
+        s.text(x(p), top - 22, f"{100 * p:.0f} %", 13, "ink2", "middle")
     for i, (word, p, m) in enumerate(rows):
         y = top + i * row
-        s.text(left - 14, y + 5, word, 14.5, anchor="end")
+        s.text(left - 12, y + 5, word, 14.5, anchor="end")
         s.line(x(min(p, m)), y, x(max(p, m)), y, "axis", 2)
         s.dot(x(m), y, 6, "two")
         s.dot(x(p), y, 6, "one")
-        s.text(594, y + 5, percent(p), 13.5, anchor="end")
-    s.text(16, height - 22, "Tallet til højre er buddet. Bookmakerens fortjeneste ligger i oddsene, så de orange", 12, "ink2")
-    s.text(16, height - 7, "prikker står lidt for højt. Udplukket er valgt med hånden og er ikke spilleråd.", 12, "ink2")
+        s.text(WIDTH - 12, y + 5, percent(p), 13.5, anchor="end")
+    s.text(12, height - 40, "Tallet til højre er buddet. Bookmakerens fortjeneste", 12.5, "ink2")
+    s.text(12, height - 24, "ligger i oddsene, så de orange prikker står for højt.", 12.5, "ink2")
+    s.text(12, height - 8, "Ordene er valgt med hånden. Det er ikke spilleråd.", 12.5, "ink2")
     s.save(f"bud-2026-{theme}")
 
 
@@ -177,27 +181,27 @@ def hits() -> list[tuple[int, float, float]]:
 
 def calibration(theme: str) -> None:
     points = hits()
-    left, right, top, bottom = 74, 474, 104, 444
+    left, right, top, bottom = 60, 330, 106, 376
     x = lambda p: left + p * (right - left)
     y = lambda p: bottom - p * (bottom - top)
-    s = Svg(610, 508, theme, "Passer procenterne?",
+    s = Svg(WIDTH, 436, theme, "Passer procenterne?",
             " ".join(f"Modellen sagde {100 * p:.0f} %, det skete {100 * k:.0f} % ({n} bud)." for n, p, k in points))
-    s.text(16, 30, "Når modellen sagde 70 procent, skete det så?", 18, weight=600)
-    s.text(16, 52, f"{sum(n for n, _, _ in points):,}".replace(",", ".") + " bud på talerne 2020–2025, delt i otte grupper", 13.5, "ink2")
+    s.text(12, 28, "Når modellen sagde 70 procent, skete det så?", 17, weight=600)
+    s.text(12, 50, f"{sum(n for n, _, _ in points):,}".replace(",", ".") + " bud på talerne 2020–2025, delt i otte grupper", 13.5, "ink2")
     for p in (0, .25, .5, .75, 1):
         s.line(left, y(p), right, y(p))
-        s.text(left - 10, y(p) + 4, f"{100 * p:.0f} %", 12.5, "ink2", "end")
-        s.text(x(p), bottom + 20, f"{100 * p:.0f} %", 12.5, "ink2", "middle")
+        s.text(left - 10, y(p) + 4, f"{100 * p:.0f} %", 13, "ink2", "end")
+        s.text(x(p), bottom + 20, f"{100 * p:.0f} %", 13, "ink2", "middle")
     s.line(x(0), y(0), x(1), y(1), "ink2", 1.5, "6 4")
     s.text(x(1) + 10, y(1) + 4, "helt rigtigt", 12.5, "ink2")
     for n, p, k in points:
         s.dot(x(p), y(k), 6.5, "one")
     n, p, k = points[-1]
-    s.text(x(p) + 14, y(k) + 2, "For sikker her:", 12.5)
-    s.text(x(p) + 14, y(k) + 18, f"sagde {100 * p:.0f} %,", 12.5)
-    s.text(x(p) + 14, y(k) + 34, f"fik {100 * k:.0f} %", 12.5)
+    s.text(x(p) + 12, y(k) + 4, "For sikker her:", 13)
+    s.text(x(p) + 12, y(k) + 21, f"sagde {100 * p:.0f} %,", 13)
+    s.text(x(p) + 12, y(k) + 38, f"fik {100 * k:.0f} %", 13)
     s.text((left + right) / 2, bottom + 44, "Det sagde modellen", 13.5, "ink2", "middle")
-    s.text(left - 58, top - 20, "Så ofte blev ordet sagt", 13.5, "ink2")
+    s.text(12, top - 20, "Så ofte blev ordet sagt", 13.5, "ink2")
     s.save(f"ramte-det-{theme}")
 
 
