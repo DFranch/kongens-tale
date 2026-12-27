@@ -6,7 +6,7 @@ One file per price collection or panel round (named after the later of the two d
 
 Columns: `selection`, `bookmaker` and `odds` (best collected price), `bookmakers_with_price`, `never_said`, `direct_signal` (the word is in this year's government texts, news signals, the King's other speeches or the year record's terms), `p_market` (1/odds), `p_panel`, then per version `p_<v>`, `value_<v>` (blended probability × odds; the rule bets above 1.15), `passes_<v>`, and the same with the panel mixed in (`value_<v>_panel`, `passes_<v>_panel`; untested). `p_low_<v>`, `p_high_<v>` and `value_low_<v>` come from refitting the version 200 times on past years drawn with replacement (10th and 90th percentile, and the value at the low end). `said_in_kings_new_year_speeches` and `said_in_predecessors_last_ten` count own and predecessor use; `p_change_of_monarch` (with its `value_` and `passes_`) is what those two counts alone gave at the change of monarch in 1972, a reference that knows nothing about topics (docs/experiments.md). `p_v2_change` (with `value_` and `passes_`) is v2 blended with the change-of-monarch relation, for selections the predecessor said in her last ten speeches. It comes from experiment X13, which met its rule on 1974–1981 with an interval that includes zero. `group` numbers selections that share an accepted wording, `best_in_group` marks the one to look at.
 
-**`value` is not an expected return.** On past years at odds 2.5 to 12 the rule promised about +40% and gave +3% on 24 bets (`docs/review-2026-12-21.md`).
+**`value` is not an expected return.** On past years at odds 2.5 to 12 the rule promised about +40% and gave −13% on 22 bets (`docs/review-2026-12-21.md`, corrected on 26 December).
 
 How to read it, from the locked run and the look at v2: the rule found few bets in 2020–2025 and their result was mostly luck. A selection where v1, v2 and the panel all see value is the strongest case; one that passes on a single view is weak.
 
@@ -37,3 +37,12 @@ How to read it, from the locked run and the look at v2: the rule found few bets 
 - **The model columns are unchanged.** The rule still passes for 28 selections on v1, 30 on v2 and 18 on the X13 view. With the panel mixed in it passes for 21 (v1, 21 before) and 22 (v2, 20 before): Atter, Tillid / Tilliden, Kangerlussuaq, Opgaver and Sommer / Sommeren come in on one or both, and Herning, Arktis/-ke and Mærkedag drop out.
 - **`direct_signal` is corrected on 93 rows.** The year record's terms had not reached this column. No bet depends on it.
 - For the seven entries the panel was not blind to, `p_panel` is round 3's answer (see the README one folder up).
+
+## 27 December 2026
+
+`edge_2026-12-27.csv` uses the prices of 27 December (`prices_2026-12-27.json`) and, for Bet25, whose feed was empty that day, those of 26 December. The probabilities are the ones of 21 December: none has moved.
+
+- **Prices since 20 December:** Danske Spil raised 55 of 404 words and lowered 10 by 26 December, most by one step of its price ladder. By the next day it had changed nine prices, among them NATO (1.75 to 2.75) and EU (3.0 to 4.5). The other bookmakers moved little.
+- **Where the rule passes:** 30 selections on v1, 33 on v2 and 22 on the X13 view. With the panel mixed in it passes for 24 (v1) and 25 (v2). A higher price makes the rule like a word more, so part of the increase is only that.
+- **No forecast:** four words that came on Danske Spil's list after 20 December are priced but not in the table.
+- The registered picks at these prices are in `predictions/2026/README.md`.

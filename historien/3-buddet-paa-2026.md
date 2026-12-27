@@ -35,12 +35,12 @@ Det er de her ord, der viser, om buddet kan andet end at ramme de sikre. Nogle a
 
 ## Her er buddet uenigt med bookmakerne
 
-Oddsene er de bedste, der er fundet til og med 20. december, lavet om til procent.
+Oddsene er de bedste, der er fundet til og med 27. december, lavet om til procent.
 
 - **Ukraine: buddet 41 %, oddsene 77 %.** Modellen siger 25, panelet siger 75. Sidste år sagde kongen "ukrainerne", men ikke "Ukraine".
 - **Prinsesse Isabella: buddet 21 %, oddsene 77 %.** Kongen nævnte hende sidste år, men det er den eneste gang, så modellen siger kun 9. Panelet lægger vægt på, at hun er blevet student og værnepligtig i år, og siger 65.
 - **Klima: buddet 8 %, oddsene 50 %.** Kongen har ikke sagt ordet i sine to første nytårstaler.
-- **Kunstig intelligens: buddet 6 %, oddsene 40 %.** Dronning Margrethe talte om det i 2023, men det er den eneste gang. Panelet hæfter sig ved, at kongen talte om børn og AI i maj, og siger 25.
+- **Kunstig intelligens: buddet 6 %, oddsene 44 %.** Dronning Margrethe talte om det i 2023, men det er den eneste gang. Panelet hæfter sig ved, at kongen talte om børn og AI i maj, og siger 25.
 
 Læg ikke for meget i afstanden. Oddsene svarer til en højere procent, end bookmakeren reelt tror på, og forskellen er bookmakerens fortjeneste. I talerne fra 2020 til 2025 blev ord, hvor oddsene svarede til mellem 70 og 85 procent, kun sagt cirka hver tredje gang. Mellem 35 og 60 procent var det cirka hver fjerde.
 

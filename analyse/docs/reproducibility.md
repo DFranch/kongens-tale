@@ -87,6 +87,6 @@ The year records, the two labellings of every speech, the word and event tags, t
 
 ## What cannot be reproduced
 
-- Bookmaker prices are snapshots. The lists change until the speech; each price has its observation date.
+- Bookmaker prices are snapshots. The lists change until the speech; each price has its observation date. From 27 December 2026 they are collected by `scripts/collect_prices.py` (needs Node with Playwright for two of the bookmakers); it can only read the prices of the moment.
 - Web searches behind the year records return different results over time. The records keep the links that were used.
 - The comparison with real prices for 2016–2022 rests on fragments found in press articles; the full lists of those years could not be recovered.
