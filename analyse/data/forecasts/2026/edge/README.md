@@ -37,3 +37,12 @@ How to read it, from the locked run and the look at v2: the rule found few bets 
 - **The model columns are unchanged.** The rule still passes for 28 selections on v1, 30 on v2 and 18 on the X13 view. With the panel mixed in it passes for 21 (v1, 21 before) and 22 (v2, 20 before): Atter, Tillid / Tilliden, Kangerlussuaq, Opgaver and Sommer / Sommeren come in on one or both, and Herning, Arktis/-ke and Mærkedag drop out.
 - **`direct_signal` is corrected on 93 rows.** The year record's terms had not reached this column. No bet depends on it.
 - For the seven entries the panel was not blind to, `p_panel` is round 3's answer (see the README one folder up).
+
+## 27 December 2026
+
+`edge_2026-12-27.csv` uses the prices of 27 December (`prices_2026-12-27.json`) and, for Bet25, whose feed was empty that day, those of 26 December. The probabilities are the ones of 21 December: none has moved.
+
+- **Prices since 20 December:** Danske Spil raised 55 of 404 words and lowered 10 by 26 December, most by one step of its price ladder. By the next day it had changed nine prices, among them NATO (1.75 to 2.75) and EU (3.0 to 4.5). The other bookmakers moved little.
+- **Where the rule passes:** 30 selections on v1, 33 on v2 and 22 on the X13 view. With the panel mixed in it passes for 24 (v1) and 25 (v2). A higher price makes the rule like a word more, so part of the increase is only that.
+- **No forecast:** four words that came on Danske Spil's list after 20 December are priced but not in the table.
+- The registered picks at these prices are in `predictions/2026/README.md`.

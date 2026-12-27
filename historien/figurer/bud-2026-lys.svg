@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 565" width="440" height="565" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
 <title>Et udpluk af buddet på 2026-talen</title>
-<desc>Verden: buddet 99 %, oddsene 91 %. Grønland: buddet 98 %, oddsene 95 %. Børn: buddet 94 %, oddsene 80 %. Dronning Mary: buddet 80 %, oddsene 91 %. Sikkerhed: buddet 71 %, oddsene 62 %. NATO: buddet 56 %, oddsene 50 %. Fællesskab: buddet 48 %, oddsene 54 %. Tillid: buddet 45 %, oddsene 44 %. Ukraine: buddet 41 %, oddsene 77 %. Klima: buddet 8 %, oddsene 50 %. Kunstig intelligens: buddet 6 %, oddsene 40 %. Trump: buddet under 1 %, oddsene 10 %. Skibidi: buddet under 1 %, oddsene 1 %.</desc>
+<desc>Verden: buddet 99 %, oddsene 91 %. Grønland: buddet 98 %, oddsene 95 %. Børn: buddet 94 %, oddsene 80 %. Dronning Mary: buddet 80 %, oddsene 91 %. Sikkerhed: buddet 71 %, oddsene 62 %. NATO: buddet 56 %, oddsene 36 %. Fællesskab: buddet 48 %, oddsene 54 %. Tillid: buddet 45 %, oddsene 44 %. Ukraine: buddet 41 %, oddsene 77 %. Klima: buddet 8 %, oddsene 50 %. Kunstig intelligens: buddet 6 %, oddsene 44 %. Trump: buddet under 1 %, oddsene 10 %. Skibidi: buddet under 1 %, oddsene 1 %.</desc>
 <rect width="440" height="565" fill="#ffffff"/>
 <text x="12" y="28" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Kommer ordet med? Et udpluk af buddet</text>
 <circle cx="18" cy="49" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
 <text x="29" y="54" font-size="13.5" fill="#666666" text-anchor="start" font-weight="400">Buddet</text>
 <circle cx="18" cy="70" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="29" y="75" font-size="13.5" fill="#666666" text-anchor="start" font-weight="400">De bedste odds lavet om til procent (til 20. december)</text>
+<text x="29" y="75" font-size="13.5" fill="#666666" text-anchor="start" font-weight="400">De bedste odds lavet om til procent (til 27. december)</text>
 <line x1="148" y1="112" x2="148" y2="495" stroke="#e7e7e7" stroke-width="1"/>
 <text x="148" y="106" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">0 %</text>
 <line x1="251" y1="112" x2="251" y2="495" stroke="#e7e7e7" stroke-width="1"/>
@@ -34,13 +34,13 @@
 <circle cx="313.706" cy="215" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
 <text x="428" y="220" font-size="13.5" fill="#191919" text-anchor="end" font-weight="400">80 %</text>
 <text x="136" y="249" font-size="14.5" fill="#191919" text-anchor="end" font-weight="400">Sikkerhed</text>
-<line x1="275.16" y1="244" x2="294.342" y2="244" stroke="#c2c2c2" stroke-width="2"/>
-<circle cx="275.16" cy="244" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<line x1="276.75" y1="244" x2="294.342" y2="244" stroke="#c2c2c2" stroke-width="2"/>
+<circle cx="276.75" cy="244" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
 <circle cx="294.342" cy="244" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
 <text x="428" y="249" font-size="13.5" fill="#191919" text-anchor="end" font-weight="400">71 %</text>
 <text x="136" y="278" font-size="14.5" fill="#191919" text-anchor="end" font-weight="400">NATO</text>
-<line x1="251" y1="273" x2="263.793" y2="273" stroke="#c2c2c2" stroke-width="2"/>
-<circle cx="251" cy="273" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<line x1="222.909" y1="273" x2="263.793" y2="273" stroke="#c2c2c2" stroke-width="2"/>
+<circle cx="222.909" cy="273" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
 <circle cx="263.793" cy="273" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
 <text x="428" y="278" font-size="13.5" fill="#191919" text-anchor="end" font-weight="400">56 %</text>
 <text x="136" y="307" font-size="14.5" fill="#191919" text-anchor="end" font-weight="400">Fællesskab</text>
@@ -64,8 +64,8 @@
 <circle cx="164.295" cy="389" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
 <text x="428" y="394" font-size="13.5" fill="#191919" text-anchor="end" font-weight="400">8 %</text>
 <text x="136" y="423" font-size="14.5" fill="#191919" text-anchor="end" font-weight="400">Kunstig intelligens</text>
-<line x1="160.133" y1="418" x2="230.4" y2="418" stroke="#c2c2c2" stroke-width="2"/>
-<circle cx="230.4" cy="418" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<line x1="160.133" y1="418" x2="239.556" y2="418" stroke="#c2c2c2" stroke-width="2"/>
+<circle cx="239.556" cy="418" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
 <circle cx="160.133" cy="418" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
 <text x="428" y="423" font-size="13.5" fill="#191919" text-anchor="end" font-weight="400">6 %</text>
 <text x="136" y="452" font-size="14.5" fill="#191919" text-anchor="end" font-weight="400">Trump</text>
