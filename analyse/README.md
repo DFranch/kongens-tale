@@ -86,7 +86,7 @@ Install with `python3.13 -m venv .venv && . .venv/bin/activate && pip install -r
 
 **Maintainer only: do not run for a visitor**
 
-- `picks.py`, `panel_combine.py`, `list_new_selections.py`, and any script that collects prices. They add dated files that later runs treat as registered picks, as the newest panel or as the newest prices. `list_new_selections.py` for an old date destroys that date's list.
+- `picks.py`, `panel_combine.py`, `list_new_selections.py` and `collect_prices.py` (reads the bookmakers' sites; not needed to recompute anything, since every price is stored). They add dated files that later runs treat as registered picks, as the newest panel or as the newest prices. `list_new_selections.py` for an old date destroys that date's list.
 - The fetch scripts (`fetch_*.py` here and in `data/raw/*/`). They overwrite stored sources, and some of the sites do not welcome automated reading. The stored copies are what every result is based on.
 
 ## Test a new idea
