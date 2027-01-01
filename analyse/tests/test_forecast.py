@@ -26,8 +26,18 @@ class ForecastTests(unittest.TestCase):
 
     def test_the_year_record_reaches_the_forecast_rows(self):
         # the betting rule's direct signal needs it; the backtests always had it, the 2026 forecast at first did not
-        rows = bt.forecast(2026, ["Ukraine", "Grønland"], ("B3",), extra=["Letland"])
+        # forecast() refuses a year whose speech exists, so it is given the texts as they stood before the speech
+        with tempfile.TemporaryDirectory() as folder:
+            for text in bt.TEXT.glob("*.txt"):
+                if int(text.stem) < 2026:
+                    Path(folder, text.name).symlink_to(text)
+            with mock.patch.object(bt, "TEXT", Path(folder)):
+                rows = bt.forecast(2026, ["Ukraine", "Grønland"], ("B3",), extra=["Letland"])
         self.assertTrue(all(r.feats["term_hit"] for r in rows), [r.feats["term_hit"] for r in rows])
+
+    def test_a_speech_that_exists_is_not_forecast(self):
+        with self.assertRaises(ValueError):
+            bt.forecast(2025, ["Ukraine"], ("B3",))
 
 
 if __name__ == "__main__":

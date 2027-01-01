@@ -1,0 +1,275 @@
+Post-mortem of the 2026 forecasts
+Speech text: 1597 words. Prices and bets from edge_2026-12-27.csv.
+
+segment                                        source       n  said  expected   Brier  log loss
+all                                            baseline   594    55      58.7  0.0672    0.2225
+all                                            v1         594    55      65.4  0.0640    0.2159
+all                                            v2         594    55      68.7  0.0634    0.2095
+all                                            panel      594    55      75.1  0.0618    0.1971
+all                                            v1+panel   594    55      66.8  0.0612    0.2006
+all                                            v2+panel   594    55      69.4  0.0606    0.1970
+all                                            market     592    55     117.6  0.0787    0.2681
+all                                            change     202    47      53.7  0.1605    0.4880
+said in at most one of the last ten speeches   baseline   451    10      10.9  0.0208    0.0938
+said in at most one of the last ten speeches   v1         451    10      10.7  0.0203    0.0946
+said in at most one of the last ten speeches   v2         451    10      13.4  0.0206    0.0912
+said in at most one of the last ten speeches   panel      451    10      17.4  0.0218    0.0825
+said in at most one of the last ten speeches   v1+panel   451    10      11.4  0.0202    0.0858
+said in at most one of the last ten speeches   v2+panel   451    10      13.4  0.0204    0.0842
+said in at most one of the last ten speeches   market     450    10      55.0  0.0421    0.1712
+said in at most one of the last ten speeches   change      65     5       5.7  0.0721    0.2775
+never said before                              baseline   319     2       2.5  0.0062    0.0382
+never said before                              v1         319     2       1.9  0.0063    0.0388
+never said before                              v2         319     2       2.2  0.0062    0.0332
+never said before                              panel      319     2       5.0  0.0052    0.0257
+never said before                              v1+panel   319     2       2.2  0.0061    0.0320
+never said before                              v2+panel   319     2       2.6  0.0060    0.0288
+never said before                              market     318     2      28.0  0.0221    0.1084
+priced after the lists                         v1         161    10      10.8  0.0464    0.1760
+priced after the lists                         v2         161    10      11.2  0.0453    0.1695
+priced after the lists                         panel      161    10      11.5  0.0473    0.1523
+priced after the lists                         v1+panel   161    10      10.7  0.0448    0.1626
+priced after the lists                         v2+panel   161    10      11.1  0.0446    0.1595
+priced after the lists                         market     161    10      20.7  0.0539    0.1863
+priced after the lists                         change      24     8       8.4  0.2454    0.7081
+
+The panel's rounds against each other (docs/postmortem-plan.md, question 7):
+  listed  2026-12-07                               594    55      63.6  0.0610    0.1939
+  listed  2026-12-14                               594    55      68.3  0.0621    0.2021
+  listed  2026-12-20                               594    55      71.8  0.0623    0.2006
+  listed  2026-12-21                               594    55      75.1  0.0618    0.1971
+  listed  average of 2026-12-20 and 2026-12-21     594    55      73.0  0.0618    0.1976
+  added   2026-12-14                               149    10      10.0  0.0513    0.1763
+  added   2026-12-20                               149    10      10.3  0.0504    0.1729
+  added   2026-12-21                               149    10      10.8  0.0502    0.1590
+  added   average of 2026-12-20 and 2026-12-21     149    10      10.5  0.0502    0.1655
+
+Never-said words that were said: Harald, Kong Harald, Begravelse/Statsbegravelse, Solformørkelse
+
+By how often the King had said the selection in his own New Year's speeches (selections the predecessor said in at least one of the last ten):
+  0 of 2: 127 selections,  14 said; expected by v1 19.5, v2 21.7, panel 13.6, change-of-monarch reference 17.4
+  1 of 2:  45 selections,  14 said; expected by v1 17.3, v2 17.5, panel 19.2, change-of-monarch reference 16.5
+  2 of 2:  30 selections,  19 said; expected by v1 20.9, v2 20.3, panel 25.3, change-of-monarch reference 19.8
+
+By whether the word is in the King's other speeches of the year (plan, question 8; selections said in 1-3 of the last ten New Year's speeches):
+  in them     :  38 selections,  12 said; expected by baseline 6.1, v1 10.4, v2 10.7, panel 11.0
+  not in them : 112 selections,   9 said; expected by baseline 11.0, v1 9.8, v2 12.1, panel 14.2
+
+The fixed betting rule at the prices of edge_2026-12-27.csv (one unit per bet, the same word once):
+  everything priced: 681 bets, return per unit -0.744
+  v1               : 30 bets, 11 won, return per unit +0.348
+      Historie/-r                  odds   4.00  said
+      København                    odds   7.50  not said
+      Vietnam                      odds   4.50  not said
+      Økonomiske                   odds  10.00  not said
+      Rigshospitalet/Riget         odds  12.00  not said
+      Nytårsønsker                 odds   3.50  not said
+      Minder                       odds   4.00  not said
+      Hjerte/-t                    odds   4.00  said
+      Udvikle/-t                   odds   5.00  not said
+      Samarbejde                   odds   3.50  said
+      Grænse/-n                    odds   4.00  said
+      Tjeneste                     odds   5.00  not said
+      Far                          odds   3.00  said
+      Jul/-en                      odds   4.00  not said
+      Opgaver                      odds   3.00  not said
+      Juletræ/-et                  odds  15.00  not said
+      Arbejde/-t                   odds   1.60  said
+      Atter                        odds   6.00  said
+      Herning                      odds  20.00  not said
+      Miste/-t                     odds   6.00  said
+      Sommer/-en                   odds   2.00  not said
+      Dannebrog                    odds   4.50  not said
+      Jord/-en                     odds   2.50  said
+      Arktis/-ke                   odds   1.85  said
+      Styrke / Styrken             odds   1.72  not said
+      Tour de France               odds  25.00  not said
+      Støtte                       odds   4.00  said
+      Fællesskab/-et               odds   1.90  not said
+      Sygdom                       odds   4.00  not said
+      NATO                         odds   2.75  not said
+  v2               : 33 bets, 11 won, return per unit +0.226
+      Historie/-r                  odds   4.00  said
+      København                    odds   7.50  not said
+      Økonomiske                   odds  10.00  not said
+      Vietnam                      odds   4.50  not said
+      Nytårsønsker                 odds   3.50  not said
+      Minder                       odds   4.00  not said
+      Mærkeår                      odds  15.00  not said
+      Hjerte/-t                    odds   4.00  said
+      Tjeneste                     odds   5.00  not said
+      Mærkedag                     odds  10.00  not said
+      Udvikle/-t                   odds   5.00  not said
+      Samarbejde                   odds   3.50  said
+      Opgaver                      odds   3.00  not said
+      Jul/-en                      odds   4.00  not said
+      Grænse/-n                    odds   4.00  said
+      Atter                        odds   6.00  said
+      Rigshospitalet/Riget         odds  12.00  not said
+      Miste/-t                     odds   6.00  said
+      Grundloven                   odds  25.00  not said
+      Sygdom                       odds   4.00  not said
+      Dannebrog                    odds   4.50  not said
+      Far                          odds   3.00  said
+      Skelsættende                 odds  10.00  not said
+      Juletræ/-et                  odds  15.00  not said
+      Arbejde/-t                   odds   1.60  said
+      Jord/-en                     odds   2.50  said
+      Støtte                       odds   4.00  said
+      Herning                      odds  20.00  not said
+      Arktis/-ke                   odds   1.85  said
+      Sommer/-en                   odds   2.00  not said
+      Kangerlussuaq                odds  15.00  not said
+      Søfolk                       odds  15.00  not said
+      Tryghed/-en                  odds   4.00  not said
+  v1_panel         : 24 bets, 10 won, return per unit +0.608
+      Historie/-r                  odds   4.00  said
+      Rigshospitalet/Riget         odds  12.00  not said
+      København                    odds   7.50  not said
+      Økonomiske                   odds  10.00  not said
+      Miste/-t                     odds   6.00  said
+      Far                          odds   3.00  said
+      Hjerte/-t                    odds   4.00  said
+      Nytårsønsker                 odds   3.50  not said
+      Minder                       odds   4.00  not said
+      NATO                         odds   2.75  not said
+      Arbejde/-t                   odds   1.60  said
+      Tjeneste                     odds   5.00  not said
+      Jord/-en                     odds   2.50  said
+      Vietnam                      odds   4.50  not said
+      Opgaver                      odds   3.00  not said
+      Udvikle/-t                   odds   5.00  not said
+      Samarbejde                   odds   3.50  said
+      Dannebrog                    odds   4.50  not said
+      Sommer/-en                   odds   2.00  not said
+      Jul/-en                      odds   4.00  not said
+      Støtte                       odds   4.00  said
+      Grænse/-n                    odds   4.00  said
+      Tryghed/-en                  odds   4.00  not said
+      Atter                        odds   6.00  said
+  v2_panel         : 25 bets, 10 won, return per unit +0.544
+      Historie/-r                  odds   4.00  said
+      Rigshospitalet/Riget         odds  12.00  not said
+      Økonomiske                   odds  10.00  not said
+      København                    odds   7.50  not said
+      Miste/-t                     odds   6.00  said
+      Hjerte/-t                    odds   4.00  said
+      Nytårsønsker                 odds   3.50  not said
+      Tjeneste                     odds   5.00  not said
+      Minder                       odds   4.00  not said
+      Sorg                         odds   8.00  not said
+      Far                          odds   3.00  said
+      Opgaver                      odds   3.00  not said
+      Jord/-en                     odds   2.50  said
+      Dannebrog                    odds   4.50  not said
+      Arbejde/-t                   odds   1.60  said
+      Støtte                       odds   4.00  said
+      Atter                        odds   6.00  said
+      Jul/-en                      odds   4.00  not said
+      Udvikle/-t                   odds   5.00  not said
+      Samarbejde                   odds   3.50  said
+      NATO                         odds   2.75  not said
+      Grænse/-n                    odds   4.00  said
+      Tryghed/-en                  odds   4.00  not said
+      Sommer/-en                   odds   2.00  not said
+      Kangerlussuaq                odds  15.00  not said
+  change_of_monarch: 19 bets, 1 won, return per unit -0.868
+      X                            odds  15.00  not said
+      Tour de France               odds  25.00  not said
+      Nytårsønsker                 odds   3.50  not said
+      Facebook                     odds  25.00  not said
+      Økologi/-sk                  odds  25.00  not said
+      Økonomiske                   odds  10.00  not said
+      Rigshospitalet/Riget         odds  12.00  not said
+      Naturen/-s                   odds   3.00  not said
+      Plejehjem/-mene              odds  12.00  not said
+      Juletræ/-et                  odds  15.00  not said
+      Fodbold                      odds  20.00  not said
+      Hverdag/Hverdagen            odds   2.25  not said
+      Jord/-en                     odds   2.50  said
+      Sverige                      odds  10.00  not said
+      Paris                        odds   8.00  not said
+      Gæstfrihed                   odds   4.00  not said
+      Sommer/-en                   odds   2.00  not said
+      Vækst/-en                    odds  12.00  not said
+      Prinsesse Marie              odds   2.25  not said
+  v2_change        : 22 bets, 4 won, return per unit -0.495
+      Vietnam                      odds   4.50  not said
+      Historie/-r                  odds   4.00  said
+      Rigshospitalet/Riget         odds  12.00  not said
+      Mærkeår                      odds  15.00  not said
+      Økonomiske                   odds  10.00  not said
+      Jord/-en                     odds   2.50  said
+      Sverige                      odds  10.00  not said
+      Grundloven                   odds  25.00  not said
+      Nytårsønsker                 odds   3.50  not said
+      Hverdag/Hverdagen            odds   2.25  not said
+      Opgaver                      odds   3.00  not said
+      Tour de France               odds  25.00  not said
+      København                    odds   7.50  not said
+      Naturen/-s                   odds   3.00  not said
+      Herning                      odds  20.00  not said
+      Arbejde/-t                   odds   1.60  said
+      Juletræ/-et                  odds  15.00  not said
+      Tillid/-en                   odds   2.25  not said
+      Far                          odds   3.00  said
+      Kangerlussuaq                odds  15.00  not said
+      Gæstfrihed                   odds   4.00  not said
+      Tryghed/-en                  odds   4.00  not said
+
+Registered picks, picks_2026-12-15.csv: 6 picks, 4 won, return per unit +0.833 at the prices written there
+      Historie/-r                  odds   4.00  won
+      Økonomiske                   odds  10.00  lost
+      Jord/-en                     odds   2.50  won
+      Far                          odds   3.00  won
+      Nytårsønsker                 odds   3.00  lost
+      Arbejde/-t                   odds   1.50  won
+
+Registered picks, picks_2026-12-27.csv: 6 picks, 3 won, return per unit +0.583 at the prices written there
+      Historie/-r                  odds   4.00  won
+      Rigshospitalet/Riget         odds  12.00  lost
+      Økonomiske                   odds  10.00  lost
+      Far                          odds   3.00  won
+      Jord/-en                     odds   2.50  won
+      Opgaver                      odds   3.00  lost
+
+Count markets (model probability pulled halfway to 50%):
+  NYTÅRSHILSEN nævnes over 0,5 gange           said  0 times  lost  model 0.538
+  NYTÅRSHILSEN nævnes under 0,5 gange          said  0 times  won   model 0.462
+  GRØNLAND/-S nævnes over 3,5 gange            said  6 times  won   model 0.379
+  GRØNLAND/-S nævnes under 3,5 gange           said  6 times  lost  model 0.621
+  FAMILIE/-R nævnes over 2,5 gange             said  4 times  won   model 0.482
+  FAMILIE/-R nævnes under 2,5 gange            said  4 times  lost  model 0.518
+  FÆRØERNE nævnes over 1,5 gange               said  3 times  won   model 0.520
+  FÆRØERNE nævnes under 1,5 gange              said  3 times  lost  model 0.480
+  DANMARK/-S nævnes over 6,5 gange             said  4 times  lost  model 0.521
+  DANMARK/-S nævnes under 6,5 gange            said  4 times  won   model 0.479
+  DANMARK/-S nævnes over 5,5 gange             said  4 times  lost  model 0.575
+  DANMARK/-S nævnes under 5,5 gange            said  4 times  won   model 0.425
+  TAK/-KE nævnes over 4,5 gange                said  4 times  lost  model 0.510
+  TAK/-KE nævnes under 4,5 gange               said  4 times  won   model 0.490
+  MARY nævnes over 4,5 gange                   said  1 times  lost  model no estimate: the model averages over years before Mary was queen
+  MARY nævnes under 4,5 gange                  said  1 times  won   model no estimate: the model averages over years before Mary was queen
+  MARY nævnes over 5,5 gange                   said  1 times  lost  model no estimate: the model averages over years before Mary was queen
+  MARY nævnes under 5,5 gange                  said  1 times  won   model no estimate: the model averages over years before Mary was queen
+  EUROPA nævnes over 2,5 gange                 said  1 times  lost  model 0.367
+  EUROPA nævnes under 2,5 gange                said  1 times  won   model 0.633
+  VERDEN nævnes over 2,5 gange                 said  3 times  won   model 0.527
+  VERDEN nævnes under 2,5 gange                said  3 times  lost  model 0.473
+  KRONPRINSEN nævnes over 1,5 gange            said  0 times  lost  model 0.353
+  KRONPRINSEN nævnes under 1,5 gange           said  0 times  won   model 0.647
+
+Combinations (estimate between independent and fully tied, with version 2 and the panel):
+  ISABELLA & STUDENT & FORSVARET nævnes alle i Nytårstalen     lost  estimate 0.0047
+  FORBUNDNE & FORPLIGTET & FOR KONGERIGET DANMARK nævnes alle  lost  estimate 0.0011
+  BØRN & UNGE & ÆLDRE nævnes alle i Nytårstalen                lost  estimate 0.2581
+  EUROPA & SIKKERHED & VÆRNEPLIGT nævnes alle i Nytårstalen    lost  estimate 0.1074
+  ARKTIS & SIKKERHED & RIGSFÆLLESSKABET nævnes alle i Nytårsta lost  estimate 0.0474
+  DRONNING MARGRETHE & PRINS JOACHIM & PRINSESSE MARIE nævnes  lost  estimate 0.0781
+  ZELENSKYJ & ALLIEREDE & NATO nævnes alle i Nytårstalen       lost  estimate 0.0071
+  KÆRLIGHED & ANSVAR & TRIVSEL nævnes alle i Nytårstalen       lost  estimate 0.0046
+  ANSVAR & MULIGHEDER & MINDER nævnes alle i Nytårstalen       lost  estimate 0.1023
+  NORGE & MEDFØLELSE & KÆRLIGHED nævnes alle i Nytårstalen     lost  estimate 0.0035
+  CHRISTIAN & LØJTNANTSUDDANNELSE & LIVGARDE/-N nævnes alle i  lost  estimate 0.0001
+  ROYAL RUN & FRIVILLIG/-E & FOLKEFEST nævnes alle i Nytårstal lost  estimate 0.0041
+  UNGDOMMEN & SOCIALE MEDIER & ONLINE nævnes alle i Nytårstale lost  estimate 0.0003
