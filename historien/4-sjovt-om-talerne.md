@@ -28,8 +28,17 @@ I dronning Margrethes første år, 1972 til 1978, var en tale i snit på knap 90
 
 Siden 1972 er der brugt over 6.300 forskellige ord. Mere end halvdelen er kun med i en enkelt tale. 33 ord er med i dem alle, og de fleste er småord som "og", "jeg" og "vi". Men "Gud", "bevare" og "Danmark" er der også. "Gud bevare Danmark" er med i alle 78 taler siden 1947.
 
+## Nyt fra talen for 2026
+
+Tallene ovenfor går til og med 2025. I den nyeste tale skete der to små ting:
+
+- Kong Frederik sagde "vor" for første gang i en nytårstale: "vor tids største mysterier". Ellers holdt han sig til "vores", 12 gange.
+- "NATO" stod ikke alene denne gang. Det blev til "NATO-lande" og "NATOs".
+
+"Søens folk" kom heller ikke med i år.
+
 ---
 
-Tallene kan regnes efter med `python scripts/speech_facts.py` i mappen `analyse`.
+Tallene til og med 2025 kan regnes efter med `python scripts/speech_facts.py` i mappen `analyse`.
 
 Næste side: [Spørg din egen agent](5-spoerg-din-egen-agent.md)

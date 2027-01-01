@@ -1,0 +1,31 @@
+segment,source,selections,said,expected,brier,log_loss
+all,baseline,594,55,58.7,0.0672,0.2225
+all,v1,594,55,65.4,0.0640,0.2159
+all,v2,594,55,68.7,0.0634,0.2095
+all,panel,594,55,75.1,0.0618,0.1971
+all,v1+panel,594,55,66.8,0.0612,0.2006
+all,v2+panel,594,55,69.4,0.0606,0.1970
+all,market,592,55,117.6,0.0787,0.2681
+all,change,202,47,53.7,0.1605,0.4880
+said in at most one of the last ten speeches,baseline,451,10,10.9,0.0208,0.0938
+said in at most one of the last ten speeches,v1,451,10,10.7,0.0203,0.0946
+said in at most one of the last ten speeches,v2,451,10,13.4,0.0206,0.0912
+said in at most one of the last ten speeches,panel,451,10,17.4,0.0218,0.0825
+said in at most one of the last ten speeches,v1+panel,451,10,11.4,0.0202,0.0858
+said in at most one of the last ten speeches,v2+panel,451,10,13.4,0.0204,0.0842
+said in at most one of the last ten speeches,market,450,10,55.0,0.0421,0.1712
+said in at most one of the last ten speeches,change,65,5,5.7,0.0721,0.2775
+never said before,baseline,319,2,2.5,0.0062,0.0382
+never said before,v1,319,2,1.9,0.0063,0.0388
+never said before,v2,319,2,2.2,0.0062,0.0332
+never said before,panel,319,2,5.0,0.0052,0.0257
+never said before,v1+panel,319,2,2.2,0.0061,0.0320
+never said before,v2+panel,319,2,2.6,0.0060,0.0288
+never said before,market,318,2,28.0,0.0221,0.1084
+priced after the lists,v1,161,10,10.8,0.0464,0.1760
+priced after the lists,v2,161,10,11.2,0.0453,0.1695
+priced after the lists,panel,161,10,11.5,0.0473,0.1523
+priced after the lists,v1+panel,161,10,10.7,0.0448,0.1626
+priced after the lists,v2+panel,161,10,11.1,0.0446,0.1595
+priced after the lists,market,161,10,20.7,0.0539,0.1863
+priced after the lists,change,24,8,8.4,0.2454,0.7081

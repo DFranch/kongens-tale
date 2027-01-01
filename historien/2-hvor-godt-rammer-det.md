@@ -2,7 +2,7 @@
 
 Kort svar: Lidt bedre end det helt enkle gæt. Ikke godt nok til, at man kan regne med at slå bookmakerne.
 
-Testen gælder kun den statistiske model. Panelet kan ikke prøves på gamle taler, for dem kender det i forvejen.
+Testen på denne side gælder kun den statistiske model. Panelet kan ikke prøves på gamle taler, for dem kender det i forvejen. Det fik sin første prøve med talen for 2026, og den står under [facit](3-buddet-paa-2026.md#facit).
 
 ## Procenterne passer nogenlunde
 
@@ -69,7 +69,7 @@ Den slags er grunden til, at der også ligger en [gennemgang af fejlene](../anal
 
 Da buddet blev lavet, havde kong Frederik kun holdt to nytårstaler. Resten er lært af hans mor. Og der kommer kun én ny tale om året, så ét godt eller dårligt resultat beviser ikke ret meget.
 
-Tag "Vietnam". Modellen giver det 67 procent, fordi kongen holdt tale, da Vietnam var på statsbesøg i oktober. Panelet giver det 3 procent. Talen nytårsaften viser, hvem der får ret.
+Tag "Vietnam". Modellen gav det 67 procent, fordi kongen holdt tale, da Vietnam var på statsbesøg i oktober. Panelet gav det 3 procent. Kongen sagde det ikke, så den gang fik panelet ret.
 
 ---
 

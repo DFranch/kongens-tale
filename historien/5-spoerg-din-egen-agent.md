@@ -36,9 +36,9 @@ Agenten læser selv [CLAUDE.md](../CLAUDE.md) og ved derefter, hvor tingene ligg
 
 > Jeg har en idé: Et ord, der er sagt tre år i træk, skal have et ekstra skub. Skriv den op som et forsøg efter projektets regler, og prøv den på årene 1990 til 2019.
 
-Efter nytårsaften:
+Nu, hvor talen for 2026 er talt op:
 
-> Find talens tekst på kongehuset.dk, og gør buddet op ord for ord.
+> Hvilke ord i talen for 2026 havde buddet slet ikke set komme? Kunne man have vidst det?
 
 ## Hvis agenten skal regne
 

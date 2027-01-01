@@ -34,7 +34,7 @@ Prøver man nok idéer af på gamle taler, vil nogle af dem se gode ud ved et ti
 2. **Hver ny idé fik en regel på forhånd.** Hvad skal den kunne, før den bliver beholdt? De fleste idéer røg ud igen.
 3. **Buddet er offentligt før talen.** Det kan ikke rettes til bagefter, uden at det kan ses her på GitHub.
 
-Panelet er et særligt problem. AI'en kender de gamle taler i forvejen, så det beviser ingenting, hvis den "gætter" dem rigtigt. Talen for 2026 er dens første ærlige prøve.
+Panelet er et særligt problem. AI'en kender de gamle taler i forvejen, så det beviser ingenting, hvis den "gætter" dem rigtigt. Talen for 2026 var dens første ærlige prøve. Den gik godt, men det er kun én tale. Se [facit](3-buddet-paa-2026.md#facit).
 
 ## Hvem har lavet hvad?
 

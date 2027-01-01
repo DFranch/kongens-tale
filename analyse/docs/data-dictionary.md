@@ -6,7 +6,7 @@ Every table and file the project produces is described here. Add an entry in the
 
 One JSON file per bookmaker (`danske-spil.json`, `bet25.json`), plus `other-bookmakers.json` which holds a list under `bookmakers`. Check them with `python scripts/validate_markets.py`.
 
-`snapshots/prices_<date>.json` holds the prices observed on one day, as a list under `bookmakers`. Each row has `market` (`word_said`, `count`, `combination` or `other`), and count lines also have `line` and `side`. `complete: true` marks a bookmaker whose whole list was read from its own site or feed that day. For that year, its older rows in any file are then ignored by `betting.latest_prices`. `false` marks a partial list taken from affiliate pages. Each snapshot has a `_report.md` next to it. The stand-in vocabulary (`data/processed/selections_2026.csv`) is built from the main files only, so a snapshot does not change it.
+`snapshots/prices_<date>.json` holds the prices observed on one day, as a list under `bookmakers`. Each row has `market` (`word_said`, `count`, `combination` or `other`), and count lines also have `line` and `side`. `complete: true` marks a bookmaker whose whole list was read from its own site or feed that day. For that year, its older rows in any file are then ignored by `betting.latest_prices`. `false` marks a partial list taken from affiliate pages. Each snapshot has a `_report.md` next to it. `prices_2026-12-30_bet365.md` and `prices_2026-12-30_danske-spil.md` are plain lists of that day's prices for reading; no script uses them and no registered forecast rests on them. The stand-in vocabulary (`data/processed/selections_2026.csv`) is built from the main files only, so a snapshot does not change it.
 
 | Field | Meaning |
 |---|---|
@@ -60,7 +60,7 @@ What the press said about each speech afterwards, 2015–2025. **Written after t
 
 ## `data/raw/speeches/` (Phase 1)
 
-The monarch's New Year's speeches: 1972–2025 (1979 missing), plus Frederik IX 1947–1971 as an optional extra. `year` is the calendar year that was ending.
+The monarch's New Year's speeches: 1972–2026 (1979 missing), plus Frederik IX 1947–1971 as an optional extra. `year` is the calendar year that was ending.
 
 | File | Contents |
 |---|---|
@@ -280,7 +280,7 @@ The tagger saw the dossier and the codebook only, no speech text.
 | `<year>-<version>/` | The same from a later version (`models/<version>.json`), written by `scripts/forecast_version.py`: `word_probabilities.csv` (with `p_v1` next to the version's probability before and after calibration) and `combinations.csv` (with `p_estimate`, the joint probability between independent and fully tied) |
 | `<year>/edge/edge_<date>.csv` | Where the fixed betting rule would bet at the latest prices, per version; the date is that of the price collection or the panel round, whichever is later (`scripts/edge_table.py`). A reading aid, not a bet list: `value_<version>` is blended probability × odds (the rule bets above 1.15; it is not an expected return, see `docs/review-2026-12-21.md`), `group` marks selections that are the same word in two spellings |
 | `<year>/panel/panel_<date>.csv` | One panel round: each member's probability and reason, and `p_panel`, their average in log-odds. `carried_over_from` (round 4) names the earlier round whose `p_panel` is kept because the members were not blind to that word; their own answers stay in `p_P1`–`p_P3` |
-| `<year>/postmortem/` | After the speech: `scores.csv`, `selections.csv`, `report.txt` from `scripts/postmortem.py` (plan: `docs/postmortem-plan.md`). Does not exist before the published text is stored |
+| `<year>/postmortem/` | After the speech: `scores.csv`, `selections.csv`, `report.txt` from `scripts/postmortem.py` (plan: `docs/postmortem-plan.md`). Written for 2026 on 1 January 2027; read with `docs/postmortem-2026.md` |
 | `simulations/<year>/` | The fixed betting rule replayed on a past speech at the prices really offered (`scripts/simulate_year.py`): `report.txt` (every bet and its outcome), `summary.csv` (bets, wins and profit in units per view and price source), `bets.csv` (every priced selection with each view's probability). For years from 2020 a look at a year already seen, not a test |
 | `locked/look_<version>.csv`, `.txt` | One labelled look at a later version on 2020–2025 next to v1 (`scripts/look_locked.py`). Not a test: the version was chosen before and is not changed by it |
 
