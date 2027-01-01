@@ -2,7 +2,7 @@
 
 You are in the technical part of `kongens-tale`: plan, data, code, results and logs of a project that gives every word on the bookmakers' lists a probability of being said in King Frederik X's New Year's speech on 31 December 2026. This file is written for AI coding agents. People should start at the [front page](../README.md) (Danish).
 
-**Status.** The speech was given on 31 December 2026 and has been scored: read [`docs/postmortem-2026.md`](docs/postmortem-2026.md). Models frozen 7 December 2026, forecast last changed 21 December. Newest prices the scripts read: the latest `.json` in `data/markets/snapshots/`. Newest pick list: `predictions/2026/README.md`.
+**Status.** The speech was given on 31 December 2026 and has been scored: read [`docs/postmortem-2026.md`](docs/postmortem-2026.md). **Work on the 2027 speech starts with [`docs/learnings-2026.md`](docs/learnings-2026.md)**: what to change, what to test first, a to-do list and a calendar. Models frozen 7 December 2026, forecast last changed 21 December. Newest prices the scripts read: the latest `.json` in `data/markets/snapshots/`. Newest pick list: `predictions/2026/README.md`.
 
 ## Before you do anything
 
@@ -37,6 +37,7 @@ Only exact wordings count. "Krig" and "Krig/-en" are two selections with differe
 | Could one have beaten the bookmakers? | The same two, and `data/forecasts/simulations/2025/report.txt` |
 | Was the model right about word X in year Y? | `data/forecasts/locked/predictions.csv` (2020–2025). Keep `vocabulary` = `real` and `stand-in` apart |
 | Where do forecast and odds disagree? | `p_market` in `data/forecasts/2026/edge/` (latest file, rows with `best_in_group` = 1) against `p_forecast` in the forecast file. The edge table holds the parts (`p_v1`, `p_panel`), not the forecast itself |
+| What should be done differently next year? | `docs/learnings-2026.md`; its numbers come from `scripts/look_2026.py`. Found after the speech: ideas to test, not results |
 | Has idea X been tried? | `docs/experiments.md` (X01–X15), `docs/backtest.md` (the ladder E0–E4) |
 | Why was it done this way? | `docs/decisions.md` (the newest row on a subject wins), `PLAN.md` (the original plan) |
 | What exactly is the test, and the betting rule? | `docs/locked-run-protocol.md` |
@@ -73,6 +74,7 @@ Install with `python3.13 -m venv .venv && . .venv/bin/activate && pip install -r
 |---|---|---|
 | `word.py WORD ...` | Everything about a word | 1 s |
 | `speech_facts.py` | Counts about the speeches used on the Danish pages | 1 s |
+| `PYTHONPATH=src python scripts/look_2026.py` | The looks behind `docs/learnings-2026.md` | 5 s |
 | `verify_inputs.py`, `validate_markets.py`, `validate_dossiers.py`, `annotation_agreement.py` | Checksums, schemas, cutoff dates, agreement between annotators | 1 s |
 | `PYTHONPATH=src python -m unittest discover -s tests` | Unit tests | 20 s |
 | `fit_price_curve.py` | The curve behind the stand-in bookmaker | 25 s |
@@ -138,7 +140,7 @@ With 30 test years and this many attempts, a gain of one or two percent is often
 - Collected but not used by any model: `data/raw/mood/`, the government timeline, `production-process/`, `commentary_post_hoc/` (hindsight), related words. Do not say the model reads the national mood.
 - The word lists are the bookmakers', copied exactly, including slang, nicknames, jokes and misspellings.
 - Git history from before the files were moved (late December 2026) has them at the root of the repo: `git show ee9fa10:data/forecasts/2026/word_probabilities.csv` is the forecast of 7 December. Commit ids in run records are often branch commits that squash merging removed.
-- `predictions/`, `docs/experiments.md`, `data/forecasts/` and `scripts/word.py` show picks or model numbers. Keep them away from any agent that is to give an independent forecast.
+- `predictions/`, `docs/experiments.md`, `docs/postmortem-2026.md`, `docs/learnings-2026.md`, `data/forecasts/`, `scripts/word.py` and `scripts/look_2026.py` show picks or model numbers. Keep them away from any agent that is to give an independent forecast.
 
 ## Where the material comes from
 
