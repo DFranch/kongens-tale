@@ -77,7 +77,7 @@ The selection taken out by hand was not said, so the judgement saved one unit. T
 ## What it got wrong
 
 - **Three of the fourteen surest were not said:** Børn (94%), Unge (92%) and Stolt/-e (88%). Every source had them high. The speech was about time, people and machines, the Earth and care work, not about the young.
-- **Said, though given little:** Solformørkelse (0.7%), Kong Harald (1.8%), Kreativitet (2.5%), Kunstig intelligens (5.9%), USA (8.0%) and Australien (8.6%). All but Kreativitet were events or subjects of 2026 that the year record held. The panel had read it and gave Kong Harald 18%, Kunstig intelligens 25% and Australien 27%. v1 cannot see such events.
+- **Said, though given little:** Solformørkelse (0.7%), Kong Harald (1.8%), Kreativitet (2.5%), Kunstig intelligens (5.9%), USA (8.0%) and Australien (8.6%). All but Kreativitet were events or subjects of 2026 that the year record held. The panel had read it and gave Kong Harald 18%, Kunstig intelligens 25% and Australien 27%. v1's news signals barely moved them.
 - **The panel against v1 on Vietnam:** 3% against 67%. It was not said, so the panel was right that a state visit to Denmark is not a New Year's subject.
 
 ## Limits

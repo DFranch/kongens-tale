@@ -68,7 +68,7 @@ Where the two differed by 20 points or more, both were wrong in their own direct
 
 ### 4. v1 does not know the King's fixed phrases
 
-21 words have now been said in all three of his speeches. v1 had some of them far too low because Margrethe II never used them: **Kongeriget Danmark** (7%), **Forpligtet** (12%), Frihed/-en (47%), Taknemmelig/-hed (49%) and Fred/-en (54%). The panel had them at 83, 39, 82, 70 and 89%.
+21 words have now been said in all three of his speeches. v1 had some of them far too low, because it learns mostly from Margrethe II: **Kongeriget Danmark** (7%), **Forpligtet** (12%), Frihed/-en (47%), Taknemmelig/-hed (49%) and Fred/-en (54%). The panel had them at 83, 39, 82, 70 and 89%.
 
 - His motto is "Forbundne, forpligtet, for Kongeriget Danmark". Forpligtet and Kongeriget Danmark came all three years, Forbundne in 2024 and 2026. The exact phrase "for Kongeriget Danmark" has never been said, so leave the bookmakers' combination of the three alone.
 - He thanks those who serve every year: "politi", "beredskab", "forsvar", "udsendte". In 2024 and 2025 it was "politiet, beredskabet og forsvaret", in 2026 "politi, beredskab og forsvar". **Forsvaret (79%) and Beredskabet (75%) failed on the ending alone.**
@@ -78,7 +78,7 @@ Where the two differed by 20 points or more, both were wrong in their own direct
 
 ### 5. Events of the year need a way in
 
-Kong Harald (1.8%), Solformørkelse (0.7%), Kunstig intelligens (5.9%), USA (8.0%) and Australien (8.6%) were all said. v1 sees only word history. The panel reads the year record and had Kong Harald at 18%, Kunstig intelligens at 25% and Australien at 27%.
+Kong Harald (1.8%), Solformørkelse (0.7%), Kunstig intelligens (5.9%), USA (8.0%) and Australien (8.6%) were all said. v1 knows whether a word is in the year's government texts, royal news titles and Wikipedia page, but that barely moved these. The panel reads the whole year record and had Kong Harald at 18%, Kunstig intelligens at 25% and Australien at 27%.
 
 - **What he used:** a death in the family and one among his royal relatives, the state visit he *made* (not the ones he hosted), a sight everyone had shared, and one technology theme.
 - **Far was said for the reason the panel gave:** all three members named the death of Queen Mary's father in the first round, on 7 December.
