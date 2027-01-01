@@ -1855,5 +1855,27 @@
       "differences": "none"
     },
     "notes": "Primary: kongehuset.dk (official publisher). Published text is the advance manuscript released by Kongehuset. Also checked against Altinget's copy (https://www.altinget.dk/kultur/artikel/kong-frederiks-nytaarstale, headed 'Det talte ord gælder'): identical apart from inserted pull quotes and 'Nato' vs 'NATO' house style. Not verified against the broadcast."
+  },
+  {
+    "year": 2026,
+    "date": "2026-12-31",
+    "speaker": "Frederik X",
+    "text_file": "text/2026.txt",
+    "sha256": "77f6ad9d44c4f06467deeb01f85b8575bfea8d99f31d65326dbbff4fb59073ab",
+    "n_words": 1613,
+    "sources": [
+      {
+        "url": "https://www.kongehuset.dk/nyheder/laes-h-m-kongens-nytaarstale-2026",
+        "publisher": "Kongehuset (kongehuset.dk)",
+        "retrieved_at": "2026-12-31",
+        "kind": "manuscript"
+      }
+    ],
+    "second_source_check": {
+      "url": null,
+      "n_words": null,
+      "differences": "not checked yet"
+    },
+    "notes": "Primary: kongehuset.dk (official publisher), read on 31 December 2026 at 18:16 and again on 1 January 2027: identical. Not yet compared with a second source: dansketaler.dk could not be reached from this environment. Not verified against the broadcast."
   }
 ]
